@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Home advantage · U13 national rankings</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162e46;background:#f2f5f7;font:15px/1.55 system-ui;font-variant-numeric:tabular-nums}
+header{background:#112c43;border-top:5px solid #36d4b4;color:white}header div,main{max-width:1120px;margin:auto;padding:22px}
+h1,h2,p{margin:4px 0 12px}h2{font-size:20px}header small{font-weight:bold;color:#55e3cb;letter-spacing:2px}section{background:white;border:1px solid #dae2eb;border-radius:13px;margin:0 0 15px;padding:20px}
+p,small{color:#516680}select,input{font:inherit;padding:8px 12px;border:1px solid #bfccd8;border-radius:8px;max-width:100%;background:white;color:inherit}
+.flex{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:14px 0}.flex>div{flex:1;min-width:120px}.flex b{display:block;font-size:23px}
+.scroll{overflow:auto;max-height:65vh}table{border-collapse:collapse;white-space:nowrap;width:100%;font-size:14px;text-align:right}
+td,th{border-bottom:1px solid #e4e9ee;padding:9px}th{position:sticky;top:0;background:#ebf1f6;font-size:12px}td:first-child,th:first-child{text-align:left}
+tr:hover,.on{background:#dff6ee}button{border:0;color:#056596;background:none;font:inherit;font-weight:650;cursor:pointer;text-align:left}
+.note{background:#ecf5ff;padding:12px;border-radius:8px}.up{color:#007964}.down{color:#b34920}.bar{display:grid;grid-template-columns:50px 1fr 50px;align-items:center;gap:10px;font-size:14px;color:#3c5267}.bar i{background:#b9d0e4;height:11px;border-radius:3px}
+@media(max-width:720px){main,header div,section{padding:12px}h1{font-size:25px}.flex b{font-size:18px}}
+</style>
+<header><div><small>HOMEGROWN U13 &nbsp; / &nbsp; NATIONAL TEAM RANKINGS</small><h1>How much should home field count?</h1><span id="count"></span></div></header>
+<main>
+<section><h2>Isolate home advantage</h2><p>Change only the home bonus, holding every result and the other settings fixed. Neutral games receive no bonus. The three comparison columns below always use their original settings.</p>
+<div class="flex"><label>Formula <select id="rule"><option value="original">Original Elo</option><option value="sum">Adapted SUM</option><option value="youth">Youth Elo</option></select></label><label>Home bonus <select id="bonus"></select></label><select id="club" aria-label="Team"></select></div>
+<div id="profile"></div></section>
+<section><h2>National ranks</h2>
+<p>Test rank applies the selected settings. Movement compares the test with the same formula at zero home advantage. Positive means a higher rank. H / A counts league games.</p>
+<div class="flex"><input id="query" type="search" placeholder="Search teams" aria-label="Team filter"><select id="order" aria-label="Order"><option value="test">Sort by test rank</option><option value="shift">Biggest home effects</option><option value="spread">Biggest model differences</option><option value="original">Original Elo</option><option value="sum">Adapted SUM</option><option value="youth">Youth Elo</option></select></div>
+<div class="scroll"><table><thead><tr><th>Team</th><th>H / A</th><th>Original +60</th><th>SUM +0</th><th>Youth +20</th><th>Test rank</th><th>Move</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section><h2>What changes between models?</h2><p>Each team starts at 1500. League K is 30 and cross-conference K is 40. Original Elo uses a 400-point scale and the full goal-margin multiplier. The SUM adaptation uses 600 and ignores margin. Youth Elo uses 500 and caps the multiplier at 1.5 starting at three goals.</p>
+<p>The equal-team home score counts a draw as half a win. The balanced transfer measures the mean league Elo gain for the home side after accounting for team strength and venue imbalance. Near zero means no systematic home or away credit by that test.</p></section></main>
+<script>
+const D=__DATA__,$=id=>document.getElementById(id),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const delta=x=>x===0?'0':'<span class="'+(x>0?'up':'down')+'">'+(x>0?'+':'')+x+'</span>';
+$('count').textContent=D.rows.length+' teams · '+D.count+' games · Through '+D.latest;
+for(const t of D.tests.filter(t=>t.model==='original')) $('bonus').add(new Option('+'+t.bonus,t.bonus));
+$('bonus').value='30';
+for(const n of D.rows.map(r=>r.team).sort()) $('club').add(new Option(n,n));
+$('club').value=D.start;
+function render(){
+const rule=$('rule').value,b=+$('bonus').value,k=rule+'_'+b,zero=rule+'_0',team=$('club').value,r=D.rows.find(t=>t.team===team), tests=D.tests.filter(t=>t.model===rule),test=tests.find(t=>t.bonus===b),o=$('order').value;
+const data=[['Test rank','#'+r[k]],['At +0','#'+r[zero]],['League home / away',r.home+' / '+r.away],['Equal-team home score',(test.equal_score*100).toFixed(1)+'%'],['Balanced transfer',delta(test.balanced_delta)]];
+$('profile').innerHTML='<div class="flex">'+data.map(([a,v])=>'<div><small>'+a+'</small><b>'+v+'</b></div>').join('')+'</div><p class="note">'+esc(team)+' · National rank under each bonus. A longer bar means a higher position.</p>'+tests.map(t=>'<div class="bar"><span>+'+t.bonus+'</span><i style="width:'+100*(D.rows.length+1-r[rule+'_'+t.bonus])/D.rows.length+'%;'+(t.bonus===b?'background:#008875':'')+'"></i><b>#'+r[rule+'_'+t.bonus]+'</b></div>').join('')+'<p>Across all teams the average move from +0 is '+test.mean_move+' places. '+test.teams_moving_5plus+' teams move at least five places.</p>';
+const value=t=>o==='test'?t[k]:o==='shift'?-Math.abs(t[k]-t[zero]):o==='spread'?Math.min(t.original,t.sum,t.youth)-Math.max(t.original,t.sum,t.youth):t[o];
+const rows=D.rows.filter(t=>t.team.toLowerCase().includes($('query').value.toLowerCase())).sort((a,b)=>value(a)-value(b));
+$('rows').innerHTML=rows.map(t=>'<tr class="'+(t.team===team?'on':'')+'"><td><button data-id="'+t.original+'">'+esc(t.team)+'</button></td><td>'+t.home+' / '+t.away+'</td><td>'+t.original+'</td><td>'+t.sum+'</td><td>'+t.youth+'</td><td><b>'+t[k]+'</b></td><td>'+delta(t[zero]-t[k])+'</td></tr>').join('');
+}
+for(const k of ['club','rule','bonus','query','order']) $(k).oninput=render;
+$('rows').onclick=e=>{if(e.target.dataset.id){$('club').value=D.rows.find(t=>t.original===+e.target.dataset.id).team;render();$('rule').scrollIntoView()}};
+render();
+</script></html>

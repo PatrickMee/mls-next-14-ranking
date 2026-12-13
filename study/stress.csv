@@ -1,0 +1,4 @@
+model,unadjusted_balance,adjusted_balance,median_drop_shift,p90_drop_shift,mean_drop_shift,max_drop_shift,svsa_drop_min,svsa_drop_max,mean_order_shift,p90_order_shift,svsa_order_min,svsa_order_max,cap3_mean_shift,cap3_max_shift,svsa_cap3
+original,48.42,30.75,3.0,9.0,4.09,21,10,13,3.19,7.0,9,12,1.73,11,10
+sum,61.39,37.75,4.0,9.0,4.72,16,6,12,1.91,5.0,7,9,0,0,9
+youth,56.76,35.75,4.0,9.0,4.47,20,9,12,2.56,6.0,8,11,0,0,11

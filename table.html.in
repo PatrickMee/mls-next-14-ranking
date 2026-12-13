@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>U13 Homegrown · National team rankings</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff3f4;font:15px/1.55 system-ui;color:#153449;font-variant-numeric:tabular-nums}main,header div{max-width:1140px;padding:22px;margin:auto}header{background:#102c40;color:white;border-top:5px solid #46d6ba}header b{color:#70ebce;letter-spacing:1.6px;font-size:12px}h1,h2,p{margin:5px 0 10px}h1{line-height:1.25}p,small{color:#476374}section{padding:20px;background:white;border-radius:13px;border:1px solid #d7e2e6;margin-bottom:15px}section:first-child{border-left:5px solid #078975}
+.stats,.controls{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}.stats>div{flex:1;min-width:110px}.stats strong{display:block;font-size:23px}
+.scroll{overflow:auto;max-height:70vh}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:right;font-size:14px}th,td{padding:10px;border-bottom:1px solid #e1e9ed}th{position:sticky;top:0;background:#eaf0f4;font-size:12px}td:nth-child(2),th:nth-child(2){text-align:left}tr.active,tr:hover{background:#dcf6ee}
+input,select,button{font:inherit;max-width:100%;border:1px solid #bfd2dc;color:inherit;border-radius:7px;background:white;padding:8px 10px}button,summary,select{cursor:pointer}td button{padding:0;background:none;border:none;font-weight:650}a,button,summary{color:#05689f}.up{color:#057b61}.down{color:#ac4b28}summary{font-weight:650}button:hover{text-decoration:underline}@media(max-width:630px){main,header div,section{padding:13px}h1{font-size:25px}.stats strong{font-size:20px}}
+</style><header><div><b>MLS NEXT &nbsp; / &nbsp; U13 HOMEGROWN BOYS</b><h1>National team rankings</h1><span id="date"></span></div></header>
+<main><section id="focus"></section><section><h2>National table</h2><p>Select a team to see its record and how each game affected its rating. Positive movement means a higher position.</p>
+<div class="controls"><input type="search" aria-label="Search" placeholder="Search teams" id="query"><select aria-label="Sort by" id="sort"><option value="rank">Elo rank</option><option value="sos_rank">Schedule difficulty</option><option value="massey">Massey rank</option><option value="bayes">Bayesian rank</option><option value="league_ppg_rank">League PPG rank</option><option value="move">Biggest rise</option></select><button id="reset">Show SVSA</button></div>
+<div id="grid"></div></section>
+<section><h2>How to read the rankings</h2><p>Elo is the primary ranking. Every team starts at 1500. Updates account for opponent strength, margin, home advantage and neutral tournament games. League points per game (PPG) excludes Fest. Massey and Bayesian ranks use the same results as Elo with different methods.</p>
+<p>Schedule strength is the mean current Elo of opponents after removing every game involving the selected team. Repeat meetings count separately. A higher number means tougher opposition. This measure helps explain the schedule and adds no extra points.</p>
+<p>One event links most regional schedules. Unequal participation makes exact national positions provisional. Removing one game tests sensitivity to that game alone. The resulting range is not a confidence interval.</p></section></main>
+<script>
+const D=__DATA__,$=id=>document.getElementById(id),safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const delta=x=>x===null?'New':'<span class="'+(x>0?'up':'down')+'">'+(x>0?'+':'')+x+'</span>';
+const row=(cells,on=false)=>'<tr class="'+(on?'active':'')+'">'+cells.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+const table=(labels,rows)=>'<div class="scroll"><table><thead><tr>'+labels.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table></div>';
+let selected=D.start;
+$('date').textContent=D.table.length+' teams · '+D.count+' verified games · Through '+D.latest+' · Movement since '+D.cutoff;
+function profile(){
+const t=D.table.find(x=>x.team===selected),a=D.logs[selected].slice().reverse();
+$('focus').innerHTML='<small>TEAM PROFILE &nbsp; / &nbsp; NATIONAL ELO #'+t.rank+'</small><h2>'+safe(t.team)+'</h2><div class="stats">'+[['Elo',t.elo],['7-day move',delta(t.move)],['W–D–L',t.record],['Schedule','#'+t.sos_rank],['Massey','#'+t.massey],['Bayesian','#'+t.bayes]].map(([k,v])=>'<div><small>'+k+'</small><strong>'+v+'</strong></div>').join('')+'</div><p>League PPG rank <b>#'+t.league_ppg_rank+'</b> · League-only Elo <b>#'+t.league_elo_rank+'</b> · '+t.fest_gp+' Fest games ('+delta(t.fest_delta)+' Elo). Removing one result at a time gives national ranks <b>'+t.best_omit+'–'+t.worst_omit+'</b>.</p><details><summary>Review all '+t.played+' results and sources</summary>'+table(['Date','Opponent','Event','Site','Score','Update','Elo','Rank if omitted'],a.map(g=>row(['<a href="'+safe(g.source)+'" target="_blank" rel="noopener">'+g.date+'</a>',safe(g.opponent),g.competition,g.site,g.gf+'–'+g.ga,delta(g.change),g.rating,g.rank_without_match])))+'</details>';
+}
+function grid(){
+const k=$('sort').value,teams=D.table.filter(t=>t.team.toLowerCase().includes($('query').value.toLowerCase())).sort((a,b)=>k==='move'?b[k]-a[k]:a[k]-b[k]);
+$('grid').innerHTML=table(['Elo #','Team','Elo','7-day Δ','GP','W–D–L','Last Δ','Schedule Elo','PPG #','Massey #','Bayes #'],teams.map(t=>row([t.rank,'<button data-n="'+t.rank+'">'+safe(t.team)+'</button>',t.elo,delta(t.move),t.played,t.record,delta(t.last),t.sos,t.league_ppg_rank,t.massey,t.bayes],t.team===selected)));
+}
+$('grid').onclick=e=>{if(e.target.dataset.n){selected=D.table[e.target.dataset.n-1].team;profile();grid();$('focus').scrollIntoView()}};
+$('query').oninput=grid;$('sort').onchange=grid;$('reset').onclick=()=>{selected=D.start;$('query').value='';$('sort').value='rank';profile();grid();$('focus').scrollIntoView()};profile();grid();
+</script></html>

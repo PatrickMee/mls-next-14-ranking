@@ -1,0 +1,876 @@
+match_id,kickoff,home,away,home_goals,away_goals,venue_type,competition,home_conf,away_conf,source_url
+homegrown__26029,2026-09-05T09:00:00-04:00,South Florida Football Academy,Athletum FC Academy,0,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26011,2026-09-05T10:00:00-04:00,Orlando City Soccer School South,Tampa Bay United,2,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26089,2026-09-05T10:00:00-04:00,FC Westchester,TSF Academy,2,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26094,2026-09-05T10:00:00-04:00,New York SC,Bayside FC,2,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30048,2026-09-05T09:00:00-06:00,Real Salt Lake,ALBION SC Colorado,3,0,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__26173,2026-09-05T09:00:00-07:00,Chula Vista FC,Las Vegas Sports Academy,4,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26175,2026-09-05T09:00:00-07:00,City SC - San Diego,RSL Arizona Mesa,6,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26187,2026-09-05T09:00:00-07:00,San Diego FC,RSL Arizona,2,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26001,2026-09-05T13:00:00-04:00,Miami Futbol Academy Rush,West Florida Flames,4,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26074,2026-09-05T12:00:00-05:00,Huntsville City FC,Queen City Mutiny FC,0,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__32555,2026-09-05T12:00:00-05:00,Chicago FC United,Cincinnati United Soccer Club,5,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26035,2026-09-05T13:00:00-05:00,Bavarian United SC,Hoosier Premier,1,7,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26043,2026-09-05T13:00:00-05:00,SC Wave,Lou Fusz Athletic,3,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26075,2026-09-05T14:00:00-04:00,Keystone FC,Beadling SC,1,3,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26093,2026-09-05T14:00:00-04:00,New York City FC,Red Bull New York,6,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26183,2026-09-05T11:00:00-07:00,LA Galaxy,Los Angeles Football Club,4,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26359,2026-09-05T11:00:00-07:00,Santa Barbara Soccer Club,Los Angeles Sports Club,5,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__36156,2026-09-05T14:00:00-04:00,Triangle United Soccer Association,Chattanooga FC,4,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26269,2026-09-05T14:15:00-04:00,Beachside of Connecticut,Cedar Stars Academy Bergen,2,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26091,2026-09-05T14:30:00-04:00,New England Revolution,Intercontinental Football Academy of New England,6,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26041,2026-09-05T15:45:00-04:00,Club Ohio,Michigan Wolves,4,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26023,2026-09-05T16:00:00-04:00,Sol SC Florida,One FC,1,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26177,2026-09-05T13:00:00-07:00,FC Golden State Force,SC Del Sol,2,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26143,2026-09-05T14:00:00-07:00,Silicon Valley Soccer Academy,ALBION SC Merced,5,3,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26120,2026-09-05T19:00:00-07:00,Lamorinda Soccer Club,Sacramento United,0,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26126,2026-09-05T19:00:00-07:00,Modesto Ajax United,Woodside Soccer Club Crush,4,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26283,2026-09-06T08:45:00-04:00,Intercontinental Football Academy of New England,Metropolitan Oval,9,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26244,2026-09-06T09:00:00-04:00,Inter Atlanta FC,AFC Lightning,2,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26277,2026-09-06T09:00:00-04:00,FA Euro New York,Seacoast United,2,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26240,2026-09-06T10:00:00-04:00,Atlanta United,Charlotte Independence Soccer Club,8,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26248,2026-09-06T10:00:00-04:00,Penn Rising XI,Beadling SC,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26250,2026-09-06T10:00:00-04:00,The Football Academy,Players Development Academy,3,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26293,2026-09-06T10:00:00-04:00,New York SC,The Island FC East,3,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26241,2026-09-06T10:30:00-04:00,Bethesda SC,Sporting Athletic Club,2,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26202,2026-09-06T12:00:00-04:00,Inter Miami CF,IMG,10,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26208,2026-09-06T11:00:00-05:00,Bavarian United SC,Lou Fusz Athletic,5,6,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26210,2026-09-06T12:00:00-04:00,FC Cincinnati,AC Grand Rapids,2,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26246,2026-09-06T11:00:00-05:00,Nashville United Soccer Academy (NUSA Next),Queen City Mutiny FC,2,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26271,2026-09-06T12:00:00-04:00,Downtown United Soccer Club,The Island FC West,0,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__32128,2026-09-06T12:00:00-04:00,Midwest United FC,Vardar Soccer Club,1,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26289,2026-09-06T13:00:00-04:00,Ironbound Soccer Club,Connecticut United FC,1,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26212,2026-09-06T13:00:00-05:00,SC Wave,Hoosier Premier,5,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26245,2026-09-06T14:00:00-04:00,Keystone FC,Alexandria SA,1,7,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26247,2026-09-06T14:00:00-04:00,PA Classics,Real Futbol Academy,2,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26347,2026-09-06T11:00:00-07:00,ALBION SC San Diego,Las Vegas Sports Academy,5,5,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26353,2026-09-06T11:00:00-07:00,LA Galaxy,Strikers FC,0,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26291,2026-09-06T15:00:00-04:00,New York City FC,Blau Weiss Gottschee,5,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__32763,2026-09-06T14:00:00-05:00,Sockers FC Chicago,Cincinnati United Soccer Club,3,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26351,2026-09-06T12:45:00-07:00,City SC - San Diego,Albion SC Las Vegas,2,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26361,2026-09-06T13:00:00-07:00,Total Futbol Academy,SoCal Reds FC,4,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26355,2026-09-06T18:10:00-07:00,Los Angeles Bulls Soccer Club,Ventura County Fusion,1,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26391,2026-09-12T11:00:00-04:00,IMG,Sol SC Florida,1,5,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26430,2026-09-12T10:00:00-05:00,Austin FC,AC River,5,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__26461,2026-09-12T11:00:00-04:00,Midwest United FC,Michigan Jaguars,1,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__33198,2026-09-12T11:00:00-04:00,Indy Eleven,Michigan Wolves,3,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26447,2026-09-12T10:30:00-05:00,SGA,Dallas Hornets,3,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__26073,2026-09-12T12:00:00-04:00,Cedar Stars Academy Monmouth,Philadelphia Union,0,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26406,2026-09-12T12:00:00-04:00,Orlando City Soccer School South,South Florida Football Academy,1,8,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26453,2026-09-12T12:00:00-04:00,FC Cincinnati,Cincinnati United Soccer Club,1,5,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26559,2026-09-12T12:00:00-04:00,Baltimore Armour,Players Development Academy,2,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29871,2026-09-12T12:00:00-04:00,Chattanooga FC,Hoover-Vestavia Soccer,4,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26492,2026-09-12T12:15:00-04:00,Red Bull New York,Beachside of Connecticut,8,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26424,2026-09-12T13:00:00-04:00,Weston FC,Seminole United,3,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26436,2026-09-12T12:00:00-05:00,Capital City SC,GFI Academy,2,6,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__26558,2026-09-12T13:00:00-04:00,Atlanta United,Wake FC,6,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26560,2026-09-12T13:00:00-04:00,Charlotte Independence Soccer Club,KSA,3,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26561,2026-09-12T13:00:00-04:00,FC DELCO,Penn Rising XI,4,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26534,2026-09-12T11:00:00-07:00,Sacramento United,Ballistic United,1,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26573,2026-09-12T11:00:00-07:00,LA Galaxy,Albion SC Los Angeles,3,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26400,2026-09-12T14:30:00-04:00,One FC,Jacksonville FC,4,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26455,2026-09-12T15:00:00-04:00,AC Grand Rapids,SC Wave,3,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26522,2026-09-12T13:00:00-07:00,De Anza Force,The Town FC Academy,3,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26545,2026-09-12T13:00:00-07:00,Woodside Soccer Club Crush,San Francisco Glens SC,3,3,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26571,2026-09-12T13:00:00-07:00,FC Golden State Force,Total Futbol Academy,1,8,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26575,2026-09-12T13:00:00-07:00,Las Vegas Sports Academy,Phoenix Rising FC,5,5,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26490,2026-09-12T17:00:00-04:00,New England Revolution,New York City FC,3,6,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26789,2026-09-12T16:30:00-07:00,City SC Southwest,San Diego FC,0,5,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26577,2026-09-12T18:30:00-07:00,Ventura County Fusion,SoCal Reds FC,2,6,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26516,2026-09-12T18:45:00-07:00,Atletico Santa Rosa,Silicon Valley Soccer Academy,1,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26510,2026-09-12T19:00:00-07:00,ALBION SC Merced,Lamorinda Soccer Club,4,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26493,2026-09-13T08:30:00-04:00,The Island FC East,Blau Weiss Gottschee,2,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26692,2026-09-13T09:00:00-04:00,Charlotte Independence Soccer Club,AFC Lightning,6,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26710,2026-09-13T09:00:00-04:00,Metropolitan Oval,Downtown United Soccer Club,2,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26716,2026-09-13T09:00:00-04:00,NEFC,Seacoast United,3,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26242,2026-09-13T10:00:00-04:00,FC DELCO,Northern Virginia Alliance,1,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26600,2026-09-13T10:00:00-04:00,Orlando City Soccer School South,Orlando City SC,0,9,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26613,2026-09-13T08:00:00-06:00,Real Salt Lake,Houston Rangers,5,0,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__26622,2026-09-13T10:00:00-04:00,Michigan Jaguars,AC Grand Rapids,2,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26688,2026-09-13T10:00:00-04:00,Alexandria SA,Bethesda SC,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26696,2026-09-13T10:00:00-04:00,Sporting Athletic Club,Springfield SYC,2,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26702,2026-09-13T10:00:00-04:00,Beachside of Connecticut,The Island FC West,1,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26620,2026-09-13T11:00:00-04:00,Indy Eleven,Vardar Soccer Club,1,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26690,2026-09-13T11:00:00-04:00,Carolina Core FC,Queen City Mutiny FC,3,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26693,2026-09-13T10:00:00-05:00,Hoover-Vestavia Soccer,Southern Soccer Academy,0,11,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26618,2026-09-13T12:00:00-04:00,FC Cincinnati,Hoosier Premier,1,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26691,2026-09-13T12:00:00-04:00,Cedar Stars Academy Monmouth,PA Classics,2,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26783,2026-09-13T09:00:00-07:00,City SC - San Diego,LA Surf Soccer Club,6,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26793,2026-09-13T09:00:00-07:00,Los Angeles Football Club,RSL Arizona,1,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26695,2026-09-13T12:15:00-04:00,Philadelphia Union,Real Futbol Academy,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26720,2026-09-13T12:15:00-04:00,Red Bull New York,FC Westchester,7,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26624,2026-09-13T13:00:00-04:00,Midwest United FC,SC Wave,2,9,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26689,2026-09-13T13:00:00-04:00,Atlanta United,Inter Atlanta FC,3,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26694,2026-09-13T13:00:00-04:00,Lanier Soccer Association,Wake FC,1,5,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26708,2026-09-13T13:00:00-04:00,Ironbound Soccer Club,New York SC,3,5,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26630,2026-09-13T12:30:00-05:00,Sporting City,Lou Fusz Athletic,2,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26672,2026-09-13T14:00:00-04:00,Keystone FC,The Football Academy,1,7,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26791,2026-09-13T11:00:00-07:00,LA Galaxy,Santa Barbara Soccer Club,5,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26802,2026-09-13T12:50:00-07:00,Strikers FC,Los Angeles Bulls Soccer Club,7,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26781,2026-09-13T13:00:00-07:00,Albion SC Las Vegas,Phoenix Rising FC,3,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26796,2026-09-13T13:00:00-07:00,Los Angeles Sports Club,RSL Arizona Mesa,15,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26718,2026-09-13T17:00:00-04:00,New England Revolution,FC Greater Boston Bolts,6,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26962,2026-09-16T19:45:00-04:00,Red Bull New York,Ironbound Soccer Club,7,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26926,2026-09-19T02:00:00-04:00,KSA,Chattanooga FC,2,4,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26922,2026-09-19T09:00:00-04:00,AFC Lightning,Carolina Core FC,1,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26932,2026-09-19T09:00:00-04:00,FA Euro New York,FC Greater Boston Bolts,3,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26956,2026-09-19T09:00:00-04:00,New York SC,NEFC,2,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26925,2026-09-19T10:00:00-04:00,Coppermine SC,PA Classics,1,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26598,2026-09-19T11:00:00-04:00,Inter Miami CF,Miami Futbol Academy Rush,3,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26826,2026-09-19T11:00:00-04:00,Athletum FC Academy,South Florida Football Academy,1,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26868,2026-09-19T09:00:00-06:00,ALBION SC Colorado,FC Dallas,0,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__26876,2026-09-19T10:00:00-05:00,Houston Rangers,Capital City SC,2,1,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__26884,2026-09-19T11:00:00-04:00,Cincinnati United Soccer Club,Michigan Wolves,3,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26927,2026-09-19T11:00:00-04:00,Southern Soccer Academy,Nashville United Soccer Academy (NUSA Next),5,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__36912,2026-09-19T11:00:00-04:00,Inter Atlanta FC,Triangle United Soccer Association,2,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26602,2026-09-19T11:00:00-05:00,Austin FC,SGA,6,4,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__26882,2026-09-19T11:00:00-05:00,Bavarian United SC,Chicago FC United,1,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26886,2026-09-19T12:00:00-04:00,FC Cincinnati,Indy Eleven,1,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26989,2026-09-19T09:00:00-07:00,Modesto Ajax United,Atletico Santa Rosa,2,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27009,2026-09-19T12:00:00-04:00,Sporting Athletic Club,FC DELCO,2,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27033,2026-09-19T09:00:00-07:00,Albion SC Las Vegas,SC Del Sol,3,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27035,2026-09-19T09:00:00-07:00,Albion SC Los Angeles,Total Futbol Academy,2,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27037,2026-09-19T09:00:00-07:00,City SC Southwest,Los Angeles Bulls Soccer Club,2,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27049,2026-09-19T09:00:00-07:00,LA Surf Soccer Club,ALBION SC San Diego,2,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27055,2026-09-19T09:00:00-07:00,RSL Arizona,City SC - San Diego,4,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27057,2026-09-19T09:00:00-07:00,San Diego FC,Santa Barbara Soccer Club,5,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26924,2026-09-19T13:00:00-04:00,Charlotte Independence Soccer Club,Atlanta United,0,4,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__26938,2026-09-19T13:00:00-04:00,FC Westchester,Downtown United Soccer Club,1,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26850,2026-09-19T14:00:00-04:00,Sol SC Florida,West Florida Flames,3,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26832,2026-09-19T14:30:00-04:00,Jacksonville FC,Orlando City Soccer School South,1,4,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26838,2026-09-19T14:45:00-04:00,One FC,Weston FC,3,3,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26862,2026-09-19T14:00:00-05:00,AC River,GFI Academy,2,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__26923,2026-09-19T15:30:00-04:00,Achilles FC,Cedar Stars Academy Monmouth,0,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26844,2026-09-19T16:00:00-04:00,Seminole United,IMG,0,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26915,2026-09-19T16:00:00-04:00,Springfield SYC,Bethesda SC,6,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26977,2026-09-19T13:00:00-07:00,Ballistic United,De Anza Force,2,5,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27043,2026-09-19T13:00:00-07:00,FC Golden State Force,Phoenix Rising FC,1,10,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26997,2026-09-19T14:00:00-07:00,Silicon Valley Soccer Academy,Sacramento Republic FC,5,3,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27003,2026-09-19T15:00:00-07:00,The Town FC Academy,Woodside Soccer Club Crush,1,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26983,2026-09-19T17:00:00-07:00,FC Bay Area Surf,Lamorinda Soccer Club,7,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__26971,2026-09-19T19:00:00-07:00,ALBION SC Merced,San Francisco Glens SC,5,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27097,2026-09-20T09:00:00-04:00,Cincinnati United Soccer Club,Indy Eleven,5,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27156,2026-09-20T09:00:00-04:00,Bayside FC,Beachside of Connecticut,3,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27166,2026-09-20T09:00:00-04:00,Connecticut United FC,Metropolitan Oval,1,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27172,2026-09-20T09:00:00-04:00,FA Euro New York,Valeo Futbol Club,0,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30708,2026-09-20T09:00:00-04:00,Queen City Mutiny FC,Charlotte Independence Soccer Club,4,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27105,2026-09-20T10:00:00-04:00,Michigan Jaguars,Club Ohio,4,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27164,2026-09-20T10:00:00-04:00,Cedar Stars Academy Bergen,New England Revolution,1,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27178,2026-09-20T10:00:00-04:00,FC Westchester,NEFC,1,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27194,2026-09-20T10:00:00-04:00,Northern Virginia Alliance,Baltimore Armour,1,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27199,2026-09-20T10:00:00-04:00,Sporting Athletic Club,Cedar Stars Academy Monmouth,7,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__36793,2026-09-20T10:00:00-04:00,AFC Lightning,Triangle United Soccer Association,3,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27088,2026-09-20T09:00:00-06:00,ALBION SC Colorado,Tulsa Greenwood SC,3,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__27101,2026-09-20T10:00:00-05:00,Lou Fusz Athletic,Sockers FC Chicago,1,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27197,2026-09-20T11:00:00-04:00,Real Futbol Academy,Keystone FC,6,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27086,2026-09-20T12:00:00-04:00,Orlando City SC,Weston FC,5,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27095,2026-09-20T11:00:00-05:00,Bavarian United SC,St. Louis Scott Gallagher,1,7,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27099,2026-09-20T12:00:00-04:00,FC Cincinnati,Michigan Wolves,5,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27152,2026-09-20T12:00:00-04:00,Beadling SC,Alexandria SA,0,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27155,2026-09-20T12:00:00-04:00,KSA,Carolina Core FC,0,5,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27236,2026-09-20T09:00:00-07:00,LA Surf Soccer Club,Phoenix Rising FC,5,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27242,2026-09-20T09:00:00-07:00,RSL Arizona Mesa,City SC - San Diego,0,13,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27246,2026-09-20T09:00:00-07:00,SoCal Reds FC,Los Angeles Football Club,4,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27184,2026-09-20T12:15:00-04:00,Red Bull New York,Downtown United Soccer Club,13,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27103,2026-09-20T13:00:00-04:00,AC Grand Rapids,Midwest United FC,5,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27154,2026-09-20T13:00:00-04:00,Coppermine SC,FC DELCO,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27193,2026-09-20T13:00:00-04:00,Lanier Soccer Association,Hoover-Vestavia Soccer,4,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27198,2026-09-20T13:00:00-04:00,Southern Soccer Academy,Chattanooga FC,4,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27222,2026-09-20T10:30:00-07:00,City SC Southwest,Strikers FC,0,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27196,2026-09-20T14:00:00-04:00,Players Development Academy,Philadelphia Union,2,8,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28107,2026-09-20T15:00:00-04:00,The Football Academy,Penn Rising XI,1,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27228,2026-09-20T13:00:00-07:00,FC Golden State Force,ALBION SC San Diego,1,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27234,2026-09-20T13:00:00-07:00,Las Vegas Sports Academy,SC Del Sol,4,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27216,2026-09-20T15:00:00-07:00,Chula Vista FC,Santa Barbara Soccer Club,3,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27162,2026-09-20T19:45:00-04:00,Blau Weiss Gottschee,New York City FC,0,7,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__26528,2026-09-20T18:45:00-07:00,Sacramento Republic FC,FC Bay Area Surf,2,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27282,2026-09-26T09:00:00-04:00,South Florida Football Academy,Miami Futbol Academy Rush,0,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27455,2026-09-26T09:00:00-04:00,Carolina Core FC,Hoover-Vestavia Soccer,10,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27547,2026-09-26T09:00:00-04:00,The Football Academy,Real Futbol Academy,3,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27312,2026-09-26T08:00:00-06:00,Real Salt Lake,Dallas Hornets,5,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__27326,2026-09-26T10:00:00-05:00,Sockers FC Chicago,Sporting City,1,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27545,2026-09-26T11:00:00-04:00,Sporting Athletic Club,Coppermine SC,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__34517,2026-09-26T11:00:00-04:00,Orlando City SC,Inter Miami CF,5,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27270,2026-09-26T12:00:00-04:00,Orlando City Soccer School South,Athletum FC Academy,1,6,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27288,2026-09-26T12:00:00-04:00,West Florida Flames,Jacksonville FC,2,4,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27328,2026-09-26T11:00:00-05:00,St. Louis Scott Gallagher,Vardar Soccer Club,5,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27456,2026-09-26T09:00:00-07:00,Albion SC Las Vegas,City SC - San Diego,0,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27476,2026-09-26T09:00:00-07:00,LA Surf Soccer Club,San Diego FC,3,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27478,2026-09-26T09:00:00-07:00,RSL Arizona,Los Angeles Sports Club,1,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27484,2026-09-26T09:00:00-07:00,SoCal Reds FC,City SC Southwest,3,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27262,2026-09-26T13:00:00-04:00,IMG,Tampa Bay United,1,3,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27294,2026-09-26T13:00:00-04:00,Weston FC,Sol SC Florida,0,3,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27300,2026-09-26T12:00:00-05:00,AC River,Houston Rangers,2,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__27306,2026-09-26T12:00:00-05:00,GFI Academy,SGA,2,4,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__27542,2026-09-26T13:00:00-04:00,Lanier Soccer Association,Charlotte Independence Soccer Club,2,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27543,2026-09-26T13:00:00-04:00,PA Classics,Penn Rising XI,2,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27468,2026-09-26T10:15:00-07:00,Los Angeles Bulls Soccer Club,SC Del Sol,2,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27544,2026-09-26T13:30:00-04:00,Queen City Mutiny FC,Inter Atlanta FC,2,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27317,2026-09-26T13:00:00-05:00,Chicago FC United,Michigan Jaguars,2,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27474,2026-09-26T11:00:00-07:00,LA Galaxy,Los Angeles Football Club,8,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27546,2026-09-26T14:15:00-04:00,Springfield SYC,Baltimore Armour,2,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27323,2026-09-26T15:00:00-04:00,Hoosier Premier,Club Ohio,4,5,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27453,2026-09-26T15:00:00-04:00,Alexandria SA,Philadelphia Union,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27490,2026-09-26T12:50:00-07:00,Strikers FC,RSL Arizona Mesa,6,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27541,2026-09-26T16:00:00-04:00,Keystone FC,Players Development Academy,2,3,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27548,2026-09-26T17:00:00-04:00,Wake FC,Southern Soccer Academy,3,4,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27401,2026-09-26T15:40:00-07:00,San Francisco Glens SC,Modesto Ajax United,2,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27389,2026-09-26T17:00:00-07:00,Atletico Santa Rosa,FC Bay Area Surf,1,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27412,2026-09-26T17:30:00-07:00,The Town FC Academy,Sacramento United,0,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27383,2026-09-26T18:30:00-07:00,ALBION SC Merced,Silicon Valley Soccer Academy,0,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27395,2026-09-26T19:00:00-07:00,Lamorinda Soccer Club,De Anza Force,2,5,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27576,2026-09-27T09:00:00-04:00,Cedar Stars Academy Bergen,Ironbound Soccer Club,4,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27584,2026-09-27T09:00:00-04:00,Metropolitan Oval,Blau Weiss Gottschee,0,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27790,2026-09-27T09:00:00-04:00,Carolina Core FC,Inter Atlanta FC,1,5,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27505,2026-09-27T10:00:00-04:00,Orlando City SC,Seminole United,16,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27510,2026-09-27T09:00:00-05:00,Chicago FC United,Sporting City,1,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27520,2026-09-27T10:00:00-04:00,Midwest United FC,Indy Eleven,3,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27524,2026-09-27T09:00:00-05:00,St. Louis Scott Gallagher,FC Cincinnati,2,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27789,2026-09-27T10:00:00-04:00,Beadling SC,Northern Virginia Alliance,0,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27507,2026-09-27T09:00:00-06:00,Real Salt Lake,FC Dallas,5,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__27514,2026-09-27T10:00:00-05:00,Lou Fusz Athletic,Vardar Soccer Club,2,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27792,2026-09-27T10:00:00-05:00,Huntsville City FC,Chattanooga FC,4,4,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27794,2026-09-27T11:00:00-04:00,Queen City Mutiny FC,AFC Lightning,2,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27512,2026-09-27T11:30:00-04:00,Club Ohio,AC Grand Rapids,2,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27646,2026-09-27T09:00:00-07:00,Las Vegas Sports Academy,City SC - San Diego,1,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27666,2026-09-27T09:00:00-07:00,Santa Barbara Soccer Club,LA Galaxy,4,6,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27793,2026-09-27T11:00:00-05:00,Nashville United Soccer Academy (NUSA Next),KSA,4,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__34159,2026-09-27T12:00:00-04:00,Alexandria SA,Sporting Athletic Club,0,3,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27522,2026-09-27T12:00:00-05:00,Sockers FC Chicago,Bavarian United SC,5,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27795,2026-09-27T13:00:00-04:00,Triangle United Soccer Association,Hoover-Vestavia Soccer,5,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27648,2026-09-27T10:15:00-07:00,Los Angeles Bulls Soccer Club,RSL Arizona Mesa,7,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27503,2026-09-27T14:00:00-04:00,IdeaSport SA,Inter Miami CF,1,3,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27640,2026-09-27T11:00:00-07:00,ALBION SC San Diego,Ventura County Fusion,2,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27660,2026-09-27T12:00:00-07:00,Phoenix Rising FC,Los Angeles Sports Club,1,6,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27634,2026-09-27T13:00:00-07:00,Albion SC Las Vegas,Albion SC Los Angeles,2,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27668,2026-09-27T13:00:00-07:00,SoCal Reds FC,SC Del Sol,3,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27676,2026-09-27T13:00:00-07:00,Total Futbol Academy,FC Golden State Force,6,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__33814,2026-09-27T15:00:00-05:00,Capital City SC,AC River,1,4,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__27594,2026-09-27T18:00:00-04:00,Valeo Futbol Club,NEFC,2,4,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27654,2026-09-27T16:45:00-07:00,LA Surf Soccer Club,City SC Southwest,2,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30785,2026-10-02T18:00:00-04:00,Michigan Wolves,Michigan Jaguars,1,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28097,2026-10-03T09:00:00-04:00,Beadling SC,PA Classics,0,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27748,2026-10-03T09:00:00-05:00,Chicago FC United,SC Wave,0,5,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28009,2026-10-03T10:00:00-04:00,Players Development Academy,Achilles FC,3,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27724,2026-10-03T09:30:00-05:00,Austin FC,Capital City SC,8,1,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__27906,2026-10-03T11:00:00-04:00,Atlanta United,Carolina Core FC,9,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__34193,2026-10-03T11:00:00-04:00,Athletum FC Academy,West Florida Flames,3,3,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27801,2026-10-03T11:30:00-04:00,Downtown United Soccer Club,Beachside of Connecticut,0,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27718,2026-10-03T10:00:00-06:00,ALBION SC Colorado,Houston Rangers,2,1,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__27750,2026-10-03T12:00:00-04:00,FC Cincinnati,Club Ohio,1,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28458,2026-10-03T09:00:00-07:00,San Diego FC,Las Vegas Sports Academy,7,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27824,2026-10-03T12:30:00-04:00,Red Bull New York,Cedar Stars Academy Bergen,8,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28012,2026-10-03T12:30:00-04:00,Alexandria SA,Coppermine SC,0,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__31907,2026-10-03T12:30:00-04:00,Baltimore Armour,Keystone FC,5,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28007,2026-10-03T13:00:00-04:00,FC DELCO,Bethesda SC,3,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__33874,2026-10-03T13:30:00-04:00,Northern Virginia Alliance,Springfield SYC,2,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27819,2026-10-03T14:00:00-04:00,New York City FC,FC Westchester,10,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27847,2026-10-03T11:00:00-07:00,De Anza Force,Atletico Santa Rosa,4,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27913,2026-10-03T11:00:00-07:00,City SC Southwest,RSL Arizona,0,7,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27696,2026-10-03T14:30:00-04:00,Jacksonville FC,Weston FC,0,5,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27756,2026-10-03T14:00:00-05:00,Sockers FC Chicago,AC Grand Rapids,1,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27813,2026-10-03T15:00:00-04:00,Ironbound Soccer Club,The Island FC East,2,4,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27841,2026-10-03T13:00:00-07:00,Ballistic United,Sacramento Republic FC,0,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27873,2026-10-03T13:00:00-07:00,Woodside Soccer Club Crush,Sacramento United,0,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27917,2026-10-03T13:00:00-07:00,Phoenix Rising FC,Albion SC Las Vegas,4,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27702,2026-10-03T16:30:00-04:00,One FC,IMG,5,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27864,2026-10-03T15:00:00-07:00,The Town FC Academy,San Francisco Glens SC,3,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27807,2026-10-03T19:45:00-04:00,Intercontinental Football Academy of New England,FA Euro New York,4,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27853,2026-10-03T19:00:00-07:00,Lamorinda Soccer Club,ALBION SC Merced,2,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__27915,2026-10-03T19:00:00-07:00,Los Angeles Sports Club,SoCal Reds FC,6,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28068,2026-10-04T09:00:00-04:00,NEFC,FC Greater Boston Bolts,2,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28103,2026-10-04T09:00:00-04:00,Queen City Mutiny FC,Huntsville City FC,9,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28104,2026-10-04T09:30:00-04:00,Real Futbol Academy,Achilles FC,5,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27969,2026-10-04T09:00:00-05:00,Chicago FC United,AC Grand Rapids,1,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28096,2026-10-04T10:00:00-04:00,Baltimore Armour,Northern Virginia Alliance,3,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28105,2026-10-04T11:00:00-04:00,Southern Soccer Academy,KSA,7,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27825,2026-10-04T12:00:00-04:00,TSF Academy,Connecticut United FC,6,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27977,2026-10-04T12:00:00-04:00,Michigan Wolves,Midwest United FC,3,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28070,2026-10-04T12:00:00-04:00,New England Revolution,FA Euro New York,13,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28072,2026-10-04T12:00:00-04:00,New York City FC,Downtown United Soccer Club,10,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28106,2026-10-04T12:00:00-04:00,Springfield SYC,Sporting Athletic Club,2,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28150,2026-10-04T09:00:00-07:00,RSL Arizona Mesa,Albion SC Las Vegas,0,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28074,2026-10-04T12:30:00-04:00,Red Bull New York,The Island FC East,7,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28142,2026-10-04T09:45:00-07:00,City SC - San Diego,RSL Arizona,1,6,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27950,2026-10-04T11:00:00-06:00,ALBION SC Colorado,GFI Academy,1,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28095,2026-10-04T13:00:00-04:00,Atlanta United,AFC Lightning,5,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28101,2026-10-04T14:00:00-04:00,Keystone FC,Cedar Stars Academy Monmouth,6,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28279,2026-10-04T13:00:00-05:00,FC Dallas,AC River,8,0,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28050,2026-10-04T14:30:00-04:00,Cedar Stars Academy Bergen,Seacoast United,1,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28062,2026-10-04T14:30:00-04:00,The Island FC West,FC Westchester,2,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27979,2026-10-04T14:00:00-05:00,Sockers FC Chicago,St. Louis Scott Gallagher,2,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28102,2026-10-04T15:15:00-04:00,Philadelphia Union,Bethesda SC,2,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__27195,2026-10-04T17:00:00-04:00,Penn Rising XI,The Football Academy,2,6,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28056,2026-10-04T17:00:00-04:00,Ironbound Soccer Club,Metropolitan Oval,3,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27975,2026-10-04T17:30:00-04:00,Cincinnati United Soccer Club,Club Ohio,0,6,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28044,2026-10-04T18:30:00-04:00,Blau Weiss Gottschee,New York SC,2,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28042,2026-10-04T19:00:00-04:00,Bayside FC,Valeo Futbol Club,1,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28255,2026-10-07T18:00:00-04:00,Orlando City SC,Orlando City Soccer School South,5,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29098,2026-10-10T10:00:00-04:00,Red Bull New York,The Island FC West,4,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__34225,2026-10-10T15:00:00-04:00,South Florida Football Academy,One FC,2,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__26045,2026-10-10T18:30:00-04:00,Vardar Soccer Club,Cincinnati United Soccer Club,5,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28208,2026-10-10T16:14:00-07:00,Los Angeles Football Club,LA Galaxy,7,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__26185,2026-10-10T18:30:00-07:00,LA Surf Soccer Club,Albion SC Los Angeles,1,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28334,2026-10-11T09:00:00-04:00,Bayside FC,FC Westchester,4,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27462,2026-10-11T09:00:00-07:00,Chula Vista FC,Ventura County Fusion,11,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28230,2026-10-11T11:00:00-07:00,LA Galaxy,Albion SC Los Angeles,5,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29583,2026-10-11T16:00:00-04:00,Sol SC Florida,Jacksonville FC,5,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28612,2026-10-14T19:45:00-04:00,Red Bull New York,TSF Academy,4,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28348,2026-10-17T09:00:00-04:00,FC Greater Boston Bolts,Metropolitan Oval,1,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28545,2026-10-17T09:00:00-04:00,Beadling SC,Achilles FC,4,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__31422,2026-10-17T09:00:00-04:00,Inter Miami CF,One FC,3,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28340,2026-10-17T10:00:00-04:00,Beachside of Connecticut,New York SC,1,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28548,2026-10-17T10:00:00-04:00,PA Classics,Cedar Stars Academy Monmouth,8,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28645,2026-10-17T10:00:00-04:00,Sporting Athletic Club,Keystone FC,5,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28288,2026-10-17T10:00:00-05:00,Houston Rangers,Real Salt Lake,1,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28365,2026-10-17T11:00:00-04:00,Valeo Futbol Club,Downtown United Soccer Club,3,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28291,2026-10-17T11:00:00-05:00,Bavarian United SC,Sockers FC Chicago,2,8,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28546,2026-10-17T12:00:00-04:00,Chattanooga FC,Inter Atlanta FC,1,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28675,2026-10-17T09:00:00-07:00,RSL Arizona Mesa,Phoenix Rising FC,0,11,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28282,2026-10-17T12:00:00-05:00,GFI Academy,Tulsa Greenwood SC,0,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28297,2026-10-17T13:00:00-04:00,AC Grand Rapids,FC Cincinnati,6,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28273,2026-10-17T13:00:00-05:00,Dallas Hornets,SGA,1,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28442,2026-10-17T11:00:00-07:00,LA Galaxy,ALBION SC San Diego,11,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28460,2026-10-17T11:00:00-07:00,Santa Barbara Soccer Club,City SC - San Diego,3,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28267,2026-10-17T15:00:00-04:00,West Florida Flames,IdeaSport SA,0,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28544,2026-10-17T15:00:00-04:00,AFC Lightning,Wake FC,1,5,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29206,2026-10-17T14:30:00-05:00,Capital City SC,Austin FC,0,5,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28466,2026-10-17T12:50:00-07:00,Strikers FC,Albion SC Las Vegas,3,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28241,2026-10-17T16:00:00-04:00,IMG,Weston FC,1,3,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28299,2026-10-17T16:00:00-04:00,Michigan Wolves,Cincinnati United Soccer Club,1,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28407,2026-10-17T13:00:00-07:00,Woodside Soccer Club Crush,Atletico Santa Rosa,3,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__28444,2026-10-17T13:00:00-07:00,Los Angeles Football Club,SoCal Reds FC,2,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28446,2026-10-17T13:00:00-07:00,Los Angeles Sports Club,SC Del Sol,5,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28452,2026-10-17T13:00:00-07:00,LA Surf Soccer Club,RSL Arizona,1,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28472,2026-10-17T13:00:00-07:00,Total Futbol Academy,Chula Vista FC,5,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28547,2026-10-17T15:00:00-05:00,Huntsville City FC,Charlotte Independence Soccer Club,1,6,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28247,2026-10-17T16:30:00-04:00,Miami Futbol Academy Rush,Sol SC Florida,0,4,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28644,2026-10-17T17:00:00-04:00,Southern Soccer Academy,Hoover-Vestavia Soccer,8,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28305,2026-10-17T16:30:00-05:00,Sporting City,St. Louis Scott Gallagher,1,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28359,2026-10-17T18:00:00-04:00,TSF Academy,Intercontinental Football Academy of New England,1,8,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28550,2026-10-17T18:00:00-04:00,Real Futbol Academy,Baltimore Armour,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28308,2026-10-17T18:30:00-04:00,Vardar Soccer Club,Hoosier Premier,3,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28398,2026-10-17T18:45:00-07:00,Sacramento Republic FC,The Town FC Academy,7,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__28386,2026-10-17T19:00:00-07:00,Lamorinda Soccer Club,San Francisco Glens SC,4,3,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__28392,2026-10-17T19:00:00-07:00,Modesto Ajax United,De Anza Force,0,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__28489,2026-10-18T09:00:00-04:00,Inter Miami CF,South Florida Football Academy,5,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28520,2026-10-18T09:00:00-04:00,Vardar Soccer Club,Indy Eleven,3,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28549,2026-10-18T09:00:00-04:00,Penn Rising XI,FC DELCO,3,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28582,2026-10-18T09:00:00-04:00,Connecticut United FC,Intercontinental Football Academy of New England,2,10,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28588,2026-10-18T09:00:00-04:00,FA Euro New York,The Island FC East,1,6,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28590,2026-10-18T09:00:00-04:00,FC Greater Boston Bolts,Downtown United Soccer Club,2,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28604,2026-10-18T09:00:00-04:00,NEFC,Metropolitan Oval,2,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28498,2026-10-18T09:00:00-05:00,GFI Academy,Real Salt Lake,2,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28501,2026-10-18T09:00:00-05:00,Houston Rangers,Tulsa Greenwood SC,2,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28507,2026-10-18T09:00:00-05:00,Bavarian United SC,Michigan Jaguars,2,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28517,2026-10-18T10:00:00-04:00,Midwest United FC,Club Ohio,0,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28635,2026-10-18T10:00:00-04:00,Alexandria SA,Northern Virginia Alliance,1,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28638,2026-10-18T09:00:00-05:00,Huntsville City FC,Inter Atlanta FC,1,4,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__32276,2026-10-18T10:00:00-04:00,Beadling SC,Springfield SYC,2,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28613,2026-10-18T10:30:00-04:00,Seacoast United,FC Westchester,1,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28513,2026-10-18T10:00:00-05:00,Lou Fusz Athletic,Chicago FC United,2,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28515,2026-10-18T11:00:00-04:00,Michigan Wolves,FC Cincinnati,0,6,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28640,2026-10-18T10:00:00-05:00,Nashville United Soccer Academy (NUSA Next),Atlanta United,0,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28643,2026-10-18T11:00:00-04:00,Real Futbol Academy,Bethesda SC,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__34424,2026-10-18T11:00:00-04:00,Queen City Mutiny FC,Triangle United Soccer Association,3,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__35269,2026-10-18T11:00:00-04:00,Southern Soccer Academy,Wake FC,3,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28602,2026-10-18T12:00:00-04:00,The Island FC West,Blau Weiss Gottschee,1,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28636,2026-10-18T12:00:00-04:00,Chattanooga FC,Carolina Core FC,3,6,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28641,2026-10-18T12:00:00-04:00,Philadelphia Union,Baltimore Armour,5,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28677,2026-10-18T09:00:00-07:00,Santa Barbara Soccer Club,SC Del Sol,3,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28683,2026-10-18T09:00:00-07:00,Strikers FC,RSL Arizona,0,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__33180,2026-10-18T10:00:00-06:00,ALBION SC Colorado,AC River,6,1,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28596,2026-10-18T13:00:00-04:00,Ironbound Soccer Club,Cedar Stars Academy Bergen,1,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__31780,2026-10-18T13:00:00-04:00,IMG,Orlando City Soccer School South,1,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__31802,2026-10-18T13:00:00-04:00,West Florida Flames,Weston FC,3,3,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28639,2026-10-18T14:00:00-04:00,KSA,Lanier Soccer Association,1,4,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28642,2026-10-18T14:00:00-04:00,Players Development Academy,The Football Academy,0,6,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28659,2026-10-18T12:30:00-07:00,City SC Southwest,Las Vegas Sports Academy,3,5,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28261,2026-10-18T16:00:00-04:00,Seminole United,Tampa Bay United,2,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28495,2026-10-18T15:00:00-05:00,FC Dallas,SGA,5,0,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28661,2026-10-18T13:00:00-07:00,FC Golden State Force,Los Angeles Bulls Soccer Club,3,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28663,2026-10-18T13:00:00-07:00,Los Angeles Sports Club,Albion SC Las Vegas,8,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28689,2026-10-18T13:00:00-07:00,Total Futbol Academy,ALBION SC San Diego,6,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28657,2026-10-18T15:00:00-07:00,Albion SC Los Angeles,Ventura County Fusion,12,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28669,2026-10-18T18:30:00-07:00,LA Surf Soccer Club,Chula Vista FC,0,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28380,2026-10-18T19:00:00-07:00,FC Bay Area Surf,Silicon Valley Soccer Academy,1,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__28844,2026-10-24T09:00:00-04:00,Intercontinental Football Academy of New England,Bayside FC,5,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28846,2026-10-24T09:00:00-04:00,Metropolitan Oval,Seacoast United,5,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28865,2026-10-24T09:00:00-04:00,The Island FC East,Valeo Futbol Club,0,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28939,2026-10-24T09:00:00-04:00,AFC Lightning,Nashville United Soccer Academy (NUSA Next),1,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28948,2026-10-24T09:00:00-04:00,Northern Virginia Alliance,Players Development Academy,3,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29250,2026-10-24T09:00:00-04:00,The Football Academy,PA Classics,10,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28753,2026-10-24T09:00:00-05:00,Dallas Hornets,ALBION SC Colorado,2,5,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28861,2026-10-24T10:00:00-04:00,Red Bull New York,Blau Weiss Gottschee,3,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28745,2026-10-24T11:00:00-04:00,Tampa Bay United,Orlando City SC,1,9,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28775,2026-10-24T10:00:00-05:00,Tulsa Greenwood SC,AC River,4,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28795,2026-10-24T11:00:00-04:00,Indy Eleven,Chicago FC United,1,5,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28942,2026-10-24T11:00:00-04:00,Bethesda SC,Coppermine SC,1,3,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29090,2026-10-24T11:00:00-04:00,NEFC,Connecticut United FC,5,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28787,2026-10-24T11:45:00-04:00,Club Ohio,Michigan Jaguars,2,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28723,2026-10-24T12:00:00-04:00,IdeaSport SA,Athletum FC Academy,0,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28793,2026-10-24T12:00:00-04:00,Hoosier Premier,Midwest United FC,6,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28941,2026-10-24T12:00:00-04:00,Baltimore Armour,Sporting Athletic Club,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28956,2026-10-24T09:00:00-07:00,Las Vegas Sports Academy,FC Golden State Force,3,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28968,2026-10-24T09:00:00-07:00,Santa Barbara Soccer Club,Los Angeles Football Club,4,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29145,2026-10-24T09:00:00-07:00,San Diego FC,City SC - San Diego,2,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28733,2026-10-24T12:30:00-04:00,Jacksonville FC,Miami Futbol Academy Rush,1,5,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__27944,2026-10-24T13:00:00-04:00,Inter Miami CF,West Florida Flames,11,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28747,2026-10-24T13:00:00-04:00,Weston FC,Orlando City Soccer School South,3,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28940,2026-10-24T13:00:00-04:00,Atlanta United,Southern Soccer Academy,5,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28946,2026-10-24T13:00:00-04:00,Charlotte Independence Soccer Club,Chattanooga FC,5,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28949,2026-10-24T13:00:00-04:00,Wake FC,Huntsville City FC,1,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28781,2026-10-24T13:30:00-04:00,Cincinnati United Soccer Club,Lou Fusz Athletic,4,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28886,2026-10-24T11:00:00-07:00,De Anza Force,San Francisco Glens SC,5,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29038,2026-10-24T13:00:00-05:00,SC Wave,Michigan Wolves,6,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__28838,2026-10-24T15:00:00-04:00,The Island FC West,Cedar Stars Academy Bergen,2,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28947,2026-10-24T16:00:00-04:00,KSA,Queen City Mutiny FC,0,4,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28971,2026-10-24T13:00:00-07:00,SoCal Reds FC,LA Surf Soccer Club,3,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28762,2026-10-24T15:15:00-05:00,FC Dallas,Capital City SC,3,0,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28964,2026-10-24T13:50:00-07:00,Los Angeles Sports Club,LA Galaxy,3,7,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28739,2026-10-24T17:00:00-04:00,South Florida Football Academy,Seminole United,3,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__28966,2026-10-24T15:00:00-06:00,SC Del Sol,ALBION SC San Diego,6,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30112,2026-10-24T17:30:00-04:00,New York City FC,Ironbound Soccer Club,11,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28892,2026-10-24T17:00:00-07:00,Lamorinda Soccer Club,FC Bay Area Surf,4,8,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__28962,2026-10-24T18:10:00-07:00,Los Angeles Bulls Soccer Club,Albion SC Los Angeles,1,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28912,2026-10-24T18:30:00-07:00,The Town FC Academy,Ballistic United,2,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__28898,2026-10-24T19:00:00-07:00,Sacramento United,ALBION SC Merced,0,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__28852,2026-10-25T09:00:00-04:00,NEFC,FA Euro New York,7,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29026,2026-10-25T09:00:00-04:00,Hoosier Premier,Chicago FC United,3,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29084,2026-10-25T09:00:00-04:00,Metropolitan Oval,Valeo Futbol Club,1,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29247,2026-10-25T09:00:00-04:00,Inter Atlanta FC,Nashville United Soccer Academy (NUSA Next),2,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29248,2026-10-25T09:00:00-04:00,Northern Virginia Alliance,Penn Rising XI,1,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26072,2026-10-25T10:00:00-04:00,Baltimore Armour,Coppermine SC,1,3,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29008,2026-10-25T09:00:00-05:00,Tulsa Greenwood SC,ALBION SC Colorado,3,4,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__29044,2026-10-25T09:00:00-05:00,St. Louis Scott Gallagher,AC Grand Rapids,2,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29070,2026-10-25T10:00:00-04:00,Cedar Stars Academy Bergen,Blau Weiss Gottschee,3,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29135,2026-10-25T10:00:00-04:00,Alexandria SA,Players Development Academy,3,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29076,2026-10-25T10:45:00-04:00,Downtown United Soccer Club,Seacoast United,1,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__27108,2026-10-25T11:00:00-04:00,Vardar Soccer Club,Sporting City,2,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__27153,2026-10-25T11:00:00-04:00,Charlotte Independence Soccer Club,Huntsville City FC,1,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28770,2026-10-25T09:00:00-06:00,Real Salt Lake,SGA,3,1,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__29032,2026-10-25T11:00:00-04:00,Indy Eleven,Midwest United FC,0,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29251,2026-10-25T11:00:00-04:00,Wake FC,Chattanooga FC,6,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__28863,2026-10-25T12:00:00-04:00,TSF Academy,Beachside of Connecticut,0,4,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29143,2026-10-25T09:00:00-07:00,Phoenix Rising FC,ALBION SC San Diego,5,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29245,2026-10-25T12:00:00-04:00,Beadling SC,Philadelphia Union,0,7,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29096,2026-10-25T13:00:00-04:00,New York City FC,The Island FC East,13,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29136,2026-10-25T13:00:00-04:00,Atlanta United,Lanier Soccer Association,8,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29246,2026-10-25T13:00:00-04:00,FC DELCO,Keystone FC,5,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29014,2026-10-25T13:30:00-04:00,Cincinnati United Soccer Club,Bavarian United SC,10,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29020,2026-10-25T13:45:00-04:00,Club Ohio,Lou Fusz Athletic,3,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29082,2026-10-25T14:00:00-04:00,FC Westchester,Ironbound Soccer Club,3,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29134,2026-10-25T14:00:00-04:00,AFC Lightning,Queen City Mutiny FC,1,4,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29147,2026-10-25T12:50:00-07:00,Strikers FC,Total Futbol Academy,0,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29137,2026-10-25T13:00:00-07:00,Albion SC Las Vegas,FC Golden State Force,1,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29249,2026-10-25T18:30:00-04:00,Real Futbol Academy,Cedar Stars Academy Monmouth,3,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29284,2026-10-31T09:00:00-04:00,The Island FC West,Metropolitan Oval,1,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29437,2026-10-31T09:00:00-04:00,Cedar Stars Academy Monmouth,Northern Virginia Alliance,1,7,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29439,2026-10-31T09:00:00-04:00,Inter Atlanta FC,Carolina Core FC,2,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29220,2026-10-31T11:00:00-04:00,Indy Eleven,Cincinnati United Soccer Club,0,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29226,2026-10-31T11:00:00-04:00,AC Grand Rapids,Hoosier Premier,2,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29438,2026-10-31T10:00:00-05:00,Hoover-Vestavia Soccer,Charlotte Independence Soccer Club,5,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29441,2026-10-31T11:00:00-04:00,Southern Soccer Academy,Triangle United Soccer Association,5,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29282,2026-10-31T11:30:00-04:00,Intercontinental Football Academy of New England,New York City FC,2,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29197,2026-10-31T12:00:00-04:00,Weston FC,Athletum FC Academy,0,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29214,2026-10-31T11:00:00-05:00,SGA,GFI Academy,4,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__29228,2026-10-31T12:00:00-04:00,Michigan Jaguars,FC Cincinnati,3,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29286,2026-10-31T12:00:00-04:00,New England Revolution,Ironbound Soccer Club,6,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29323,2026-10-31T09:00:00-07:00,Modesto Ajax United,Sacramento Republic FC,1,7,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29371,2026-10-31T09:00:00-07:00,LA Surf Soccer Club,Santa Barbara Soccer Club,3,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29375,2026-10-31T09:00:00-07:00,RSL Arizona Mesa,City SC Southwest,1,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29440,2026-10-31T12:15:00-04:00,Philadelphia Union,The Football Academy,5,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29191,2026-10-31T13:00:00-04:00,West Florida Flames,South Florida Football Academy,0,4,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29203,2026-10-31T12:00:00-05:00,AC River,Real Salt Lake,1,1,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__29274,2026-10-31T13:00:00-04:00,Blau Weiss Gottschee,Downtown United Soccer Club,3,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29276,2026-10-31T13:30:00-04:00,FA Euro New York,TSF Academy,1,5,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29179,2026-10-31T14:00:00-04:00,Sol SC Florida,Seminole United,7,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29317,2026-10-31T11:00:00-07:00,De Anza Force,FC Bay Area Surf,2,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29167,2026-10-31T15:00:00-04:00,IMG,IdeaSport SA,0,5,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29173,2026-10-31T15:00:00-04:00,Miami Futbol Academy Rush,One FC,2,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29373,2026-10-31T12:00:00-07:00,RSL Arizona,San Diego FC,6,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29311,2026-10-31T13:00:00-07:00,Ballistic United,Sacramento United,1,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29363,2026-10-31T13:00:00-07:00,Las Vegas Sports Academy,Chula Vista FC,2,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29369,2026-10-31T13:00:00-07:00,Los Angeles Football Club,Strikers FC,6,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29337,2026-10-31T14:00:00-07:00,Silicon Valley Soccer Academy,Lamorinda Soccer Club,9,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29377,2026-10-31T15:00:00-06:00,SC Del Sol,Ventura County Fusion,4,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29329,2026-10-31T15:40:00-07:00,San Francisco Glens SC,Atletico Santa Rosa,3,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29449,2026-11-01T09:00:00-05:00,Bayside FC,NEFC,1,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29457,2026-11-01T09:00:00-05:00,Intercontinental Football Academy of New England,Ironbound Soccer Club,9,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29506,2026-11-01T09:00:00-05:00,Inter Atlanta FC,Charlotte Independence Soccer Club,2,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29463,2026-11-01T09:30:00-05:00,New York SC,Beachside of Connecticut,0,4,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29505,2026-11-01T09:30:00-05:00,Beadling SC,Bethesda SC,0,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29512,2026-11-01T09:30:00-05:00,Real Futbol Academy,Northern Virginia Alliance,0,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29397,2026-11-01T09:00:00-06:00,Austin FC,Real Salt Lake,1,4,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__29451,2026-11-01T10:00:00-05:00,Connecticut United FC,Cedar Stars Academy Bergen,2,5,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29504,2026-11-01T10:00:00-05:00,Alexandria SA,Baltimore Armour,2,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29507,2026-11-01T10:00:00-05:00,KSA,Triangle United Soccer Association,2,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29511,2026-11-01T10:00:00-05:00,Players Development Academy,FC DELCO,1,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__31078,2026-11-01T10:00:00-05:00,West Florida Flames,IMG,2,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29509,2026-11-01T10:00:00-06:00,Nashville United Soccer Academy (NUSA Next),Chattanooga FC,0,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30092,2026-11-01T10:00:00-06:00,Huntsville City FC,Hoover-Vestavia Soccer,4,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29401,2026-11-01T11:00:00-06:00,SC Wave,Bavarian United SC,4,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29510,2026-11-01T12:00:00-05:00,PA Classics,Philadelphia Union,0,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29529,2026-11-01T09:00:00-08:00,RSL Arizona Mesa,San Diego FC,0,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29647,2026-11-01T12:00:00-05:00,Springfield SYC,Coppermine SC,0,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29508,2026-11-01T13:00:00-05:00,Lanier Soccer Association,AFC Lightning,2,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29646,2026-11-01T13:00:00-05:00,Southern Soccer Academy,Carolina Core FC,4,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30373,2026-11-01T14:00:00-05:00,New York City FC,The Island FC West,5,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29469,2026-11-01T14:30:00-05:00,Seacoast United,FC Greater Boston Bolts,3,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29475,2026-11-01T15:00:00-05:00,Valeo Futbol Club,FC Westchester,1,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29503,2026-11-01T15:00:00-05:00,Achilles FC,Sporting Athletic Club,1,6,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29531,2026-11-01T13:00:00-07:00,SC Del Sol,City SC Southwest,1,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29519,2026-11-01T13:00:00-08:00,Albion SC Las Vegas,Chula Vista FC,2,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29521,2026-11-01T13:00:00-08:00,FC Golden State Force,Albion SC Los Angeles,0,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29539,2026-11-01T13:00:00-08:00,Total Futbol Academy,Los Angeles Bulls Soccer Club,7,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__31271,2026-11-01T15:00:00-06:00,Capital City SC,FC Dallas,1,12,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__29403,2026-11-01T18:30:00-05:00,Vardar Soccer Club,Michigan Wolves,6,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29533,2026-11-01T19:00:00-08:00,SoCal Reds FC,Los Angeles Sports Club,3,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29888,2026-11-07T08:00:00-05:00,Downtown United Soccer Club,Metropolitan Oval,4,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29673,2026-11-07T09:00:00-05:00,FC Greater Boston Bolts,NEFC,2,4,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29681,2026-11-07T09:00:00-05:00,Intercontinental Football Academy of New England,Valeo Futbol Club,1,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29870,2026-11-07T09:00:00-05:00,Bethesda SC,The Football Academy,2,3,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29679,2026-11-07T10:00:00-05:00,FC Westchester,Cedar Stars Academy Bergen,2,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29686,2026-11-07T10:00:00-05:00,Red Bull New York,New England Revolution,3,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29873,2026-11-07T09:00:00-06:00,Nashville United Soccer Academy (NUSA Next),Inter Atlanta FC,1,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__34164,2026-11-07T10:00:00-05:00,Keystone FC,Northern Virginia Alliance,1,6,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29565,2026-11-07T11:00:00-05:00,Athletum FC Academy,Tampa Bay United,2,4,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29632,2026-11-07T11:00:00-05:00,Indy Eleven,Sporting City,1,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29571,2026-11-07T12:00:00-05:00,IdeaSport SA,One FC,3,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29601,2026-11-07T10:00:00-07:00,ALBION SC Colorado,Dallas Hornets,5,0,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__29628,2026-11-07T12:00:00-05:00,FC Cincinnati,Midwest United FC,3,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29630,2026-11-07T12:00:00-05:00,Hoosier Premier,Michigan Jaguars,3,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29777,2026-11-07T09:00:00-08:00,San Diego FC,SoCal Reds FC,3,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29779,2026-11-07T09:00:00-08:00,Santa Barbara Soccer Club,Las Vegas Sports Academy,1,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29791,2026-11-07T09:00:00-08:00,Ventura County Fusion,RSL Arizona Mesa,4,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29875,2026-11-07T12:00:00-05:00,Players Development Academy,Cedar Stars Academy Monmouth,6,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29616,2026-11-07T12:00:00-06:00,Houston Rangers,AC River,3,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__29664,2026-11-07T13:00:00-05:00,Connecticut United FC,Bayside FC,1,5,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29868,2026-11-07T13:00:00-05:00,Atlanta United,Queen City Mutiny FC,2,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29872,2026-11-07T13:00:00-05:00,Lanier Soccer Association,Southern Soccer Academy,0,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29622,2026-11-07T14:00:00-05:00,Cincinnati United Soccer Club,Vardar Soccer Club,2,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29733,2026-11-07T11:00:00-08:00,Sacramento United,Modesto Ajax United,5,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29765,2026-11-07T11:00:00-08:00,ALBION SC San Diego,RSL Arizona,0,6,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29767,2026-11-07T11:00:00-08:00,LA Galaxy,City SC Southwest,8,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29874,2026-11-07T14:30:00-05:00,Philadelphia Union,Achilles FC,13,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29704,2026-11-07T13:00:00-08:00,Ballistic United,Woodside Soccer Club Crush,3,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29775,2026-11-07T13:00:00-08:00,Los Angeles Football Club,FC Golden State Force,2,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29785,2026-11-07T13:00:00-08:00,Total Futbol Academy,Phoenix Rising FC,6,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29947,2026-11-07T13:00:00-08:00,Albion SC Los Angeles,Strikers FC,0,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29727,2026-11-07T14:00:00-08:00,Sacramento Republic FC,Silicon Valley Soccer Academy,1,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__32134,2026-11-07T16:00:00-06:00,SC Wave,Club Ohio,4,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29769,2026-11-07T17:10:00-08:00,Los Angeles Bulls Soccer Club,Albion SC Las Vegas,2,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29718,2026-11-07T19:00:00-08:00,Lamorinda Soccer Club,Atletico Santa Rosa,1,4,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29945,2026-11-08T09:00:00-05:00,Bethesda SC,Penn Rising XI,1,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29827,2026-11-08T10:00:00-05:00,Hoosier Premier,Sporting City,1,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29837,2026-11-08T09:00:00-06:00,St. Louis Scott Gallagher,Sockers FC Chicago,4,5,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29869,2026-11-08T10:00:00-05:00,Baltimore Armour,Beadling SC,2,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29880,2026-11-08T10:00:00-05:00,Beachside of Connecticut,New England Revolution,0,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29944,2026-11-08T10:00:00-05:00,AFC Lightning,KSA,3,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30094,2026-11-08T10:00:00-05:00,Sporting Athletic Club,Alexandria SA,2,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30095,2026-11-08T10:30:00-05:00,Springfield SYC,PA Classics,2,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29513,2026-11-08T11:00:00-05:00,Queen City Mutiny FC,Wake FC,2,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29829,2026-11-08T11:00:00-05:00,Indy Eleven,AC Grand Rapids,0,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__32329,2026-11-08T10:00:00-06:00,Bavarian United SC,Club Ohio,1,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__26349,2026-11-08T09:00:00-08:00,Chula Vista FC,RSL Arizona,2,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29687,2026-11-08T12:00:00-05:00,The Island FC East,New York City FC,1,6,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29825,2026-11-08T12:00:00-05:00,FC Cincinnati,Vardar Soccer Club,4,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29897,2026-11-08T12:00:00-05:00,TSF Academy,New York SC,3,5,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29963,2026-11-08T09:00:00-08:00,Santa Barbara Soccer Club,RSL Arizona Mesa,2,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29975,2026-11-08T09:00:00-08:00,Ventura County Fusion,Las Vegas Sports Academy,2,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30093,2026-11-08T12:00:00-05:00,Keystone FC,Real Futbol Academy,0,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30705,2026-11-08T11:00:00-06:00,Nashville United Soccer Academy (NUSA Next),Triangle United Soccer Association,1,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__29896,2026-11-08T12:15:00-05:00,Red Bull New York,Connecticut United FC,6,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30089,2026-11-08T12:30:00-05:00,Chattanooga FC,Atlanta United,1,9,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30091,2026-11-08T13:00:00-05:00,FC DELCO,Achilles FC,3,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__29955,2026-11-08T10:15:00-08:00,Los Angeles Bulls Soccer Club,Phoenix Rising FC,4,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29969,2026-11-08T11:00:00-08:00,Total Futbol Academy,City SC Southwest,6,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__29809,2026-11-08T14:45:00-05:00,Miami Futbol Academy Rush,Orlando City SC,1,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29890,2026-11-08T15:00:00-05:00,Ironbound Soccer Club,Bayside FC,5,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29949,2026-11-08T12:45:00-08:00,City SC - San Diego,SoCal Reds FC,4,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27370,2026-11-08T16:30:00-05:00,FC Greater Boston Bolts,Intercontinental Football Academy of New England,0,7,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29811,2026-11-08T14:30:00-07:00,ALBION SC Colorado,Capital City SC,2,0,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__29882,2026-11-08T18:30:00-05:00,Blau Weiss Gottschee,The Island FC West,0,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__29712,2026-11-08T19:00:00-08:00,FC Bay Area Surf,ALBION SC Merced,6,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__29961,2026-11-08T19:00:00-08:00,Los Angeles Sports Club,LA Surf Soccer Club,5,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30004,2026-11-13T18:00:00-05:00,Inter Miami CF,Weston FC,0,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30339,2026-11-14T09:00:00-05:00,Southern Soccer Academy,Huntsville City FC,4,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30053,2026-11-14T09:45:00-05:00,Club Ohio,Sockers FC Chicago,6,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30365,2026-11-14T10:00:00-05:00,Beachside of Connecticut,FC Westchester,3,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__32835,2026-11-14T10:00:00-05:00,New England Revolution,Bayside FC,2,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30034,2026-11-14T10:00:00-06:00,Austin FC,Tulsa Greenwood SC,6,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__30110,2026-11-14T11:00:00-05:00,Metropolitan Oval,FA Euro New York,2,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30235,2026-11-14T09:00:00-07:00,RSL Arizona,Las Vegas Sports Academy,6,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__28134,2026-11-14T09:00:00-08:00,Albion SC Los Angeles,Santa Barbara Soccer Club,0,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30067,2026-11-14T11:00:00-06:00,St. Louis Scott Gallagher,Bavarian United SC,7,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30225,2026-11-14T09:00:00-08:00,Chula Vista FC,Albion SC Las Vegas,1,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30233,2026-11-14T09:00:00-08:00,LA Galaxy,Total Futbol Academy,1,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30237,2026-11-14T09:00:00-08:00,San Diego FC,Los Angeles Sports Club,4,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30239,2026-11-14T09:00:00-08:00,SoCal Reds FC,ALBION SC San Diego,3,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30338,2026-11-14T12:00:00-05:00,Players Development Academy,PA Classics,3,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30117,2026-11-14T12:15:00-05:00,Red Bull New York,FC Greater Boston Bolts,5,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30028,2026-11-14T13:00:00-05:00,West Florida Flames,Tampa Bay United,4,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30061,2026-11-14T13:00:00-05:00,Michigan Jaguars,SC Wave,0,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30073,2026-11-14T13:00:00-05:00,Vardar Soccer Club,Midwest United FC,5,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30219,2026-11-14T13:00:00-05:00,Wake FC,Nashville United Soccer Academy (NUSA Next),4,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30341,2026-11-14T13:00:00-05:00,Triangle United Soccer Association,Charlotte Independence Soccer Club,0,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30059,2026-11-14T14:00:00-05:00,FC Cincinnati,Chicago FC United,4,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30142,2026-11-14T11:00:00-08:00,Atletico Santa Rosa,Modesto Ajax United,3,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30119,2026-11-14T14:15:00-05:00,Seacoast United,Valeo Futbol Club,3,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30010,2026-11-14T14:30:00-05:00,Jacksonville FC,Athletum FC Academy,1,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30340,2026-11-14T14:45:00-05:00,The Football Academy,Baltimore Armour,5,3,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30336,2026-11-14T15:00:00-05:00,AFC Lightning,Chattanooga FC,2,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__32092,2026-11-14T15:00:00-05:00,Orlando City Soccer School South,Seminole United,3,1,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30245,2026-11-14T12:50:00-08:00,Strikers FC,Los Angeles Football Club,5,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30045,2026-11-14T15:00:00-06:00,Houston Rangers,FC Dallas,0,0,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__30179,2026-11-14T13:00:00-08:00,Woodside Soccer Club Crush,FC Bay Area Surf,5,5,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30414,2026-11-14T16:00:00-05:00,Real Futbol Academy,Penn Rising XI,0,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30173,2026-11-14T14:00:00-08:00,Silicon Valley Soccer Academy,The Town FC Academy,3,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30016,2026-11-14T18:00:00-05:00,One FC,Sol SC Florida,6,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30121,2026-11-14T18:00:00-05:00,TSF Academy,Downtown United Soccer Club,4,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30160,2026-11-14T17:10:00-08:00,San Francisco Glens SC,De Anza Force,2,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30148,2026-11-14T18:45:00-08:00,Sacramento Republic FC,Ballistic United,4,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30154,2026-11-14T19:00:00-08:00,Sacramento United,Lamorinda Soccer Club,3,0,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30314,2026-11-15T09:00:00-05:00,Cedar Stars Academy Monmouth,Keystone FC,1,5,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30375,2026-11-15T09:00:00-05:00,New York SC,FC Greater Boston Bolts,5,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30410,2026-11-15T09:00:00-05:00,Inter Atlanta FC,Hoover-Vestavia Soccer,6,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30411,2026-11-15T09:00:00-05:00,Lanier Soccer Association,Atlanta United,1,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30413,2026-11-15T09:00:00-05:00,Queen City Mutiny FC,KSA,6,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__32701,2026-11-15T09:00:00-05:00,Beadling SC,Sporting Athletic Club,1,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30409,2026-11-15T09:30:00-05:00,FC DELCO,Baltimore Armour,4,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26249,2026-11-15T10:00:00-05:00,Springfield SYC,Achilles FC,7,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__28354,2026-11-15T10:00:00-05:00,New England Revolution,Seacoast United,4,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30285,2026-11-15T10:00:00-05:00,Michigan Jaguars,Indy Eleven,0,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30288,2026-11-15T09:00:00-06:00,St. Louis Scott Gallagher,Lou Fusz Athletic,4,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30407,2026-11-15T10:00:00-05:00,AFC Lightning,Huntsville City FC,1,2,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30283,2026-11-15T11:00:00-05:00,Hoosier Premier,Cincinnati United Soccer Club,5,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30412,2026-11-15T11:00:00-05:00,Northern Virginia Alliance,Bethesda SC,3,2,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30426,2026-11-15T08:30:00-08:00,City SC Southwest,Los Angeles Sports Club,0,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30443,2026-11-15T09:00:00-08:00,Santa Barbara Soccer Club,FC Golden State Force,2,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30445,2026-11-15T09:00:00-08:00,Ventura County Fusion,Los Angeles Bulls Soccer Club,1,2,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30482,2026-11-15T12:00:00-05:00,Orlando City SC,Tampa Bay United,7,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__29595,2026-11-15T13:00:00-05:00,Weston FC,IMG,4,0,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30290,2026-11-15T13:00:00-05:00,Vardar Soccer Club,SC Wave,2,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__32049,2026-11-15T13:00:00-05:00,Charlotte Independence Soccer Club,Nashville United Soccer Academy (NUSA Next),4,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30275,2026-11-15T13:45:00-05:00,Club Ohio,Chicago FC United,8,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29998,2026-11-15T14:00:00-05:00,IdeaSport SA,South Florida Football Academy,1,3,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30281,2026-11-15T14:00:00-05:00,FC Cincinnati,Sockers FC Chicago,0,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__29577,2026-11-15T15:00:00-05:00,West Florida Flames,Seminole United,2,4,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30337,2026-11-15T15:00:00-05:00,Coppermine SC,Alexandria SA,0,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30435,2026-11-15T13:00:00-07:00,SC Del Sol,Las Vegas Sports Academy,2,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__34015,2026-11-15T14:30:00-06:00,Capital City SC,Tulsa Greenwood SC,0,2,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__30381,2026-11-15T16:00:00-05:00,TSF Academy,The Island FC East,1,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30432,2026-11-15T13:00:00-08:00,LA Surf Soccer Club,Los Angeles Football Club,5,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27368,2026-11-15T17:00:00-05:00,FA Euro New York,The Island FC West,1,4,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30420,2026-11-15T15:00:00-08:00,Albion SC Los Angeles,ALBION SC San Diego,2,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30367,2026-11-15T18:30:00-05:00,Blau Weiss Gottschee,Ironbound Soccer Club,4,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30359,2026-11-15T19:00:00-05:00,Bayside FC,Intercontinental Football Academy of New England,0,3,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__28235,2026-11-15T20:30:00-05:00,Jacksonville FC,Athletum FC Academy,0,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30456,2026-11-18T17:30:00-08:00,ALBION SC San Diego,San Diego FC,0,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30706,2026-11-20T18:00:00-05:00,Penn Rising XI,Players Development Academy,0,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26071,2026-11-20T19:00:00-05:00,Atlanta United,KSA,4,0,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30593,2026-11-21T09:00:00-05:00,FC Greater Boston Bolts,Seacoast United,1,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30601,2026-11-21T09:00:00-05:00,NEFC,Bayside FC,1,7,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30543,2026-11-21T09:30:00-05:00,Midwest United FC,Michigan Wolves,0,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30470,2026-11-21T10:00:00-05:00,IdeaSport SA,West Florida Flames,3,3,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30514,2026-11-21T09:00:00-06:00,Dallas Hornets,Real Salt Lake,1,9,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__30529,2026-11-21T09:00:00-06:00,Lou Fusz Athletic,Bavarian United SC,7,1,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30541,2026-11-21T10:00:00-05:00,Michigan Jaguars,Sporting City,1,3,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30611,2026-11-21T10:00:00-05:00,The Island FC East,Cedar Stars Academy Bergen,1,6,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30703,2026-11-21T10:00:00-05:00,Coppermine SC,Baltimore Armour,0,4,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30502,2026-11-21T10:00:00-06:00,AC River,SGA,1,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__30607,2026-11-21T11:00:00-05:00,New England Revolution,New York SC,7,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30735,2026-11-21T09:00:00-07:00,Phoenix Rising FC,LA Galaxy,2,7,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30737,2026-11-21T09:00:00-07:00,RSL Arizona,Chula Vista FC,3,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30743,2026-11-21T09:00:00-07:00,RSL Arizona Mesa,SoCal Reds FC,0,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30535,2026-11-21T12:00:00-05:00,AC Grand Rapids,Club Ohio,2,4,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30713,2026-11-21T09:00:00-08:00,Albion SC Las Vegas,ALBION SC San Diego,4,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30707,2026-11-21T12:15:00-05:00,Philadelphia Union,Keystone FC,14,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30508,2026-11-21T12:00:00-06:00,Capital City SC,ALBION SC Colorado,1,5,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__30517,2026-11-21T12:00:00-06:00,GFI Academy,Houston Rangers,1,0,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__30587,2026-11-21T13:00:00-05:00,Connecticut United FC,Ironbound Soccer Club,1,4,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30704,2026-11-21T12:00:00-06:00,Huntsville City FC,Lanier Soccer Association,1,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__33302,2026-11-21T13:00:00-05:00,Wake FC,Charlotte Independence Soccer Club,1,1,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30745,2026-11-21T10:45:00-08:00,Strikers FC,FC Golden State Force,9,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30524,2026-11-21T13:00:00-06:00,Tulsa Greenwood SC,FC Dallas,2,6,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__30595,2026-11-21T14:30:00-05:00,The Island FC West,Intercontinental Football Academy of New England,6,5,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30527,2026-11-21T15:00:00-05:00,Hoosier Premier,Indy Eleven,4,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30490,2026-11-21T16:00:00-05:00,Sol SC Florida,Miami Futbol Academy Rush,1,2,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30609,2026-11-21T16:00:00-05:00,New York City FC,Beachside of Connecticut,2,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30620,2026-11-21T16:00:00-05:00,Valeo Futbol Club,Blau Weiss Gottschee,3,4,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30651,2026-11-21T13:00:00-08:00,Ballistic United,Lamorinda Soccer Club,5,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30719,2026-11-21T13:00:00-08:00,City SC Southwest,SC Del Sol,1,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30725,2026-11-21T13:00:00-08:00,Las Vegas Sports Academy,LA Surf Soccer Club,6,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30733,2026-11-21T13:30:00-08:00,Los Angeles Football Club,Los Angeles Sports Club,1,4,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30875,2026-11-21T17:00:00-05:00,PA Classics,The Football Academy,0,5,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30731,2026-11-21T18:10:00-08:00,Los Angeles Bulls Soccer Club,Santa Barbara Soccer Club,1,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30669,2026-11-21T18:45:00-08:00,Sacramento United,Silicon Valley Soccer Academy,3,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30639,2026-11-21T19:00:00-08:00,ALBION SC Merced,Woodside Soccer Club Crush,1,1,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30645,2026-11-21T19:00:00-08:00,Atletico Santa Rosa,The Town FC Academy,1,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30657,2026-11-21T19:00:00-08:00,Modesto Ajax United,San Francisco Glens SC,2,2,home,league,Northwest,Northwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest
+homegrown__30832,2026-11-22T09:00:00-05:00,Beadling SC,Cedar Stars Academy Monmouth,4,0,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30835,2026-11-22T09:00:00-05:00,FA Euro New York,Downtown United Soccer Club,0,5,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30847,2026-11-22T09:00:00-05:00,The Island FC East,FC Westchester,3,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30876,2026-11-22T09:00:00-05:00,Wake FC,Carolina Core FC,3,5,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__27592,2026-11-22T10:00:00-05:00,Seacoast United,Bayside FC,0,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30770,2026-11-22T09:00:00-06:00,SGA,ALBION SC Colorado,0,1,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__30779,2026-11-22T10:00:00-05:00,Hoosier Premier,Vardar Soccer Club,5,2,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__34815,2026-11-22T10:00:00-05:00,FC DELCO,Philadelphia Union,0,9,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__26856,2026-11-22T11:00:00-05:00,Tampa Bay United,IdeaSport SA,1,5,home,league,Florida,Florida,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida
+homegrown__30871,2026-11-22T10:00:00-06:00,Hoover-Vestavia Soccer,AFC Lightning,1,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30915,2026-11-22T09:00:00-07:00,RSL Arizona,SoCal Reds FC,4,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30921,2026-11-22T09:00:00-07:00,RSL Arizona Mesa,LA Galaxy,1,9,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30787,2026-11-22T12:00:00-05:00,Midwest United FC,Sporting City,0,0,home,league,Mid-America,Mid-America,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america
+homegrown__30843,2026-11-22T12:00:00-05:00,New York City FC,Cedar Stars Academy Bergen,4,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30873,2026-11-22T11:00:00-06:00,Nashville United Soccer Academy (NUSA Next),Lanier Soccer Association,2,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30853,2026-11-22T13:00:00-05:00,Valeo Futbol Club,New York SC,0,2,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30776,2026-11-22T12:45:00-06:00,Tulsa Greenwood SC,Real Salt Lake,1,3,home,league,Frontier,Frontier,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier
+homegrown__28637,2026-11-22T14:00:00-05:00,Coppermine SC,Springfield SYC,0,1,home,league,Mid-Atlantic,Mid-Atlantic,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic
+homegrown__30872,2026-11-22T14:00:00-05:00,KSA,Inter Atlanta FC,0,3,home,league,Southeast,Southeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast
+homegrown__30841,2026-11-22T14:30:00-05:00,New England Revolution,TSF Academy,3,0,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+homegrown__30913,2026-11-22T13:00:00-07:00,Phoenix Rising FC,Chula Vista FC,0,3,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30903,2026-11-22T12:45:00-08:00,City SC - San Diego,SC Del Sol,1,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30897,2026-11-22T13:00:00-08:00,Albion SC Las Vegas,LA Surf Soccer Club,2,6,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30905,2026-11-22T13:00:00-08:00,Las Vegas Sports Academy,ALBION SC San Diego,3,1,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30911,2026-11-22T13:00:00-08:00,Los Angeles Football Club,Albion SC Los Angeles,4,6,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__30923,2026-11-22T13:00:00-08:00,Total Futbol Academy,Ventura County Fusion,10,0,home,league,Southwest,Southwest,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest
+homegrown__27570,2026-12-05T16:00:00-05:00,Beachside of Connecticut,TSF Academy,6,1,home,league,Northeast,Northeast,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast
+fest__6157349,2026-12-11T08:00:00-07:00,De Anza Force,Southern Soccer Academy,1,1,neutral,Fest,Northwest,Southeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157516,2026-12-11T08:00:00-07:00,Club Ohio,New York SC,1,2,neutral,Fest,Mid-America,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157643,2026-12-11T08:00:00-07:00,Total Futbol Academy,Tulsa Greenwood SC,5,0,neutral,Fest,Southwest,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157907,2026-12-11T08:00:00-07:00,NEFC,RSL Arizona,0,4,neutral,Fest,Northeast,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158019,2026-12-11T08:00:00-07:00,SGA,Weston FC,0,1,neutral,Fest,Frontier,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158173,2026-12-11T08:00:00-07:00,Inter Atlanta FC,Michigan Jaguars,0,1,neutral,Fest,Southeast,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158266,2026-12-11T08:00:00-07:00,Sacramento United,The Football Academy,0,5,neutral,Fest,Northwest,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158395,2026-12-11T08:00:00-07:00,Athletum FC Academy,Los Angeles Sports Club,0,1,neutral,Fest,Florida,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158492,2026-12-11T08:00:00-07:00,GFI Academy,Springfield SYC,0,3,neutral,Fest,Frontier,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158528,2026-12-11T08:00:00-07:00,One FC,Sporting Athletic Club,2,2,neutral,Fest,Florida,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158770,2026-12-11T08:00:00-07:00,AFC Lightning,FA Euro New York,3,0,neutral,Fest,Southeast,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158809,2026-12-11T08:00:00-07:00,Penn Rising XI,Phoenix Rising FC,4,0,neutral,Fest,Mid-Atlantic,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159020,2026-12-11T08:00:00-07:00,Dallas Hornets,Hoosier Premier,1,5,neutral,Fest,Frontier,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159104,2026-12-11T08:00:00-07:00,The Island FC East,The Town FC Academy,5,1,neutral,Fest,Northeast,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159324,2026-12-11T08:00:00-07:00,Ballistic United,Los Angeles Bulls Soccer Club,1,3,neutral,Fest,Northwest,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163384,2026-12-11T08:00:00-07:00,Capital City SC,Chicago FC United,0,4,neutral,Fest,Frontier,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163657,2026-12-11T08:00:00-07:00,Las Vegas Sports Academy,San Francisco Glens SC,5,2,neutral,Fest,Southwest,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163967,2026-12-11T08:00:00-07:00,Modesto Ajax United,Santa Barbara Soccer Club,0,2,neutral,Fest,Northwest,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158447,2026-12-11T09:20:00-07:00,ALBION SC Merced,Blau Weiss Gottschee,2,3,neutral,Fest,Northwest,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158549,2026-12-11T09:20:00-07:00,ALBION SC Colorado,FC Bay Area Surf,2,2,neutral,Fest,Frontier,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158752,2026-12-11T09:20:00-07:00,City SC - San Diego,Northern Virginia Alliance,2,1,neutral,Fest,Southwest,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158845,2026-12-11T09:20:00-07:00,Coppermine SC,Houston Rangers,1,0,neutral,Fest,Mid-Atlantic,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158935,2026-12-11T09:20:00-07:00,SoCal Reds FC,South Florida Football Academy,1,0,neutral,Fest,Southwest,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159131,2026-12-11T09:20:00-07:00,Alexandria SA,Cincinnati United Soccer Club,1,1,neutral,Fest,Mid-Atlantic,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159282,2026-12-11T09:20:00-07:00,AC River,IdeaSport SA,0,2,neutral,Fest,Frontier,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163506,2026-12-11T09:20:00-07:00,AC Grand Rapids,Real Salt Lake,1,3,neutral,Fest,Mid-America,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163615,2026-12-11T09:20:00-07:00,San Diego FC,The Island FC West,2,1,neutral,Fest,Southwest,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163714,2026-12-11T09:20:00-07:00,Connecticut United FC,LA Galaxy,0,5,neutral,Fest,Northeast,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163976,2026-12-11T09:20:00-07:00,LA Surf Soccer Club,Woodside Soccer Club Crush,3,0,neutral,Fest,Southwest,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6164222,2026-12-11T09:20:00-07:00,Keystone FC,Midwest United FC,1,0,neutral,Fest,Mid-Atlantic,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158501,2026-12-11T10:40:00-07:00,Silicon Valley Soccer Academy,TSF Academy,2,1,neutral,Fest,Northwest,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158534,2026-12-11T10:40:00-07:00,Charlotte Independence Soccer Club,SC Wave,1,1,neutral,Fest,Southeast,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158749,2026-12-11T10:40:00-07:00,Chula Vista FC,Valeo Futbol Club,1,0,neutral,Fest,Southwest,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158921,2026-12-11T10:40:00-07:00,Vardar Soccer Club,Wake FC,1,3,neutral,Fest,Mid-America,Southeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159041,2026-12-11T10:40:00-07:00,Miami Futbol Academy Rush,PA Classics,1,0,neutral,Fest,Florida,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159285,2026-12-11T10:40:00-07:00,Downtown United Soccer Club,Indy Eleven,1,1,neutral,Fest,Northeast,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163469,2026-12-11T10:40:00-07:00,Ventura County Fusion,Atletico Santa Rosa,0,1,neutral,Fest,Southwest,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157448,2026-12-11T14:40:00-07:00,Club Ohio,Total Futbol Academy,2,1,neutral,Fest,Mid-America,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157604,2026-12-11T14:40:00-07:00,Weston FC,NEFC,1,2,neutral,Fest,Florida,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157697,2026-12-11T14:40:00-07:00,RSL Arizona,SGA,6,0,neutral,Fest,Southwest,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157904,2026-12-11T14:40:00-07:00,Michigan Jaguars,The Football Academy,0,5,neutral,Fest,Mid-America,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157938,2026-12-11T14:40:00-07:00,Chicago FC United,Las Vegas Sports Academy,2,2,neutral,Fest,Mid-America,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158628,2026-12-11T14:40:00-07:00,New York SC,Tulsa Greenwood SC,2,2,neutral,Fest,Northeast,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157983,2026-12-11T16:00:00-07:00,Sporting Athletic Club,De Anza Force,0,0,neutral,Fest,Mid-Atlantic,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158170,2026-12-11T16:00:00-07:00,Inter Atlanta FC,Sacramento United,0,0,neutral,Fest,Southeast,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158652,2026-12-11T16:00:00-07:00,Springfield SYC,Athletum FC Academy,0,0,neutral,Fest,Mid-Atlantic,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159014,2026-12-11T16:00:00-07:00,Blau Weiss Gottschee,Northern Virginia Alliance,2,3,neutral,Fest,Northeast,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159026,2026-12-11T16:00:00-07:00,AFC Lightning,Penn Rising XI,2,1,neutral,Fest,Southeast,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159134,2026-12-11T16:00:00-07:00,FA Euro New York,Phoenix Rising FC,0,2,neutral,Fest,Northeast,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159309,2026-12-11T16:00:00-07:00,Dallas Hornets,The Island FC East,1,4,neutral,Fest,Frontier,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163409,2026-12-11T16:00:00-07:00,Hoosier Premier,The Town FC Academy,2,0,neutral,Fest,Mid-America,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163554,2026-12-11T16:00:00-07:00,San Francisco Glens SC,Capital City SC,2,1,neutral,Fest,Northwest,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163786,2026-12-11T16:00:00-07:00,Santa Barbara Soccer Club,Achilles FC,2,0,neutral,Fest,Southwest,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163925,2026-12-11T16:00:00-07:00,Beadling SC,Modesto Ajax United,0,3,neutral,Fest,Mid-Atlantic,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163982,2026-12-11T16:00:00-07:00,Albion SC Los Angeles,Michigan Wolves,0,0,neutral,Fest,Southwest,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158043,2026-12-11T17:20:00-07:00,AC Grand Rapids,San Diego FC,4,0,neutral,Fest,Mid-America,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158782,2026-12-11T17:20:00-07:00,One FC,Southern Soccer Academy,0,0,neutral,Fest,Florida,Southeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158830,2026-12-11T17:20:00-07:00,ALBION SC Merced,City SC - San Diego,0,2,neutral,Fest,Northwest,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158927,2026-12-11T17:20:00-07:00,GFI Academy,Los Angeles Sports Club,1,1,neutral,Fest,Frontier,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159149,2026-12-11T17:20:00-07:00,Coppermine SC,SoCal Reds FC,1,0,neutral,Fest,Mid-Atlantic,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159330,2026-12-11T17:20:00-07:00,Houston Rangers,South Florida Football Academy,1,1,neutral,Fest,Frontier,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163381,2026-12-11T17:20:00-07:00,Real Salt Lake,The Island FC West,1,1,neutral,Fest,Frontier,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163636,2026-12-11T17:20:00-07:00,LA Galaxy,Sporting City,4,0,neutral,Fest,Southwest,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163669,2026-12-11T17:20:00-07:00,Los Angeles Bulls Soccer Club,Alexandria SA,1,1,neutral,Fest,Southwest,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163940,2026-12-11T17:20:00-07:00,Ballistic United,Cincinnati United Soccer Club,3,2,neutral,Fest,Northwest,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6164051,2026-12-11T17:20:00-07:00,AC River,LA Surf Soccer Club,0,3,neutral,Fest,Frontier,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6164252,2026-12-11T17:20:00-07:00,IdeaSport SA,Woodside Soccer Club Crush,1,0,neutral,Fest,Florida,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157469,2026-12-11T18:40:00-07:00,Charlotte Independence Soccer Club,Silicon Valley Soccer Academy,0,2,neutral,Fest,Southeast,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158640,2026-12-11T18:40:00-07:00,SC Wave,TSF Academy,3,0,neutral,Fest,Mid-America,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158833,2026-12-11T18:40:00-07:00,Chula Vista FC,Vardar Soccer Club,3,2,neutral,Fest,Southwest,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158944,2026-12-11T18:40:00-07:00,Valeo Futbol Club,Wake FC,0,2,neutral,Fest,Northeast,Southeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159161,2026-12-11T18:40:00-07:00,ALBION SC Colorado,Miami Futbol Academy Rush,0,1,neutral,Fest,Frontier,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159306,2026-12-11T18:40:00-07:00,FC Bay Area Surf,PA Classics,1,1,neutral,Fest,Northwest,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163357,2026-12-11T18:40:00-07:00,Indy Eleven,ALBION SC San Diego,0,0,neutral,Fest,Mid-America,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163684,2026-12-11T18:40:00-07:00,Atletico Santa Rosa,Keystone FC,1,0,neutral,Fest,Northwest,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163964,2026-12-11T18:40:00-07:00,Midwest United FC,Ventura County Fusion,1,0,neutral,Fest,Mid-America,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157424,2026-12-12T10:40:00-07:00,Tulsa Greenwood SC,Club Ohio,0,2,neutral,Fest,Frontier,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157616,2026-12-12T10:40:00-07:00,NEFC,SGA,2,4,neutral,Fest,Northeast,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158625,2026-12-12T10:40:00-07:00,New York SC,Total Futbol Academy,0,3,neutral,Fest,Northeast,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157727,2026-12-12T12:00:00-07:00,The Football Academy,Inter Atlanta FC,2,1,neutral,Fest,Mid-Atlantic,Southeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157901,2026-12-12T12:00:00-07:00,Michigan Jaguars,Sacramento United,1,3,neutral,Fest,Mid-America,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157932,2026-12-12T12:00:00-07:00,Athletum FC Academy,GFI Academy,4,0,neutral,Fest,Florida,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157935,2026-12-12T12:00:00-07:00,Blau Weiss Gottschee,City SC - San Diego,2,0,neutral,Fest,Northeast,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158167,2026-12-12T12:00:00-07:00,The Town FC Academy,Dallas Hornets,1,0,neutral,Fest,Northwest,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158272,2026-12-12T12:00:00-07:00,Hoosier Premier,The Island FC East,1,2,neutral,Fest,Mid-America,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158398,2026-12-12T12:00:00-07:00,Capital City SC,Las Vegas Sports Academy,0,3,neutral,Fest,Frontier,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158435,2026-12-12T12:00:00-07:00,Chicago FC United,San Francisco Glens SC,1,1,neutral,Fest,Mid-America,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158570,2026-12-12T12:00:00-07:00,RSL Arizona,Weston FC,1,0,neutral,Fest,Southwest,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163406,2026-12-12T12:00:00-07:00,The Island FC West,AC Grand Rapids,0,1,neutral,Fest,Northeast,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163630,2026-12-12T12:00:00-07:00,Real Salt Lake,San Diego FC,2,0,neutral,Fest,Frontier,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163723,2026-12-12T12:00:00-07:00,Sporting City,Connecticut United FC,5,0,neutral,Fest,Mid-America,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163985,2026-12-12T12:00:00-07:00,Achilles FC,Modesto Ajax United,3,0,neutral,Fest,Mid-Atlantic,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157703,2026-12-12T13:20:00-07:00,Southern Soccer Academy,Sporting Athletic Club,2,0,neutral,Fest,Southeast,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157796,2026-12-12T13:20:00-07:00,Northern Virginia Alliance,ALBION SC Merced,4,0,neutral,Fest,Mid-Atlantic,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158110,2026-12-12T13:20:00-07:00,South Florida Football Academy,Coppermine SC,1,1,neutral,Fest,Florida,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158200,2026-12-12T13:20:00-07:00,Houston Rangers,SoCal Reds FC,1,2,neutral,Fest,Frontier,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158413,2026-12-12T13:20:00-07:00,Phoenix Rising FC,AFC Lightning,2,0,neutral,Fest,Southwest,Southeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158441,2026-12-12T13:20:00-07:00,FA Euro New York,Penn Rising XI,0,3,neutral,Fest,Northeast,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158615,2026-12-12T13:20:00-07:00,De Anza Force,One FC,1,1,neutral,Fest,Northwest,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163375,2026-12-12T13:20:00-07:00,Alexandria SA,Ballistic United,3,2,neutral,Fest,Mid-Atlantic,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163624,2026-12-12T13:20:00-07:00,Cincinnati United Soccer Club,Los Angeles Bulls Soccer Club,0,1,neutral,Fest,Mid-America,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163774,2026-12-12T13:20:00-07:00,Woodside Soccer Club Crush,AC River,0,2,neutral,Fest,Northwest,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6163961,2026-12-12T13:20:00-07:00,IdeaSport SA,LA Surf Soccer Club,1,0,neutral,Fest,Florida,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6164027,2026-12-12T13:20:00-07:00,Beadling SC,Santa Barbara Soccer Club,1,3,neutral,Fest,Mid-Atlantic,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157355,2026-12-12T14:40:00-07:00,TSF Academy,Charlotte Independence Soccer Club,2,3,neutral,Fest,Northeast,Southeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157622,2026-12-12T14:40:00-07:00,Los Angeles Sports Club,Springfield SYC,0,4,neutral,Fest,Southwest,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157640,2026-12-12T14:40:00-07:00,Wake FC,Chula Vista FC,2,2,neutral,Fest,Southeast,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157877,2026-12-12T14:40:00-07:00,Valeo Futbol Club,Vardar Soccer Club,1,0,neutral,Fest,Northeast,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6157913,2026-12-12T14:40:00-07:00,PA Classics,ALBION SC Colorado,0,2,neutral,Fest,Mid-Atlantic,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158164,2026-12-12T14:40:00-07:00,FC Bay Area Surf,Miami Futbol Academy Rush,1,2,neutral,Fest,Northwest,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158218,2026-12-12T14:40:00-07:00,ALBION SC San Diego,Downtown United Soccer Club,2,2,neutral,Fest,Southwest,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158444,2026-12-12T14:40:00-07:00,Atletico Santa Rosa,Midwest United FC,3,0,neutral,Fest,Northwest,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158567,2026-12-12T14:40:00-07:00,SC Wave,Silicon Valley Soccer Academy,0,1,neutral,Fest,Mid-America,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6158716,2026-12-12T14:40:00-07:00,Keystone FC,Ventura County Fusion,2,0,neutral,Fest,Mid-Atlantic,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6159321,2026-12-12T14:40:00-07:00,Albion SC Las Vegas,Bavarian United SC,4,0,neutral,Fest,Southwest,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180160,2026-12-13T08:00:00-07:00,Southern Soccer Academy,Club Ohio,3,1,neutral,Fest,Southeast,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180169,2026-12-13T08:00:00-07:00,Sporting Athletic Club,New York SC,1,0,neutral,Fest,Mid-Atlantic,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180208,2026-12-13T08:00:00-07:00,De Anza Force,Tulsa Greenwood SC,1,1,neutral,Fest,Northwest,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180223,2026-12-13T08:00:00-07:00,RSL Arizona,The Football Academy,0,1,neutral,Fest,Southwest,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180251,2026-12-13T08:00:00-07:00,Weston FC,Sacramento United,2,0,neutral,Fest,Florida,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180267,2026-12-13T08:00:00-07:00,NEFC,Michigan Jaguars,2,0,neutral,Fest,Northeast,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180292,2026-12-13T08:00:00-07:00,SGA,Inter Atlanta FC,4,1,neutral,Fest,Frontier,Southeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180348,2026-12-13T08:00:00-07:00,Silicon Valley Soccer Academy,Springfield SYC,1,0,neutral,Fest,Northwest,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180372,2026-12-13T08:00:00-07:00,Blau Weiss Gottschee,South Florida Football Academy,0,2,neutral,Fest,Northeast,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180375,2026-12-13T08:00:00-07:00,ALBION SC Merced,Houston Rangers,4,0,neutral,Fest,Northwest,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180384,2026-12-13T08:00:00-07:00,Penn Rising XI,The Island FC East,1,1,neutral,Fest,Mid-Atlantic,Northeast,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180393,2026-12-13T08:00:00-07:00,Phoenix Rising FC,The Town FC Academy,6,0,neutral,Fest,Southwest,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180559,2026-12-13T08:00:00-07:00,FA Euro New York,Dallas Hornets,5,0,neutral,Fest,Northeast,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180577,2026-12-13T08:00:00-07:00,Los Angeles Bulls Soccer Club,IdeaSport SA,0,0,neutral,Fest,Southwest,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180601,2026-12-13T08:00:00-07:00,Chicago FC United,Achilles FC,2,2,neutral,Fest,Mid-America,Mid-Atlantic,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180214,2026-12-13T09:20:00-07:00,SC Wave,Los Angeles Sports Club,1,1,neutral,Fest,Mid-America,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180217,2026-12-13T09:20:00-07:00,TSF Academy,GFI Academy,4,0,neutral,Fest,Northeast,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180260,2026-12-13T09:20:00-07:00,Alexandria SA,LA Surf Soccer Club,1,0,neutral,Fest,Mid-Atlantic,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180298,2026-12-13T09:20:00-07:00,Ballistic United,AC River,3,2,neutral,Fest,Northwest,Frontier,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180351,2026-12-13T08:00:00-07:00,One FC,Total Futbol Academy,1,5,neutral,Fest,Florida,Southwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180387,2026-12-13T08:00:00-07:00,AFC Lightning,Hoosier Premier,0,0,neutral,Fest,Southeast,Mid-America,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180257,2026-12-13T09:20:00-07:00,Wake FC,Miami Futbol Academy Rush,2,3,neutral,Fest,Southeast,Florida,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180301,2026-12-13T09:20:00-07:00,Cincinnati United Soccer Club,Woodside Soccer Club Crush,2,2,neutral,Fest,Mid-America,Northwest,https://mlsnexttracker.com/api/fest?age=U13
+fest__6180295,2026-12-13T10:40:00-07:00,Downtown United Soccer Club,Ventura County Fusion,6,1,neutral,Fest,Northeast,Southwest,https://mlsnexttracker.com/api/fest?age=U13
