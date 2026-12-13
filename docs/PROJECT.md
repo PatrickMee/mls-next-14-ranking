@@ -2,7 +2,7 @@
 
 The goal is a reproducible national team ranking for MLS NEXT U13 Homegrown boys using completed games. League points per game is easy to check, but it gives the same credit for any win and omits neutral tournament matches. Elo updates account for the opponent, venue and margin. The project reports teams and their schedules.
 
-The project started with Northwest league results, then expanded to 134 teams. The saved December 13, 2026 ledger has 875 matches, including 139 cross-conference Fest games. LeagueTables supplies league results and MLS NEXT Tracker supplies Fest results and roster labels. Keep a source URL and fixture ID per row. Hold out unscored fixtures and conflicting dates rather than guessing. The two mirrors share an upstream feed, so agreement confirms consistency between mirrors.
+The project started with Northwest league results, then expanded to 134 teams. The first December 13, 2026 ledger had 875 matches, including 139 cross-conference Fest games. The [Fest audit](FEST.md) added five more verified scores. LeagueTables supplies league results and MLS NEXT Tracker supplies Fest results and roster labels. Keep a source URL and fixture ID per row. Hold out unscored fixtures and conflicting dates rather than guessing. The two mirrors share an upstream feed, so agreement confirms consistency between mirrors.
 
 ## Method decisions
 

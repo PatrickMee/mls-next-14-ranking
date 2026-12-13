@@ -17,7 +17,7 @@ Only --refresh needs internet after installation. It reads the season-specific L
 
 **Cross-checks** use the same verified ledger. Massey minimizes squared goal-margin errors with zero mean per connected component. The Bayesian rank orders estimated attack plus defensive strength from a regularized Poisson fit with venue and event terms, independent normal team effects of SD 0.5 and a Laplace approximation. League PPG uses GD/game then alphabetical order. League-only Elo excludes every Fest game. Neither secondary rank adds points to Elo. The omission range recomputes all teams after dropping one selected team's game at a time. It measures single-game leverage, not statistical confidence.
 
-**Coverage** includes 736 league and 139 cross-conference Fest games as of the original Dec 13 snapshot. See results.excluded.csv for six future-dated league scores and all omitted showcase fixtures. The feed was incomplete and tournament participation uneven. Elo is sensitive to games played, order and event weight. Limited cross-region play can make exact national positions unreliable. Treat nearby ranks as provisional.
+**Coverage** includes 736 league and 144 cross-conference Fest games in the Dec 13, 22:27 UTC snapshot. See results.excluded.csv for six future-dated league scores and all omitted showcase fixtures. The feed was incomplete and tournament participation uneven. Elo is sensitive to games played, order and event weight. Limited cross-region play can make exact national positions unreliable. Treat nearby ranks as provisional.
 
 ## Project notes and license
 
@@ -28,3 +28,7 @@ The original code and documentation are available under the [MIT License](LICENS
 ## Season-wide composite
 
 Open [composite.html](composite.html) locally for the sortable comparison, with [national ranks](composite.csv), [sensitivity checks](composite_checks.csv) and [methodology and findings](docs/COMPOSITE.md). Running `python rank.py` rebuilds both tables. Use `python composite.py` to regenerate just the composite, or `python -m unittest` to check the calculations.
+
+## Fest coverage
+
+See the [Fest audit](docs/FEST.md) and [all 134 teams](fest_audit.csv). Filter the composite dashboard by direct results and see the effect of removing a team's Fest games or its league opponents' Fest games. The 0.675 schedule adjustment runs alongside the baseline of 0.45. These diagnostics do not award points for participation. Run `python fest_audit.py` to refresh just the audit.

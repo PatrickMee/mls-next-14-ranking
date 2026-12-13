@@ -7,13 +7,18 @@
 input,select,button{font:inherit;max-width:100%;border:1px solid #bfd2dc;color:inherit;border-radius:7px;background:white;padding:8px 10px}button,summary,select{cursor:pointer}td button{padding:0;background:none;border:none;font-weight:650}a,button,summary{color:#05689f}.up{color:#057b61}.down{color:#ac4b28}summary{font-weight:650}button:hover{text-decoration:underline}@media(max-width:630px){main,header div,section{padding:13px}h1{font-size:25px}.stats strong{font-size:20px}}
 </style><header><div><b>MLS NEXT &nbsp; / &nbsp; U13 HOMEGROWN BOYS</b><h1>Composite team rankings</h1><span id="date"></span></div></header>
 <main><section><div id="profile"></div>
+<div id="coverage"></div>
 <details><summary>How sensitive is this ranking?</summary><div id="variations" class="stats"></div>
-<small>Each test changes one setting. League only removes all Fest games. Double Fest gives each Fest match twice the weight of a league match.</small></details></section>
+<small>Each test changes one setting. Schedule 0.675 raises the adjustment inside the points component and keeps the blend fixed. League only removes all Fest games. Double Fest gives each Fest match twice the weight of a league match.</small></details></section>
 <section><h2>National table</h2><p>Select a team to see its component ranks. A positive shift means a higher position in the composite than in Elo.</p>
 <div class="controls"><input type="search" aria-label="Search teams" placeholder="Search teams" id="search">
-<select aria-label="Sort teams" id="sort"><option value="rank">Composite rank</option><option value="elo">Elo rank</option><option value="diff">Largest differences</option><option value="points_rank">Adjusted PPG</option><option value="massey">Capped Massey</option><option value="bt">Bradley–Terry</option><option value="sos">Hardest schedule</option></select>
+<select aria-label="Sort teams" id="sort"><option value="rank">Composite rank</option><option value="elo">Elo rank</option><option value="diff">Largest differences</option><option value="points_rank">Adjusted PPG</option><option value="massey">Capped Massey</option><option value="bt">Bradley–Terry</option><option value="festShift">Largest Fest impact</option><option value="sos">Hardest schedule</option></select>
+<select aria-label="Fest coverage" id="filter"><option value="all">All teams</option><option value="none">No direct Fest results</option><option value="direct">With Fest results</option></select>
 <button data-team="Silicon Valley Soccer Academy">SVSA</button><button data-team="One FC">One FC</button></div>
-<div class="scroll"><table><thead><tr><th>Rank</th><th>Team</th><th>GP</th><th>Fest</th><th>Score</th><th>Elo #</th><th>Shift</th><th>Adj. PPG #</th><th>Massey #</th><th>BT #</th><th>80% range</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<div class="scroll"><table><thead><tr><th>Rank</th><th>Team</th><th>GP</th><th>Fest GP</th><th>Without own Fest #</th><th>Rivals at Fest</th><th>Score</th><th>Elo #</th><th>Shift</th><th>Adj. PPG #</th><th>Massey #</th><th>BT #</th><th>80% range</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section><h2>What does Fest tell us?</h2>
+<p>Fest GP counts eligible cross-conference games with verified scores. Zero means we have no direct result in this table. Rivals at Fest counts distinct league opponents with such games out of all league opponents.</p>
+<p>Without own Fest removes only that team’s Fest matches and recalculates the full ranking. Each row is a separate test. Other teams can move too. Coverage never adds or deducts points. Exact national positions remain provisional.</p></section>
 <section><h2>How the score works</h2>
 <p>All included matches count equally. Each component is standardized across the full field. A composite score of zero represents the field average.</p>
 <p><b>45% adjusted points per game.</b> Add 0.45 × (opponents’ other PPG − 1) to the team’s PPG. Each opponent’s average excludes every game against this team.</p>
@@ -32,12 +37,17 @@ function profile(){
  byId('profile').innerHTML='<small>COMPOSITE #'+t.rank+' · ELO #'+t.elo+'</small><h2></h2><div class="stats">'+stats([
  ['Adjusted PPG · 45%','#'+t.points_rank],['Massey · 30%','#'+t.massey],['Bradley–Terry · 25%','#'+t.bt],['80% rank range',t.p10+'–'+t.p90]])+'</div><p>All-game PPG '+t.ppg+' · Opponents’ other PPG '+t.sos+' · Adjusted PPG '+t.adjusted+'. Removing one team result at a time gives ranks '+t.best_omit+'–'+t.worst_omit+'.</p>';
  byId('profile').querySelector('h2').textContent=t.team;
- byId('variations').innerHTML=stats([['League only',t.tests.league_only],['Double Fest',t.tests.double_fest],['No home bonus',t.tests.home_0],['Home +60',t.tests.home_60],['Three-goal cap',t.tests.cap_3],['Uncapped',t.tests.uncapped],['Equal weights',t.tests.equal_weights]]);
+ const f=t.evidence;
+ const direct=t.fest ? 'With '+t.fest+' recorded Fest '+(t.fest===1?'game':'games')+', this team ranks #'+t.rank+'. Without those games it ranks #'+f.without_own_fest+'.' : 'No direct Fest results in this table. National comparisons rely on other teams’ games.';
+ const record=[f.opponents_fest_wins,f.opponents_fest_draws,f.opponents_fest_losses].join('–');
+ byId('coverage').innerHTML='<b>Fest evidence</b><p>'+direct+' '+f.opponents_with_fest+' of '+f.league_opponents+' league opponents have Fest results ('+record+' combined W–D–L). Removing those opponents’ Fest results gives rank #'+f.without_opponents_fest+'.</p>';
+ byId('variations').innerHTML=stats([['Schedule 0.675',f.schedule_0675],['League only',t.tests.league_only],['Double Fest',t.tests.double_fest],['No home bonus',t.tests.home_0],['Home +60',t.tests.home_60],['Three-goal cap',t.tests.cap_3],['Uncapped',t.tests.uncapped],['Equal weights',t.tests.equal_weights]]);
 }
 function grid(){
  const key=byId('sort').value;
- const value=t=>key==='diff'?-Math.abs(t.shift):key==='sos'?-t.sos:t[key];
- const rows=d.rows.filter(t=>t.team.toLowerCase().includes(byId('search').value.toLowerCase())).sort((a,b)=>value(a)-value(b));
+ const filter=byId('filter').value;
+ const value=t=>key==='festShift'?-Math.abs(t.evidence.places_gained):key==='diff'?-Math.abs(t.shift):key==='sos'?-t.sos:t[key];
+ const rows=d.rows.filter(t=>filter==='all'||(filter==='direct')===(t.fest>0)).filter(t=>t.team.toLowerCase().includes(byId('search').value.toLowerCase())).sort((a,b)=>value(a)-value(b));
  byId('rows').replaceChildren();
  for(const t of rows){
   const tr=byId('rows').insertRow();
@@ -46,7 +56,7 @@ function grid(){
   const btn=document.createElement('button');
   btn.dataset.team=btn.textContent=t.team;
   tr.insertCell().append(btn);
-  for(const v of [t.games,t.fest,t.score.toFixed(3),t.elo,(t.shift>0?'+':'')+t.shift,t.points_rank,t.massey,t.bt,t.p10+'–'+t.p90])
+  for(const v of [t.games,t.fest,t.fest?t.evidence.without_own_fest:'—',t.evidence.opponents_with_fest+'/'+t.evidence.league_opponents,t.score.toFixed(3),t.elo,(t.shift>0?'+':'')+t.shift,t.points_rank,t.massey,t.bt,t.p10+'–'+t.p90])
    tr.insertCell().textContent=v;
  }
 }
@@ -54,7 +64,8 @@ document.onclick=e=>{
  if(!e.target.dataset.team)return;
  selected=e.target.dataset.team;
  byId('search').value='';
+ if(!e.target.closest('table'))byId('filter').value='all';
  profile();grid();byId('profile').scrollIntoView();
 };
-byId('search').oninput=grid;byId('sort').onchange=grid;profile();grid();
+byId('search').oninput=grid;byId('sort').onchange=grid;byId('filter').onchange=grid;profile();grid();
 </script></html>

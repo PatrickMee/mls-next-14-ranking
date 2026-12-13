@@ -1,10 +1,12 @@
 # Season-wide composite • December 13, 2026
 
+This study uses the 19:30 UTC snapshot. See the [updated Fest audit](FEST.md) for the 22:27 UTC snapshot and current coverage.
+
 This experimental ranking adapts the published [MyLeagueRankings flight blend](https://myleaguerankings.com/rankings/how-it-works/) to all 134 Homegrown U13 teams in one field. MyLeagueRankings uses a separate national system. This implementation makes its own choices about venue, regularization and match coverage.
 
 ## Rules
 
-The [875-game ledger](../results.csv) contains 736 league and 139 neutral, cross-conference Fest matches. The [exclusion log](../results.excluded.csv) includes six disputed future dates and eight otherwise eligible unscored Fest fixtures. Score shootout games as draws when level. All included games have equal weight. Canonical ordering by source ID ensures identical arithmetic under shuffled inputs.
+The [original 875-game ledger](https://github.com/PatrickMee/mls-next-14-ranking/blob/3fcfb384b421e89a4c7dbab32d4f42309f017efd/results.csv) contains 736 league and 139 neutral, cross-conference Fest matches. The [original exclusion log](https://github.com/PatrickMee/mls-next-14-ranking/blob/3fcfb384b421e89a4c7dbab32d4f42309f017efd/results.excluded.csv) includes six disputed future dates and eight otherwise eligible unscored Fest fixtures. Score shootout games as draws when level. All included games have equal weight. Canonical ordering by source ID ensures identical arithmetic under shuffled inputs.
 
 1. **45% schedule-adjusted PPG.** Use 3/1/0 points across all included games. Add 0.45 × (schedule strength − 1). For each meeting take the opponent’s PPG across its other games, removing all meetings with the subject team. Average those numbers across the schedule, counting repeat opponents once per meeting. Use 1 as the fallback if no other matches exist. This keeps the points calculation venue-neutral.
 2. **30% capped Massey.** Clip the signed home goal difference to ±5, then subtract 0.35 goals for designated home advantage, based on the [home study](../study/REPORT.md). Fit team differences using squared error plus the sum of squared ratings.

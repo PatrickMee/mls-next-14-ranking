@@ -8,6 +8,7 @@ import numpy as np
 
 from common import ROOT, SVSA, write
 from elo import load, replay
+from fest_audit import build_audit
 
 WEIGHTS = np.array([.45, .30, .25])
 
@@ -72,7 +73,7 @@ class Season:
                 return theta
         raise ArithmeticError("Bradley-Terry solver failed to converge")
 
-    def components(self,w=None,bonus=30,cap=5,penalty=1.):
+    def components(self,w=None,bonus=30,cap=5,penalty=1.,schedule=.45):
         if w is None:
             w = self.ones
         raw,sos = self.ppg(w)
@@ -80,7 +81,10 @@ class Season:
         mass = np.linalg.solve(self.laplacian(w)+penalty*np.eye(self.n),
                                self.total(target,-target))
         bt = self.bradley_terry(w,bonus,penalty)
-        return np.column_stack((raw+.45*(sos-1),mass,bt))
+        return np.column_stack((raw+schedule*(sos-1),mass,bt))
+
+    def order(self, w=None, **options):
+        return ranks(self.scores(w, **options))
 
     def scores(self,w=None,blend=WEIGHTS,**options):
         components = self.components(w,**options)
@@ -146,7 +150,9 @@ def build_composite(games):
     write(ROOT/'composite.csv',records)
     data=dict(rows=records,start=SVSA,latest=max(g.kickoff[:10] for g in games),games=len(games))
     template=ROOT/'composite.html.in'
+    evidence = {r['team']:r for r in build_audit(season)}
     for row in records:
+        row['evidence'] = evidence[row['team']]
         idx = season.names.index(row['team'])
         row['tests'] = {name:int(values[idx]) for name,values in variations.items()}
     if template.exists():
