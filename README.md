@@ -24,3 +24,7 @@ Only --refresh needs internet after installation. It reads the season-specific L
 See [project context](docs/PROJECT.md) for design decisions, earlier experiments and the most important limitations. The [home advantage study](study/REPORT.md) compares the published method with two other Elo variants.
 
 The original code and documentation are available under the [MIT License](LICENSE). Match data retains its source attribution. The MIT license does not grant rights to third-party data or marks. This is an independent project.
+
+## Season-wide composite
+
+Open [composite.html](composite.html) locally for the sortable comparison, with [national ranks](composite.csv), [sensitivity checks](composite_checks.csv) and [methodology and findings](docs/COMPOSITE.md). Running `python rank.py` rebuilds both tables. Use `python composite.py` to regenerate just the composite, or `python -m unittest` to check the calculations.

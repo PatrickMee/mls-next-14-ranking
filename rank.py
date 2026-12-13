@@ -8,6 +8,7 @@ from statistics import mean
 
 from bayes import fit
 from common import ROOT, SVSA, write, sources
+from composite import build_composite
 from elo import load, replay, update
 from models import massey
 from refresh import refresh
@@ -68,6 +69,7 @@ def build():
     template=(ROOT/'table.html.in').read_text(encoding='utf-8')
     (ROOT/'rankings.html').write_text(template.replace('__DATA__',
         json.dumps(payload,separators=(',',':')).replace('<',r'\u003c')),encoding='utf-8')
+    build_composite(games)
     print(next(r for r in table if r['team']==SVSA))
 
 
@@ -80,6 +82,6 @@ if __name__=='__main__':
     build()
     folder=ROOT/'snapshots'/sources()['retrieved'].replace(':','-')
     folder.mkdir(parents=True,exist_ok=True)
-    for name in ['national.csv','results.csv','results.excluded.csv','sources.json']:
+    for name in ['national.csv','composite.csv','composite_checks.csv','results.csv','results.excluded.csv','sources.json']:
         if not (folder/name).exists():
             shutil.copyfile(ROOT/name,folder/name)
