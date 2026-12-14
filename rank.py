@@ -1,5 +1,6 @@
 """Rebuild national team rankings using verified completed games only."""
 import argparse
+import cohort
 import json
 import shutil
 from collections import defaultdict
@@ -7,20 +8,26 @@ from datetime import timedelta
 from statistics import mean
 
 from bayes import fit
-from common import ROOT, SVSA, write, sources
+from common import ROOT, write
 from composite import build_composite
-from elo import load, replay, update
+from elo import replay, update
 from models import massey
-from refresh import refresh
+from refresh import discover, refresh
 
 
 def positions(ordered):
     return {name:i for i,name in enumerate(ordered,1)}
 
 
-def build():
-    games = load()
+def build(spec=None):
+    spec = spec or cohort.select()
+    folder = spec.folder
+    games, clubs = cohort.read_season(spec)
     teams = replay(games)
+    if any(n not in teams or teams[n].played<2 or not teams[n].league_games for n in clubs):
+        print('Scores saved. Waiting for two results including a league game per team for omission checks.')
+        return False
+    focus = next((n for n,c in clubs.items() if c['club_id']=='svsa'), next(iter(teams)))
     ranks = positions(teams)
     latest = max(g.time.date() for g in games)
     cutoff = latest - timedelta(days=7)
@@ -50,7 +57,7 @@ def build():
     for n,t in teams.items():
         # Remove all games involving n before rating its opponents.
         independent=replay(g for g in games if n not in (g.home,g.away))
-        sos=mean(independent[r['opponent']].rating for r in logs[n])
+        sos=mean(independent[r['opponent']].rating if r['opponent'] in independent else 1500 for r in logs[n])
         drops=[r['rank_without_match'] for r in logs[n]]
         record=[sum((r['gf']>r['ga'])-(r['gf']<r['ga'])==d for r in logs[n]) for d in (1,0,-1)]
         table.append(dict(rank=ranks[n],team=n,elo=round(t.rating,2),
@@ -63,26 +70,45 @@ def build():
         r['team'] for r in sorted(table,key=lambda r:(-r['sos'],r['team'])))
     for r in table:
         r['sos_rank']=schedule[r['team']]
-    write(ROOT/'national.csv',table)
-    write(ROOT/'history.csv',[row for n in teams for row in logs[n]])
-    payload=dict(table=table,logs=logs,latest=str(latest),cutoff=str(cutoff),count=len(games),start=SVSA)
+    write(folder/'national.csv',table)
+    write(folder/'history.csv',[row for n in teams for row in logs[n]])
+    payload=dict(table=table,logs=logs,latest=str(latest),cutoff=str(cutoff),count=len(games),start=focus)
     template=(ROOT/'table.html.in').read_text(encoding='utf-8')
-    (ROOT/'elo.html').write_text(template.replace('__DATA__',
+    template=template.replace('U13',spec.age).replace('One event links most regional schedules.', 'Cross-region results help compare teams from different schedules.')
+    if clubs[focus]['club_id']!='svsa':
+        template=template.replace('Show SVSA','Show leader')
+    (folder/'elo.html').write_text(template.replace('__DATA__',
         json.dumps(payload,separators=(',',':')).replace('<',r'\u003c')),encoding='utf-8')
-    featured = build_composite(games)
-    svsa = next(r for r in featured if r['team']==SVSA)
-    print('SVSA · 25/50/25', svsa['rank'], '· 45/30/25', svsa['original'], '· Elo', svsa['elo'])
+    featured = build_composite(games,spec)
+    cohort.publish(spec.base)
+    selected = next(r for r in featured if r['team']==focus)
+    print(spec.season,spec.age,focus,'· 25/50/25', selected['rank'], '· 45/30/25', selected['original'], '· Elo', selected['elo'])
+    return True
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--season',help='Season label, e.g. 2027-28. Age follows cohort.json.')
+    action=parser.add_mutually_exclusive_group()
+    action.add_argument('--refresh',action='store_true',help='Update the current cohort season')
+    action.add_argument('--prepare',action='store_true',help='Fetch a season roster for identity review')
+    args=parser.parse_args()
+    spec=cohort.select(args.season, args.refresh or args.prepare)
+    if args.prepare:
+        cohort.propose(spec, discover(spec))
+        return
+    if args.refresh:
+        refresh(spec=spec)
+    if not build(spec):
+        return
+    meta=json.loads((spec.folder/'sources.json').read_text())
+    folder=spec.folder/'snapshots'/meta['retrieved'].replace(':','-')
+    folder.mkdir(parents=True,exist_ok=True)
+    for name in ['national.csv','composite.csv','composite_checks.csv','fest_audit.csv','validation.csv','confidence_tracking.csv','results.csv','results.excluded.csv','sources.json']:
+        source=spec.folder/name
+        if source.exists() and not (folder/name).exists():
+            shutil.copyfile(source,folder/name)
 
 
 if __name__=='__main__':
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--refresh',action='store_true')
-    args=parser.parse_args()
-    if args.refresh:
-        refresh()
-    build()
-    folder=ROOT/'snapshots'/sources()['retrieved'].replace(':','-')
-    folder.mkdir(parents=True,exist_ok=True)
-    for name in ['national.csv','composite.csv','composite_checks.csv','fest_audit.csv','validation.csv','confidence_tracking.csv','results.csv','results.excluded.csv','sources.json']:
-        if not (folder/name).exists():
-            shutil.copyfile(ROOT/name,folder/name)
+    main()

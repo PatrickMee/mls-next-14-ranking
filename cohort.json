@@ -1,0 +1,10 @@
+{
+  "id": "homegrown-2026-u13",
+  "seasons": [
+    {"season": "2026-27", "age": "U13", "fest": {"bracket": "hdshowcase", "zone": "America/Phoenix"}},
+    {"season": "2027-28", "age": "U14"},
+    {"season": "2028-29", "age": "U15"},
+    {"season": "2029-30", "age": "U16"},
+    {"season": "2030-31", "age": "U17"}
+  ]
+}

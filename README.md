@@ -1,6 +1,10 @@
-# National U13 Homegrown team rankings • 2026–27
+# MLS NEXT Homegrown national rankings · 2026–27 U13 cohort
 
-Open the [interactive rankings](https://patrickmee.github.io/mls-next-14-ranking/), read the [GitHub table](RANKINGS.md) or download [rankings.html](rankings.html) to view the **25/50/25 national ranking** offline. The [team table](composite.csv) includes the earlier 45/30/25 rank under original and an independent Elo rank. Choose a team to review match sources, each game's effect, Fest coverage and sensitivity. The featured ranking is provisional while we check it on new results.
+[Follow SVSA across seasons](https://patrickmee.github.io/mls-next-14-ranking/cohort.html#club=svsa) or [choose a club](https://patrickmee.github.io/mls-next-14-ranking/cohort.html). Each club keeps a stable ID as the age group advances. Ratings start fresh every year. The [season guide](docs/COHORT.md) covers roster review, renames, mergers and how to add future results. Download [season standings](cohort_seasons.csv) or the [full rank history](cohort_history.csv).
+
+## 2026–27 U13 season
+
+Open the [interactive rankings](https://patrickmee.github.io/mls-next-14-ranking/rankings.html), read the [GitHub table](RANKINGS.md) or download [rankings.html](rankings.html) to view the **25/50/25 national ranking** offline. The [team table](composite.csv) includes the earlier 45/30/25 rank under original and an independent Elo rank. Choose a team to review match sources, each game's effect, Fest coverage and sensitivity. The featured ranking is provisional while we check it on new results.
 
 **Rank history.** Choose a team and tap a point or use the arrows to see its date, national rank and games played. Hollow points reconstruct earlier Sundays. Filled points show saved refreshes and their confidence grades. The [history CSV](ranking_history.csv) retains every refresh, including multiple updates on one date. See the [history and follow-up method](docs/LEAD.md#rank-history) and [confidence tracking](confidence_tracking.csv).
 
@@ -8,7 +12,7 @@ Open the [interactive rankings](https://patrickmee.github.io/mls-next-14-ranking
 
 **Stability calibration.** The [five-game study](calibration/README.md) checks how often teams finish within ten places of their starting rank. Open the [team lookup](https://patrickmee.github.io/mls-next-14-ranking/calibration/) or run `python calibrate.py` to reproduce the study. The [follow-up](calibration/followup.csv) updates during each ranking refresh. This experiment leaves scores and evidence grades unchanged.
 
-**Publishing.** GitHub Pages serves the root of `main`. The static entry point preserves team links and opens `rankings.html`. The [GitHub table](RANKINGS.md) is always readable without Pages. To publish a refresh, carry forward the weekly copy of `ranking_history.csv` with the updated ledger, metadata, reports and dashboards. Review the changes, run the tests, then commit and push the updated files. The weekly workspace refresh alone does not update Pages.
+**Publishing.** GitHub Pages serves the root of `main`. The static entry point opens the latest published season. Use the club history link for a bookmark across seasons. The [GitHub table](RANKINGS.md) is always readable without Pages. To publish a refresh, carry forward the weekly copy of `ranking_history.csv` with the updated ledger, metadata, reports and dashboards. Review the changes, run the tests, then commit and push the updated files. The weekly workspace refresh alone does not update Pages.
 
 **Method.** Standardize each component across all 134 teams before combining 25% schedule-adjusted points, 50% capped Massey and 25% Bradley–Terry. Every verified result has equal weight. The internal schedule adjustment remains 0.45. Keep the five-goal cap, home edges of 0.35 goals and 30 Elo equivalent, and zero venue adjustment at Fest. See [the method and validation plan](docs/LEAD.md).
 
@@ -21,7 +25,7 @@ Python 3.10+ with NumPy. From the extracted directory run:
     python rank.py --refresh
     python elo.py --as-of 2026-12-06
 
-Only --refresh needs internet after installation. It reads the season-specific LeagueTables U13 Homegrown pages and MLS NEXT Tracker Homegrown Showcase feed, checks standings, and appends unseen results. The included ledger records dates, scores, IDs and source URLs. Retain snapshots when updating. Corrections and missing IDs require manual review. The weekly chat task updates a separate workspace copy. Replaying an earlier date uses the latest known scores for games played through that date. Snapshots preserve previously published versions.
+After installation, `--prepare` and `--refresh` need internet. Refresh reads the selected LeagueTables Homegrown pages and the MLS NEXT Tracker Homegrown Showcase feed when configured. It checks standings and appends unseen results. The included ledger records dates, scores, IDs and source URLs. Retain snapshots when updating. Corrections and missing IDs require manual review. The weekly chat task updates a separate workspace copy. Replaying an earlier date uses the latest known scores for games played through that date. Snapshots preserve previously published versions.
 
 **Elo benchmark** uses the original Elo rules. Start at 1500, replay chronologically, add 60 to home expectancy only, none at neutral Fest. For home minus away rating D including any bonus, E = 1/(1+10^(-D/400)). Add K × G × (actual − E) to home and subtract from away. Actual is 1, 0.5 or 0, ignoring shootouts. K is 30 league, 40 cross-conference Fest. G is 1 for margins 0–1, 1.5 for 2, then (11+margin)/8. Rank by unrounded rating. Positive move counts positions gained vs seven days before the latest match date, including other teams' movement.
 

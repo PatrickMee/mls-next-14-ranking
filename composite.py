@@ -6,10 +6,11 @@ import json
 from math import log
 import numpy as np
 
-from common import ROOT, SVSA, write
+from common import ROOT, write
 from elo import load, replay
 from confidence import assess
 import ranking_history
+import cohort
 from fest_audit import build_audit
 
 ORIGINAL = np.array([.45, .30, .25])
@@ -122,7 +123,7 @@ def sensitivity(season):
     return bands, omissions
 
 
-def analyze(season):
+def analyze(season, folder=ROOT):
     base = ranks(season.scores())
     bands, omissions = sensitivity(season)
     shifts = [abs(rank-base[i]) for i,values in enumerate(omissions) for rank in values]
@@ -137,7 +138,7 @@ def analyze(season):
     variations["equal_weights"] = ranks(season.scores(blend=np.ones(3)/3))
     variations["double_fest"] = ranks(season.scores(np.where(season.site,1.,2.)))
     variations["league_only"] = ranks(season.scores(season.site.astype(float)))
-    write(ROOT/'composite_checks.csv', [dict(team=name,rank=int(base[i]),
+    write(folder/'composite_checks.csv', [dict(team=name,rank=int(base[i]),
           **{key:int(v[i]) for key,v in variations.items()}) for i,name in enumerate(season.names)])
     for key,v in variations.items():
         print(key,round(np.mean(abs(base-v)),2),max(abs(base-v)))
@@ -171,14 +172,19 @@ def github_table(rows, latest, count):
     return '\n'.join(lines + ['', 'Independent rankings. Unaffiliated with MLS NEXT.', ''])
 
 
-def build_composite(games):
+def build_composite(games, spec=None):
+    spec = spec or cohort.select(cohort.FIRST)
+    folder = spec.folder
+    clubs = cohort.roster(spec)
+    cohort.check_games(spec, games, clubs)
+    focus = next((n for n,c in clubs.items() if c['club_id']=='svsa'), None)
     season = Season(games)
     scores = season.scores()
     place = ranks(scores)
     raw, sos = season.ppg(season.ones)
     components = season.components()
     order = [ranks(c) for c in components.T]
-    bands,drops,variations = analyze(season)
+    bands,drops,variations = analyze(season, folder)
     elo = replay(games)
     elo_order = {t:i for i,t in enumerate(elo,1)}
     records = []
@@ -192,15 +198,18 @@ def build_composite(games):
             massey=int(order[1][i]),bt=int(order[2][i]),p10=int(bands[0,i]),p90=int(bands[1,i]),
             best_omit=min(drops[i]),worst_omit=max(drops[i])))
     records.sort(key=lambda t:t['rank'])
-    from tracking import evaluate
-    validation = evaluate(season, drops, ORIGINAL)
-    data=dict(validation=validation,rows=records,start=SVSA,latest=max(g.kickoff[:10] for g in games),games=len(games))
+    validation = []
+    if folder == ROOT:
+        from tracking import evaluate
+        validation = evaluate(season, drops, ORIGINAL)
+    data=dict(validation=validation,rows=records,start=focus,latest=max(g.kickoff[:10] for g in games),games=len(games))
     template=ROOT/'composite.html.in'
-    evidence = {r['team']:r for r in build_audit(season)}
+    evidence = {r['team']:r for r in build_audit(season, folder)}
     assess(records, games, evidence)
-    write(ROOT/'composite.csv', records)
-    (ROOT/'RANKINGS.md').write_text(github_table(records, data['latest'], len(games)), encoding='utf-8')
-    data['history'] = ranking_history.record(games, records, Season)
+    write(folder/'composite.csv', records)
+    if folder == ROOT:
+        (ROOT/'RANKINGS.md').write_text(github_table(records, data['latest'], len(games)), encoding='utf-8')
+    data['history'] = ranking_history.record(games, records, Season, folder)
     # Match the canonical order of the leave-one-out fits before sorting for display.
     logs = [[] for _ in season.names]
     for k,g in enumerate(season.games):
@@ -211,16 +220,20 @@ def build_composite(games):
                                 event=g.competition,score=f'{gf}–{ga}',source=g.source_url,
                                 without=drops[i][len(logs[i])]))
     for row in records:
+        row['club_id'] = clubs[row['team']]['club_id']
         row['evidence'] = evidence[row['team']]
         idx = season.names.index(row['team'])
         row['results'] = sorted(logs[idx],key=lambda g:g['time'],reverse=True)
         row['tests'] = {name:int(values[idx]) for name,values in variations.items()}
     if template.exists():
-        html=template.read_text(encoding='utf-8').replace('__DATA__',json.dumps(data).replace('<',r'\u003c'))
+        html=template.read_text(encoding='utf-8').replace('__AGE__',spec.age).replace('__YEAR__',spec.season)
+        html=html.replace('__ROOT__','' if spec.season==cohort.FIRST else '../../')
+        html=html.replace('__DATA__',json.dumps(data).replace('<',r'\u003c'))
         for filename in ('rankings.html','composite.html'):
-            (ROOT/filename).write_text(html,encoding='utf-8')
+            (folder/filename).write_text(html,encoding='utf-8')
     return records
 
 
 if __name__=='__main__':
     build_composite(load())
+    cohort.publish()

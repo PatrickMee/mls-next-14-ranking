@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Club history · MLS NEXT Homegrown · 2026 U13 cohort</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f5f6;color:#132f41;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:1010px;margin:auto;padding:0 20px}
+header{color:white;background:linear-gradient(115deg,#102539,#124b4d);border-top:5px solid #59dfbd;padding:23px 0 50px}
+a{color:#036a72;text-underline-offset:3px}header a{color:#b3f6e0;text-decoration:none}
+.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:720;letter-spacing:1.5px;text-transform:uppercase;color:#007263}header .tag{color:#80efd6}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,4vw,40px);margin:20px 0 4px;letter-spacing:-1.5px;line-height:1.2}
+header p{color:#dbedee}h2{font-size:clamp(23px,3.5vw,31px);line-height:1.15;letter-spacing:-1px;overflow-wrap:anywhere}h3{font-size:18px;letter-spacing:-.4px}
+.panel{background:white;border:1px solid #dae6e9;border-radius:15px;margin:16px 0;padding:clamp(16px,3vw,25px)}
+.panel:first-child{margin-top:-29px}small,footer,.note{color:#506879;font-size:13px}
+select,button{font:inherit;color:inherit;padding:9px 12px;border:1px solid #bbd1d7;border-radius:8px;background:white;max-width:100%;cursor:pointer}
+:focus-visible{outline:3px solid #23ab93;outline-offset:2px}
+#club{flex:1;min-width:0;font-weight:620}#copy{color:#046c61;font-size:14px}#path{display:flex;gap:8px;margin-top:20px;overflow:auto}
+#path>*{flex:1;padding:9px 10px;border-radius:9px;color:#556e7b;background:#f1f5f7;font-size:13px;min-width:102px}
+#path b{display:block;font-size:17px}#path a{background:#def5ef;color:#006452;text-decoration:none}#path a:hover{text-decoration:underline}
+#path span{display:block;font-size:12px}#stats{display:flex;gap:22px;align-items:center}#stats b{font-size:24px;display:block;color:#163448;line-height:1.2}#stats b:first-child{color:#026f61}
+#identity{flex:1;min-width:235px}#sub{margin-top:5px}.chartTitle{margin:22px 0 4px;padding-top:16px;border-top:1px solid #e3ecee}
+#plot{display:block;width:100%;touch-action:pan-y;cursor:crosshair;font-size:12px;fill:#557080}
+#cursor{display:flex;align-items:center;justify-content:center;gap:10px;background:#f2f7f8;border-radius:10px;margin:5px 0 10px;padding:8px}
+#cursor button{line-height:1;padding:6px 11px;font-size:20px}button:disabled{opacity:.35;cursor:default}
+output{font-size:14px;text-align:center;flex:1;font-weight:620}
+table{border-collapse:collapse;width:100%;margin:10px 0;text-align:right;font-size:14px}
+th,td{padding:12px 7px;border-bottom:1px solid #e1ebed}th{font-size:13px;color:#4e6575}th:first-child,td:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+.scroller{overflow:auto}footer{padding:10px 0 38px}.note{max-width:86ch}#info{margin-top:12px}
+@media(max-width:620px){.wrap{padding-inline:10px}header{padding-top:16px}.tag{font-size:10px}.line{gap:8px}
+#club{font-size:16px;flex-basis:100%}#stats{justify-content:space-between;width:100%;margin-top:10px}#stats b{font-size:21px}
+#identity{min-width:0;flex-basis:100%}#path>*{flex-basis:90px;min-width:90px}td,th{font-size:12px;padding:9px 4px}.extra{display:none}output{font-size:12px}#cursor{gap:4px;padding:6px}}
+</style>
+<header><div class="wrap">
+<div class="line"><span class="tag">MLS NEXT · Homegrown boys</span><a id="latest" href="rankings.html">Latest rankings →</a></div>
+<h1>2026–27 U13 cohort</h1>
+<p>Follow each club as this age group moves up through the league.</p>
+</div></header>
+<main class="wrap">
+<section class="panel"><div class="line"><label for="club" class="tag">Club</label><select id="club"></select>
+<button id="copy">Copy club link</button></div>
+<p id="notice" hidden>Unknown club link. Showing the latest leader. Select a club above.</p>
+<nav id="path" aria-label="Cohort seasons"></nav></section>
+<section class="panel"><div class="line"><div id="identity"><h2 id="name"></h2><p class="note" id="sub"></p></div><div id="stats"></div></div>
+<div class="line chartTitle"><h3>National rank over time</h3><small>○ Reconstructed &nbsp; <b style="color:#008570">●</b> Saved</small></div>
+<svg id="plot" role="img" aria-label="National rank by date, best rank at the top. Use the arrows below for values."></svg>
+<div id="cursor"><button id="prev" aria-label="Previous date">‹</button><output id="value"></output><button id="next" aria-label="Next date">›</button></div>
+<p class="note">Select a point for details. Each season starts from scratch. The dotted line reconstructs earlier results using the same formula. Separate lines mark separate seasons.</p>
+</section>
+<section class="panel"><div class="line"><h3>Season records</h3><a href="cohort_seasons.csv" download>Download CSV</a></div>
+<div class="scroller"><table><thead><tr><th>Season</th><th>Team</th><th>National rank</th><th>Games</th><th class="extra">Elo rank</th><th class="extra">Through</th></tr></thead><tbody id="records"></tbody></table></div>
+<p class="note" id="info"></p></section>
+<footer class="line"><span>Independent club tracking. Rosters can change. No individual players are tracked.</span><a href="cohort_history.csv" download>Full rank history</a></footer></main>
+<script>
+const d=__DATA__, $=id=>document.getElementById(id);
+const seen=d.seasons.filter(s=>s.teams), names=new Map(d.rows.map(r=>[r.club_id,r.team]));
+const latest=seen.at(-1);
+$('latest').href=latest.url;
+for(const [key,title] of [...names].sort((a,b)=>a[1].localeCompare(b[1]))){
+ const shared=[...names.values()].filter(n=>n===title).length>1;
+ $('club').add(new Option(shared?title+' · '+key:title,key));
+}
+function link(s,r){return s.url+(r?'#'+new URLSearchParams({team:r.team}):'')}
+function date(t){return new Date(t+'T00:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})}
+let coords=[],index=0,points=[];
+function show(i){
+ index=i;
+ const p=points[i],s=seen.find(s=>s.season===p.season);
+ $('value').textContent=s.age+' · '+date(p.day)+' · #'+p.rank+' of '+s.teams+' · '+p.games+' games · '+(p.kind==='replay'?'Reconstructed':'Saved');
+ $('prev').disabled=!i;$('next').disabled=i===points.length-1;
+ $('marker').setAttribute('cx',coords[i][0]);$('marker').setAttribute('cy',coords[i][1]);
+}
+$('prev').onclick=()=>show(index-1);$('next').onclick=()=>show(index+1);
+function plot(){
+ const svg=$('plot'),w=Math.max(245,Math.floor(svg.clientWidth)),h=w<500?190:235;
+ svg.setAttribute('viewBox','0 0 '+w+' '+h);
+ const left=38,right=w-14,dates=points.map(p=>Date.parse(p.day)),ranks=points.map(p=>p.rank);
+ const low=Math.max(1,Math.floor((Math.min(...ranks)-1)/5)*5);
+ const high=Math.min(Math.max(...seen.map(s=>s.teams)),Math.max(low+10,Math.ceil(Math.max(...ranks)/5)*5));
+ const y=r=>15+(h-50)*(r-low)/Math.max(1,high-low);
+ coords=points.map((p,i)=>[points.length===1?(left+right)/2:left+(right-left)*(dates[i]-dates[0])/(dates.at(-1)-dates[0]),y(p.rank)]);
+ let lines='';
+ for(const v of new Set([low,Math.round((high+2*low)/3),Math.round((2*high+low)/3),high])){
+  lines+='<path d="M'+left+' '+y(v)+' H'+right+'" stroke="#e0e9ed"/><text x="30" y="'+(y(v)+4)+'" text-anchor="end">#'+v+'</text>';
+ }
+ let prevLabel=-100;
+ for(let i=0;i<points.length;i++){
+  const p=points[i],[x1,y1]=coords[i],saved=p.kind==='snapshot';
+  if(i&&p.season===points[i-1].season){
+   const [x0,y0]=coords[i-1],solid=points[i-1].kind==='snapshot';
+   lines+='<line x1="'+x0+'" y1="'+y0+'" x2="'+x1+'" y2="'+y1+'" stroke-width="2.5" '+(solid?'stroke="#008373"':'stroke="#67869a" stroke-dasharray="5 4"')+'/>';
+  }else if(x1-prevLabel>65){
+   const s=seen.find(s=>s.season===p.season);
+   lines+='<text x="'+Math.min(x1,right-60)+'" y="'+(h-10)+'">'+s.age+' · '+s.season.slice(0,4)+'</text>';prevLabel=x1;
+  }
+ }
+ if(prevLabel<right-145)lines+='<text text-anchor="end" x="'+right+'" y="'+(h-10)+'">'+date(points.at(-1).day)+'</text>';
+ for(let i=0;i<points.length;i++){
+  const [x,y]=coords[i],saved=points[i].kind==='snapshot';
+  lines+='<circle cx="'+x+'" cy="'+y+'" r="'+(points.length>40?2.2:4)+'" stroke-width="2" '+(saved?'stroke="#008373" fill="#008373"':'stroke="#67869a" fill="white"')+'/>';
+ }
+ svg.innerHTML=lines+'<circle id="marker" r="7" fill="none" stroke="#143849" stroke-width="2"/>';
+ show(index);
+}
+function pick(e){
+ const x=e.clientX-$('plot').getBoundingClientRect().left;
+ let best=0;coords.forEach(([xi],i)=>{if(Math.abs(xi-x)<Math.abs(coords[best][0]-x))best=i});show(best)
+}
+$('plot').onpointermove=pick;$('plot').onpointerdown=pick;
+function render(){
+ const requested=new URLSearchParams(location.hash.slice(1)).get('club');
+ const key=names.has(requested)?requested:latestClub();
+ $('notice').hidden=!requested||names.has(requested);
+ $('club').value=key;
+ const rows=d.rows.filter(r=>r.club_id===key),r=rows.at(-1);
+ $('name').textContent=r.team;
+ $('sub').textContent='Last recorded · '+r.age+' · '+r.season+' · Results through '+date(r.through);
+ $('stats').innerHTML='<div><small>National rank</small><b>#'+r.rank+' / '+r.field+'</b></div><div><small>Games</small><b>'+r.games+'</b></div><div><small>Seasons</small><b>'+rows.length+'</b></div>';
+ $('path').replaceChildren();$('records').replaceChildren();
+ for(const s of d.seasons){
+  const row=rows.find(r=>r.season===s.season),chip=document.createElement(s.teams?'a':'div');
+  if(s.teams)chip.href=link(s,row);
+  chip.innerHTML='<b>'+s.age+'</b>'+s.season+'<span>'+(row?'#'+row.rank+' of '+row.field:!s.teams?'Planned':'No entry')+'</span>';
+  $('path').append(chip);
+  if(!s.teams)continue;
+  const tr=$('records').insertRow();
+  tr.insertCell().textContent=s.season+' · '+s.age;
+  if(!row){const cell=tr.insertCell();cell.colSpan=5;cell.textContent='No linked entry';continue}
+  const a=document.createElement('a');a.href=link(s,row);a.textContent=row.team;tr.insertCell().append(a);
+  tr.insertCell().textContent='#'+row.rank+' of '+row.field;
+  tr.insertCell().textContent=row.games;
+  for(const v of ['#'+row.elo_rank,row.through]){const cell=tr.insertCell();cell.className='extra';cell.textContent=v}
+ }
+ $('info').textContent='Each row uses the last saved rank for that season. Field size and opponents can change. Planned age groups have no results yet.';
+ if(rows[0].predecessors)$('info').textContent+=' This club has a separate record following a merger of '+rows[0].predecessors.split('|').map(k=>names.get(k)||k).join(' and ')+'.';
+ points=d.points[key];index=points.length-1;plot();
+}
+function latestClub(){return d.rows.find(r=>r.season===latest.season).club_id}
+$('club').onchange=()=>{location.hash=new URLSearchParams({club:$('club').value}).toString()};
+$('copy').hidden=location.protocol==='file:';
+$('copy').onclick=async()=>{
+ const url=location.href.split('#')[0]+'#club='+$('club').value;
+ try{await navigator.clipboard.writeText(url);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy club link',1500)}
+ catch{prompt('Copy club link',url)}
+};
+window.addEventListener('hashchange',render);window.addEventListener('resize',plot);render();
+</script></html>

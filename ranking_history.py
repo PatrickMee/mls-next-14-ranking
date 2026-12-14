@@ -1,4 +1,5 @@
 """Keep refresh snapshots separate from a one-time replay of earlier Sundays."""
+import json
 import csv
 import io
 from collections import Counter, defaultdict
@@ -8,7 +9,7 @@ from hashlib import sha256
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
-from common import ROOT, read, sources, write
+from common import ROOT, read, write
 from calibration_followup import refresh_report
 
 MODEL = '25/50/25-v1'
@@ -72,15 +73,16 @@ def save(path, current, backfill):
     return history
 
 
-def record(games, rows, season_type):
-    meta = sources()
+def record(games, rows, season_type, folder=ROOT):
+    meta = json.loads((folder/'sources.json').read_text())
     if (meta['games'] != len(games) or
-            meta['results_sha256'] != sha256((ROOT/'results.csv').read_bytes()).hexdigest()):
+            meta['results_sha256'] != sha256((folder/'results.csv').read_bytes()).hexdigest()):
         raise ValueError('Results do not match the refresh metadata')
     through = max(g.kickoff[:10] for g in games)
     current = batch(rows, meta, through, len(games))
-    history = save(ROOT/'ranking_history.csv', current, earlier_sundays(games, meta, season_type))
-    track_confidence(games, history, season_type)
+    history = save(folder/'ranking_history.csv', current, earlier_sundays(games, meta, season_type))
+    if folder == ROOT:
+        track_confidence(games, history, season_type)
     # Multiple refreshes on one UTC date are preserved in the CSV. Plot the last.
     daily = defaultdict(dict)
     for r in history:

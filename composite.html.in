@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Independent MLS NEXT U13 Homegrown boys team rankings, confidence indicators and verified match results.">
-<title>U13 Homegrown · National team rankings</title>
+<meta name="description" content="Independent MLS NEXT __AGE__ Homegrown boys team rankings, confidence indicators and verified match results.">
+<title>__AGE__ Homegrown · National team rankings</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#122f40;--soft:#506879;--teal:#006c60;--edge:#d9e3e6;--wash:#f3f7f8}
@@ -53,6 +53,7 @@ td:nth-child(2),th:nth-child(2){text-align:left}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 16px}
 .stats div{background:var(--wash);border-radius:8px;padding:10px}
 .stats strong{display:block;font-size:20px}
+#career{display:inline-block;font-size:14px;font-weight:650;margin-bottom:15px}
 #trend h3{margin:0}#movement{font-weight:650;color:var(--teal);font-size:13px}
 #trendChart{display:block;width:100%;max-width:460px;margin:5px auto;cursor:crosshair;touch-action:pan-y;font:12px system-ui;fill:#506879}
 #trendReadout{display:flex;align-items:center;gap:4px;margin:8px 0}
@@ -78,7 +79,7 @@ footer{padding:22px 0;color:var(--soft);font-size:13px}
 <header><div class="wrap">
 <svg aria-hidden="true" viewBox="0 0 420 260" fill="none" stroke="#83ffe0" stroke-width="2">
 <rect x="8" y="8" width="404" height="244" rx="2"/><path d="M210 8v244M8 52h66v156H8M412 52h-66v156h66M8 97h22v66H8M412 97h-22v66h22"/><circle cx="210" cy="130" r="37"/><circle cx="210" cy="130" r="2"/><path d="M74 98q35 32 0 64M346 98q-35 32 0 64"/></svg>
-<div class="text"><div class="eyebrow">MLS NEXT &nbsp; / &nbsp; U13 Homegrown boys</div><h1>National team rankings</h1><div id="date"></div></div>
+<div class="text"><div class="eyebrow">MLS NEXT &nbsp; / &nbsp; __AGE__ Homegrown boys &nbsp; / &nbsp; __YEAR__</div><h1>National team rankings</h1><div id="date"></div></div>
 </div></header>
 <main class="wrap">
 <div class="layout">
@@ -94,6 +95,7 @@ footer{padding:22px 0;color:var(--soft);font-size:13px}
 <section class="card pad" id="teamCard">
 <div class="line"><span class="eyebrow" id="national"></span><button id="share">Copy team link</button></div>
 <div id="profile"></div>
+<a id="career" href="__ROOT__cohort.html">View club across seasons →</a>
 <section id="trend" aria-label="National rank history">
 <div class="line"><h3>National rank over time</h3><span id="movement"></span></div>
 <svg id="trendChart" viewBox="0 0 340 134" role="img" aria-label="Higher positions are better. Use the previous and next buttons to read each point."></svg>
@@ -113,7 +115,7 @@ footer{padding:22px 0;color:var(--soft);font-size:13px}
 <h2>Reading the table</h2>
 <p>Choose a team and select a point to explore its national rank. The dashed line reconstructs earlier Sundays with the current formula and results available at the first snapshot. These ranks were never published at the time. Early schedules were short and uneven. Filled points show the final saved refresh each UTC day. Other teams’ games and late reports can move a team even when it does not play. <a href="ranking_history.csv" download>Download rank history</a></p>
 <p>Ranking confidence describes the evidence behind a team’s national position. It never changes the ranking. The range shows the middle 80% of ranks from 1,000 runs that vary the weight of each game. It measures sensitivity to the results we have. It cannot say how likely a team is to occupy a given place.</p>
-<p><a href="calibration/index.html">How stable were ranks after five more games?</a> See the calibration study and its limits. The grades above still describe schedule evidence.</p>
+<p><a href="__ROOT__calibration/index.html">How stable were ranks after five more games?</a> See the U13 calibration study and its limits. The grades above still describe schedule evidence.</p>
 <details id="rules"><summary>How ranking confidence is assigned</summary>
 <p>Each team takes the lowest of its four grades. These provisional cutoffs describe the strength of the evidence. A team with no cross-conference results can reach Moderate through its opponents.</p>
 <div class="scroll"><table><thead><tr><th>Evidence</th><th>Higher</th><th>Moderate</th><th>Low</th><th>Very low</th></tr></thead><tbody>
@@ -128,7 +130,7 @@ footer{padding:22px 0;color:var(--soft);font-size:13px}
 <p><b>50% Massey.</b> Fit goal differences capped at five. Allow 0.35 goals for the home team.</p>
 <p><b>25% Bradley–Terry.</b> Fit wins, draws and losses with a home advantage equivalent to 30 Elo points. Both fitted components treat Fest as neutral and pull estimates toward average.</p>
 <p>Only scored cross-conference Fest games between teams in this field count. An empty Fest record means there is no qualifying score in this dataset. Limited cross-region play makes exact positions uncertain.</p></details>
-<details><summary>Check against new results</summary><p id="validation"></p><small>Both blends are fixed. Movement measures the change in each participant’s rank when one new result is omitted. Late reports of earlier games count in the rankings only.</small><p>We track how far each team moves after 3, 5 and 10 new games using its first saved confidence grade. Blank fields mean the team has yet to reach that milestone. <a href="confidence_tracking.csv" download>Download confidence tracking</a></p></details>
+<details id="firstStudy"><summary>Check against new results</summary><p id="validation"></p><small>Both blends are fixed. Movement measures the change in each participant’s rank when one new result is omitted. Late reports of earlier games count in the rankings only.</small><p>We track how far each team moves after 3, 5 and 10 new games using its first saved confidence grade. Blank fields mean the team has yet to reach that milestone. <a href="confidence_tracking.csv" download>Download confidence tracking</a></p></details>
 </section>
 <footer class="line"><span>Independent rankings. Unaffiliated with MLS NEXT.</span><span><a href="elo.html">Elo comparison</a> &nbsp; · &nbsp; <a href="composite.csv" download>Download CSV</a> &nbsp; · &nbsp; <a href="https://github.com/PatrickMee/mls-next-14-ranking">GitHub</a></span></footer>
 </main>
@@ -143,10 +145,13 @@ function hashTeam(){
 let selected=hashTeam()||d.rows[0];
 byId('date').textContent=d.rows.length+' teams  ·  '+d.games+' games  ·  Results through '+d.latest;
 const v=d.validation[0];
+if(!v)byId('firstStudy').remove();
+else{
 byId('validation').textContent=v.new_games
  ? v.new_games+' games played after '+v.after+' across '+v.teams+' teams. '+d.validation.map(r=>r.model+' moved '+r.mean_abs_move+' places on average. '+(r.decisive?r.winner_lower+' of '+r.decisive+' winners ranked lower with their win included.':'No decisive games yet.')).join(' ')
  : 'Awaiting verified games played after '+v.after+'. Late reports since the 880-game study: '+v.late_reports+'.';
 if(v.new_games)byId('validation').textContent+=' '+v.repeat_teams+' teams have six or more new games.'+(v.rank_correlation===null?'':' Rank correlations with the original study period: '+d.validation.map(r=>r.model+' '+r.rank_correlation).join(' · ')+'.');
+}
 function stats(items){
  return items.map(([label,value])=>'<div><small>'+label+'</small><strong>'+value+'</strong></div>').join('');
 }
@@ -205,6 +210,7 @@ function profile(){
  byId('profile').innerHTML='<h2></h2><small>'+t.games+' games · '+t.distinct_opponents+' opponents · '+t.fest+' Fest games</small><div class="stats">'+stats([['80% range',t.p10+'–'+t.p90],['45/30/25','#'+t.original],['Elo','#'+t.elo]])+'</div>';
  byId('profile').querySelector('h2').textContent=t.team;
  trend(t.team);
+ byId('career').href='__ROOT__cohort.html#'+new URLSearchParams({club:t.club_id});
  const reasons={games:'games played',opponents:'distinct opponents',coverage:'cross-conference play',stability:'rank sensitivity'};
  const limits=t.confidence_limits.split(', ').filter(Boolean).map(x=>reasons[x]);
  const why=limits.length?'Limited by '+new Intl.ListFormat('en').format(limits)+'.':'All four checks meet the higher thresholds. Exact placement remains uncertain.';

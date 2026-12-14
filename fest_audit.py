@@ -62,9 +62,9 @@ def audit(s, samples=50):
     return sorted(rows, key=lambda row: row['rank'])
 
 
-def build_audit(season):
+def build_audit(season, folder=ROOT):
     rows = audit(season)
-    write(ROOT/'fest_audit.csv', rows)
+    write(folder/'fest_audit.csv', rows)
     return rows
 
 
