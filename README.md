@@ -36,3 +36,7 @@ See the [Fest audit](docs/FEST.md) and [all 134 teams](fest_audit.csv). Filter t
 ## External rankings
 
 The [December 13 benchmark](benchmark/README.md) compares the national composite and Elo with MLS NEXT Tracker, National Youth Soccer Rankings, MyLeagueRankings and Ollie Sports. Open [the offline comparison](benchmark/index.html) locally or run `python benchmark.py` to reproduce it from the saved observations. The benchmark is pinned to the 880-game ledger. External rankings do not affect team scores.
+
+## Short schedules
+
+The [sample-size study](sample_size/README.md) checks how much national ranks move when a team has just 5–12 results. Use the [interactive comparison](sample_size/index.html) locally. Run `python sample_size.py` for the December 13 snapshot or `python sample_size.py --current` for a separate report on the latest ledger. Experimental adjustments leave published rankings unchanged.

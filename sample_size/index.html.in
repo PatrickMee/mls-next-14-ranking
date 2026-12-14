@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>U13 · Short schedules and team rankings</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f4;color:#17364b;font:15px/1.5 system-ui;font-variant-numeric:tabular-nums}header{background:#102c40;color:white;border-top:5px solid #46d6ba}header div, main{max-width:1080px;margin:auto;padding:22px}header b{letter-spacing:1.5px;color:#70ebce;font-size:12px}h1,h2,p{margin:5px 0 12px}h1{line-height:1.2}h2{font-size:21px}section{padding:20px;background:white;border-radius:13px;border:1px solid #d7e2e6;margin-bottom:16px}p,small{color:#476374}select,button{font:inherit;color:inherit;padding:8px;border:1px solid #bed3d9;border-radius:7px;background:white;max-width:100%;cursor:pointer}button{color:#076492}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-bottom:12px}.chart{display:grid;grid-template-columns:72px 1fr 50px;align-items:center;gap:11px;margin:20px 0}.bar{height:16px;background:#eaf2f4;border-radius:4px;overflow:hidden}.bar div{height:100%;background:#108471}.chart strong{text-align:right}.metrics{display:flex;flex-wrap:wrap;gap:16px}.metrics div{flex:1;min-width:125px}.metrics b{display:block;font-size:24px}.metrics small{font-size:13px}hr{border:0;border-top:1px solid #dce6e9;margin:18px 0}#team{font-weight:600} @media(max-width:620px){header div,main,section{padding:13px}h1{font-size:25px}}
+</style>
+<header><div><b>U13 HOMEGROWN BOYS &nbsp; / &nbsp; SAMPLE SIZE</b><h1>How stable is a short record?</h1><span id="scope"></span></div></header>
+<main><section><div class="controls"><strong>Method</strong><select id="method" aria-label="Method"><option value="current">Current composite</option><option value="points_2">Adjust points only · 2 games</option><option value="whole_1">Adjust full score · 1 game</option><option value="whole_2">Adjust full score · 2 games</option><option value="whole_4">Adjust full score · 4 games</option></select></div>
+<p id="explain"></p><hr>
+<h2>Average distance from the full ranking</h2>
+<p id="sample"></p>
+<div class="chart" id="chart"></div>
+<small>Average absolute change in places. Smaller gaps indicate closer agreement with the full composite. The samples overlap. They do not give independent estimates of true strength.</small>
+<hr><h2>What happens with six games?</h2><div class="metrics" id="metrics"></div>
+<p id="detail"></p>
+</section><section><h2>Look up a team</h2>
+<div class="controls"><select id="team" aria-label="Team"></select><button>Silicon Valley Soccer Academy</button><button>Austin FC</button><button>One FC</button></div>
+<div class="metrics" id="teamStats"></div><p id="split"></p>
+<small>For teams with 12 or more games the split shows baseline ranks using only their first six games or only the remaining games. All unrelated games stay in the ledger. These ranks describe sensitivity to which results count.</small>
+</section></main>
+<script>
+const d=__DATA__, el=id=>document.getElementById(id);
+const stats=(id,pairs)=>el(id).innerHTML=pairs.map(([k,v])=>'<div><small>'+k+'</small><b>'+v+'</b></div>').join('');
+const names=d.teams.map(x=>x.team).sort();
+for(const n of names)el('team').add(new Option(n,n));
+el('scope').textContent=names.length+' teams · '+d.games+' games · Through '+d.date;
+function select(n){el('team').value=names.includes(n)?n:names[0];draw()}
+function draw(){
+ const m=el('method').value,t=d.teams.find(x=>x.team===el('team').value);
+ const rows=d.summary.filter(x=>x.sample==='random'&&x.method===m&&x.reference==='full');
+ const six=rows.find(x=>+x.games===6);
+ el('sample').textContent='Each of '+six.teams+' teams with 15 or more games was tested '+(six.cases/six.teams)+' times at each length. We shortened one team’s record at a time and recalculated every rank.';
+ el('explain').textContent=m==='current'?'The baseline uses adjusted points, capped goal margins and Bradley–Terry. No extra adjustment for games played.':'This test pulls the '+(m==='points_2'?'standardized points component':'entire composite score')+' toward average by multiplying it by games played / (games played + '+m.slice(-1)+'). The published formula is unchanged.';
+ el('chart').innerHTML=rows.map(r=>'<span>'+r.games+' games</span><div class="bar"><div style="width:'+100*r.mean_abs_gap/Math.max(20,...d.summary.map(x=>+x.mean_abs_gap))+'%"></div></div><strong>'+(+r.mean_abs_gap).toFixed(2)+'</strong>').join('');
+ stats('metrics',[['Mean places gained',(+six.signed_gap).toFixed(1)],['With 5 or 6 wins',six.hot_mean_drop?(+six.hot_mean_drop).toFixed(1):'—'],['Extra top 20 entries',six.excess_entries],['Missed top 20 entries',six.missed_entries]]);
+ el('detail').textContent='Positive means the short record ranks higher. '+six.hot_cases+' of '+six.cases+' samples had at least five wins. Extra and missed entries count disagreements with the full top 20 across all samples.';
+ stats('teamStats',[['Games',t.games],['Current rank','#'+t.current],['Selected method','#'+t[m]],['First six',t.first_six?'#'+t.first_six:'—'],['Remaining',t.remaining?'#'+t.remaining:'—']]);
+ el('split').textContent=t.six_p10?'The middle 80% of random six-game samples gave baseline ranks '+t.six_p10+'–'+t.six_p90+'. Median rank '+t.six_median+'.':'Fewer than 15 games. No random sample range was calculated for this team.';
+}
+el('method').onchange=el('team').onchange=draw;
+for(const b of document.querySelectorAll('button'))b.onclick=()=>select(b.textContent);
+select('Silicon Valley Soccer Academy');
+</script></html>
