@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five-game rank stability · U13 Homegrown</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f6f7;color:#122f40;font:16px/1.55 system-ui,sans-serif}
+header{background:linear-gradient(120deg,#0f2439,#104b4c);color:white;padding:27px 0 34px}
+main,header>div{margin:auto;max-width:900px;padding:0 18px}header a{color:#8ff1da;font-size:14px}
+h1,h2{letter-spacing:-.04em;line-height:1.2}h1{font-size:clamp(28px,5vw,41px);margin:22px 0 10px}
+h2{font-size:22px;margin:0 0 10px}p{margin:8px 0 12px;color:#415868}header p{color:#deeeee;max-width:680px;margin:0}
+section{background:white;border:1px solid #dbe5e8;padding:clamp(15px,3vw,26px);border-radius:14px;margin:20px 0}
+small{color:#526979}a{color:#056b6d}strong{color:#132f43}.chart{margin:20px 0}
+.line{display:grid;grid-template-columns:110px 1fr 45px;gap:10px;align-items:center;margin:12px 0;font-size:14px}
+.track{border-radius:5px;background:#eaf0f3}.fill{height:19px;border-radius:5px;background:#7890a1}
+.teal{background:#088170}.dark{background:#193f5a}.line strong{text-align:right}
+table{border-collapse:collapse;font-size:14px;text-align:right;width:100%}td,th{padding:9px;border-bottom:1px solid #e1e9eb}
+th{position:sticky;top:0;background:#eef5f6;color:#375569}td:first-child,th:first-child{text-align:left}
+input{width:100%;border:1px solid #c0d0d4;border-radius:9px;font:inherit;padding:10px 12px;margin:9px 0}
+.scroller{max-height:340px;overflow:auto}footer{padding:10px 0 40px;font-size:14px}
+@media(max-width:550px){main,header>div{padding:0 10px}td,th{font-size:12px;padding:8px 4px}.line{grid-template-columns:91px 1fr 36px;font-size:13px}.hide{display:none}}
+</style>
+<header><div><a href="../rankings.html">← U13 Homegrown national rankings</a>
+<h1>How stable are the rankings?</h1>
+<p>We counted a team as stable if it finished within 10 national places of its starting rank after five more games. This tests movement. A team can hold its place even when its schedule gives us little evidence of its national strength.</p></div></header>
+<main>
+<section><h2>What happened to the November 15 rankings?</h2>
+<p>Of 134 teams, 51 had five more recorded games by December 13. <strong>31 of those 51 stayed within 10 places.</strong> We adjusted the historical estimate using 47 earlier observations that were complete by November 15.</p>
+<div class="chart">
+<div class="line">Historical fit<div class="track"><div class="fill" style="width:72%"></div></div><strong>72%</strong></div>
+<div class="line">Adjusted<div class="track"><div class="fill teal" style="width:63.53%"></div></div><strong>64%</strong></div>
+<div class="line">Observed<div class="track"><div class="fill dark" style="width:60.78%"></div></div><strong>61%</strong></div>
+</div>
+<p>All 51 teams reached five games during Fest. Their experience may differ from teams that stayed home. This is a preliminary check.</p>
+<table><thead><tr><th>Adjusted estimate</th><th>Stayed within 10</th><th>Observed</th></tr></thead><tbody id="bands"></tbody></table>
+<p><small>Each of the top two bands contains just eight teams. Eight successes out of eight still leave substantial uncertainty.</small></p>
+</section>
+<section><h2>What helped explain stability?</h2>
+<p>The strongest simple combination was games played and distance from the top or bottom. Adding opponent variety, range width and the effect of removing one game did little to improve the five-game test.</p>
+<p>We used 1,608 league results from 2025–26. That archive lacks Fest games, so it cannot measure how much cross-conference play improves national comparisons. The original Ranking Confidence grades remain unchanged.</p>
+<a href="https://github.com/PatrickMee/mls-next-14-ranking/blob/main/calibration/README.md">Study design and results</a> · <a href="evaluation.csv">Model comparisons</a></section>
+<section><h2>December baseline for all 134 teams</h2>
+<p>These experimental bands refer to the rank after five new games from the December 14 UTC snapshot. They say nothing about which team will win or whether a team deserves its exact rank.</p>
+<label for="search"><strong>Find a team</strong></label>
+<input type="search" id="search" placeholder="Team name or SVSA" autocomplete="off">
+<div class="scroller"><table><thead><tr><th>Team</th><th>Rank</th><th class="hide">Games</th><th>Evidence</th><th>Stability estimate</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p><small>Evidence is the published grade. The stability estimate uses rank and game count. The two measures can disagree.</small></p>
+<a href="reference.csv">Baseline CSV</a> · <a href="followup.csv">Follow-up after five games</a>
+</section>
+<footer>Independent study · Results through Dec 13, 2026 · <a href="../rankings.html">National rankings</a></footer></main>
+<script>
+const data=__DATA__;
+const search=document.getElementById('search'),rows=document.getElementById('rows');
+for(const b of data.bands){
+ const tr=document.getElementById('bands').insertRow();
+ for(const val of [b.band,b.stable+' of '+b.teams,Math.round(b.stable*100/b.teams)+'%'])tr.insertCell().textContent=val;
+}
+function render(){
+ rows.replaceChildren();
+ const q=search.value.trim().toLowerCase();
+ for(const t of data.teams){
+  if(!t.team.toLowerCase().includes(q)&&!(q==='svsa'&&t.team==='Silicon Valley Soccer Academy'))continue;
+  const tr=rows.insertRow(),link=document.createElement('a');
+  link.textContent=t.team;link.href='../rankings.html#'+new URLSearchParams({team:t.team});tr.insertCell().append(link);
+  for(const val of ['#'+t.rank,t.games,t.evidence,t.adjusted_band])tr.insertCell().textContent=val;
+  tr.cells[2].className='hide';
+ }
+ if(!rows.children.length){const td=rows.insertRow().insertCell();td.colSpan=5;td.textContent='No matching teams'}
+ rows.parentElement.parentElement.scrollTop=0;
+}
+search.oninput=render;render();
+</script></html>

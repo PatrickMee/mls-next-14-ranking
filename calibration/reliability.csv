@@ -1,0 +1,13 @@
+test,horizon,model,band,n,teams,stable,rate,median_move,estimated
+archive,5,position,<50%,76,48,29,0.3816,15.0,0.382
+archive,5,position,50–69%,179,79,110,0.6145,9.0,0.6104
+archive,5,position,70–84%,254,102,198,0.7795,6.0,0.7773
+archive,5,position,85%+,280,75,256,0.9143,2.0,0.9272
+current,5,position,<50%,48,35,16,0.3333,14.0,0.4198
+current,5,position,50–69%,74,58,34,0.4595,11.0,0.5983
+current,5,position,70–84%,53,43,34,0.6415,7.0,0.7703
+current,5,position,85%+,41,28,34,0.8293,2.0,0.9201
+winter,5,position,<50%,1,1,0,0.0,12.0,0.3792
+winter,5,position,50–69%,15,15,11,0.7333,8.0,0.6435
+winter,5,position,70–84%,46,46,30,0.6522,7.5,0.7918
+winter,5,position,85%+,70,70,64,0.9143,2.0,0.9375

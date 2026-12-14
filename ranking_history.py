@@ -9,6 +9,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 
 from common import ROOT, read, sources, write
+from calibration_followup import refresh_report
 
 MODEL = '25/50/25-v1'
 FIELDS = ('rank', 'score', 'games', 'confidence', 'p10', 'p90', 'max_omit_shift',
@@ -134,4 +135,6 @@ def track_confidence(games, history, season_type):
     ids = {r['match_id'] for r in csv.DictReader(io.StringIO(prefix.decode()))}
     baseline = [g for g in games if g.match_id in ids]
     later = [g for g in games if g.kickoff[:10] > origin['through']]
-    write(ROOT/'confidence_tracking.csv', milestones(baseline, later, initial, season_type))
+    rows = milestones(baseline, later, initial, season_type)
+    write(ROOT/'confidence_tracking.csv', rows)
+    refresh_report(rows)

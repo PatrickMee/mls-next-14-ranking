@@ -1,0 +1,6 @@
+band,teams,reached_five,expected,actual,raw_brier,adjusted_brier
+85%+,38,0,,,,
+All,134,0,,,,
+70–84%,47,0,,,,
+50–69%,47,0,,,,
+<50%,2,0,,,,

@@ -113,6 +113,7 @@ footer{padding:22px 0;color:var(--soft);font-size:13px}
 <h2>Reading the table</h2>
 <p>Choose a team and select a point to explore its national rank. The dashed line reconstructs earlier Sundays with the current formula and results available at the first snapshot. These ranks were never published at the time. Early schedules were short and uneven. Filled points show the final saved refresh each UTC day. Other teams’ games and late reports can move a team even when it does not play. <a href="ranking_history.csv" download>Download rank history</a></p>
 <p>Ranking confidence describes the evidence behind a team’s national position. It never changes the ranking. The range shows the middle 80% of ranks from 1,000 runs that vary the weight of each game. It measures sensitivity to the results we have. It cannot say how likely a team is to occupy a given place.</p>
+<p><a href="calibration/index.html">How stable were ranks after five more games?</a> See the calibration study and its limits. The grades above still describe schedule evidence.</p>
 <details id="rules"><summary>How ranking confidence is assigned</summary>
 <p>Each team takes the lowest of its four grades. These provisional cutoffs describe the strength of the evidence. A team with no cross-conference results can reach Moderate through its opponents.</p>
 <div class="scroll"><table><thead><tr><th>Evidence</th><th>Higher</th><th>Moderate</th><th>Low</th><th>Very low</th></tr></thead><tbody>

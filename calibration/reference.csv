@@ -1,0 +1,135 @@
+team,rank,games,evidence,model,historical_band,adjusted_band,historical,adjusted
+New York City FC,1,13,Moderate,position,85%+,85%+,0.992219,0.987943
+Atlanta United,2,13,Moderate,position,85%+,85%+,0.989215,0.983316
+Red Bull New York,3,13,Moderate,position,85%+,85%+,0.985931,0.978277
+Orlando City SC,4,8,Low,position,85%+,85%+,0.966181,0.948344
+Total Futbol Academy,5,16,Higher,position,85%+,85%+,0.983883,0.975143
+Philadelphia Union,6,12,Moderate,position,85%+,85%+,0.971832,0.956843
+The Football Academy,7,15,Higher,position,85%+,85%+,0.975719,0.962719
+RSL Arizona,8,18,Higher,position,85%+,85%+,0.978214,0.966504
+Southern Soccer Academy,9,16,Higher,position,85%+,85%+,0.971074,0.9557
+Real Salt Lake,10,14,Higher,position,85%+,85%+,0.961262,0.940989
+New England Revolution,11,12,Moderate,position,85%+,85%+,0.947324,0.920362
+Silicon Valley Soccer Academy,12,13,Higher,position,85%+,85%+,0.947758,0.920999
+LA Galaxy,13,17,Moderate,position,85%+,85%+,0.959813,0.938829
+Inter Miami CF,14,8,Low,position,85%+,70–84%,0.885325,0.832247
+Miami Futbol Academy Rush,15,12,Moderate,position,85%+,85%+,0.925463,0.888627
+Sacramento Republic FC,16,7,Low,position,70–84%,70–84%,0.844968,0.777897
+Northern Virginia Alliance,17,15,Moderate,position,85%+,85%+,0.935328,0.902854
+Club Ohio,18,18,Moderate,position,85%+,85%+,0.94538,0.917509
+FC Dallas,19,8,Low,position,70–84%,70–84%,0.840748,0.772344
+SC Wave,20,14,Moderate,position,85%+,85%+,0.91454,0.873046
+Intercontinental Football Academy of New England,21,12,Moderate,position,85%+,70–84%,0.890413,0.839263
+Strikers FC,22,11,Low,position,85%+,70–84%,0.871553,0.813444
+Springfield SYC,23,14,Moderate,position,85%+,85%+,0.899319,0.851633
+Queen City Mutiny FC,24,13,Moderate,position,85%+,70–84%,0.884097,0.830559
+AC Grand Rapids,25,16,Moderate,position,85%+,85%+,0.90591,0.860863
+Austin FC,26,6,Low,position,70–84%,50–69%,0.702608,0.602892
+Sporting Athletic Club,27,16,Moderate,position,85%+,70–84%,0.896878,0.848231
+Beachside of Connecticut,28,12,Low,position,70–84%,70–84%,0.847842,0.781693
+Sol SC Florida,29,9,Low,position,70–84%,50–69%,0.781441,0.696749
+Sockers FC Chicago,30,10,Moderate,position,70–84%,70–84%,0.798041,0.717457
+De Anza Force,31,12,Moderate,position,70–84%,70–84%,0.829437,0.757575
+Coppermine SC,32,13,Moderate,position,70–84%,70–84%,0.838805,0.769793
+Baltimore Armour,33,14,Moderate,position,70–84%,70–84%,0.846848,0.780379
+Los Angeles Sports Club,34,17,Moderate,position,85%+,70–84%,0.874087,0.816883
+City SC - San Diego,35,15,Moderate,position,70–84%,70–84%,0.848849,0.783026
+Carolina Core FC,36,10,Low,position,70–84%,50–69%,0.755454,0.665009
+Sacramento United,37,13,Low,position,70–84%,70–84%,0.810395,0.733092
+Chula Vista FC,38,15,Low,position,70–84%,70–84%,0.833914,0.7634
+San Diego FC,39,15,Low,position,70–84%,70–84%,0.828938,0.756926
+Inter Atlanta FC,40,17,Low,position,70–84%,70–84%,0.847629,0.781411
+SoCal Reds FC,41,17,Moderate,position,70–84%,70–84%,0.843202,0.77557
+One FC,42,13,Low,position,70–84%,50–69%,0.782282,0.697791
+New York SC,43,15,Low,position,70–84%,70–84%,0.809083,0.731421
+FC DELCO,44,11,Low,position,70–84%,50–69%,0.727992,0.632334
+Sporting City,45,12,Low,position,70–84%,50–69%,0.745258,0.652776
+The Island FC West,46,14,Low,position,70–84%,50–69%,0.778298,0.692868
+Wake FC,47,15,Low,position,70–84%,70–84%,0.78938,0.70661
+NEFC,48,15,Low,position,70–84%,70–84%,0.784488,0.700525
+Weston FC,49,15,Low,position,70–84%,50–69%,0.779611,0.694488
+Charlotte Independence Soccer Club,50,18,Low,position,70–84%,70–84%,0.815609,0.739748
+South Florida Football Academy,51,13,Low,position,70–84%,50–69%,0.73309,0.638334
+Hoosier Premier,52,17,Moderate,position,70–84%,70–84%,0.79469,0.713249
+Santa Barbara Soccer Club,53,17,Low,position,70–84%,70–84%,0.790325,0.707789
+ALBION SC Colorado,54,16,Low,position,70–84%,50–69%,0.771563,0.68459
+Las Vegas Sports Academy,55,18,Low,position,70–84%,70–84%,0.794789,0.713373
+FC Bay Area Surf,56,12,Low,position,50–69%,50–69%,0.683399,0.581083
+Athletum FC Academy,57,13,Low,position,70–84%,50–69%,0.701637,0.601781
+Bayside FC,58,12,Low,position,50–69%,50–69%,0.672677,0.569081
+IdeaSport SA,59,12,Low,position,50–69%,50–69%,0.667379,0.563195
+Penn Rising XI,60,14,Low,position,70–84%,50–69%,0.707952,0.609031
+St. Louis Scott Gallagher,61,9,Low,position,50–69%,<50%,0.562833,0.452754
+The Island FC East,62,15,Low,position,70–84%,50–69%,0.718006,0.620667
+Real Futbol Academy,63,11,Moderate,position,50–69%,50–69%,0.618736,0.510491
+Cedar Stars Academy Bergen,64,12,Low,position,50–69%,50–69%,0.641545,0.534908
+SGA,65,13,Low,position,50–69%,50–69%,0.661655,0.556869
+Blau Weiss Gottschee,66,16,Moderate,position,70–84%,50–69%,0.718218,0.620913
+Alexandria SA,67,15,Moderate,position,50–69%,50–69%,0.695381,0.594641
+Lanier Soccer Association,68,10,Moderate,position,50–69%,<50%,0.566108,0.456057
+FC Cincinnati,69,14,Low,position,50–69%,50–69%,0.679486,0.576689
+Phoenix Rising FC,70,16,Moderate,position,70–84%,50–69%,0.722551,0.625963
+Metropolitan Oval,71,12,Low,position,50–69%,50–69%,0.641545,0.534908
+Los Angeles Football Club,72,13,Low,position,50–69%,50–69%,0.671431,0.567694
+Players Development Academy,73,12,Moderate,position,50–69%,50–69%,0.651747,0.545998
+PA Classics,74,14,Moderate,position,70–84%,50–69%,0.703131,0.603492
+Albion SC Los Angeles,75,13,Moderate,position,50–69%,50–69%,0.686372,0.584433
+Michigan Jaguars,76,16,Moderate,position,70–84%,50–69%,0.748996,0.657247
+Los Angeles Bulls Soccer Club,77,16,Moderate,position,70–84%,50–69%,0.753473,0.662624
+Vardar Soccer Club,78,17,Moderate,position,70–84%,50–69%,0.772981,0.686328
+Valeo Futbol Club,79,15,Moderate,position,70–84%,50–69%,0.745983,0.653642
+Ballistic United,80,12,Moderate,position,50–69%,50–69%,0.688824,0.587202
+Bethesda SC,81,11,Moderate,position,50–69%,50–69%,0.668233,0.564142
+Tulsa Greenwood SC,82,13,Moderate,position,70–84%,50–69%,0.722474,0.625873
+ALBION SC Merced,83,12,Moderate,position,70–84%,50–69%,0.705345,0.606033
+SC Del Sol,84,13,Moderate,position,70–84%,50–69%,0.73309,0.638334
+LA Surf Soccer Club,85,18,Moderate,position,70–84%,70–84%,0.815609,0.739748
+Lou Fusz Athletic,86,10,Moderate,position,50–69%,50–69%,0.669072,0.565072
+Chicago FC United,87,15,Moderate,position,70–84%,70–84%,0.784488,0.700525
+Seacoast United,88,11,Low,position,70–84%,50–69%,0.709567,0.610892
+GFI Academy,89,12,Low,position,70–84%,50–69%,0.739447,0.645858
+Nashville United Soccer Academy (NUSA Next),90,12,Moderate,position,70–84%,50–69%,0.745258,0.652776
+TSF Academy,91,15,Moderate,position,70–84%,70–84%,0.804139,0.72515
+Huntsville City FC,92,11,Moderate,position,70–84%,50–69%,0.734222,0.63967
+FC Westchester,93,13,Moderate,position,70–84%,50–69%,0.782282,0.697791
+Cincinnati United Soccer Club,94,17,Moderate,position,70–84%,70–84%,0.843202,0.77557
+AFC Lightning,95,18,Moderate,position,85%+,70–84%,0.857537,0.794582
+Chattanooga FC,96,12,Moderate,position,70–84%,50–69%,0.780786,0.695939
+Albion SC Las Vegas,97,16,Moderate,position,70–84%,70–84%,0.845883,0.779104
+Tampa Bay United,98,8,Low,position,50–69%,50–69%,0.68627,0.584318
+Atletico Santa Rosa,99,13,Moderate,position,70–84%,70–84%,0.816062,0.740328
+Downtown United Soccer Club,100,16,Moderate,position,85%+,70–84%,0.859922,0.797772
+Triangle United Soccer Association,101,9,Moderate,position,70–84%,50–69%,0.742715,0.649744
+Houston Rangers,102,13,Moderate,position,70–84%,70–84%,0.833112,0.762354
+Orlando City Soccer School South,103,9,Moderate,position,70–84%,50–69%,0.75805,0.668144
+Beadling SC,104,14,Moderate,position,85%+,70–84%,0.857457,0.794474
+West Florida Flames,105,12,Moderate,position,70–84%,70–84%,0.835571,0.765563
+Woodside Soccer Club Crush,106,12,Moderate,position,70–84%,70–84%,0.841708,0.773604
+Ironbound Soccer Club,107,14,Moderate,position,85%+,70–84%,0.8733,0.815814
+San Francisco Glens SC,108,12,Moderate,position,85%+,70–84%,0.853972,0.789827
+FC Golden State Force,109,12,Moderate,position,85%+,70–84%,0.860093,0.798001
+FC Greater Boston Bolts,110,11,Moderate,position,85%+,70–84%,0.851667,0.786762
+AC River,111,14,Moderate,position,85%+,70–84%,0.894169,0.844466
+The Town FC Academy,112,12,Moderate,position,85%+,70–84%,0.878361,0.822705
+Seminole United,113,8,Low,position,70–84%,70–84%,0.813876,0.737532
+Modesto Ajax United,114,11,Moderate,position,85%+,70–84%,0.878139,0.822402
+ALBION SC San Diego,115,17,Higher,position,85%+,85%+,0.933283,0.899893
+Keystone FC,116,16,Higher,position,85%+,85%+,0.932146,0.898248
+Jacksonville FC,117,8,Low,position,70–84%,70–84%,0.849716,0.784174
+City SC Southwest,118,13,Moderate,position,85%+,85%+,0.922308,0.884108
+FA Euro New York,119,15,Moderate,position,85%+,85%+,0.939753,0.909287
+Indy Eleven,120,15,Higher,position,85%+,85%+,0.944111,0.91565
+Michigan Wolves,121,12,Moderate,position,85%+,85%+,0.931071,0.896697
+IMG,122,10,Moderate,position,85%+,85%+,0.919907,0.880679
+Achilles FC,123,11,Moderate,position,85%+,85%+,0.935095,0.902517
+KSA,124,12,Moderate,position,85%+,85%+,0.947324,0.920362
+Hoover-Vestavia Soccer,125,10,Moderate,position,85%+,85%+,0.939755,0.90929
+Lamorinda Soccer Club,126,11,Moderate,position,85%+,85%+,0.952426,0.927876
+Ventura County Fusion,127,14,Higher,position,85%+,85%+,0.969461,0.953271
+Midwest United FC,128,16,Higher,position,85%+,85%+,0.977742,0.965786
+Connecticut United FC,129,11,Moderate,position,85%+,85%+,0.968353,0.951605
+Dallas Hornets,130,10,Moderate,position,85%+,85%+,0.969622,0.953513
+Cedar Stars Academy Monmouth,131,11,Moderate,position,85%+,85%+,0.97794,0.966087
+Capital City SC,132,13,Higher,position,85%+,85%+,0.985931,0.978277
+RSL Arizona Mesa,133,13,Moderate,position,85%+,85%+,0.989215,0.983316
+Bavarian United SC,134,13,Moderate,position,85%+,85%+,0.992219,0.987943

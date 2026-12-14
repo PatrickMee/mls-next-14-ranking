@@ -104,21 +104,27 @@ class OriginalSeason(Season):
         super().__init__(games, blend=ORIGINAL)
 
 
-def analyze(season):
-    base = ranks(season.scores())
+def sensitivity(season):
+    """Use the same game weights and omissions for live and historical ranks."""
     rng = np.random.default_rng(134)
     samples = []
     for _ in range(1000):
         w = rng.exponential(size=len(season.games))
         samples.append(ranks(season.scores(w/w.mean())))
     bands = np.quantile(samples,[.1,.9],axis=0,method='nearest')
-    omissions = [[] for _ in base]
+    omissions = [[] for _ in season.names]
     for i in range(len(season.games)):
         w = season.ones.copy()
         w[i] = 0
         reduced = ranks(season.scores(w))
         for j in (season.h[i],season.a[i]):
             omissions[j].append(int(reduced[j]))
+    return bands, omissions
+
+
+def analyze(season):
+    base = ranks(season.scores())
+    bands, omissions = sensitivity(season)
     shifts = [abs(rank-base[i]) for i,values in enumerate(omissions) for rank in values]
     print("Mean absolute rank movement on removing a participant's game:",np.mean(shifts))
     variations = {"original":season.order(blend=ORIGINAL)}

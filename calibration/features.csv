@@ -1,0 +1,1195 @@
+season,cutoff,team,fold,field,rank,games,p10,p90,best_omit,worst_omit,confidence,confidence_limits,games_grade,opponents_grade,coverage_grade,stability_grade,distinct_opponents,outside_conferences,indirect_opponents,range_width,max_omit_shift,partial
+2025-26,2025-10-05,AC River,Frontier,132,87,5,59,105,67,106,Very low,games,Very low,Low,Low,Low,5,0,0,46,20,Very low
+2025-26,2025-10-05,AFC Lightning,Southeast,132,76,5,45,101,59,100,Very low,games,Very low,Low,Low,Low,5,0,0,56,24,Very low
+2025-26,2025-10-05,ALBION SC Colorado,Frontier,132,45,3,24,83,26,80,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,59,35,Very low
+2025-26,2025-10-05,ALBION SC Las Vegas,Southwest,132,29,5,13,52,15,36,Very low,games,Very low,Low,Low,Low,5,0,0,39,14,Very low
+2025-26,2025-10-05,ALBION SC Los Angeles,Southwest,132,23,7,10,45,16,34,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,35,11,Low
+2025-26,2025-10-05,ALBION SC Merced,Northwest,132,68,4,44,100,43,91,Very low,games,Very low,Low,Low,Low,4,0,0,56,25,Very low
+2025-26,2025-10-05,ALBION SC San Diego,Southwest,132,98,5,59,115,80,112,Very low,games,Very low,Low,Low,Low,5,0,0,56,18,Very low
+2025-26,2025-10-05,Achilles FC,Mid-Atlantic,132,112,6,96,123,109,123,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,27,11,Low
+2025-26,2025-10-05,Alexandria SA,Mid-Atlantic,132,43,5,33,64,37,56,Very low,games,Very low,Low,Low,Low,5,0,0,31,13,Very low
+2025-26,2025-10-05,Athletum FC Academy,Florida,132,111,4,98,119,107,113,Very low,games,Very low,Low,Low,Moderate,4,0,0,21,4,Very low
+2025-26,2025-10-05,Atlanta United,Southeast,132,1,6,1,4,1,1,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,3,0,Low
+2025-26,2025-10-05,Atletico Santa Rosa,Northwest,132,85,5,64,101,72,100,Very low,games,Very low,Low,Low,Low,5,0,0,37,15,Very low
+2025-26,2025-10-05,Austin FC,Frontier,132,32,4,13,62,10,40,Very low,games,Very low,Low,Low,Low,4,0,0,49,22,Very low
+2025-26,2025-10-05,Ballistic United,Northwest,132,72,4,46,100,50,106,Very low,games,Very low,Low,Low,Low,4,0,0,54,34,Very low
+2025-26,2025-10-05,Baltimore Armour,Mid-Atlantic,132,26,7,17,38,18,32,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,21,8,Low
+2025-26,2025-10-05,Bavarian United SC,Mid-America,132,121,4,107,125,112,122,Very low,games,Very low,Low,Low,Moderate,4,0,0,18,9,Very low
+2025-26,2025-10-05,Bayside FC,Northeast,132,126,5,111,130,115,129,Very low,games,Very low,Low,Low,Low,5,0,0,19,11,Very low
+2025-26,2025-10-05,Beachside of Connecticut,Northeast,132,55,3,34,85,37,94,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,51,39,Very low
+2025-26,2025-10-05,Beadling SC,Mid-Atlantic,132,125,5,113,128,119,128,Very low,games,Very low,Low,Low,Moderate,5,0,0,15,6,Very low
+2025-26,2025-10-05,Bethesda SC,Mid-Atlantic,132,67,4,46,100,43,88,Very low,games,Very low,Low,Low,Low,4,0,0,54,24,Very low
+2025-26,2025-10-05,Blau Weiss Gottschee,Northeast,132,107,6,83,117,97,112,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,34,10,Low
+2025-26,2025-10-05,Capital City SC,Frontier,132,119,5,104,126,110,123,Very low,games,Very low,Low,Low,Moderate,5,0,0,22,9,Very low
+2025-26,2025-10-05,Carolina Core FC,Southeast,132,18,7,10,35,12,25,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,25,7,Low
+2025-26,2025-10-05,Cedar Stars Academy Bergen,Northeast,132,31,4,16,52,17,39,Very low,games,Very low,Low,Low,Low,4,0,0,36,14,Very low
+2025-26,2025-10-05,Cedar Stars Academy Monmouth,Mid-Atlantic,132,63,6,42,98,51,83,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,56,20,Low
+2025-26,2025-10-05,Chargers Soccer Club,Florida,132,132,4,127,132,130,132,Very low,games,Very low,Low,Low,Higher,4,0,0,5,2,Very low
+2025-26,2025-10-05,Charlotte Independence,Southeast,132,47,6,31,72,36,58,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,41,11,Low
+2025-26,2025-10-05,Chattanooga FC,Southeast,132,66,5,43,96,51,98,Very low,games,Very low,Low,Low,Low,5,0,0,53,32,Very low
+2025-26,2025-10-05,Chicago FC United,Mid-America,132,103,2,86,105,97,98,Very low,"games, opponents",Very low,Very low,Low,Moderate,2,0,0,19,6,Very low
+2025-26,2025-10-05,Chula Vista FC,Southwest,132,30,7,17,45,21,35,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,28,9,Low
+2025-26,2025-10-05,Cincinnati United Soccer Club,Mid-America,132,80,7,52,100,63,99,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,48,19,Low
+2025-26,2025-10-05,City SC San Diego,Southwest,132,50,5,31,80,38,70,Very low,games,Very low,Low,Low,Low,5,0,0,49,20,Very low
+2025-26,2025-10-05,City SC Southwest,Southwest,132,79,7,51,100,60,96,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,49,19,Low
+2025-26,2025-10-05,Colorado Rapids,Frontier,132,64,4,40,97,45,102,Very low,games,Very low,Low,Low,Low,4,0,0,57,38,Very low
+2025-26,2025-10-05,Dallas Hornets,Frontier,132,74,4,51,95,59,102,Very low,games,Very low,Low,Low,Low,4,0,0,44,28,Very low
+2025-26,2025-10-05,De Anza Force,Northwest,132,57,3,38,86,42,96,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,48,39,Very low
+2025-26,2025-10-05,Downtown United Soccer Club,Northeast,132,58,5,38,90,41,79,Very low,games,Very low,Low,Low,Low,5,0,0,52,21,Very low
+2025-26,2025-10-05,FA Euro New York,Northeast,132,88,5,58,106,61,107,Very low,games,Very low,Low,Low,Low,5,0,0,48,27,Very low
+2025-26,2025-10-05,FC Bay Area Surf,Northwest,132,13,4,7,25,13,22,Very low,"games, opponents",Very low,Very low,Low,Moderate,3,0,0,18,9,Very low
+2025-26,2025-10-05,FC Cincinnati,Mid-America,132,97,5,67,112,67,106,Very low,games,Very low,Low,Low,Low,5,0,0,45,30,Very low
+2025-26,2025-10-05,FC DELCO,Mid-Atlantic,132,37,5,20,66,28,52,Very low,games,Very low,Low,Low,Low,5,0,0,46,15,Very low
+2025-26,2025-10-05,FC Dallas,Frontier,132,16,4,8,28,13,22,Very low,"games, opponents",Very low,Very low,Low,Moderate,3,0,0,20,6,Very low
+2025-26,2025-10-05,FC Golden State,Southwest,132,81,7,61,102,61,96,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,41,20,Low
+2025-26,2025-10-05,FC Greater Boston Bolts,Northeast,132,106,5,70,117,91,117,Very low,games,Very low,Low,Low,Low,5,0,0,47,15,Very low
+2025-26,2025-10-05,FC Westchester,Northeast,132,44,5,32,66,35,54,Very low,games,Very low,Low,Low,Moderate,5,0,0,34,10,Very low
+2025-26,2025-10-05,Global Football Innovation Academy,Frontier,132,54,5,34,89,38,77,Very low,games,Very low,Low,Low,Low,5,0,0,55,23,Very low
+2025-26,2025-10-05,Hoosier Premier,Mid-America,132,60,3,35,97,40,106,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,62,46,Very low
+2025-26,2025-10-05,Hoover-Vestavia Soccer,Southeast,132,122,7,104,128,116,129,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,24,7,Low
+2025-26,2025-10-05,Houston Rangers,Frontier,132,83,5,60,105,61,103,Very low,games,Very low,Low,Low,Low,4,0,0,45,22,Very low
+2025-26,2025-10-05,Huntsville City FC,Southeast,132,118,7,108,125,113,123,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,17,5,Low
+2025-26,2025-10-05,IMG,Florida,132,96,5,60,113,67,106,Very low,games,Very low,Low,Low,Low,5,0,0,53,29,Very low
+2025-26,2025-10-05,IdeaSport SA,Florida,132,53,4,37,83,38,71,Very low,games,Very low,Low,Low,Low,4,0,0,46,18,Very low
+2025-26,2025-10-05,Indy Eleven,Mid-America,132,56,6,41,75,46,70,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,34,14,Low
+2025-26,2025-10-05,Inter Atlanta FC,Southeast,132,36,7,24,59,31,45,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,35,9,Low
+2025-26,2025-10-05,Inter Miami CF,Florida,132,5,4,3,15,6,9,Very low,games,Very low,Low,Low,Higher,4,0,0,12,4,Very low
+2025-26,2025-10-05,Intercontinental Football Academy of New England,Northeast,132,110,5,87,123,101,121,Very low,games,Very low,Low,Low,Low,5,0,0,36,11,Very low
+2025-26,2025-10-05,Ironbound Soccer Club,Northeast,132,120,4,104,127,106,123,Very low,games,Very low,Low,Low,Low,4,0,0,23,14,Very low
+2025-26,2025-10-05,Jacksonville FC,Florida,132,117,5,104,125,110,123,Very low,games,Very low,Low,Low,Moderate,5,0,0,21,7,Very low
+2025-26,2025-10-05,KSA,Southeast,132,123,5,102,129,110,129,Very low,games,Very low,Low,Low,Low,5,0,0,27,13,Very low
+2025-26,2025-10-05,Keystone FC,Mid-Atlantic,132,84,7,51,109,67,106,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,58,22,Low
+2025-26,2025-10-05,LA Bulls,Southwest,132,113,5,100,123,110,123,Very low,games,Very low,Low,Low,Moderate,5,0,0,23,10,Very low
+2025-26,2025-10-05,LA Galaxy,Southwest,132,12,6,7,25,10,20,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,18,8,Low
+2025-26,2025-10-05,Lamorinda Soccer Club,Northwest,132,127,3,114,129,117,126,Very low,"games, opponents",Very low,Very low,Low,Moderate,3,0,0,15,10,Very low
+2025-26,2025-10-05,Lanier Soccer Association,Southeast,132,91,5,66,107,67,100,Very low,games,Very low,Low,Low,Low,5,0,0,41,24,Very low
+2025-26,2025-10-05,Las Vegas Sports Academy,Southwest,132,59,9,46,80,51,69,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,34,10,Moderate
+2025-26,2025-10-05,Long Island Soccer Club,Northeast,132,90,4,55,111,60,110,Very low,games,Very low,Low,Low,Low,4,0,0,56,30,Very low
+2025-26,2025-10-05,Los Angeles Football Club,Southwest,132,22,8,10,39,14,30,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,29,8,Low
+2025-26,2025-10-05,Los Angeles Soccer Club,Southwest,132,33,6,14,55,20,42,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,41,13,Low
+2025-26,2025-10-05,Los Angeles Surf,Southwest,132,109,5,81,123,91,120,Very low,games,Very low,Low,Low,Low,5,0,0,42,18,Very low
+2025-26,2025-10-05,Lou Fusz Athletic,Mid-America,132,28,5,19,42,22,36,Very low,games,Very low,Low,Low,Moderate,5,0,0,23,8,Very low
+2025-26,2025-10-05,Metropolitan Oval,Northeast,132,105,3,86,110,97,106,Very low,"games, opponents",Very low,Very low,Low,Moderate,3,0,0,24,8,Very low
+2025-26,2025-10-05,Miami Futbol Academy Rush,Florida,132,69,4,49,94,52,97,Very low,games,Very low,Low,Low,Low,4,0,0,45,28,Very low
+2025-26,2025-10-05,Michigan Futbol Academy,Mid-America,132,61,6,46,93,48,80,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,47,19,Low
+2025-26,2025-10-05,Michigan Jaguars,Mid-America,132,39,4,30,61,35,54,Very low,games,Very low,Low,Low,Low,4,0,0,31,15,Very low
+2025-26,2025-10-05,Michigan Wolves,Mid-America,132,48,6,35,69,37,58,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,34,11,Low
+2025-26,2025-10-05,Midwest United FC,Mid-America,132,65,5,46,91,54,85,Very low,games,Very low,Low,Low,Low,5,0,0,45,20,Very low
+2025-26,2025-10-05,Modesto Ajax United,Northwest,132,20,2,13,34,22,34,Very low,"games, opponents",Very low,Very low,Low,Low,2,0,0,21,14,Very low
+2025-26,2025-10-05,NEFC,Northeast,132,25,5,13,42,17,35,Very low,games,Very low,Low,Low,Moderate,5,0,0,29,10,Very low
+2025-26,2025-10-05,Napa United,Northwest,132,101,4,75,109,85,106,Very low,games,Very low,Low,Low,Low,4,0,0,34,16,Very low
+2025-26,2025-10-05,Nashville United Soccer Academy,Southeast,132,46,6,31,69,37,56,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,38,10,Low
+2025-26,2025-10-05,New England Revolution,Northeast,132,24,5,12,45,12,34,Very low,games,Very low,Low,Low,Low,5,0,0,33,12,Very low
+2025-26,2025-10-05,New York City FC,Northeast,132,9,5,4,18,9,14,Very low,games,Very low,Low,Low,Higher,5,0,0,14,5,Very low
+2025-26,2025-10-05,New York Red Bulls,Northeast,132,19,5,8,38,9,31,Very low,games,Very low,Low,Low,Low,5,0,0,30,12,Very low
+2025-26,2025-10-05,New York SC,Northeast,132,11,4,6,28,9,23,Very low,games,Very low,Low,Low,Low,4,0,0,22,12,Very low
+2025-26,2025-10-05,Northern Virginia Alliance,Mid-Atlantic,132,34,7,19,52,22,38,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,33,12,Low
+2025-26,2025-10-05,Oakwood Soccer Club,Northeast,132,108,6,80,120,96,118,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,40,12,Low
+2025-26,2025-10-05,Orlando City SC,Florida,132,7,4,4,18,8,10,Very low,games,Very low,Low,Low,Higher,4,0,0,14,3,Very low
+2025-26,2025-10-05,Orlando City Soccer School South,Florida,132,73,4,55,95,54,86,Very low,games,Very low,Low,Low,Low,4,0,0,40,19,Very low
+2025-26,2025-10-05,Orlando City Youth SC,Florida,132,95,5,60,113,70,106,Very low,games,Very low,Low,Low,Low,5,0,0,53,25,Very low
+2025-26,2025-10-05,PA Classics,Mid-Atlantic,132,114,5,97,127,107,121,Very low,games,Very low,Low,Low,Moderate,5,0,0,30,7,Very low
+2025-26,2025-10-05,Philadelphia Union,Mid-Atlantic,132,8,5,3,19,4,12,Very low,games,Very low,Low,Low,Higher,5,0,0,16,4,Very low
+2025-26,2025-10-05,Phoenix Rising FC,Southwest,132,92,4,55,113,59,111,Very low,games,Very low,Low,Low,Low,4,0,0,58,33,Very low
+2025-26,2025-10-05,Players Development Academy,Mid-Atlantic,132,77,5,44,109,51,106,Very low,games,Very low,Low,Low,Low,5,0,0,65,29,Very low
+2025-26,2025-10-05,Queen City Mutiny FC,Southeast,132,21,6,10,37,10,25,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,27,11,Low
+2025-26,2025-10-05,RSL Arizona,Southwest,132,38,5,31,53,35,44,Very low,games,Very low,Low,Low,Moderate,5,0,0,22,6,Very low
+2025-26,2025-10-05,RSL Arizona Mesa,Southwest,132,115,8,97,126,109,125,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,29,10,Low
+2025-26,2025-10-05,Real Futbol Academy,Mid-Atlantic,132,4,6,2,15,4,9,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,13,5,Low
+2025-26,2025-10-05,Rochester NY FC,Northeast,132,27,3,19,38,23,35,Very low,"games, opponents",Very low,Very low,Low,Moderate,3,0,0,19,8,Very low
+2025-26,2025-10-05,SC Del Sol,Southwest,132,124,5,105,129,112,129,Very low,games,Very low,Low,Low,Low,4,0,0,24,12,Very low
+2025-26,2025-10-05,SC Wave,Mid-America,132,82,3,69,96,67,96,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,27,15,Very low
+2025-26,2025-10-05,Sacramento Republic FC,Northwest,132,14,5,7,29,7,20,Very low,games,Very low,Low,Low,Moderate,5,0,0,22,7,Very low
+2025-26,2025-10-05,Sacramento United,Northwest,132,71,4,46,98,51,98,Very low,games,Very low,Low,Low,Low,4,0,0,52,27,Very low
+2025-26,2025-10-05,San Diego FC,Southwest,132,51,6,34,81,39,71,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,47,20,Low
+2025-26,2025-10-05,San Francisco Glens SC,Northwest,132,99,3,49,119,58,123,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,70,41,Very low
+2025-26,2025-10-05,San Francisco Seals,Northwest,132,128,4,116,129,122,128,Very low,"games, opponents",Very low,Very low,Low,Moderate,3,0,0,13,6,Very low
+2025-26,2025-10-05,Santa Barbara Soccer Club,Southwest,132,86,6,62,104,71,101,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,42,15,Low
+2025-26,2025-10-05,Seacoast United,Northeast,132,104,4,75,115,88,112,Very low,games,Very low,Low,Low,Low,4,0,0,40,16,Very low
+2025-26,2025-10-05,Silicon Valley Soccer Academy,Northwest,132,2,4,1,9,2,3,Very low,games,Very low,Low,Low,Higher,4,0,0,8,1,Very low
+2025-26,2025-10-05,SoCal Reds FC,Southwest,132,116,7,98,126,112,126,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,28,10,Low
+2025-26,2025-10-05,Sockers FC Chicago,Mid-America,132,70,4,43,102,48,96,Very low,games,Very low,Low,Low,Low,4,0,0,59,26,Very low
+2025-26,2025-10-05,Sol SC Florida,Florida,132,89,7,66,102,78,106,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,36,17,Low
+2025-26,2025-10-05,South Florida Football Academy,Florida,132,15,5,9,25,15,22,Very low,games,Very low,Low,Low,Moderate,5,0,0,16,7,Very low
+2025-26,2025-10-05,Southern Soccer Academy,Southeast,132,40,5,23,76,26,52,Very low,games,Very low,Low,Low,Low,5,0,0,53,14,Very low
+2025-26,2025-10-05,Sporting Athletic Club,Mid-Atlantic,132,102,5,77,111,87,109,Very low,games,Very low,Low,Low,Low,5,0,0,34,15,Very low
+2025-26,2025-10-05,Springfield SYC,Mid-Atlantic,132,52,7,36,79,42,66,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,43,14,Low
+2025-26,2025-10-05,St. Louis Scott Gallagher,Mid-America,132,3,4,2,10,3,5,Very low,games,Very low,Low,Low,Higher,4,0,0,8,2,Very low
+2025-26,2025-10-05,Strikers FC,Southwest,132,17,7,5,34,7,22,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,29,10,Low
+2025-26,2025-10-05,TSF Academy,Northeast,132,49,5,35,75,38,60,Very low,games,Very low,Low,Low,Low,5,0,0,40,11,Very low
+2025-26,2025-10-05,Tampa Bay United,Florida,132,42,6,32,64,37,56,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,32,14,Low
+2025-26,2025-10-05,The Football Academy,Mid-Atlantic,132,41,5,17,86,27,59,Very low,games,Very low,Low,Low,Low,5,0,0,69,18,Very low
+2025-26,2025-10-05,The Town FC Academy,Northwest,132,75,4,51,98,59,102,Very low,games,Very low,Low,Low,Low,4,0,0,47,27,Very low
+2025-26,2025-10-05,Total Futbol Academy,Southwest,132,10,6,4,30,4,18,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,26,8,Low
+2025-26,2025-10-05,Triangle United Soccer Association,Southeast,132,130,6,126,132,130,130,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,6,0,Low
+2025-26,2025-10-05,Tulsa Greenwood SC,Frontier,132,78,3,46,103,51,106,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,57,28,Very low
+2025-26,2025-10-05,Valeo Futbol Club,Northeast,132,62,4,47,88,52,80,Very low,games,Very low,Low,Low,Low,4,0,0,41,18,Very low
+2025-26,2025-10-05,Vardar Soccer Club,Mid-America,132,100,8,74,111,90,109,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,37,10,Low
+2025-26,2025-10-05,Ventura County Fusion,Southwest,132,131,6,129,132,130,131,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,3,1,Low
+2025-26,2025-10-05,Wake FC,Southeast,132,35,7,22,55,28,40,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,33,7,Low
+2025-26,2025-10-05,West Florida Flames,Florida,132,93,5,64,104,70,106,Very low,games,Very low,Low,Low,Low,5,0,0,40,23,Very low
+2025-26,2025-10-05,West Virginia Soccer,Mid-Atlantic,132,129,4,116,130,121,129,Very low,games,Very low,Low,Low,Moderate,4,0,0,14,8,Very low
+2025-26,2025-10-05,Weston FC,Florida,132,6,6,3,18,4,11,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,15,5,Low
+2025-26,2025-10-05,Woodside Soccer Club Crush,Northwest,132,94,3,63,110,66,108,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,47,28,Very low
+2025-26,2025-10-26,AC River,Frontier,132,78,7,53,102,62,98,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,49,20,Low
+2025-26,2025-10-26,AFC Lightning,Southeast,132,55,9,36,83,46,61,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,47,9,Low
+2025-26,2025-10-26,ALBION SC Colorado,Frontier,132,32,5,14,54,16,36,Very low,games,Very low,Low,Low,Low,5,0,0,40,16,Very low
+2025-26,2025-10-26,ALBION SC Las Vegas,Southwest,132,53,9,36,80,44,60,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,44,9,Low
+2025-26,2025-10-26,ALBION SC Los Angeles,Southwest,132,21,10,13,36,17,28,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,23,7,Moderate
+2025-26,2025-10-26,ALBION SC Merced,Northwest,132,68,7,48,95,59,85,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,47,17,Low
+2025-26,2025-10-26,ALBION SC San Diego,Southwest,132,104,9,75,115,98,114,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,40,10,Moderate
+2025-26,2025-10-26,Achilles FC,Mid-Atlantic,132,119,10,111,124,118,121,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,13,2,Moderate
+2025-26,2025-10-26,Alexandria SA,Mid-Atlantic,132,48,9,37,70,41,58,Low,coverage,Moderate,Moderate,Low,Moderate,7,0,0,33,10,Moderate
+2025-26,2025-10-26,Athletum FC Academy,Florida,132,101,6,79,113,94,113,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,34,12,Low
+2025-26,2025-10-26,Atlanta United,Southeast,132,1,8,1,3,1,1,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,2,0,Low
+2025-26,2025-10-26,Atletico Santa Rosa,Northwest,132,88,7,64,102,71,98,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,38,17,Low
+2025-26,2025-10-26,Austin FC,Frontier,132,29,5,12,50,11,33,Very low,games,Very low,Low,Low,Low,5,0,0,38,18,Very low
+2025-26,2025-10-26,Ballistic United,Northwest,132,72,7,52,99,60,97,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,47,25,Low
+2025-26,2025-10-26,Baltimore Armour,Mid-Atlantic,132,33,9,23,44,25,35,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,21,8,Moderate
+2025-26,2025-10-26,Bavarian United SC,Mid-America,132,106,6,75,117,96,114,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,42,10,Low
+2025-26,2025-10-26,Bayside FC,Northeast,132,128,6,115,130,121,128,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,15,7,Low
+2025-26,2025-10-26,Beachside of Connecticut,Northeast,132,36,7,25,53,29,40,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,28,7,Low
+2025-26,2025-10-26,Beadling SC,Mid-Atlantic,132,125,6,116,129,120,128,Low,"games, opponents, coverage",Low,Low,Low,Higher,5,0,0,13,5,Low
+2025-26,2025-10-26,Bethesda SC,Mid-Atlantic,132,70,7,50,96,58,84,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,46,14,Low
+2025-26,2025-10-26,Blau Weiss Gottschee,Northeast,132,95,8,68,109,75,106,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,41,20,Low
+2025-26,2025-10-26,Capital City SC,Frontier,132,118,5,105,124,114,119,Very low,games,Very low,Low,Low,Higher,5,0,0,19,4,Very low
+2025-26,2025-10-26,Carolina Core FC,Southeast,132,18,10,10,31,15,23,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,21,5,Moderate
+2025-26,2025-10-26,Cedar Stars Academy Bergen,Northeast,132,23,6,12,39,17,33,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,27,10,Low
+2025-26,2025-10-26,Cedar Stars Academy Monmouth,Mid-Atlantic,132,45,9,29,76,37,58,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,47,13,Low
+2025-26,2025-10-26,Chargers Soccer Club,Florida,132,132,6,131,132,132,132,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,1,0,Low
+2025-26,2025-10-26,Charlotte Independence,Southeast,132,46,8,34,68,37,54,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,34,9,Low
+2025-26,2025-10-26,Chattanooga FC,Southeast,132,79,8,53,104,61,98,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,51,19,Low
+2025-26,2025-10-26,Chicago FC United,Mid-America,132,59,4,39,88,41,84,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,49,25,Very low
+2025-26,2025-10-26,Chula Vista FC,Southwest,132,31,11,20,43,23,33,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,23,8,Moderate
+2025-26,2025-10-26,Cincinnati United Soccer Club,Mid-America,132,81,9,52,105,64,96,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,53,17,Low
+2025-26,2025-10-26,City SC San Diego,Southwest,132,56,8,40,81,48,70,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,41,14,Low
+2025-26,2025-10-26,City SC Southwest,Southwest,132,112,10,83,119,98,114,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,36,14,Low
+2025-26,2025-10-26,Colorado Rapids,Frontier,132,64,6,43,99,53,95,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,56,31,Low
+2025-26,2025-10-26,Dallas Hornets,Frontier,132,96,6,63,109,85,113,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,46,17,Low
+2025-26,2025-10-26,De Anza Force,Northwest,132,65,4,46,93,58,98,Very low,games,Very low,Low,Low,Low,4,0,0,47,33,Very low
+2025-26,2025-10-26,Downtown United Soccer Club,Northeast,132,60,6,40,89,46,84,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,49,24,Low
+2025-26,2025-10-26,FA Euro New York,Northeast,132,110,7,78,118,99,117,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,40,11,Low
+2025-26,2025-10-26,FC Bay Area Surf,Northwest,132,14,6,7,28,8,19,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,21,6,Low
+2025-26,2025-10-26,FC Cincinnati,Mid-America,132,89,8,55,109,64,98,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,54,25,Low
+2025-26,2025-10-26,FC DELCO,Mid-Atlantic,132,39,8,23,72,33,51,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,49,12,Low
+2025-26,2025-10-26,FC Dallas,Frontier,132,15,5,9,24,12,19,Very low,games,Very low,Low,Low,Higher,4,0,0,15,4,Very low
+2025-26,2025-10-26,FC Golden State,Southwest,132,50,10,37,73,39,58,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,36,11,Low
+2025-26,2025-10-26,FC Greater Boston Bolts,Northeast,132,108,7,83,115,99,114,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,32,9,Low
+2025-26,2025-10-26,FC Westchester,Northeast,132,37,7,30,57,34,45,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,27,8,Low
+2025-26,2025-10-26,Global Football Innovation Academy,Frontier,132,77,7,51,104,60,97,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,53,20,Low
+2025-26,2025-10-26,Hoosier Premier,Mid-America,132,54,6,34,81,44,71,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,47,17,Low
+2025-26,2025-10-26,Hoover-Vestavia Soccer,Southeast,132,121,8,110,128,119,128,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,18,7,Low
+2025-26,2025-10-26,Houston Rangers,Frontier,132,84,5,61,103,61,98,Very low,games,Very low,Low,Low,Low,4,0,0,42,23,Very low
+2025-26,2025-10-26,Huntsville City FC,Southeast,132,123,9,114,128,119,128,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,14,5,Moderate
+2025-26,2025-10-26,IMG,Florida,132,93,7,62,109,70,101,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,47,23,Low
+2025-26,2025-10-26,IdeaSport SA,Florida,132,63,6,47,93,55,85,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,46,22,Low
+2025-26,2025-10-26,Indy Eleven,Mid-America,132,61,8,51,86,56,75,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,35,14,Low
+2025-26,2025-10-26,Inter Atlanta FC,Southeast,132,43,10,33,62,37,50,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,29,7,Moderate
+2025-26,2025-10-26,Inter Miami CF,Florida,132,2,7,1,7,2,2,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,6,0,Low
+2025-26,2025-10-26,Intercontinental Football Academy of New England,Northeast,132,102,7,77,114,95,113,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,37,11,Low
+2025-26,2025-10-26,Ironbound Soccer Club,Northeast,132,115,6,100,124,113,121,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,24,6,Low
+2025-26,2025-10-26,Jacksonville FC,Florida,132,113,7,97,117,105,114,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,20,8,Low
+2025-26,2025-10-26,KSA,Southeast,132,127,8,116,130,121,128,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,14,6,Low
+2025-26,2025-10-26,Keystone FC,Mid-Atlantic,132,71,10,50,100,61,91,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,50,20,Low
+2025-26,2025-10-26,LA Bulls,Southwest,132,100,7,78,111,95,112,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,33,12,Low
+2025-26,2025-10-26,LA Galaxy,Southwest,132,3,10,2,11,3,7,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,9,4,Moderate
+2025-26,2025-10-26,Lamorinda Soccer Club,Northwest,132,124,6,117,128,120,125,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,11,4,Low
+2025-26,2025-10-26,Lanier Soccer Association,Southeast,132,76,9,57,97,60,94,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,40,18,Low
+2025-26,2025-10-26,Las Vegas Sports Academy,Southwest,132,86,12,64,100,76,93,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,36,10,Moderate
+2025-26,2025-10-26,Long Island Soccer Club,Northeast,132,58,6,39,87,41,68,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,48,17,Low
+2025-26,2025-10-26,Los Angeles Football Club,Southwest,132,20,12,12,33,17,27,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,21,7,Moderate
+2025-26,2025-10-26,Los Angeles Soccer Club,Southwest,132,26,9,14,41,18,33,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,27,8,Moderate
+2025-26,2025-10-26,Los Angeles Surf,Southwest,132,87,6,53,110,59,106,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,57,28,Low
+2025-26,2025-10-26,Lou Fusz Athletic,Mid-America,132,24,5,17,37,20,33,Very low,games,Very low,Low,Low,Moderate,5,0,0,20,9,Very low
+2025-26,2025-10-26,Metropolitan Oval,Northeast,132,117,5,103,122,113,119,Very low,games,Very low,Low,Low,Higher,5,0,0,19,4,Very low
+2025-26,2025-10-26,Miami Futbol Academy Rush,Florida,132,67,6,51,89,57,84,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,38,17,Low
+2025-26,2025-10-26,Michigan Futbol Academy,Mid-America,132,47,8,34,75,37,58,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,41,11,Low
+2025-26,2025-10-26,Michigan Jaguars,Mid-America,132,34,8,22,52,30,40,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,30,6,Low
+2025-26,2025-10-26,Michigan Wolves,Mid-America,132,66,9,47,94,59,84,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,47,18,Low
+2025-26,2025-10-26,Midwest United FC,Mid-America,132,98,7,68,113,87,112,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,45,14,Low
+2025-26,2025-10-26,Modesto Ajax United,Northwest,132,27,4,13,44,15,33,Very low,games,Very low,Low,Low,Low,4,0,0,31,12,Very low
+2025-26,2025-10-26,NEFC,Northeast,132,35,8,24,52,30,40,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,28,5,Low
+2025-26,2025-10-26,Napa United,Northwest,132,92,6,61,107,76,112,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,46,20,Low
+2025-26,2025-10-26,Nashville United Soccer Academy,Southeast,132,40,10,30,61,36,45,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,31,5,Moderate
+2025-26,2025-10-26,New England Revolution,Northeast,132,17,7,8,32,8,20,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,24,9,Low
+2025-26,2025-10-26,New York City FC,Northeast,132,6,7,3,14,4,9,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,11,3,Low
+2025-26,2025-10-26,New York Red Bulls,Northeast,132,28,7,14,42,20,34,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,28,8,Low
+2025-26,2025-10-26,New York SC,Northeast,132,8,5,4,20,6,14,Very low,games,Very low,Low,Low,Moderate,5,0,0,16,6,Very low
+2025-26,2025-10-26,Northern Virginia Alliance,Mid-Atlantic,132,22,10,13,36,16,29,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,23,7,Moderate
+2025-26,2025-10-26,Oakwood Soccer Club,Northeast,132,111,8,87,115,101,114,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,28,10,Low
+2025-26,2025-10-26,Orlando City SC,Florida,132,4,6,3,12,5,7,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,9,3,Low
+2025-26,2025-10-26,Orlando City Soccer School South,Florida,132,62,6,49,93,53,81,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,44,19,Low
+2025-26,2025-10-26,Orlando City Youth SC,Florida,132,105,7,78,115,95,114,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,37,10,Low
+2025-26,2025-10-26,PA Classics,Mid-Atlantic,132,99,8,72,116,90,114,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,44,15,Low
+2025-26,2025-10-26,Philadelphia Union,Mid-Atlantic,132,5,8,2,12,3,7,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,10,2,Low
+2025-26,2025-10-26,Phoenix Rising FC,Southwest,132,90,8,53,111,69,103,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,58,21,Low
+2025-26,2025-10-26,Players Development Academy,Mid-Atlantic,132,103,7,66,119,93,117,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,53,14,Low
+2025-26,2025-10-26,Queen City Mutiny FC,Southeast,132,19,8,11,31,12,22,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,20,7,Low
+2025-26,2025-10-26,RSL Arizona,Southwest,132,30,7,23,39,25,33,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,16,5,Low
+2025-26,2025-10-26,RSL Arizona Mesa,Southwest,132,120,11,107,128,115,128,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,21,8,Moderate
+2025-26,2025-10-26,Real Futbol Academy,Mid-Atlantic,132,12,9,5,25,6,17,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,20,6,Moderate
+2025-26,2025-10-26,Rochester NY FC,Northeast,132,73,6,47,102,56,93,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,55,20,Low
+2025-26,2025-10-26,SC Del Sol,Southwest,132,129,7,122,131,129,131,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,9,2,Low
+2025-26,2025-10-26,SC Wave,Mid-America,132,75,4,62,93,59,89,Very low,games,Very low,Low,Low,Low,4,0,0,31,16,Very low
+2025-26,2025-10-26,Sacramento Republic FC,Northwest,132,13,7,8,26,7,18,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,18,6,Low
+2025-26,2025-10-26,Sacramento United,Northwest,132,74,6,47,105,53,95,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,58,21,Low
+2025-26,2025-10-26,San Diego FC,Southwest,132,49,9,36,74,41,59,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,38,10,Moderate
+2025-26,2025-10-26,San Francisco Glens SC,Northwest,132,69,5,43,103,48,94,Very low,games,Very low,Low,Low,Low,5,0,0,60,25,Very low
+2025-26,2025-10-26,San Francisco Seals,Northwest,132,116,6,90,126,112,128,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,36,12,Low
+2025-26,2025-10-26,Santa Barbara Soccer Club,Southwest,132,82,8,58,100,69,94,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,42,13,Low
+2025-26,2025-10-26,Seacoast United,Northeast,132,85,5,51,108,61,108,Very low,games,Very low,Low,Low,Low,5,0,0,57,24,Very low
+2025-26,2025-10-26,Silicon Valley Soccer Academy,Northwest,132,7,6,3,15,6,10,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,12,3,Low
+2025-26,2025-10-26,SoCal Reds FC,Southwest,132,122,11,114,127,121,128,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,13,6,Moderate
+2025-26,2025-10-26,Sockers FC Chicago,Mid-America,132,107,7,74,117,96,114,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,43,11,Low
+2025-26,2025-10-26,Sol SC Florida,Florida,132,91,8,66,103,75,100,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,37,16,Low
+2025-26,2025-10-26,South Florida Football Academy,Florida,132,25,8,17,35,20,32,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,18,7,Low
+2025-26,2025-10-26,Southern Soccer Academy,Southeast,132,38,6,23,69,28,46,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,46,10,Low
+2025-26,2025-10-26,Sporting Athletic Club,Mid-Atlantic,132,83,7,61,99,69,98,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,38,15,Low
+2025-26,2025-10-26,Springfield SYC,Mid-Atlantic,132,51,10,36,73,44,59,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,37,8,Moderate
+2025-26,2025-10-26,St. Louis Scott Gallagher,Mid-America,132,9,5,3,26,3,16,Very low,games,Very low,Low,Low,Moderate,5,0,0,23,7,Very low
+2025-26,2025-10-26,Strikers FC,Southwest,132,16,10,7,28,10,20,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,21,6,Moderate
+2025-26,2025-10-26,TSF Academy,Northeast,132,42,7,31,65,37,52,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,34,10,Low
+2025-26,2025-10-26,Tampa Bay United,Florida,132,52,8,40,72,46,60,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,32,8,Low
+2025-26,2025-10-26,The Football Academy,Mid-Atlantic,132,44,7,22,79,33,59,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,57,15,Low
+2025-26,2025-10-26,The Town FC Academy,Northwest,132,57,6,41,80,46,64,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,39,11,Low
+2025-26,2025-10-26,Total Futbol Academy,Southwest,132,11,9,5,23,8,16,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,18,5,Moderate
+2025-26,2025-10-26,Triangle United Soccer Association,Southeast,132,126,9,116,129,121,128,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,13,5,Moderate
+2025-26,2025-10-26,Tulsa Greenwood SC,Frontier,132,80,3,51,102,55,106,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,51,26,Very low
+2025-26,2025-10-26,Valeo Futbol Club,Northeast,132,109,6,72,118,95,114,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,46,14,Low
+2025-26,2025-10-26,Vardar Soccer Club,Mid-America,132,97,10,69,109,88,109,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,40,12,Low
+2025-26,2025-10-26,Ventura County Fusion,Southwest,132,131,9,127,131,129,131,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,4,2,Moderate
+2025-26,2025-10-26,Wake FC,Southeast,132,41,10,32,63,37,49,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,31,8,Moderate
+2025-26,2025-10-26,West Florida Flames,Florida,132,94,8,74,101,81,98,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,27,13,Low
+2025-26,2025-10-26,West Virginia Soccer,Mid-Atlantic,132,130,6,125,131,129,131,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,6,1,Low
+2025-26,2025-10-26,Weston FC,Florida,132,10,8,6,20,9,16,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,14,6,Low
+2025-26,2025-10-26,Woodside Soccer Club Crush,Northwest,132,114,5,85,122,98,120,Very low,games,Very low,Low,Low,Low,5,0,0,37,16,Very low
+2025-26,2025-11-16,AC River,Frontier,132,79,8,58,99,72,90,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,41,11,Low
+2025-26,2025-11-16,AFC Lightning,Southeast,132,41,12,28,65,34,45,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,37,7,Moderate
+2025-26,2025-11-16,ALBION SC Colorado,Frontier,132,33,6,18,54,18,38,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,36,15,Low
+2025-26,2025-11-16,ALBION SC Las Vegas,Southwest,132,63,12,44,88,58,76,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,44,13,Low
+2025-26,2025-11-16,ALBION SC Los Angeles,Southwest,132,29,13,15,42,18,32,Low,"coverage, stability",Higher,Higher,Low,Low,13,0,0,27,11,Low
+2025-26,2025-11-16,ALBION SC Merced,Northwest,132,65,8,47,91,57,76,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,44,11,Low
+2025-26,2025-11-16,ALBION SC San Diego,Southwest,132,101,13,83,112,100,109,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,29,8,Moderate
+2025-26,2025-11-16,Achilles FC,Mid-Atlantic,132,122,13,117,127,121,124,Low,coverage,Higher,Higher,Low,Higher,11,0,0,10,2,Higher
+2025-26,2025-11-16,Alexandria SA,Mid-Atlantic,132,37,13,28,55,34,42,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,27,5,Moderate
+2025-26,2025-11-16,Athletum FC Academy,Florida,132,104,9,85,113,100,113,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,28,9,Moderate
+2025-26,2025-11-16,Atlanta United,Southeast,132,4,12,1,9,2,5,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,8,2,Moderate
+2025-26,2025-11-16,Atletico Santa Rosa,Northwest,132,86,10,72,101,82,96,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,29,10,Moderate
+2025-26,2025-11-16,Austin FC,Frontier,132,17,8,9,33,9,20,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,24,8,Low
+2025-26,2025-11-16,Ballistic United,Northwest,132,78,9,60,92,65,86,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,32,13,Low
+2025-26,2025-11-16,Baltimore Armour,Mid-Atlantic,132,27,12,17,37,18,31,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,20,9,Moderate
+2025-26,2025-11-16,Bavarian United SC,Mid-America,132,111,8,89,117,104,117,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,28,7,Low
+2025-26,2025-11-16,Bayside FC,Northeast,132,126,8,119,129,123,129,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,10,3,Low
+2025-26,2025-11-16,Beachside of Connecticut,Northeast,132,26,10,14,38,16,32,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,24,10,Moderate
+2025-26,2025-11-16,Beadling SC,Mid-Atlantic,132,123,9,117,127,121,124,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,10,2,Moderate
+2025-26,2025-11-16,Bethesda SC,Mid-Atlantic,132,66,10,50,88,60,76,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,38,10,Moderate
+2025-26,2025-11-16,Blau Weiss Gottschee,Northeast,132,100,11,79,110,88,106,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,31,12,Low
+2025-26,2025-11-16,Capital City SC,Frontier,132,117,8,104,121,114,117,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,17,3,Low
+2025-26,2025-11-16,Carolina Core FC,Southeast,132,16,12,10,31,14,20,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,21,4,Moderate
+2025-26,2025-11-16,Cedar Stars Academy Bergen,Northeast,132,34,8,22,57,30,42,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,35,8,Low
+2025-26,2025-11-16,Cedar Stars Academy Monmouth,Mid-Atlantic,132,57,10,32,82,43,64,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,50,14,Low
+2025-26,2025-11-16,Chargers Soccer Club,Florida,132,132,9,132,132,132,132,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,0,0,Moderate
+2025-26,2025-11-16,Charlotte Independence,Southeast,132,62,11,44,85,49,71,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,41,13,Low
+2025-26,2025-11-16,Chattanooga FC,Southeast,132,85,12,64,103,79,96,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,39,11,Low
+2025-26,2025-11-16,Chicago FC United,Mid-America,132,48,8,32,77,39,65,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,45,17,Low
+2025-26,2025-11-16,Chula Vista FC,Southwest,132,22,15,14,35,17,31,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,21,9,Moderate
+2025-26,2025-11-16,Cincinnati United Soccer Club,Mid-America,132,61,12,41,88,54,75,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,47,14,Low
+2025-26,2025-11-16,City SC San Diego,Southwest,132,43,11,31,66,39,57,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,35,14,Low
+2025-26,2025-11-16,City SC Southwest,Southwest,132,112,15,91,118,106,115,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,27,6,Moderate
+2025-26,2025-11-16,Colorado Rapids,Frontier,132,77,9,51,100,63,89,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,49,14,Low
+2025-26,2025-11-16,Dallas Hornets,Frontier,132,94,9,73,109,88,108,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,36,14,Low
+2025-26,2025-11-16,De Anza Force,Northwest,132,67,6,46,88,60,82,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,42,15,Low
+2025-26,2025-11-16,Downtown United Soccer Club,Northeast,132,46,9,35,70,39,59,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,35,13,Low
+2025-26,2025-11-16,FA Euro New York,Northeast,132,108,9,85,118,102,117,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,33,9,Moderate
+2025-26,2025-11-16,FC Bay Area Surf,Northwest,132,10,9,8,20,8,14,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,12,4,Moderate
+2025-26,2025-11-16,FC Cincinnati,Mid-America,132,69,11,46,92,60,78,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,46,9,Low
+2025-26,2025-11-16,FC DELCO,Mid-Atlantic,132,40,11,26,65,34,46,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,39,6,Moderate
+2025-26,2025-11-16,FC Dallas,Frontier,132,15,7,10,29,9,18,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,19,6,Low
+2025-26,2025-11-16,FC Golden State,Southwest,132,60,14,44,82,54,69,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,38,9,Moderate
+2025-26,2025-11-16,FC Greater Boston Bolts,Northeast,132,75,9,50,95,64,87,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,45,12,Low
+2025-26,2025-11-16,FC Westchester,Northeast,132,45,10,35,65,39,54,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,30,9,Moderate
+2025-26,2025-11-16,Global Football Innovation Academy,Frontier,132,92,10,69,111,85,105,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,42,13,Low
+2025-26,2025-11-16,Hoosier Premier,Mid-America,132,81,10,57,102,72,92,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,45,11,Low
+2025-26,2025-11-16,Hoover-Vestavia Soccer,Southeast,132,125,11,118,129,124,129,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,11,4,Moderate
+2025-26,2025-11-16,Houston Rangers,Frontier,132,76,7,56,92,62,84,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,36,14,Low
+2025-26,2025-11-16,Huntsville City FC,Southeast,132,116,14,99,122,115,120,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,23,4,Moderate
+2025-26,2025-11-16,IMG,Florida,132,98,9,73,112,86,107,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,39,12,Low
+2025-26,2025-11-16,IdeaSport SA,Florida,132,53,9,39,72,43,59,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,33,10,Moderate
+2025-26,2025-11-16,Indy Eleven,Mid-America,132,55,12,37,76,43,60,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,39,12,Low
+2025-26,2025-11-16,Inter Atlanta FC,Southeast,132,54,15,40,70,46,60,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,30,8,Moderate
+2025-26,2025-11-16,Inter Miami CF,Florida,132,1,10,1,5,1,1,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,4,0,Moderate
+2025-26,2025-11-16,Intercontinental Football Academy of New England,Northeast,132,115,10,97,121,112,117,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,24,3,Moderate
+2025-26,2025-11-16,Ironbound Soccer Club,Northeast,132,114,9,92,119,105,117,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,27,9,Moderate
+2025-26,2025-11-16,Jacksonville FC,Florida,132,84,11,63,101,77,90,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,38,7,Moderate
+2025-26,2025-11-16,KSA,Southeast,132,128,13,120,130,125,129,Low,coverage,Higher,Higher,Low,Higher,10,0,0,10,3,Higher
+2025-26,2025-11-16,Keystone FC,Mid-Atlantic,132,82,11,57,103,77,89,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,46,7,Low
+2025-26,2025-11-16,LA Bulls,Southwest,132,103,10,86,111,101,109,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,25,6,Moderate
+2025-26,2025-11-16,LA Galaxy,Southwest,132,5,12,2,8,2,5,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,6,3,Moderate
+2025-26,2025-11-16,Lamorinda Soccer Club,Northwest,132,127,9,122,129,125,129,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,7,2,Moderate
+2025-26,2025-11-16,Lanier Soccer Association,Southeast,132,64,11,50,81,60,76,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,31,12,Low
+2025-26,2025-11-16,Las Vegas Sports Academy,Southwest,132,74,15,56,88,64,80,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,32,10,Moderate
+2025-26,2025-11-16,Long Island Soccer Club,Northeast,132,72,9,51,91,61,80,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,40,11,Low
+2025-26,2025-11-16,Los Angeles Football Club,Southwest,132,31,15,18,42,21,33,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,24,10,Moderate
+2025-26,2025-11-16,Los Angeles Soccer Club,Southwest,132,14,13,8,27,9,18,Low,coverage,Higher,Higher,Low,Higher,12,0,0,19,5,Higher
+2025-26,2025-11-16,Los Angeles Surf,Southwest,132,58,10,36,83,43,68,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,47,15,Low
+2025-26,2025-11-16,Lou Fusz Athletic,Mid-America,132,44,7,32,67,37,57,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,35,13,Low
+2025-26,2025-11-16,Metropolitan Oval,Northeast,132,119,8,109,123,117,120,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,14,2,Low
+2025-26,2025-11-16,Miami Futbol Academy Rush,Florida,132,97,10,77,109,87,105,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,32,10,Moderate
+2025-26,2025-11-16,Michigan Futbol Academy,Mid-America,132,50,12,33,78,43,60,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,45,10,Low
+2025-26,2025-11-16,Michigan Jaguars,Mid-America,132,32,10,17,44,21,33,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,27,11,Low
+2025-26,2025-11-16,Michigan Wolves,Mid-America,132,51,12,38,73,43,59,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,35,8,Moderate
+2025-26,2025-11-16,Midwest United FC,Mid-America,132,106,10,83,117,100,114,Low,coverage,Moderate,Moderate,Low,Moderate,7,0,0,34,8,Moderate
+2025-26,2025-11-16,Modesto Ajax United,Northwest,132,23,7,13,39,15,31,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,26,8,Low
+2025-26,2025-11-16,NEFC,Northeast,132,30,10,16,43,21,33,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,27,9,Moderate
+2025-26,2025-11-16,Napa United,Northwest,132,88,8,70,104,83,105,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,34,17,Low
+2025-26,2025-11-16,Nashville United Soccer Academy,Southeast,132,35,14,26,53,34,39,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,27,4,Moderate
+2025-26,2025-11-16,New England Revolution,Northeast,132,25,10,15,38,18,31,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,23,7,Moderate
+2025-26,2025-11-16,New York City FC,Northeast,132,12,10,6,25,8,14,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,19,4,Moderate
+2025-26,2025-11-16,New York Red Bulls,Northeast,132,18,10,10,35,14,28,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,25,10,Moderate
+2025-26,2025-11-16,New York SC,Northeast,132,11,8,8,21,9,14,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,13,3,Low
+2025-26,2025-11-16,Northern Virginia Alliance,Mid-Atlantic,132,24,12,15,36,16,30,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,21,8,Moderate
+2025-26,2025-11-16,Oakwood Soccer Club,Northeast,132,102,9,84,111,91,111,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,27,11,Low
+2025-26,2025-11-16,Orlando City SC,Florida,132,2,9,1,7,2,5,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,6,3,Moderate
+2025-26,2025-11-16,Orlando City Soccer School South,Florida,132,73,9,55,91,62,81,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,36,11,Low
+2025-26,2025-11-16,Orlando City Youth SC,Florida,132,110,11,89,118,103,115,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,29,7,Moderate
+2025-26,2025-11-16,PA Classics,Mid-Atlantic,132,95,11,73,112,86,107,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,39,12,Low
+2025-26,2025-11-16,Philadelphia Union,Mid-Atlantic,132,3,11,1,7,2,5,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,6,2,Moderate
+2025-26,2025-11-16,Phoenix Rising FC,Southwest,132,99,12,69,113,88,107,Low,"coverage, stability",Moderate,Higher,Low,Low,12,0,0,44,11,Low
+2025-26,2025-11-16,Players Development Academy,Mid-Atlantic,132,105,9,76,119,93,116,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,43,12,Low
+2025-26,2025-11-16,Queen City Mutiny FC,Southeast,132,28,11,16,39,19,32,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,23,9,Moderate
+2025-26,2025-11-16,RSL Arizona,Southwest,132,36,10,29,49,33,38,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,20,3,Moderate
+2025-26,2025-11-16,RSL Arizona Mesa,Southwest,132,120,13,104,127,118,124,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,23,4,Moderate
+2025-26,2025-11-16,Real Futbol Academy,Mid-Atlantic,132,20,11,11,36,14,29,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,25,9,Moderate
+2025-26,2025-11-16,Rochester NY FC,Northeast,132,80,9,59,100,71,87,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,41,9,Low
+2025-26,2025-11-16,SC Del Sol,Southwest,132,129,10,119,131,124,129,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,12,5,Moderate
+2025-26,2025-11-16,SC Wave,Mid-America,132,90,7,72,109,81,104,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,37,14,Low
+2025-26,2025-11-16,Sacramento Republic FC,Northwest,132,8,10,5,15,6,9,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,10,2,Moderate
+2025-26,2025-11-16,Sacramento United,Northwest,132,89,9,67,107,78,100,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,40,11,Low
+2025-26,2025-11-16,San Diego FC,Southwest,132,59,12,41,76,47,63,Low,"coverage, stability",Moderate,Higher,Low,Low,12,0,0,35,12,Low
+2025-26,2025-11-16,San Francisco Glens SC,Northwest,132,96,7,66,115,82,111,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,49,15,Low
+2025-26,2025-11-16,San Francisco Seals,Northwest,132,118,8,103,126,115,124,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,23,6,Low
+2025-26,2025-11-16,Santa Barbara Soccer Club,Southwest,132,87,9,67,104,81,99,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,37,12,Low
+2025-26,2025-11-16,Seacoast United,Northeast,132,71,8,49,95,60,81,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,46,11,Low
+2025-26,2025-11-16,Silicon Valley Soccer Academy,Northwest,132,6,9,3,12,6,8,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,9,2,Moderate
+2025-26,2025-11-16,SoCal Reds FC,Southwest,132,124,13,117,128,122,129,Low,coverage,Higher,Higher,Low,Higher,11,0,0,11,5,Higher
+2025-26,2025-11-16,Sockers FC Chicago,Mid-America,132,107,9,80,119,100,115,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,39,8,Moderate
+2025-26,2025-11-16,Sol SC Florida,Florida,132,91,11,75,106,85,103,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,31,12,Low
+2025-26,2025-11-16,South Florida Football Academy,Florida,132,21,12,18,32,18,29,Low,coverage,Moderate,Higher,Low,Moderate,12,0,0,14,8,Moderate
+2025-26,2025-11-16,Southern Soccer Academy,Southeast,132,39,11,28,62,34,44,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,34,5,Moderate
+2025-26,2025-11-16,Sporting Athletic Club,Mid-Atlantic,132,70,10,53,86,59,78,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,33,11,Low
+2025-26,2025-11-16,Springfield SYC,Mid-Atlantic,132,47,13,37,67,43,59,Low,"coverage, stability",Higher,Higher,Low,Low,12,0,0,30,12,Low
+2025-26,2025-11-16,St. Louis Scott Gallagher,Mid-America,132,7,7,2,14,2,8,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,12,5,Low
+2025-26,2025-11-16,Strikers FC,Southwest,132,19,13,12,34,15,26,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,22,7,Moderate
+2025-26,2025-11-16,TSF Academy,Northeast,132,49,10,39,71,46,60,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,32,11,Low
+2025-26,2025-11-16,Tampa Bay United,Florida,132,52,11,41,67,46,59,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,26,7,Moderate
+2025-26,2025-11-16,The Football Academy,Mid-Atlantic,132,56,10,33,84,41,65,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,51,15,Low
+2025-26,2025-11-16,The Town FC Academy,Northwest,132,42,9,31,59,34,45,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,28,8,Moderate
+2025-26,2025-11-16,Total Futbol Academy,Southwest,132,9,12,7,20,9,13,Low,coverage,Moderate,Higher,Low,Higher,12,0,0,13,4,Moderate
+2025-26,2025-11-16,Triangle United Soccer Association,Southeast,132,121,13,112,127,119,124,Low,coverage,Higher,Higher,Low,Higher,11,0,0,15,3,Higher
+2025-26,2025-11-16,Tulsa Greenwood SC,Frontier,132,68,4,49,89,49,78,Very low,games,Very low,Low,Low,Low,4,0,0,40,19,Very low
+2025-26,2025-11-16,Valeo Futbol Club,Northeast,132,109,8,88,118,100,115,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,30,9,Low
+2025-26,2025-11-16,Vardar Soccer Club,Mid-America,132,93,13,74,110,87,104,Low,"coverage, stability",Higher,Higher,Low,Low,11,0,0,36,11,Low
+2025-26,2025-11-16,Ventura County Fusion,Southwest,132,130,12,128,131,130,131,Low,coverage,Moderate,Higher,Low,Higher,11,0,0,3,1,Moderate
+2025-26,2025-11-16,Wake FC,Southeast,132,38,14,29,56,34,42,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,27,4,Moderate
+2025-26,2025-11-16,West Florida Flames,Florida,132,83,11,70,94,79,90,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,24,7,Moderate
+2025-26,2025-11-16,West Virginia Soccer,Mid-Atlantic,132,131,10,128,131,130,131,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,3,1,Moderate
+2025-26,2025-11-16,Weston FC,Florida,132,13,11,8,20,9,14,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,12,4,Moderate
+2025-26,2025-11-16,Woodside Soccer Club Crush,Northwest,132,113,8,91,119,100,118,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,28,13,Low
+2025-26,2025-12-31,AC River,Frontier,132,78,8,58,99,72,94,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,41,16,Low
+2025-26,2025-12-31,AFC Lightning,Southeast,132,43,13,29,63,36,45,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,34,7,Moderate
+2025-26,2025-12-31,ALBION SC Colorado,Frontier,132,34,6,19,54,19,38,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,35,15,Low
+2025-26,2025-12-31,ALBION SC Las Vegas,Southwest,132,62,13,42,83,50,68,Low,"coverage, stability",Higher,Moderate,Low,Low,9,0,0,41,12,Low
+2025-26,2025-12-31,ALBION SC Los Angeles,Southwest,132,26,15,15,37,19,31,Low,coverage,Higher,Higher,Low,Moderate,15,0,0,22,7,Moderate
+2025-26,2025-12-31,ALBION SC Merced,Northwest,132,74,9,53,95,65,82,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,42,9,Low
+2025-26,2025-12-31,ALBION SC San Diego,Southwest,132,102,14,85,114,101,112,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,29,10,Moderate
+2025-26,2025-12-31,Achilles FC,Mid-Atlantic,132,124,14,118,128,122,126,Low,coverage,Higher,Higher,Low,Higher,12,0,0,10,2,Higher
+2025-26,2025-12-31,Alexandria SA,Mid-Atlantic,132,39,14,31,56,35,45,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,25,6,Moderate
+2025-26,2025-12-31,Athletum FC Academy,Florida,132,104,10,89,115,101,114,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,26,10,Moderate
+2025-26,2025-12-31,Atlanta United,Southeast,132,4,13,1,10,2,6,Low,coverage,Higher,Moderate,Low,Higher,9,0,0,9,2,Moderate
+2025-26,2025-12-31,Atletico Santa Rosa,Northwest,132,98,12,80,107,91,101,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,27,7,Moderate
+2025-26,2025-12-31,Austin FC,Frontier,132,18,8,10,35,9,23,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,25,9,Low
+2025-26,2025-12-31,Ballistic United,Northwest,132,75,9,59,91,65,88,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,32,13,Low
+2025-26,2025-12-31,Baltimore Armour,Mid-Atlantic,132,24,13,15,34,17,28,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,19,7,Moderate
+2025-26,2025-12-31,Bavarian United SC,Mid-America,132,107,8,89,118,102,118,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,29,11,Low
+2025-26,2025-12-31,Bayside FC,Northeast,132,126,8,119,129,124,128,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,10,2,Low
+2025-26,2025-12-31,Beachside of Connecticut,Northeast,132,23,11,14,35,14,28,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,21,9,Moderate
+2025-26,2025-12-31,Beadling SC,Mid-Atlantic,132,121,10,111,125,119,124,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,14,3,Moderate
+2025-26,2025-12-31,Bethesda SC,Mid-Atlantic,132,66,10,48,85,57,73,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,37,9,Moderate
+2025-26,2025-12-31,Blau Weiss Gottschee,Northeast,132,91,13,69,105,79,100,Low,"coverage, stability",Higher,Higher,Low,Low,13,0,0,36,12,Low
+2025-26,2025-12-31,Capital City SC,Frontier,132,118,9,105,121,114,119,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,16,4,Moderate
+2025-26,2025-12-31,Carolina Core FC,Southeast,132,20,14,12,32,17,28,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,20,8,Moderate
+2025-26,2025-12-31,Cedar Stars Academy Bergen,Northeast,132,30,9,14,49,23,34,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,35,7,Moderate
+2025-26,2025-12-31,Cedar Stars Academy Monmouth,Mid-Atlantic,132,52,11,33,78,44,63,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,45,11,Low
+2025-26,2025-12-31,Chargers Soccer Club,Florida,132,132,10,132,132,132,132,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,0,0,Moderate
+2025-26,2025-12-31,Charlotte Independence,Southeast,132,50,13,37,72,40,57,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,35,10,Moderate
+2025-26,2025-12-31,Chattanooga FC,Southeast,132,85,13,65,102,76,96,Low,"coverage, stability",Higher,Higher,Low,Low,11,0,0,37,11,Low
+2025-26,2025-12-31,Chicago FC United,Mid-America,132,49,8,31,76,41,68,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,45,19,Low
+2025-26,2025-12-31,Chula Vista FC,Southwest,132,25,16,16,35,19,31,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,19,6,Moderate
+2025-26,2025-12-31,Cincinnati United Soccer Club,Mid-America,132,71,13,47,93,63,79,Low,"coverage, stability",Higher,Moderate,Low,Low,9,0,0,46,8,Low
+2025-26,2025-12-31,City SC San Diego,Southwest,132,51,12,37,72,46,63,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,35,12,Low
+2025-26,2025-12-31,City SC Southwest,Southwest,132,106,17,91,117,103,115,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,26,9,Moderate
+2025-26,2025-12-31,Colorado Rapids,Frontier,132,79,10,56,103,72,97,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,47,18,Low
+2025-26,2025-12-31,Dallas Hornets,Frontier,132,97,10,74,110,92,104,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,36,7,Moderate
+2025-26,2025-12-31,De Anza Force,Northwest,132,72,7,53,94,65,87,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,41,15,Low
+2025-26,2025-12-31,Downtown United Soccer Club,Northeast,132,45,10,32,61,35,49,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,29,10,Moderate
+2025-26,2025-12-31,FA Euro New York,Northeast,132,109,10,88,119,102,118,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,31,9,Moderate
+2025-26,2025-12-31,FC Bay Area Surf,Northwest,132,11,9,8,21,8,16,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,13,5,Moderate
+2025-26,2025-12-31,FC Cincinnati,Mid-America,132,58,12,40,85,47,69,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,45,11,Low
+2025-26,2025-12-31,FC DELCO,Mid-Atlantic,132,41,11,27,65,35,48,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,38,7,Moderate
+2025-26,2025-12-31,FC Dallas,Frontier,132,13,8,10,27,11,18,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,17,5,Low
+2025-26,2025-12-31,FC Golden State,Southwest,132,61,16,43,78,52,64,Low,coverage,Higher,Higher,Low,Moderate,15,0,0,35,9,Moderate
+2025-26,2025-12-31,FC Greater Boston Bolts,Northeast,132,67,10,47,89,61,78,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,42,11,Low
+2025-26,2025-12-31,FC Westchester,Northeast,132,44,11,33,60,37,45,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,27,7,Moderate
+2025-26,2025-12-31,Global Football Innovation Academy,Frontier,132,94,10,72,109,83,102,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,37,11,Low
+2025-26,2025-12-31,Hoosier Premier,Mid-America,132,80,10,58,101,71,94,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,43,14,Low
+2025-26,2025-12-31,Hoover-Vestavia Soccer,Southeast,132,125,12,118,129,124,128,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,11,3,Moderate
+2025-26,2025-12-31,Houston Rangers,Frontier,132,65,8,51,84,58,74,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,33,9,Low
+2025-26,2025-12-31,Huntsville City FC,Southeast,132,117,14,99,122,113,121,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,23,4,Moderate
+2025-26,2025-12-31,IMG,Florida,132,84,10,61,105,74,96,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,44,12,Low
+2025-26,2025-12-31,IdeaSport SA,Florida,132,68,11,49,87,60,74,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,38,8,Moderate
+2025-26,2025-12-31,Indy Eleven,Mid-America,132,46,13,35,68,39,55,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,33,9,Moderate
+2025-26,2025-12-31,Inter Atlanta FC,Southeast,132,54,15,41,69,46,60,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,28,8,Moderate
+2025-26,2025-12-31,Inter Miami CF,Florida,132,1,10,1,5,1,2,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,4,1,Moderate
+2025-26,2025-12-31,Intercontinental Football Academy of New England,Northeast,132,113,11,94,120,105,117,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,26,8,Moderate
+2025-26,2025-12-31,Ironbound Soccer Club,Northeast,132,114,9,93,121,102,118,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,28,12,Low
+2025-26,2025-12-31,Jacksonville FC,Florida,132,77,12,61,96,71,86,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,35,9,Moderate
+2025-26,2025-12-31,KSA,Southeast,132,128,15,121,130,125,129,Low,coverage,Higher,Higher,Low,Higher,12,0,0,9,3,Higher
+2025-26,2025-12-31,Keystone FC,Mid-Atlantic,132,87,12,63,105,78,99,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,42,12,Low
+2025-26,2025-12-31,LA Bulls,Southwest,132,115,12,98,120,106,118,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,22,9,Moderate
+2025-26,2025-12-31,LA Galaxy,Southwest,132,5,13,2,9,3,6,Low,coverage,Higher,Higher,Low,Higher,11,0,0,7,2,Higher
+2025-26,2025-12-31,Lamorinda Soccer Club,Northwest,132,127,10,122,129,126,128,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,7,1,Moderate
+2025-26,2025-12-31,Lanier Soccer Association,Southeast,132,70,12,54,86,64,77,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,32,7,Moderate
+2025-26,2025-12-31,Las Vegas Sports Academy,Southwest,132,76,16,61,92,72,84,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,31,8,Moderate
+2025-26,2025-12-31,Long Island Soccer Club,Northeast,132,63,10,43,79,53,69,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,36,10,Moderate
+2025-26,2025-12-31,Los Angeles Football Club,Southwest,132,29,17,18,39,23,32,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,21,6,Moderate
+2025-26,2025-12-31,Los Angeles Soccer Club,Southwest,132,17,14,10,31,12,22,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,21,5,Moderate
+2025-26,2025-12-31,Los Angeles Surf,Southwest,132,57,12,39,79,46,64,Low,"coverage, stability",Moderate,Higher,Low,Low,12,0,0,40,11,Low
+2025-26,2025-12-31,Lou Fusz Athletic,Mid-America,132,42,8,31,62,35,48,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,31,7,Low
+2025-26,2025-12-31,Metropolitan Oval,Northeast,132,116,10,99,121,113,119,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,22,3,Moderate
+2025-26,2025-12-31,Miami Futbol Academy Rush,Florida,132,95,12,76,107,89,100,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,31,6,Moderate
+2025-26,2025-12-31,Michigan Futbol Academy,Mid-America,132,53,12,36,81,45,63,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,45,10,Low
+2025-26,2025-12-31,Michigan Jaguars,Mid-America,132,32,11,19,45,29,35,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,26,3,Moderate
+2025-26,2025-12-31,Michigan Wolves,Mid-America,132,59,13,44,78,50,64,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,34,9,Moderate
+2025-26,2025-12-31,Midwest United FC,Mid-America,132,103,10,83,117,100,115,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,34,12,Low
+2025-26,2025-12-31,Modesto Ajax United,Northwest,132,19,9,12,34,12,25,Low,coverage,Moderate,Moderate,Low,Moderate,7,0,0,22,7,Moderate
+2025-26,2025-12-31,NEFC,Northeast,132,31,10,17,44,23,34,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,27,8,Moderate
+2025-26,2025-12-31,Napa United,Northwest,132,83,9,65,99,74,96,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,34,13,Low
+2025-26,2025-12-31,Nashville United Soccer Academy,Southeast,132,38,16,30,56,35,45,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,26,7,Moderate
+2025-26,2025-12-31,New England Revolution,Northeast,132,33,11,20,48,29,34,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,28,4,Moderate
+2025-26,2025-12-31,New York City FC,Northeast,132,12,11,7,27,9,18,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,20,6,Moderate
+2025-26,2025-12-31,New York Red Bulls,Northeast,132,16,11,9,30,11,22,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,21,6,Moderate
+2025-26,2025-12-31,New York SC,Northeast,132,14,9,10,30,11,21,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,20,7,Moderate
+2025-26,2025-12-31,Northern Virginia Alliance,Mid-Atlantic,132,27,12,16,39,17,29,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,23,10,Moderate
+2025-26,2025-12-31,Oakwood Soccer Club,Northeast,132,101,10,87,110,97,107,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,23,6,Moderate
+2025-26,2025-12-31,Orlando City SC,Florida,132,3,10,2,8,3,5,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,6,2,Moderate
+2025-26,2025-12-31,Orlando City Soccer School South,Florida,132,73,11,55,93,65,81,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,38,8,Moderate
+2025-26,2025-12-31,Orlando City Youth SC,Florida,132,112,12,91,118,103,116,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,27,9,Moderate
+2025-26,2025-12-31,PA Classics,Mid-Atlantic,132,96,11,73,112,87,104,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,39,9,Moderate
+2025-26,2025-12-31,Philadelphia Union,Mid-Atlantic,132,2,12,1,6,2,2,Low,coverage,Moderate,Higher,Low,Higher,11,0,0,5,0,Moderate
+2025-26,2025-12-31,Phoenix Rising FC,Southwest,132,92,14,69,110,84,100,Low,"coverage, stability",Higher,Higher,Low,Low,14,0,0,41,8,Low
+2025-26,2025-12-31,Players Development Academy,Mid-Atlantic,132,105,10,82,121,101,118,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,39,13,Low
+2025-26,2025-12-31,Queen City Mutiny FC,Southeast,132,28,12,16,38,19,31,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,22,9,Moderate
+2025-26,2025-12-31,RSL Arizona,Southwest,132,35,11,29,47,34,37,Low,coverage,Moderate,Higher,Low,Higher,11,0,0,18,2,Moderate
+2025-26,2025-12-31,RSL Arizona Mesa,Southwest,132,119,14,103,125,116,122,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,22,3,Moderate
+2025-26,2025-12-31,Real Futbol Academy,Mid-Atlantic,132,22,11,11,37,12,28,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,26,10,Moderate
+2025-26,2025-12-31,Rochester NY FC,Northeast,132,100,11,74,114,88,104,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,40,12,Low
+2025-26,2025-12-31,SC Del Sol,Southwest,132,129,12,122,131,127,129,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,9,2,Moderate
+2025-26,2025-12-31,SC Wave,Mid-America,132,99,8,78,108,87,102,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,30,12,Low
+2025-26,2025-12-31,Sacramento Republic FC,Northwest,132,8,11,4,14,6,9,Low,coverage,Moderate,Higher,Low,Higher,11,0,0,10,2,Moderate
+2025-26,2025-12-31,Sacramento United,Northwest,132,90,9,66,106,75,99,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,40,15,Low
+2025-26,2025-12-31,San Diego FC,Southwest,132,47,13,37,69,46,57,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,32,10,Moderate
+2025-26,2025-12-31,San Francisco Glens SC,Northwest,132,88,8,62,109,75,100,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,47,13,Low
+2025-26,2025-12-31,San Francisco Seals,Northwest,132,120,9,108,127,119,126,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,19,6,Moderate
+2025-26,2025-12-31,Santa Barbara Soccer Club,Southwest,132,93,10,73,106,86,100,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,33,7,Moderate
+2025-26,2025-12-31,Seacoast United,Northeast,132,82,10,60,103,72,94,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,43,12,Low
+2025-26,2025-12-31,Silicon Valley Soccer Academy,Northwest,132,7,9,4,12,6,8,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,8,1,Moderate
+2025-26,2025-12-31,SoCal Reds FC,Southwest,132,123,14,116,127,122,125,Low,coverage,Higher,Higher,Low,Higher,12,0,0,11,2,Higher
+2025-26,2025-12-31,Sockers FC Chicago,Mid-America,132,111,10,86,120,102,118,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,34,9,Moderate
+2025-26,2025-12-31,Sol SC Florida,Florida,132,86,14,71,100,78,94,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,29,8,Moderate
+2025-26,2025-12-31,South Florida Football Academy,Florida,132,21,13,14,29,17,24,Low,coverage,Higher,Higher,Low,Higher,13,0,0,15,4,Higher
+2025-26,2025-12-31,Southern Soccer Academy,Southeast,132,37,12,27,56,34,42,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,29,5,Moderate
+2025-26,2025-12-31,Sporting Athletic Club,Mid-Atlantic,132,69,11,56,83,64,75,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,27,6,Moderate
+2025-26,2025-12-31,Springfield SYC,Mid-Atlantic,132,48,13,38,66,44,57,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,28,9,Moderate
+2025-26,2025-12-31,St. Louis Scott Gallagher,Mid-America,132,6,8,2,14,2,8,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,12,4,Low
+2025-26,2025-12-31,Strikers FC,Southwest,132,15,15,9,29,11,18,Low,coverage,Higher,Higher,Low,Higher,12,0,0,20,4,Higher
+2025-26,2025-12-31,TSF Academy,Northeast,132,60,11,43,78,51,68,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,35,9,Moderate
+2025-26,2025-12-31,Tampa Bay United,Florida,132,55,13,43,71,46,63,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,28,9,Moderate
+2025-26,2025-12-31,The Football Academy,Mid-Atlantic,132,56,11,35,83,45,67,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,48,11,Low
+2025-26,2025-12-31,The Town FC Academy,Northwest,132,36,10,27,52,33,41,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,25,5,Moderate
+2025-26,2025-12-31,Total Futbol Academy,Southwest,132,9,13,6,16,8,10,Low,coverage,Higher,Higher,Low,Higher,13,0,0,10,1,Higher
+2025-26,2025-12-31,Triangle United Soccer Association,Southeast,132,122,15,113,127,120,125,Low,coverage,Higher,Higher,Low,Higher,12,0,0,14,3,Higher
+2025-26,2025-12-31,Tulsa Greenwood SC,Frontier,132,64,5,50,81,50,71,Very low,games,Very low,Low,Low,Low,5,0,0,31,14,Very low
+2025-26,2025-12-31,Valeo Futbol Club,Northeast,132,110,8,88,119,101,117,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,31,9,Low
+2025-26,2025-12-31,Vardar Soccer Club,Mid-America,132,89,14,69,104,81,99,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,35,10,Moderate
+2025-26,2025-12-31,Ventura County Fusion,Southwest,132,131,13,128,131,130,131,Low,coverage,Higher,Higher,Low,Higher,12,0,0,3,1,Higher
+2025-26,2025-12-31,Wake FC,Southeast,132,40,15,31,57,37,45,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,26,5,Moderate
+2025-26,2025-12-31,West Florida Flames,Florida,132,81,12,68,92,75,87,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,24,6,Moderate
+2025-26,2025-12-31,West Virginia Soccer,Mid-Atlantic,132,130,10,128,131,130,131,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,3,1,Moderate
+2025-26,2025-12-31,Weston FC,Florida,132,10,12,7,18,9,11,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,11,1,Moderate
+2025-26,2025-12-31,Woodside Soccer Club Crush,Northwest,132,108,8,91,118,101,117,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,27,9,Low
+2025-26,2026-02-15,AC River,Frontier,132,79,8,58,99,72,91,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,41,12,Low
+2025-26,2026-02-15,AFC Lightning,Southeast,132,39,14,30,61,36,47,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,31,8,Moderate
+2025-26,2026-02-15,ALBION SC Colorado,Frontier,132,34,6,19,52,19,37,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,33,15,Low
+2025-26,2026-02-15,ALBION SC Las Vegas,Southwest,132,47,20,33,61,38,47,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,28,9,Moderate
+2025-26,2026-02-15,ALBION SC Los Angeles,Southwest,132,27,18,17,40,26,33,Low,coverage,Higher,Higher,Low,Moderate,17,0,0,23,6,Moderate
+2025-26,2026-02-15,ALBION SC Merced,Northwest,132,83,11,61,102,75,89,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,41,8,Low
+2025-26,2026-02-15,ALBION SC San Diego,Southwest,132,104,17,88,114,101,109,Low,coverage,Higher,Higher,Low,Moderate,15,0,0,26,5,Moderate
+2025-26,2026-02-15,Achilles FC,Mid-Atlantic,132,124,14,119,127,123,126,Low,coverage,Higher,Higher,Low,Higher,12,0,0,8,2,Higher
+2025-26,2026-02-15,Alexandria SA,Mid-Atlantic,132,38,14,32,57,36,47,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,25,9,Moderate
+2025-26,2026-02-15,Athletum FC Academy,Florida,132,106,14,89,115,104,112,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,26,6,Moderate
+2025-26,2026-02-15,Atlanta United,Southeast,132,5,15,2,10,4,6,Low,coverage,Higher,Moderate,Low,Higher,9,0,0,8,1,Moderate
+2025-26,2026-02-15,Atletico Santa Rosa,Northwest,132,102,13,86,112,98,106,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,26,4,Moderate
+2025-26,2026-02-15,Austin FC,Frontier,132,19,9,10,35,10,24,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,25,9,Moderate
+2025-26,2026-02-15,Ballistic United,Northwest,132,76,10,62,92,70,87,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,30,11,Low
+2025-26,2026-02-15,Baltimore Armour,Mid-Atlantic,132,25,13,15,33,19,26,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,18,6,Moderate
+2025-26,2026-02-15,Bavarian United SC,Mid-America,132,109,8,88,118,104,118,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,30,9,Low
+2025-26,2026-02-15,Bayside FC,Northeast,132,125,8,120,129,124,129,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,9,4,Low
+2025-26,2026-02-15,Beachside of Connecticut,Northeast,132,24,11,14,35,16,26,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,21,8,Moderate
+2025-26,2026-02-15,Beadling SC,Mid-Atlantic,132,120,10,112,125,119,124,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,13,4,Moderate
+2025-26,2026-02-15,Bethesda SC,Mid-Atlantic,132,65,10,49,86,57,74,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,37,9,Moderate
+2025-26,2026-02-15,Blau Weiss Gottschee,Northeast,132,88,13,70,105,80,99,Low,"coverage, stability",Higher,Higher,Low,Low,13,0,0,35,11,Low
+2025-26,2026-02-15,Capital City SC,Frontier,132,117,10,103,120,110,118,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,17,7,Moderate
+2025-26,2026-02-15,Carolina Core FC,Southeast,132,23,15,14,34,20,26,Low,coverage,Higher,Higher,Low,Higher,11,0,0,20,3,Higher
+2025-26,2026-02-15,Cedar Stars Academy Bergen,Northeast,132,30,9,14,49,22,35,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,35,8,Moderate
+2025-26,2026-02-15,Cedar Stars Academy Monmouth,Mid-Atlantic,132,52,11,33,79,44,61,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,46,9,Low
+2025-26,2026-02-15,Chargers Soccer Club,Florida,132,132,13,132,132,132,132,Low,coverage,Higher,Higher,Low,Higher,12,0,0,0,0,Higher
+2025-26,2026-02-15,Charlotte Independence,Southeast,132,54,15,40,71,48,60,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,31,6,Moderate
+2025-26,2026-02-15,Chattanooga FC,Southeast,132,86,14,68,104,80,98,Low,"coverage, stability",Higher,Higher,Low,Low,11,0,0,36,12,Low
+2025-26,2026-02-15,Chicago FC United,Mid-America,132,50,8,33,74,39,67,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,41,17,Low
+2025-26,2026-02-15,Chula Vista FC,Southwest,132,29,18,19,38,26,33,Low,coverage,Higher,Higher,Low,Higher,13,0,0,19,4,Higher
+2025-26,2026-02-15,Cincinnati United Soccer Club,Mid-America,132,71,13,46,97,61,80,Low,"coverage, stability",Higher,Moderate,Low,Low,9,0,0,51,10,Low
+2025-26,2026-02-15,City SC San Diego,Southwest,132,73,19,54,91,63,79,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,37,10,Moderate
+2025-26,2026-02-15,City SC Southwest,Southwest,132,100,20,83,111,94,103,Low,coverage,Higher,Higher,Low,Moderate,15,0,0,28,6,Moderate
+2025-26,2026-02-15,Colorado Rapids,Frontier,132,81,10,56,102,72,96,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,46,15,Low
+2025-26,2026-02-15,Dallas Hornets,Frontier,132,97,10,76,112,90,107,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,36,10,Moderate
+2025-26,2026-02-15,De Anza Force,Northwest,132,72,10,50,96,59,82,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,46,13,Low
+2025-26,2026-02-15,Downtown United Soccer Club,Northeast,132,45,10,32,64,36,51,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,32,9,Moderate
+2025-26,2026-02-15,FA Euro New York,Northeast,132,110,10,88,119,104,118,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,31,8,Moderate
+2025-26,2026-02-15,FC Bay Area Surf,Northwest,132,9,11,6,18,7,10,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,12,2,Moderate
+2025-26,2026-02-15,FC Cincinnati,Mid-America,132,58,12,40,85,49,68,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,45,10,Low
+2025-26,2026-02-15,FC DELCO,Mid-Atlantic,132,40,11,28,66,36,49,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,38,9,Moderate
+2025-26,2026-02-15,FC Dallas,Frontier,132,17,10,11,27,11,19,Low,coverage,Moderate,Moderate,Low,Moderate,7,0,0,16,6,Moderate
+2025-26,2026-02-15,FC Golden State,Southwest,132,57,18,41,75,50,61,Low,coverage,Higher,Higher,Low,Moderate,16,0,0,34,7,Moderate
+2025-26,2026-02-15,FC Greater Boston Bolts,Northeast,132,64,10,45,88,60,78,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,43,14,Low
+2025-26,2026-02-15,FC Westchester,Northeast,132,44,11,33,59,36,47,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,26,8,Moderate
+2025-26,2026-02-15,Global Football Innovation Academy,Frontier,132,96,13,75,110,86,103,Low,coverage,Higher,Moderate,Low,Moderate,9,0,0,35,10,Moderate
+2025-26,2026-02-15,Hoosier Premier,Mid-America,132,82,10,57,101,71,92,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,44,11,Low
+2025-26,2026-02-15,Hoover-Vestavia Soccer,Southeast,132,126,15,121,129,125,129,Low,coverage,Higher,Higher,Low,Higher,11,0,0,8,3,Higher
+2025-26,2026-02-15,Houston Rangers,Frontier,132,67,8,51,85,59,75,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,34,8,Low
+2025-26,2026-02-15,Huntsville City FC,Southeast,132,118,15,99,122,113,119,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,23,5,Moderate
+2025-26,2026-02-15,IMG,Florida,132,80,15,59,100,74,86,Low,"coverage, stability",Higher,Higher,Low,Low,12,0,0,41,6,Low
+2025-26,2026-02-15,IdeaSport SA,Florida,132,74,13,56,89,64,77,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,33,10,Moderate
+2025-26,2026-02-15,Indy Eleven,Mid-America,132,48,13,36,69,38,54,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,33,10,Moderate
+2025-26,2026-02-15,Inter Atlanta FC,Southeast,132,51,16,39,66,47,56,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,27,5,Moderate
+2025-26,2026-02-15,Inter Miami CF,Florida,132,1,13,1,5,1,3,Low,coverage,Higher,Higher,Low,Higher,11,0,0,4,2,Higher
+2025-26,2026-02-15,Intercontinental Football Academy of New England,Northeast,132,113,11,93,120,106,118,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,27,7,Moderate
+2025-26,2026-02-15,Ironbound Soccer Club,Northeast,132,114,9,93,120,105,118,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,27,9,Moderate
+2025-26,2026-02-15,Jacksonville FC,Florida,132,68,15,53,84,62,75,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,31,7,Moderate
+2025-26,2026-02-15,KSA,Southeast,132,127,15,121,130,125,129,Low,coverage,Higher,Higher,Low,Higher,12,0,0,9,2,Higher
+2025-26,2026-02-15,Keystone FC,Mid-Atlantic,132,85,12,65,105,79,98,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,40,13,Low
+2025-26,2026-02-15,LA Bulls,Southwest,132,115,19,101,118,110,118,Low,coverage,Higher,Higher,Low,Higher,13,0,0,17,5,Higher
+2025-26,2026-02-15,LA Galaxy,Southwest,132,2,18,1,5,1,3,Low,coverage,Higher,Higher,Low,Higher,14,0,0,4,1,Higher
+2025-26,2026-02-15,Lamorinda Soccer Club,Northwest,132,128,11,123,129,125,129,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,6,3,Moderate
+2025-26,2026-02-15,Lanier Soccer Association,Southeast,132,70,12,53,84,62,75,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,31,8,Moderate
+2025-26,2026-02-15,Las Vegas Sports Academy,Southwest,132,78,19,62,95,75,84,Low,coverage,Higher,Higher,Low,Moderate,15,0,0,33,6,Moderate
+2025-26,2026-02-15,Long Island Soccer Club,Northeast,132,61,10,44,81,53,69,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,37,8,Moderate
+2025-26,2026-02-15,Los Angeles Football Club,Southwest,132,28,21,18,39,26,31,Low,coverage,Higher,Higher,Low,Moderate,15,0,0,21,3,Moderate
+2025-26,2026-02-15,Los Angeles Soccer Club,Southwest,132,14,17,8,27,10,19,Low,coverage,Higher,Higher,Low,Higher,14,0,0,19,5,Higher
+2025-26,2026-02-15,Los Angeles Surf,Southwest,132,56,16,41,76,48,61,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,35,8,Moderate
+2025-26,2026-02-15,Lou Fusz Athletic,Mid-America,132,42,8,31,63,36,49,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,32,7,Low
+2025-26,2026-02-15,Metropolitan Oval,Northeast,132,116,10,97,121,113,119,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,24,3,Moderate
+2025-26,2026-02-15,Miami Futbol Academy Rush,Florida,132,95,15,78,108,89,101,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,30,6,Moderate
+2025-26,2026-02-15,Michigan Futbol Academy,Mid-America,132,53,12,35,77,45,61,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,42,8,Low
+2025-26,2026-02-15,Michigan Jaguars,Mid-America,132,32,11,20,46,27,35,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,26,5,Moderate
+2025-26,2026-02-15,Michigan Wolves,Mid-America,132,59,13,43,77,52,62,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,34,7,Moderate
+2025-26,2026-02-15,Midwest United FC,Mid-America,132,105,10,82,117,99,115,Low,coverage,Moderate,Moderate,Low,Moderate,7,0,0,35,10,Moderate
+2025-26,2026-02-15,Modesto Ajax United,Northwest,132,13,11,8,26,10,19,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,18,6,Moderate
+2025-26,2026-02-15,NEFC,Northeast,132,31,10,16,44,22,35,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,28,9,Moderate
+2025-26,2026-02-15,Napa United,Northwest,132,77,11,61,96,72,87,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,35,10,Moderate
+2025-26,2026-02-15,Nashville United Soccer Academy,Southeast,132,43,17,33,60,37,48,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,27,6,Moderate
+2025-26,2026-02-15,New England Revolution,Northeast,132,33,11,20,45,27,35,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,25,6,Moderate
+2025-26,2026-02-15,New York City FC,Northeast,132,12,11,7,27,9,19,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,20,7,Moderate
+2025-26,2026-02-15,New York Red Bulls,Northeast,132,18,11,9,31,10,21,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,22,8,Moderate
+2025-26,2026-02-15,New York SC,Northeast,132,16,9,10,30,10,20,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,20,6,Moderate
+2025-26,2026-02-15,Northern Virginia Alliance,Mid-Atlantic,132,26,12,16,37,19,29,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,21,7,Moderate
+2025-26,2026-02-15,Oakwood Soccer Club,Northeast,132,103,10,86,111,97,108,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,25,6,Moderate
+2025-26,2026-02-15,Orlando City SC,Florida,132,4,14,2,7,4,4,Low,coverage,Higher,Higher,Low,Higher,11,0,0,5,0,Higher
+2025-26,2026-02-15,Orlando City Soccer School South,Florida,132,63,14,49,84,58,71,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,35,8,Moderate
+2025-26,2026-02-15,Orlando City Youth SC,Florida,132,108,15,94,117,105,115,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,23,7,Moderate
+2025-26,2026-02-15,PA Classics,Mid-Atlantic,132,94,11,74,111,85,105,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,37,11,Low
+2025-26,2026-02-15,Philadelphia Union,Mid-Atlantic,132,3,12,1,6,1,4,Low,coverage,Moderate,Higher,Low,Higher,11,0,0,5,2,Moderate
+2025-26,2026-02-15,Phoenix Rising FC,Southwest,132,91,21,74,109,87,100,Low,coverage,Higher,Higher,Low,Moderate,16,0,0,35,9,Moderate
+2025-26,2026-02-15,Players Development Academy,Mid-Atlantic,132,107,10,82,120,101,118,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,38,11,Low
+2025-26,2026-02-15,Queen City Mutiny FC,Southeast,132,20,14,13,34,18,25,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,21,5,Moderate
+2025-26,2026-02-15,RSL Arizona,Southwest,132,35,15,26,43,32,35,Low,coverage,Higher,Higher,Low,Higher,15,0,0,17,3,Higher
+2025-26,2026-02-15,RSL Arizona Mesa,Southwest,132,121,19,113,127,119,124,Low,coverage,Higher,Higher,Low,Higher,16,0,0,14,3,Higher
+2025-26,2026-02-15,Real Futbol Academy,Mid-Atlantic,132,21,11,11,37,12,26,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,26,9,Moderate
+2025-26,2026-02-15,Rochester NY FC,Northeast,132,99,11,75,114,87,106,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,39,12,Low
+2025-26,2026-02-15,SC Del Sol,Southwest,132,129,17,121,130,127,129,Low,coverage,Higher,Higher,Low,Higher,12,0,0,9,2,Higher
+2025-26,2026-02-15,SC Wave,Mid-America,132,98,8,78,110,85,104,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,32,13,Low
+2025-26,2026-02-15,Sacramento Republic FC,Northwest,132,7,11,4,15,6,9,Low,coverage,Moderate,Higher,Low,Higher,11,0,0,11,2,Moderate
+2025-26,2026-02-15,Sacramento United,Northwest,132,75,11,54,94,62,84,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,40,13,Low
+2025-26,2026-02-15,San Diego FC,Southwest,132,46,18,34,61,38,47,Low,coverage,Higher,Higher,Low,Moderate,16,0,0,27,8,Moderate
+2025-26,2026-02-15,San Francisco Glens SC,Northwest,132,92,10,70,111,84,103,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,41,11,Low
+2025-26,2026-02-15,San Francisco Seals,Northwest,132,123,10,112,128,120,129,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,16,6,Moderate
+2025-26,2026-02-15,Santa Barbara Soccer Club,Southwest,132,93,17,74,109,88,103,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,35,10,Moderate
+2025-26,2026-02-15,Seacoast United,Northeast,132,84,10,61,104,75,91,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,43,9,Low
+2025-26,2026-02-15,Silicon Valley Soccer Academy,Northwest,132,8,11,5,18,6,9,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,13,2,Moderate
+2025-26,2026-02-15,SoCal Reds FC,Southwest,132,119,20,110,123,119,121,Low,coverage,Higher,Higher,Low,Higher,16,0,0,13,2,Higher
+2025-26,2026-02-15,Sockers FC Chicago,Mid-America,132,112,10,85,120,104,118,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,35,8,Moderate
+2025-26,2026-02-15,Sol SC Florida,Florida,132,90,16,76,104,86,100,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,28,10,Moderate
+2025-26,2026-02-15,South Florida Football Academy,Florida,132,22,16,16,32,19,26,Low,coverage,Higher,Higher,Low,Higher,14,0,0,16,4,Higher
+2025-26,2026-02-15,Southern Soccer Academy,Southeast,132,36,12,26,57,33,41,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,31,5,Moderate
+2025-26,2026-02-15,Sporting Athletic Club,Mid-Atlantic,132,69,11,54,83,62,75,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,29,7,Moderate
+2025-26,2026-02-15,Springfield SYC,Mid-Atlantic,132,49,13,38,67,43,57,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,29,8,Moderate
+2025-26,2026-02-15,St. Louis Scott Gallagher,Mid-America,132,6,8,2,13,3,7,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,11,3,Low
+2025-26,2026-02-15,Strikers FC,Southwest,132,15,20,9,25,10,18,Low,coverage,Higher,Higher,Low,Higher,15,0,0,16,5,Higher
+2025-26,2026-02-15,TSF Academy,Northeast,132,60,11,43,79,52,68,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,36,8,Moderate
+2025-26,2026-02-15,Tampa Bay United,Florida,132,62,18,52,78,60,69,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,26,7,Moderate
+2025-26,2026-02-15,The Football Academy,Mid-Atlantic,132,55,11,36,82,46,65,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,46,10,Low
+2025-26,2026-02-15,The Town FC Academy,Northwest,132,41,11,31,60,36,47,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,29,6,Moderate
+2025-26,2026-02-15,Total Futbol Academy,Southwest,132,11,18,8,25,10,15,Low,coverage,Higher,Higher,Low,Higher,15,0,0,17,4,Higher
+2025-26,2026-02-15,Triangle United Soccer Association,Southeast,132,122,15,114,126,120,124,Low,coverage,Higher,Higher,Low,Higher,12,0,0,12,2,Higher
+2025-26,2026-02-15,Tulsa Greenwood SC,Frontier,132,66,6,53,82,58,74,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,29,8,Low
+2025-26,2026-02-15,Valeo Futbol Club,Northeast,132,111,8,89,120,103,118,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,31,8,Low
+2025-26,2026-02-15,Vardar Soccer Club,Mid-America,132,87,14,69,105,82,98,Low,"coverage, stability",Higher,Higher,Low,Low,11,0,0,36,11,Low
+2025-26,2026-02-15,Ventura County Fusion,Southwest,132,131,19,129,131,131,131,Low,coverage,Higher,Higher,Low,Higher,15,0,0,2,0,Higher
+2025-26,2026-02-15,Wake FC,Southeast,132,37,16,29,54,36,40,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,25,3,Moderate
+2025-26,2026-02-15,West Florida Flames,Florida,132,89,15,76,99,85,94,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,23,5,Moderate
+2025-26,2026-02-15,West Virginia Soccer,Mid-Atlantic,132,130,10,128,131,130,130,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,3,0,Moderate
+2025-26,2026-02-15,Weston FC,Florida,132,10,16,8,19,10,10,Low,coverage,Higher,Higher,Low,Higher,13,0,0,11,0,Higher
+2025-26,2026-02-15,Woodside Soccer Club Crush,Northwest,132,101,10,76,115,90,115,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,39,14,Low
+2025-26,2026-03-15,AC River,Frontier,132,70,11,51,95,64,83,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,44,13,Low
+2025-26,2026-03-15,AFC Lightning,Southeast,132,65,20,50,83,61,68,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,33,4,Moderate
+2025-26,2026-03-15,ALBION SC Colorado,Frontier,132,33,11,22,50,28,38,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,28,5,Moderate
+2025-26,2026-03-15,ALBION SC Las Vegas,Southwest,132,59,24,44,73,56,61,Low,coverage,Higher,Higher,Low,Moderate,16,0,0,29,3,Moderate
+2025-26,2026-03-15,ALBION SC Los Angeles,Southwest,132,35,24,26,52,32,42,Low,coverage,Higher,Higher,Low,Moderate,20,0,0,26,7,Moderate
+2025-26,2026-03-15,ALBION SC Merced,Northwest,132,84,14,68,102,80,93,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,34,9,Moderate
+2025-26,2026-03-15,ALBION SC San Diego,Southwest,132,98,22,84,108,93,102,Low,coverage,Higher,Higher,Low,Moderate,18,0,0,24,5,Moderate
+2025-26,2026-03-15,Achilles FC,Mid-Atlantic,132,125,16,121,127,124,126,Low,coverage,Higher,Higher,Low,Higher,13,0,0,6,1,Higher
+2025-26,2026-03-15,Alexandria SA,Mid-Atlantic,132,38,19,29,53,34,43,Low,coverage,Higher,Higher,Low,Moderate,15,0,0,24,5,Moderate
+2025-26,2026-03-15,Athletum FC Academy,Florida,132,109,20,96,117,104,113,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,21,5,Moderate
+2025-26,2026-03-15,Atlanta United,Southeast,132,3,22,1,5,1,3,Low,coverage,Higher,Higher,Low,Higher,14,0,0,4,2,Higher
+2025-26,2026-03-15,Atletico Santa Rosa,Northwest,132,94,15,78,107,90,102,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,29,8,Moderate
+2025-26,2026-03-15,Austin FC,Frontier,132,29,13,17,47,20,31,Low,coverage,Higher,Moderate,Low,Moderate,9,0,0,30,9,Moderate
+2025-26,2026-03-15,Ballistic United,Northwest,132,69,11,57,87,63,82,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,30,13,Low
+2025-26,2026-03-15,Baltimore Armour,Mid-Atlantic,132,23,17,17,34,19,26,Low,coverage,Higher,Higher,Low,Higher,12,0,0,17,4,Higher
+2025-26,2026-03-15,Bavarian United SC,Mid-America,132,113,12,99,119,110,119,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,20,6,Moderate
+2025-26,2026-03-15,Bayside FC,Northeast,132,117,11,97,124,110,122,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,27,7,Moderate
+2025-26,2026-03-15,Beachside of Connecticut,Northeast,132,19,13,14,32,17,22,Low,coverage,Higher,Higher,Low,Higher,13,0,0,18,3,Higher
+2025-26,2026-03-15,Beadling SC,Mid-Atlantic,132,122,15,113,125,121,123,Low,coverage,Higher,Higher,Low,Higher,12,0,0,12,1,Higher
+2025-26,2026-03-15,Bethesda SC,Mid-Atlantic,132,74,15,59,93,69,83,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,34,9,Moderate
+2025-26,2026-03-15,Blau Weiss Gottschee,Northeast,132,81,15,63,99,70,91,Low,"coverage, stability",Higher,Higher,Low,Low,15,0,0,36,11,Low
+2025-26,2026-03-15,Capital City SC,Frontier,132,119,12,109,122,114,120,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,13,5,Moderate
+2025-26,2026-03-15,Carolina Core FC,Southeast,132,17,21,12,25,15,18,Low,coverage,Higher,Higher,Low,Higher,13,0,0,13,2,Higher
+2025-26,2026-03-15,Cedar Stars Academy Bergen,Northeast,132,28,11,16,45,20,31,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,29,8,Moderate
+2025-26,2026-03-15,Cedar Stars Academy Monmouth,Mid-Atlantic,132,45,13,27,65,34,49,Low,"coverage, stability",Higher,Higher,Low,Low,11,0,0,38,11,Low
+2025-26,2026-03-15,Chargers Soccer Club,Florida,132,132,17,131,132,132,132,Low,coverage,Higher,Higher,Low,Higher,13,0,0,1,0,Higher
+2025-26,2026-03-15,Charlotte Independence,Southeast,132,52,21,39,66,48,55,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,27,4,Moderate
+2025-26,2026-03-15,Chattanooga FC,Southeast,132,92,19,73,106,85,100,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,33,8,Moderate
+2025-26,2026-03-15,Chicago FC United,Mid-America,132,63,11,45,85,59,78,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,40,15,Low
+2025-26,2026-03-15,Chula Vista FC,Southwest,132,37,25,28,49,34,43,Low,coverage,Higher,Higher,Low,Moderate,18,0,0,21,6,Moderate
+2025-26,2026-03-15,Cincinnati United Soccer Club,Mid-America,132,50,16,30,73,44,58,Low,"coverage, stability",Higher,Higher,Low,Low,11,0,0,43,8,Low
+2025-26,2026-03-15,City SC San Diego,Southwest,132,71,24,59,92,69,81,Low,coverage,Higher,Higher,Low,Moderate,17,0,0,33,10,Moderate
+2025-26,2026-03-15,City SC Southwest,Southwest,132,96,23,79,108,93,102,Low,coverage,Higher,Higher,Low,Moderate,17,0,0,29,6,Moderate
+2025-26,2026-03-15,Colorado Rapids,Frontier,132,90,12,68,107,83,102,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,39,12,Low
+2025-26,2026-03-15,Dallas Hornets,Frontier,132,99,10,76,111,92,107,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,35,8,Moderate
+2025-26,2026-03-15,De Anza Force,Northwest,132,78,13,57,100,68,83,Low,"coverage, stability",Higher,Higher,Low,Low,11,0,0,43,10,Low
+2025-26,2026-03-15,Downtown United Soccer Club,Northeast,132,41,11,28,58,32,47,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,30,9,Moderate
+2025-26,2026-03-15,FA Euro New York,Northeast,132,110,12,91,119,104,118,Low,coverage,Moderate,Higher,Low,Moderate,12,0,0,28,8,Moderate
+2025-26,2026-03-15,FC Bay Area Surf,Northwest,132,14,15,8,23,10,16,Low,coverage,Higher,Higher,Low,Higher,12,0,0,15,4,Higher
+2025-26,2026-03-15,FC Cincinnati,Mid-America,132,57,15,40,75,51,63,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,35,6,Moderate
+2025-26,2026-03-15,FC DELCO,Mid-Atlantic,132,40,15,26,60,32,48,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,34,8,Moderate
+2025-26,2026-03-15,FC Dallas,Frontier,132,15,12,11,24,14,18,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,13,3,Moderate
+2025-26,2026-03-15,FC Golden State,Southwest,132,58,23,44,74,56,61,Low,coverage,Higher,Higher,Low,Moderate,19,0,0,30,3,Moderate
+2025-26,2026-03-15,FC Greater Boston Bolts,Northeast,132,56,11,37,80,48,66,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,43,10,Low
+2025-26,2026-03-15,FC Westchester,Northeast,132,47,11,32,62,36,52,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,30,11,Low
+2025-26,2026-03-15,Global Football Innovation Academy,Frontier,132,100,14,80,110,93,103,Low,coverage,Higher,Moderate,Low,Moderate,9,0,0,30,7,Moderate
+2025-26,2026-03-15,Hoosier Premier,Mid-America,132,87,13,67,105,82,102,Low,"coverage, stability",Higher,Higher,Low,Low,10,0,0,38,15,Low
+2025-26,2026-03-15,Hoover-Vestavia Soccer,Southeast,132,127,22,123,129,127,128,Low,coverage,Higher,Higher,Low,Higher,14,0,0,6,1,Higher
+2025-26,2026-03-15,Houston Rangers,Frontier,132,64,11,51,79,60,68,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,28,4,Moderate
+2025-26,2026-03-15,Huntsville City FC,Southeast,132,114,20,101,121,111,120,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,20,6,Moderate
+2025-26,2026-03-15,IMG,Florida,132,77,20,60,92,68,82,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,32,9,Moderate
+2025-26,2026-03-15,IdeaSport SA,Florida,132,72,18,61,90,69,80,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,29,8,Moderate
+2025-26,2026-03-15,Indy Eleven,Mid-America,132,51,15,36,71,44,56,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,35,7,Moderate
+2025-26,2026-03-15,Inter Atlanta FC,Southeast,132,43,22,32,55,36,47,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,23,7,Moderate
+2025-26,2026-03-15,Inter Miami CF,Florida,132,5,19,4,11,5,6,Low,coverage,Higher,Higher,Low,Higher,13,0,0,7,1,Higher
+2025-26,2026-03-15,Intercontinental Football Academy of New England,Northeast,132,111,13,96,120,107,119,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,24,8,Moderate
+2025-26,2026-03-15,Ironbound Soccer Club,Northeast,132,116,11,99,122,110,120,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,23,6,Moderate
+2025-26,2026-03-15,Jacksonville FC,Florida,132,68,21,55,84,64,71,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,29,4,Moderate
+2025-26,2026-03-15,KSA,Southeast,132,128,19,122,129,127,129,Low,coverage,Higher,Higher,Low,Higher,14,0,0,7,1,Higher
+2025-26,2026-03-15,Keystone FC,Mid-Atlantic,132,86,16,67,104,83,95,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,37,9,Moderate
+2025-26,2026-03-15,LA Bulls,Southwest,132,103,24,90,112,102,105,Low,coverage,Higher,Higher,Low,Moderate,16,0,0,22,2,Moderate
+2025-26,2026-03-15,LA Galaxy,Southwest,132,2,25,1,4,1,3,Low,coverage,Higher,Higher,Low,Higher,19,0,0,3,1,Higher
+2025-26,2026-03-15,Lamorinda Soccer Club,Northwest,132,124,15,114,128,123,127,Low,coverage,Higher,Higher,Low,Higher,11,0,0,14,3,Higher
+2025-26,2026-03-15,Lanier Soccer Association,Southeast,132,76,18,62,90,69,82,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,28,7,Moderate
+2025-26,2026-03-15,Las Vegas Sports Academy,Southwest,132,83,20,67,97,81,89,Low,coverage,Higher,Higher,Low,Moderate,16,0,0,30,6,Moderate
+2025-26,2026-03-15,Long Island Soccer Club,Northeast,132,60,11,44,78,56,67,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,34,7,Moderate
+2025-26,2026-03-15,Los Angeles Football Club,Southwest,132,30,26,21,41,26,30,Low,coverage,Higher,Higher,Low,Higher,19,0,0,20,4,Higher
+2025-26,2026-03-15,Los Angeles Soccer Club,Southwest,132,13,22,6,20,7,13,Low,coverage,Higher,Higher,Low,Moderate,19,0,0,14,6,Moderate
+2025-26,2026-03-15,Los Angeles Surf,Southwest,132,55,23,40,69,48,57,Low,coverage,Higher,Higher,Low,Moderate,18,0,0,29,7,Moderate
+2025-26,2026-03-15,Lou Fusz Athletic,Mid-America,132,32,10,24,52,28,38,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,28,6,Moderate
+2025-26,2026-03-15,Metropolitan Oval,Northeast,132,105,12,87,117,103,113,Low,coverage,Moderate,Higher,Low,Moderate,12,0,0,30,8,Moderate
+2025-26,2026-03-15,Miami Futbol Academy Rush,Florida,132,82,18,65,97,77,86,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,32,5,Moderate
+2025-26,2026-03-15,Michigan Futbol Academy,Mid-America,132,54,15,34,74,46,59,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,40,8,Moderate
+2025-26,2026-03-15,Michigan Jaguars,Mid-America,132,31,16,21,50,27,35,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,29,4,Moderate
+2025-26,2026-03-15,Michigan Wolves,Mid-America,132,67,14,51,86,60,70,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,35,7,Moderate
+2025-26,2026-03-15,Midwest United FC,Mid-America,132,108,13,89,119,104,116,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,30,8,Moderate
+2025-26,2026-03-15,Modesto Ajax United,Northwest,132,18,15,10,27,15,19,Low,coverage,Higher,Higher,Low,Higher,10,0,0,17,3,Higher
+2025-26,2026-03-15,NEFC,Northeast,132,25,13,14,40,19,30,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,26,6,Moderate
+2025-26,2026-03-15,Napa United,Northwest,132,88,15,71,104,83,96,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,33,8,Moderate
+2025-26,2026-03-15,Nashville United Soccer Academy,Southeast,132,46,20,34,59,41,48,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,25,5,Moderate
+2025-26,2026-03-15,New England Revolution,Northeast,132,49,14,35,69,44,55,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,34,6,Moderate
+2025-26,2026-03-15,New York City FC,Northeast,132,10,13,5,20,6,13,Low,coverage,Higher,Higher,Low,Higher,13,0,0,15,4,Higher
+2025-26,2026-03-15,New York Red Bulls,Northeast,132,16,12,8,27,13,18,Low,coverage,Moderate,Higher,Low,Higher,12,0,0,19,3,Moderate
+2025-26,2026-03-15,New York SC,Northeast,132,20,11,13,38,15,28,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,25,8,Moderate
+2025-26,2026-03-15,Northern Virginia Alliance,Mid-Atlantic,132,24,15,15,39,19,28,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,24,5,Moderate
+2025-26,2026-03-15,Oakwood Soccer Club,Northeast,132,101,13,86,108,93,103,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,22,8,Moderate
+2025-26,2026-03-15,Orlando City SC,Florida,132,1,19,1,4,1,3,Low,coverage,Higher,Higher,Low,Higher,14,0,0,3,2,Higher
+2025-26,2026-03-15,Orlando City Soccer School South,Florida,132,73,19,61,92,69,80,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,31,7,Moderate
+2025-26,2026-03-15,Orlando City Youth SC,Florida,132,115,20,104,121,112,119,Low,coverage,Higher,Higher,Low,Higher,14,0,0,17,4,Higher
+2025-26,2026-03-15,PA Classics,Mid-Atlantic,132,93,15,74,108,86,102,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,34,9,Moderate
+2025-26,2026-03-15,Philadelphia Union,Mid-Atlantic,132,4,16,2,9,4,4,Low,coverage,Higher,Higher,Low,Higher,12,0,0,7,0,Higher
+2025-26,2026-03-15,Phoenix Rising FC,Southwest,132,97,25,80,109,93,103,Low,coverage,Higher,Higher,Low,Moderate,19,0,0,29,6,Moderate
+2025-26,2026-03-15,Players Development Academy,Mid-Atlantic,132,112,13,92,122,107,120,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,30,8,Moderate
+2025-26,2026-03-15,Queen City Mutiny FC,Southeast,132,26,19,18,35,20,28,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,17,6,Moderate
+2025-26,2026-03-15,RSL Arizona,Southwest,132,27,22,19,36,23,29,Low,coverage,Higher,Higher,Low,Higher,19,0,0,17,4,Higher
+2025-26,2026-03-15,RSL Arizona Mesa,Southwest,132,126,25,119,128,124,127,Low,coverage,Higher,Higher,Low,Higher,20,0,0,9,2,Higher
+2025-26,2026-03-15,Real Futbol Academy,Mid-Atlantic,132,21,15,13,37,19,28,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,24,7,Moderate
+2025-26,2026-03-15,Rochester NY FC,Northeast,132,106,14,89,119,103,111,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,30,5,Moderate
+2025-26,2026-03-15,SC Del Sol,Southwest,132,129,24,125,130,129,129,Low,coverage,Higher,Higher,Low,Higher,17,0,0,5,0,Higher
+2025-26,2026-03-15,SC Wave,Mid-America,132,91,10,74,105,83,97,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,31,8,Moderate
+2025-26,2026-03-15,Sacramento Republic FC,Northwest,132,7,15,5,17,6,9,Low,coverage,Higher,Higher,Low,Higher,13,0,0,12,2,Higher
+2025-26,2026-03-15,Sacramento United,Northwest,132,80,15,59,98,68,84,Low,"coverage, stability",Higher,Higher,Low,Low,12,0,0,39,12,Low
+2025-26,2026-03-15,San Diego FC,Southwest,132,44,23,32,57,39,48,Low,coverage,Higher,Higher,Low,Moderate,18,0,0,25,5,Moderate
+2025-26,2026-03-15,San Francisco Glens SC,Northwest,132,79,13,60,98,69,84,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,38,10,Moderate
+2025-26,2026-03-15,San Francisco Seals,Northwest,132,123,13,111,128,122,127,Low,coverage,Higher,Higher,Low,Higher,11,0,0,17,4,Higher
+2025-26,2026-03-15,Santa Barbara Soccer Club,Southwest,132,102,21,81,110,96,104,Low,coverage,Higher,Higher,Low,Moderate,15,0,0,29,6,Moderate
+2025-26,2026-03-15,Seacoast United,Northeast,132,85,12,65,105,81,95,Low,coverage,Moderate,Higher,Low,Moderate,12,0,0,40,10,Moderate
+2025-26,2026-03-15,Silicon Valley Soccer Academy,Northwest,132,9,14,6,18,6,13,Low,coverage,Higher,Higher,Low,Higher,11,0,0,12,4,Higher
+2025-26,2026-03-15,SoCal Reds FC,Southwest,132,118,25,107,121,114,119,Low,coverage,Higher,Higher,Low,Higher,18,0,0,14,4,Higher
+2025-26,2026-03-15,Sockers FC Chicago,Mid-America,132,107,12,86,119,103,116,Low,coverage,Moderate,Higher,Low,Moderate,12,0,0,33,9,Moderate
+2025-26,2026-03-15,Sol SC Florida,Florida,132,75,22,61,90,69,81,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,29,6,Moderate
+2025-26,2026-03-15,South Florida Football Academy,Florida,132,22,21,17,31,19,24,Low,coverage,Higher,Higher,Low,Higher,14,0,0,14,3,Higher
+2025-26,2026-03-15,Southern Soccer Academy,Southeast,132,34,19,26,49,31,38,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,23,4,Moderate
+2025-26,2026-03-15,Sporting Athletic Club,Mid-Atlantic,132,66,16,55,77,62,68,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,22,4,Moderate
+2025-26,2026-03-15,Springfield SYC,Mid-Atlantic,132,42,17,30,56,35,47,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,26,7,Moderate
+2025-26,2026-03-15,St. Louis Scott Gallagher,Mid-America,132,6,11,4,14,5,8,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,10,2,Moderate
+2025-26,2026-03-15,Strikers FC,Southwest,132,8,26,5,15,6,10,Low,coverage,Higher,Higher,Low,Higher,17,0,0,10,2,Higher
+2025-26,2026-03-15,TSF Academy,Northeast,132,62,13,47,79,56,68,Low,coverage,Higher,Higher,Low,Moderate,13,0,0,32,6,Moderate
+2025-26,2026-03-15,Tampa Bay United,Florida,132,61,23,50,73,58,62,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,23,3,Moderate
+2025-26,2026-03-15,The Football Academy,Mid-Atlantic,132,48,15,32,68,38,55,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,36,10,Moderate
+2025-26,2026-03-15,The Town FC Academy,Northwest,132,36,14,27,52,32,42,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,25,6,Moderate
+2025-26,2026-03-15,Total Futbol Academy,Southwest,132,12,23,6,20,7,13,Low,coverage,Higher,Higher,Low,Higher,16,0,0,14,5,Higher
+2025-26,2026-03-15,Triangle United Soccer Association,Southeast,132,121,19,112,125,120,122,Low,coverage,Higher,Higher,Low,Higher,14,0,0,13,1,Higher
+2025-26,2026-03-15,Tulsa Greenwood SC,Frontier,132,53,10,40,66,48,60,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,26,7,Moderate
+2025-26,2026-03-15,Valeo Futbol Club,Northeast,132,120,9,100,126,111,122,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,26,9,Moderate
+2025-26,2026-03-15,Vardar Soccer Club,Mid-America,132,89,15,70,105,83,99,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,35,10,Moderate
+2025-26,2026-03-15,Ventura County Fusion,Southwest,132,130,23,129,131,130,130,Low,coverage,Higher,Higher,Low,Higher,17,0,0,2,0,Higher
+2025-26,2026-03-15,Wake FC,Southeast,132,39,21,31,53,36,44,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,22,5,Moderate
+2025-26,2026-03-15,West Florida Flames,Florida,132,95,20,83,103,93,102,Low,coverage,Higher,Higher,Low,Moderate,14,0,0,20,7,Moderate
+2025-26,2026-03-15,West Virginia Soccer,Mid-Atlantic,132,131,14,130,132,131,131,Low,coverage,Higher,Higher,Low,Higher,11,0,0,2,0,Higher
+2025-26,2026-03-15,Weston FC,Florida,132,11,19,7,16,7,13,Low,coverage,Higher,Higher,Low,Higher,14,0,0,9,4,Higher
+2025-26,2026-03-15,Woodside Soccer Club Crush,Northwest,132,104,13,85,117,101,113,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,32,9,Moderate
+2026-27,2026-10-18,AC Grand Rapids,Mid-America,134,28,8,14,52,16,42,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,38,14,Low
+2026-27,2026-10-18,AC River,Frontier,134,115,6,95,125,104,124,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,30,11,Low
+2026-27,2026-10-18,AFC Lightning,Southeast,134,103,7,85,119,96,120,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,34,17,Low
+2026-27,2026-10-18,ALBION SC Colorado,Frontier,134,70,6,42,89,50,80,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,47,20,Low
+2026-27,2026-10-18,ALBION SC Merced,Northwest,134,54,5,36,76,42,72,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,40,18,Very low
+2026-27,2026-10-18,ALBION SC San Diego,Southwest,134,86,6,64,101,77,95,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,37,9,Low
+2026-27,2026-10-18,Achilles FC,Mid-Atlantic,134,134,4,126,134,133,133,Very low,games,Very low,Low,Low,Higher,4,0,0,8,1,Very low
+2026-27,2026-10-18,Albion SC Las Vegas,Southwest,134,96,9,84,111,95,105,Low,coverage,Moderate,Moderate,Low,Moderate,7,0,0,27,9,Moderate
+2026-27,2026-10-18,Albion SC Los Angeles,Southwest,134,81,6,57,96,72,93,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,39,12,Low
+2026-27,2026-10-18,Alexandria SA,Mid-Atlantic,134,57,7,31,85,42,73,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,54,16,Low
+2026-27,2026-10-18,Athletum FC Academy,Florida,134,65,4,31,91,44,85,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,60,21,Very low
+2026-27,2026-10-18,Atlanta United,Southeast,134,1,7,1,3,1,2,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,2,1,Low
+2026-27,2026-10-18,Atletico Santa Rosa,Northwest,134,111,5,100,119,106,117,Very low,games,Very low,Low,Low,Moderate,5,0,0,19,6,Very low
+2026-27,2026-10-18,Austin FC,Frontier,134,22,4,15,33,22,29,Very low,"games, opponents",Very low,Very low,Low,Moderate,3,0,0,18,7,Very low
+2026-27,2026-10-18,Ballistic United,Northwest,134,98,3,88,112,93,105,Very low,"games, opponents",Very low,Very low,Low,Moderate,3,0,0,24,7,Very low
+2026-27,2026-10-18,Baltimore Armour,Mid-Atlantic,134,55,7,32,79,43,68,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,47,13,Low
+2026-27,2026-10-18,Bavarian United SC,Mid-America,134,130,7,124,133,128,132,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,9,2,Low
+2026-27,2026-10-18,Bayside FC,Northeast,134,29,4,19,45,27,42,Very low,games,Very low,Low,Low,Low,4,0,0,26,13,Very low
+2026-27,2026-10-18,Beachside of Connecticut,Northeast,134,62,6,42,82,47,75,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,40,15,Low
+2026-27,2026-10-18,Beadling SC,Mid-Atlantic,134,99,7,84,118,95,110,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,34,11,Low
+2026-27,2026-10-18,Bethesda SC,Mid-Atlantic,134,97,6,85,112,93,107,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,27,10,Low
+2026-27,2026-10-18,Blau Weiss Gottschee,Northeast,134,82,6,62,96,78,94,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,34,12,Low
+2026-27,2026-10-18,Capital City SC,Frontier,134,132,5,123,133,126,132,Very low,games,Very low,Low,Low,Moderate,4,0,0,10,6,Very low
+2026-27,2026-10-18,Carolina Core FC,Southeast,134,42,7,21,68,25,47,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,47,17,Low
+2026-27,2026-10-18,Cedar Stars Academy Bergen,Northeast,134,80,6,52,98,65,90,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,46,15,Low
+2026-27,2026-10-18,Cedar Stars Academy Monmouth,Mid-Atlantic,134,124,6,104,132,107,128,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,28,17,Low
+2026-27,2026-10-18,Charlotte Independence Soccer Club,Southeast,134,48,7,31,72,41,64,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,41,16,Low
+2026-27,2026-10-18,Chattanooga FC,Southeast,134,90,7,71,99,81,92,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,28,9,Low
+2026-27,2026-10-18,Chicago FC United,Mid-America,134,72,7,48,86,56,82,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,38,16,Low
+2026-27,2026-10-18,Chula Vista FC,Southwest,134,43,5,23,68,30,54,Very low,games,Very low,Low,Low,Low,5,0,0,45,13,Very low
+2026-27,2026-10-18,Cincinnati United Soccer Club,Mid-America,134,77,8,47,97,65,90,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,50,13,Low
+2026-27,2026-10-18,City SC - San Diego,Southwest,134,49,9,29,74,42,64,Low,"opponents, coverage, stability",Moderate,Low,Low,Low,6,0,0,45,15,Low
+2026-27,2026-10-18,City SC Southwest,Southwest,134,123,7,112,126,121,124,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,14,2,Low
+2026-27,2026-10-18,Club Ohio,Mid-America,134,14,7,9,35,9,26,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,26,12,Low
+2026-27,2026-10-18,Connecticut United FC,Northeast,134,116,4,89,127,96,127,Very low,games,Very low,Low,Low,Low,4,0,0,38,20,Very low
+2026-27,2026-10-18,Coppermine SC,Mid-Atlantic,134,31,4,13,57,16,53,Very low,games,Very low,Low,Low,Low,4,0,0,44,22,Very low
+2026-27,2026-10-18,Dallas Hornets,Frontier,134,100,3,91,113,96,104,Very low,"games, opponents",Very low,Very low,Low,Moderate,2,0,0,22,4,Very low
+2026-27,2026-10-18,De Anza Force,Northwest,134,13,5,12,28,12,26,Very low,games,Very low,Low,Low,Low,5,0,0,16,13,Very low
+2026-27,2026-10-18,Downtown United Soccer Club,Northeast,134,117,8,102,122,105,120,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,20,12,Low
+2026-27,2026-10-18,FA Euro New York,Northeast,134,105,6,82,124,95,119,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,42,14,Low
+2026-27,2026-10-18,FC Bay Area Surf,Northwest,134,36,4,22,54,23,45,Very low,games,Very low,Low,Low,Low,4,0,0,32,13,Very low
+2026-27,2026-10-18,FC Cincinnati,Mid-America,134,75,9,46,92,60,82,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,46,15,Low
+2026-27,2026-10-18,FC DELCO,Mid-Atlantic,134,66,6,41,84,51,78,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,43,15,Low
+2026-27,2026-10-18,FC Dallas,Frontier,134,15,4,6,48,6,35,Very low,games,Very low,Low,Low,Low,4,0,0,42,20,Very low
+2026-27,2026-10-18,FC Golden State Force,Southwest,134,126,6,115,130,122,127,Low,"games, opponents, coverage",Low,Low,Low,Higher,5,0,0,15,4,Low
+2026-27,2026-10-18,FC Greater Boston Bolts,Northeast,134,109,5,89,123,97,123,Very low,games,Very low,Low,Low,Low,5,0,0,34,14,Very low
+2026-27,2026-10-18,FC Westchester,Northeast,134,104,8,96,112,98,105,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,16,6,Low
+2026-27,2026-10-18,GFI Academy,Frontier,134,64,6,37,84,45,75,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,47,19,Low
+2026-27,2026-10-18,Hoosier Premier,Mid-America,134,60,5,39,78,47,73,Very low,games,Very low,Low,Low,Low,5,0,0,39,13,Very low
+2026-27,2026-10-18,Hoover-Vestavia Soccer,Southeast,134,131,6,123,133,128,132,Low,"games, opponents, coverage",Low,Low,Low,Higher,5,0,0,10,3,Low
+2026-27,2026-10-18,Houston Rangers,Frontier,134,94,6,80,104,91,98,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,24,4,Low
+2026-27,2026-10-18,Huntsville City FC,Southeast,134,122,5,108,128,114,125,Very low,games,Very low,Low,Low,Moderate,4,0,0,20,8,Very low
+2026-27,2026-10-18,IMG,Florida,134,112,7,95,123,106,124,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,28,12,Low
+2026-27,2026-10-18,IdeaSport SA,Florida,134,68,2,44,85,43,90,Very low,"games, opponents",Very low,Very low,Low,Low,2,0,0,41,25,Very low
+2026-27,2026-10-18,Indy Eleven,Mid-America,134,110,6,90,123,97,121,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,33,13,Low
+2026-27,2026-10-18,Inter Atlanta FC,Southeast,134,39,7,21,59,30,55,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,38,16,Low
+2026-27,2026-10-18,Inter Miami CF,Florida,134,10,6,6,33,5,15,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,27,5,Low
+2026-27,2026-10-18,Intercontinental Football Academy of New England,Northeast,134,20,5,7,53,6,34,Very low,games,Very low,Low,Low,Low,5,0,0,46,14,Very low
+2026-27,2026-10-18,Ironbound Soccer Club,Northeast,134,118,7,94,128,107,128,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,34,11,Low
+2026-27,2026-10-18,Jacksonville FC,Florida,134,119,5,90,130,99,128,Very low,games,Very low,Low,Low,Low,5,0,0,40,20,Very low
+2026-27,2026-10-18,KSA,Southeast,134,129,6,121,132,127,129,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,11,2,Low
+2026-27,2026-10-18,Keystone FC,Mid-Atlantic,134,128,8,115,133,126,132,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,18,4,Low
+2026-27,2026-10-18,LA Galaxy,Southwest,134,32,9,12,61,17,43,Low,"opponents, coverage, stability",Moderate,Low,Low,Low,5,0,0,49,15,Low
+2026-27,2026-10-18,LA Surf Soccer Club,Southwest,134,84,8,64,102,76,96,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,38,12,Low
+2026-27,2026-10-18,Lamorinda Soccer Club,Northwest,134,107,6,94,119,99,120,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,25,13,Low
+2026-27,2026-10-18,Lanier Soccer Association,Southeast,134,87,4,62,103,73,95,Very low,games,Very low,Low,Low,Low,4,0,0,41,14,Very low
+2026-27,2026-10-18,Las Vegas Sports Academy,Southwest,134,76,7,58,89,68,82,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,31,8,Low
+2026-27,2026-10-18,Los Angeles Bulls Soccer Club,Southwest,134,93,6,73,106,88,98,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,33,5,Low
+2026-27,2026-10-18,Los Angeles Football Club,Southwest,134,44,6,20,76,30,68,Very low,opponents,Low,Very low,Low,Low,3,0,0,56,24,Very low
+2026-27,2026-10-18,Los Angeles Sports Club,Southwest,134,11,7,5,41,6,26,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,36,15,Low
+2026-27,2026-10-18,Lou Fusz Athletic,Mid-America,134,73,6,53,87,62,82,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,34,11,Low
+2026-27,2026-10-18,Metropolitan Oval,Northeast,134,85,7,57,109,73,95,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,52,12,Low
+2026-27,2026-10-18,Miami Futbol Academy Rush,Florida,134,59,4,32,87,38,79,Very low,games,Very low,Low,Low,Low,4,0,0,55,21,Very low
+2026-27,2026-10-18,Michigan Jaguars,Mid-America,134,35,6,19,56,24,46,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,37,11,Low
+2026-27,2026-10-18,Michigan Wolves,Mid-America,134,125,8,111,131,122,129,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,20,4,Low
+2026-27,2026-10-18,Midwest United FC,Mid-America,134,127,7,118,130,122,127,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,12,5,Low
+2026-27,2026-10-18,Modesto Ajax United,Northwest,134,92,4,76,101,82,96,Very low,games,Very low,Low,Low,Moderate,4,0,0,25,10,Very low
+2026-27,2026-10-18,NEFC,Northeast,134,56,6,35,80,40,72,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,45,16,Low
+2026-27,2026-10-18,Nashville United Soccer Academy (NUSA Next),Southeast,134,61,4,33,82,42,82,Very low,games,Very low,Low,Low,Low,4,0,0,49,21,Very low
+2026-27,2026-10-18,New England Revolution,Northeast,134,19,5,6,47,10,42,Very low,games,Very low,Low,Low,Low,5,0,0,41,23,Very low
+2026-27,2026-10-18,New York City FC,Northeast,134,2,6,1,5,2,3,Low,"games, opponents, coverage",Low,Low,Low,Higher,5,0,0,4,1,Low
+2026-27,2026-10-18,New York SC,Northeast,134,37,6,23,58,24,45,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,35,13,Low
+2026-27,2026-10-18,Northern Virginia Alliance,Mid-Atlantic,134,45,6,24,72,35,60,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,48,15,Low
+2026-27,2026-10-18,One FC,Florida,134,40,6,22,61,32,55,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,39,15,Low
+2026-27,2026-10-18,Orlando City SC,Florida,134,3,5,2,11,3,9,Very low,games,Very low,Low,Low,Moderate,4,0,0,9,6,Very low
+2026-27,2026-10-18,Orlando City Soccer School South,Florida,134,106,7,87,123,96,121,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,36,15,Low
+2026-27,2026-10-18,PA Classics,Mid-Atlantic,134,30,6,19,46,24,39,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,27,9,Low
+2026-27,2026-10-18,Penn Rising XI,Mid-Atlantic,134,52,6,29,80,38,72,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,4,0,0,51,20,Low
+2026-27,2026-10-18,Philadelphia Union,Mid-Atlantic,134,17,6,9,41,9,31,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,32,14,Low
+2026-27,2026-10-18,Phoenix Rising FC,Southwest,134,71,7,45,89,48,78,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,44,23,Low
+2026-27,2026-10-18,Players Development Academy,Mid-Atlantic,134,101,6,87,117,96,109,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,30,8,Low
+2026-27,2026-10-18,Queen City Mutiny FC,Southeast,134,38,8,21,60,27,45,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,39,11,Low
+2026-27,2026-10-18,RSL Arizona,Southwest,134,7,8,3,20,4,9,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,17,3,Low
+2026-27,2026-10-18,RSL Arizona Mesa,Southwest,134,133,7,130,134,133,134,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,4,1,Low
+2026-27,2026-10-18,Real Futbol Academy,Mid-Atlantic,134,51,7,36,68,44,63,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,32,12,Low
+2026-27,2026-10-18,Real Salt Lake,Frontier,134,9,6,6,25,6,15,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,19,6,Low
+2026-27,2026-10-18,Red Bull New York,Northeast,134,4,9,2,11,2,5,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,9,2,Moderate
+2026-27,2026-10-18,SC Del Sol,Southwest,134,108,7,98,118,104,113,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,20,5,Low
+2026-27,2026-10-18,SC Wave,Mid-America,134,12,5,6,44,6,29,Very low,games,Very low,Low,Low,Low,5,0,0,38,17,Very low
+2026-27,2026-10-18,SGA,Frontier,134,58,5,33,82,40,77,Very low,games,Very low,Low,Low,Low,4,0,0,49,19,Very low
+2026-27,2026-10-18,Sacramento Republic FC,Northwest,134,23,4,12,45,9,33,Very low,games,Very low,Low,Low,Low,4,0,0,33,14,Very low
+2026-27,2026-10-18,Sacramento United,Northwest,134,24,4,15,39,18,37,Very low,games,Very low,Low,Low,Low,4,0,0,24,13,Very low
+2026-27,2026-10-18,San Diego FC,Southwest,134,26,5,10,51,12,37,Very low,games,Very low,Low,Low,Low,5,0,0,41,14,Very low
+2026-27,2026-10-18,San Francisco Glens SC,Northwest,134,120,5,100,125,107,124,Very low,games,Very low,Low,Low,Low,5,0,0,25,13,Very low
+2026-27,2026-10-18,Santa Barbara Soccer Club,Southwest,134,69,7,38,93,53,85,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,55,16,Low
+2026-27,2026-10-18,Seacoast United,Northeast,134,95,4,69,116,82,118,Very low,games,Very low,Low,Low,Low,4,0,0,47,23,Very low
+2026-27,2026-10-18,Seminole United,Florida,134,113,4,95,125,96,121,Very low,games,Very low,Low,Low,Low,4,0,0,30,17,Very low
+2026-27,2026-10-18,Silicon Valley Soccer Academy,Northwest,134,6,5,4,19,5,10,Very low,games,Very low,Low,Low,Higher,4,0,0,15,4,Very low
+2026-27,2026-10-18,SoCal Reds FC,Southwest,134,47,7,32,70,43,61,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,38,14,Low
+2026-27,2026-10-18,Sockers FC Chicago,Mid-America,134,27,7,15,48,12,37,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,33,15,Low
+2026-27,2026-10-18,Sol SC Florida,Florida,134,18,6,8,43,9,32,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,35,14,Low
+2026-27,2026-10-18,South Florida Football Academy,Florida,134,74,6,45,96,60,90,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,51,16,Low
+2026-27,2026-10-18,Southern Soccer Academy,Southeast,134,8,7,6,17,8,10,Low,"games, opponents, coverage",Low,Low,Low,Higher,5,0,0,11,2,Low
+2026-27,2026-10-18,Sporting Athletic Club,Mid-Atlantic,134,21,8,11,40,11,29,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,29,10,Low
+2026-27,2026-10-18,Sporting City,Mid-America,134,33,4,15,61,21,55,Very low,games,Very low,Low,Low,Low,4,0,0,46,22,Very low
+2026-27,2026-10-18,Springfield SYC,Mid-Atlantic,134,34,6,20,53,24,43,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,33,10,Low
+2026-27,2026-10-18,St. Louis Scott Gallagher,Mid-America,134,50,5,26,74,42,74,Very low,games,Very low,Low,Low,Low,5,0,0,48,24,Very low
+2026-27,2026-10-18,Strikers FC,Southwest,134,25,6,11,47,11,42,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,36,17,Low
+2026-27,2026-10-18,TSF Academy,Northeast,134,89,4,62,103,73,99,Very low,games,Very low,Low,Low,Low,4,0,0,41,16,Very low
+2026-27,2026-10-18,Tampa Bay United,Florida,134,79,3,56,92,72,94,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,36,15,Very low
+2026-27,2026-10-18,The Football Academy,Mid-Atlantic,134,16,6,8,43,8,30,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,4,0,0,35,14,Low
+2026-27,2026-10-18,The Island FC East,Northeast,134,53,5,31,78,42,73,Very low,games,Very low,Low,Low,Low,5,0,0,47,20,Very low
+2026-27,2026-10-18,The Island FC West,Northeast,134,67,5,50,78,56,73,Very low,games,Very low,Low,Low,Low,5,0,0,28,11,Very low
+2026-27,2026-10-18,The Town FC Academy,Northwest,134,102,5,88,116,95,114,Very low,games,Very low,Low,Low,Low,5,0,0,28,12,Very low
+2026-27,2026-10-18,Total Futbol Academy,Southwest,134,5,6,3,12,4,8,Low,"games, opponents, coverage",Low,Low,Low,Higher,5,0,0,9,3,Low
+2026-27,2026-10-18,Triangle United Soccer Association,Southeast,134,91,5,64,109,74,97,Very low,games,Very low,Low,Low,Low,5,0,0,45,17,Very low
+2026-27,2026-10-18,Tulsa Greenwood SC,Frontier,134,46,3,22,77,24,73,Very low,"games, opponents",Very low,Very low,Low,Low,3,0,0,55,27,Very low
+2026-27,2026-10-18,Valeo Futbol Club,Northeast,134,88,4,61,103,74,104,Very low,games,Very low,Low,Low,Low,4,0,0,42,16,Very low
+2026-27,2026-10-18,Vardar Soccer Club,Mid-America,134,78,7,52,97,66,85,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,45,12,Low
+2026-27,2026-10-18,Ventura County Fusion,Southwest,134,121,5,100,128,107,124,Very low,games,Very low,Low,Low,Low,5,0,0,28,14,Very low
+2026-27,2026-10-18,Wake FC,Southeast,134,41,5,22,65,33,55,Very low,games,Very low,Low,Low,Low,4,0,0,43,14,Very low
+2026-27,2026-10-18,West Florida Flames,Florida,134,114,6,92,125,98,123,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,33,16,Low
+2026-27,2026-10-18,Weston FC,Florida,134,63,7,44,79,49,75,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,35,14,Low
+2026-27,2026-10-18,Woodside Soccer Club Crush,Northwest,134,83,5,65,97,74,92,Very low,games,Very low,Low,Low,Moderate,5,0,0,32,9,Very low
+2026-27,2026-11-01,AC Grand Rapids,Mid-America,134,22,10,12,41,14,27,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,29,8,Moderate
+2026-27,2026-11-01,AC River,Frontier,134,103,8,88,117,99,107,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,29,4,Low
+2026-27,2026-11-01,AFC Lightning,Southeast,134,111,10,99,124,104,124,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,25,13,Low
+2026-27,2026-11-01,ALBION SC Colorado,Frontier,134,48,8,27,74,35,58,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,47,13,Low
+2026-27,2026-11-01,ALBION SC Merced,Northwest,134,53,6,37,73,41,66,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,4,0,0,36,13,Low
+2026-27,2026-11-01,ALBION SC San Diego,Southwest,134,101,8,82,115,92,106,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,33,9,Low
+2026-27,2026-11-01,Achilles FC,Mid-Atlantic,134,133,5,128,134,133,133,Very low,games,Very low,Low,Low,Higher,5,0,0,6,0,Very low
+2026-27,2026-11-01,Albion SC Las Vegas,Southwest,134,98,11,80,111,88,102,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,31,10,Moderate
+2026-27,2026-11-01,Albion SC Los Angeles,Southwest,134,78,8,55,90,67,84,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,35,11,Low
+2026-27,2026-11-01,Alexandria SA,Mid-Atlantic,134,77,9,48,94,65,86,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,46,12,Low
+2026-27,2026-11-01,Athletum FC Academy,Florida,134,35,6,18,66,24,45,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,48,11,Low
+2026-27,2026-11-01,Atlanta United,Southeast,134,1,9,1,3,1,2,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,2,1,Moderate
+2026-27,2026-11-01,Atletico Santa Rosa,Northwest,134,115,6,105,123,108,122,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,18,7,Low
+2026-27,2026-11-01,Austin FC,Frontier,134,31,5,21,58,19,44,Very low,games,Very low,Low,Low,Low,4,0,0,37,13,Very low
+2026-27,2026-11-01,Ballistic United,Northwest,134,85,5,66,97,76,95,Very low,games,Very low,Low,Low,Moderate,4,0,0,31,10,Very low
+2026-27,2026-11-01,Baltimore Armour,Mid-Atlantic,134,41,10,22,66,31,50,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,44,10,Low
+2026-27,2026-11-01,Bavarian United SC,Mid-America,134,132,9,125,133,130,132,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,8,2,Moderate
+2026-27,2026-11-01,Bayside FC,Northeast,134,52,6,30,77,39,71,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,47,19,Low
+2026-27,2026-11-01,Beachside of Connecticut,Northeast,134,39,8,20,66,25,53,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,46,14,Low
+2026-27,2026-11-01,Beadling SC,Mid-Atlantic,134,112,9,98,126,104,123,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,28,11,Low
+2026-27,2026-11-01,Bethesda SC,Mid-Atlantic,134,92,8,74,105,86,102,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,31,10,Low
+2026-27,2026-11-01,Blau Weiss Gottschee,Northeast,134,83,9,64,97,79,94,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,33,11,Low
+2026-27,2026-11-01,Capital City SC,Frontier,134,131,7,122,133,129,132,Low,"games, opponents, coverage",Low,Low,Low,Higher,5,0,0,11,2,Low
+2026-27,2026-11-01,Carolina Core FC,Southeast,134,46,9,29,71,39,57,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,42,11,Low
+2026-27,2026-11-01,Cedar Stars Academy Bergen,Northeast,134,75,9,52,89,63,83,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,37,12,Low
+2026-27,2026-11-01,Cedar Stars Academy Monmouth,Mid-Atlantic,134,129,8,113,132,119,132,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,19,10,Low
+2026-27,2026-11-01,Charlotte Independence Soccer Club,Southeast,134,67,11,41,87,51,78,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,46,16,Low
+2026-27,2026-11-01,Chattanooga FC,Southeast,134,91,10,71,105,85,98,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,34,7,Moderate
+2026-27,2026-11-01,Chicago FC United,Mid-America,134,71,9,49,85,59,82,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,36,12,Low
+2026-27,2026-11-01,Chula Vista FC,Southwest,134,74,7,46,93,57,85,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,47,17,Low
+2026-27,2026-11-01,Cincinnati United Soccer Club,Mid-America,134,80,11,54,94,70,86,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,40,10,Moderate
+2026-27,2026-11-01,City SC - San Diego,Southwest,134,42,10,25,65,31,50,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,40,11,Low
+2026-27,2026-11-01,City SC Southwest,Southwest,134,119,9,108,125,112,123,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,17,7,Moderate
+2026-27,2026-11-01,Club Ohio,Mid-America,134,18,9,9,35,12,23,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,26,6,Moderate
+2026-27,2026-11-01,Connecticut United FC,Northeast,134,120,6,102,128,108,129,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,26,12,Low
+2026-27,2026-11-01,Coppermine SC,Mid-Atlantic,134,16,7,9,37,10,23,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,28,7,Low
+2026-27,2026-11-01,Dallas Hornets,Frontier,134,105,4,97,118,103,107,Very low,"games, opponents",Very low,Very low,Low,Moderate,3,0,0,21,2,Very low
+2026-27,2026-11-01,De Anza Force,Northwest,134,12,7,9,21,10,13,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,12,2,Low
+2026-27,2026-11-01,Downtown United Soccer Club,Northeast,134,116,10,106,125,108,123,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,19,8,Moderate
+2026-27,2026-11-01,FA Euro New York,Northeast,134,114,8,96,129,104,127,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,33,13,Low
+2026-27,2026-11-01,FC Bay Area Surf,Northwest,134,32,6,23,52,26,40,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,29,8,Low
+2026-27,2026-11-01,FC Cincinnati,Mid-America,134,73,10,48,89,58,82,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,41,15,Low
+2026-27,2026-11-01,FC DELCO,Mid-Atlantic,134,51,8,35,71,42,64,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,36,13,Low
+2026-27,2026-11-01,FC Dallas,Frontier,134,15,6,8,42,9,25,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,34,10,Low
+2026-27,2026-11-01,FC Golden State Force,Southwest,134,117,9,100,127,108,129,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,27,12,Low
+2026-27,2026-11-01,FC Greater Boston Bolts,Northeast,134,109,6,93,125,103,123,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,32,14,Low
+2026-27,2026-11-01,FC Westchester,Northeast,134,102,10,92,108,100,103,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,16,2,Moderate
+2026-27,2026-11-01,GFI Academy,Frontier,134,72,7,44,91,58,85,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,47,14,Low
+2026-27,2026-11-01,Hoosier Premier,Mid-America,134,45,8,32,66,41,57,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,34,12,Low
+2026-27,2026-11-01,Hoover-Vestavia Soccer,Southeast,134,126,8,103,132,117,132,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,29,9,Low
+2026-27,2026-11-01,Houston Rangers,Frontier,134,93,6,77,103,87,100,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,26,7,Low
+2026-27,2026-11-01,Huntsville City FC,Southeast,134,95,8,73,110,86,103,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,37,9,Low
+2026-27,2026-11-01,IMG,Florida,134,124,9,107,129,118,129,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,22,6,Moderate
+2026-27,2026-11-01,IdeaSport SA,Florida,134,66,4,37,87,44,82,Very low,games,Very low,Low,Low,Low,4,0,0,50,22,Very low
+2026-27,2026-11-01,Indy Eleven,Mid-America,134,113,9,100,126,107,123,Low,"opponents, coverage",Moderate,Low,Low,Moderate,6,0,0,26,10,Low
+2026-27,2026-11-01,Inter Atlanta FC,Southeast,134,25,10,16,44,22,34,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,28,9,Moderate
+2026-27,2026-11-01,Inter Miami CF,Florida,134,11,7,6,29,4,14,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,23,7,Low
+2026-27,2026-11-01,Intercontinental Football Academy of New England,Northeast,134,17,8,8,40,9,23,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,32,8,Low
+2026-27,2026-11-01,Ironbound Soccer Club,Northeast,134,122,11,104,129,112,129,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,25,10,Moderate
+2026-27,2026-11-01,Jacksonville FC,Florida,134,123,6,99,131,107,130,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,32,16,Low
+2026-27,2026-11-01,KSA,Southeast,134,127,8,111,130,124,131,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,19,4,Low
+2026-27,2026-11-01,Keystone FC,Mid-Atlantic,134,130,9,117,133,129,132,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,16,2,Moderate
+2026-27,2026-11-01,LA Galaxy,Southwest,134,21,10,8,48,11,27,Low,"opponents, coverage",Moderate,Low,Low,Moderate,6,0,0,40,10,Low
+2026-27,2026-11-01,LA Surf Soccer Club,Southwest,134,94,10,74,106,86,102,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,32,8,Moderate
+2026-27,2026-11-01,Lamorinda Soccer Club,Northwest,134,110,8,101,121,105,121,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,20,11,Low
+2026-27,2026-11-01,Lanier Soccer Association,Southeast,134,84,6,59,98,71,91,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,39,13,Low
+2026-27,2026-11-01,Las Vegas Sports Academy,Southwest,134,69,9,47,82,55,78,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,35,14,Low
+2026-27,2026-11-01,Los Angeles Bulls Soccer Club,Southwest,134,96,8,79,104,87,99,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,25,9,Low
+2026-27,2026-11-01,Los Angeles Football Club,Southwest,134,26,8,11,57,19,41,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,46,15,Low
+2026-27,2026-11-01,Los Angeles Sports Club,Southwest,134,28,9,12,64,19,44,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,52,16,Low
+2026-27,2026-11-01,Lou Fusz Athletic,Mid-America,134,81,8,62,90,73,86,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,28,8,Low
+2026-27,2026-11-01,Metropolitan Oval,Northeast,134,58,10,31,85,44,71,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,54,14,Low
+2026-27,2026-11-01,Miami Futbol Academy Rush,Florida,134,37,6,19,62,21,46,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,43,16,Low
+2026-27,2026-11-01,Michigan Jaguars,Mid-America,134,38,8,23,56,28,45,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,33,10,Low
+2026-27,2026-11-01,Michigan Wolves,Mid-America,134,128,10,113,131,124,131,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,18,4,Moderate
+2026-27,2026-11-01,Midwest United FC,Mid-America,134,121,9,107,127,111,127,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,20,10,Moderate
+2026-27,2026-11-01,Modesto Ajax United,Northwest,134,99,5,85,108,92,103,Very low,games,Very low,Low,Low,Moderate,5,0,0,23,7,Very low
+2026-27,2026-11-01,NEFC,Northeast,134,33,9,19,58,24,44,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,39,11,Low
+2026-27,2026-11-01,Nashville United Soccer Academy (NUSA Next),Southeast,134,76,7,50,92,61,86,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,42,15,Low
+2026-27,2026-11-01,New England Revolution,Northeast,134,19,6,8,42,12,35,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,34,16,Low
+2026-27,2026-11-01,New York City FC,Northeast,134,2,10,1,3,1,2,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,2,1,Moderate
+2026-27,2026-11-01,New York SC,Northeast,134,55,7,32,80,39,66,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,48,16,Low
+2026-27,2026-11-01,Northern Virginia Alliance,Mid-Atlantic,134,24,10,15,46,19,32,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,31,8,Moderate
+2026-27,2026-11-01,One FC,Florida,134,50,7,30,71,40,66,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,41,16,Low
+2026-27,2026-11-01,Orlando City SC,Florida,134,3,6,2,9,3,6,Low,"games, opponents, coverage",Low,Low,Low,Higher,5,0,0,7,3,Low
+2026-27,2026-11-01,Orlando City Soccer School South,Florida,134,104,8,94,121,101,119,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,27,15,Low
+2026-27,2026-11-01,PA Classics,Mid-Atlantic,134,54,8,34,71,41,63,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,37,13,Low
+2026-27,2026-11-01,Penn Rising XI,Mid-Atlantic,134,64,7,36,85,51,80,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,49,16,Low
+2026-27,2026-11-01,Philadelphia Union,Mid-Atlantic,134,8,9,4,25,4,13,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,21,5,Moderate
+2026-27,2026-11-01,Phoenix Rising FC,Southwest,134,62,8,35,85,45,72,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,50,17,Low
+2026-27,2026-11-01,Players Development Academy,Mid-Atlantic,134,97,9,82,108,92,102,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,26,5,Moderate
+2026-27,2026-11-01,Queen City Mutiny FC,Southeast,134,30,10,18,53,22,35,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,35,8,Moderate
+2026-27,2026-11-01,RSL Arizona,Southwest,134,7,9,3,21,4,11,Low,coverage,Moderate,Moderate,Low,Higher,7,0,0,18,4,Moderate
+2026-27,2026-11-01,RSL Arizona Mesa,Southwest,134,134,9,131,134,133,134,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,3,1,Moderate
+2026-27,2026-11-01,Real Futbol Academy,Mid-Atlantic,134,63,9,43,80,51,72,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,37,12,Low
+2026-27,2026-11-01,Real Salt Lake,Frontier,134,10,9,6,26,6,15,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,20,5,Moderate
+2026-27,2026-11-01,Red Bull New York,Northeast,134,5,10,3,13,4,7,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,10,2,Moderate
+2026-27,2026-11-01,SC Del Sol,Southwest,134,89,10,72,102,86,99,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,30,10,Moderate
+2026-27,2026-11-01,SC Wave,Mid-America,134,14,7,7,34,8,23,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,27,9,Low
+2026-27,2026-11-01,SGA,Frontier,134,57,7,36,80,45,72,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,44,15,Low
+2026-27,2026-11-01,Sacramento Republic FC,Northwest,134,13,5,8,33,6,20,Very low,games,Very low,Low,Low,Moderate,5,0,0,25,7,Very low
+2026-27,2026-11-01,Sacramento United,Northwest,134,36,6,23,55,28,49,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,32,13,Low
+2026-27,2026-11-01,San Diego FC,Southwest,134,43,8,22,67,31,57,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,45,14,Low
+2026-27,2026-11-01,San Francisco Glens SC,Northwest,134,108,7,98,122,104,121,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,24,13,Low
+2026-27,2026-11-01,Santa Barbara Soccer Club,Southwest,134,61,9,34,87,49,76,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,53,15,Low
+2026-27,2026-11-01,Seacoast United,Northeast,134,87,7,60,106,79,99,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,46,12,Low
+2026-27,2026-11-01,Seminole United,Florida,134,118,6,105,127,104,123,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,22,14,Low
+2026-27,2026-11-01,Silicon Valley Soccer Academy,Northwest,134,6,6,5,19,5,12,Low,"games, opponents, coverage",Low,Low,Low,Moderate,5,0,0,14,6,Low
+2026-27,2026-11-01,SoCal Reds FC,Southwest,134,34,9,22,54,27,44,Low,coverage,Moderate,Moderate,Low,Moderate,7,0,0,32,10,Moderate
+2026-27,2026-11-01,Sockers FC Chicago,Mid-America,134,29,7,18,52,15,38,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,34,14,Low
+2026-27,2026-11-01,Sol SC Florida,Florida,134,20,7,9,39,9,31,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,30,11,Low
+2026-27,2026-11-01,South Florida Football Academy,Florida,134,56,8,33,78,44,66,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,45,12,Low
+2026-27,2026-11-01,Southern Soccer Academy,Southeast,134,9,10,7,20,8,12,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,13,3,Moderate
+2026-27,2026-11-01,Sporting Athletic Club,Mid-Atlantic,134,27,10,17,46,22,34,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,29,7,Moderate
+2026-27,2026-11-01,Sporting City,Mid-America,134,49,5,25,75,34,73,Very low,games,Very low,Low,Low,Low,5,0,0,50,24,Very low
+2026-27,2026-11-01,Springfield SYC,Mid-Atlantic,134,40,7,24,61,30,50,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,37,10,Low
+2026-27,2026-11-01,St. Louis Scott Gallagher,Mid-America,134,60,6,37,81,49,82,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,44,22,Low
+2026-27,2026-11-01,Strikers FC,Southwest,134,44,8,22,67,27,61,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,45,17,Low
+2026-27,2026-11-01,TSF Academy,Northeast,134,86,6,61,103,78,98,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,42,12,Low
+2026-27,2026-11-01,Tampa Bay United,Florida,134,90,4,71,100,86,99,Very low,games,Very low,Low,Low,Moderate,4,0,0,29,9,Very low
+2026-27,2026-11-01,The Football Academy,Mid-Atlantic,134,23,8,10,50,12,30,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,40,11,Low
+2026-27,2026-11-01,The Island FC East,Northeast,134,79,7,51,95,67,87,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,44,12,Low
+2026-27,2026-11-01,The Island FC West,Northeast,134,68,8,47,83,56,78,Low,"games, coverage, stability",Low,Moderate,Low,Low,8,0,0,36,12,Low
+2026-27,2026-11-01,The Town FC Academy,Northwest,134,106,6,94,119,103,118,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,25,12,Low
+2026-27,2026-11-01,Total Futbol Academy,Southwest,134,4,8,3,8,4,4,Low,"games, coverage",Low,Moderate,Low,Higher,7,0,0,5,0,Low
+2026-27,2026-11-01,Triangle United Soccer Association,Southeast,134,100,7,77,118,92,105,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,41,8,Low
+2026-27,2026-11-01,Tulsa Greenwood SC,Frontier,134,59,5,36,82,45,78,Very low,games,Very low,Low,Low,Low,4,0,0,46,19,Very low
+2026-27,2026-11-01,Valeo Futbol Club,Northeast,134,82,7,56,94,73,86,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,38,9,Low
+2026-27,2026-11-01,Vardar Soccer Club,Mid-America,134,65,9,42,85,49,75,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,43,16,Low
+2026-27,2026-11-01,Ventura County Fusion,Southwest,134,125,6,107,129,117,129,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,22,8,Low
+2026-27,2026-11-01,Wake FC,Southeast,134,47,7,24,76,30,64,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,52,17,Low
+2026-27,2026-11-01,West Florida Flames,Florida,134,107,9,96,122,103,116,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,26,9,Moderate
+2026-27,2026-11-01,Weston FC,Florida,134,70,9,51,83,63,80,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,32,10,Moderate
+2026-27,2026-11-01,Woodside Soccer Club Crush,Northwest,134,88,5,70,102,81,98,Very low,games,Very low,Low,Low,Moderate,5,0,0,32,10,Very low
+2026-27,2026-11-15,AC Grand Rapids,Mid-America,134,17,11,10,38,12,24,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,28,7,Moderate
+2026-27,2026-11-15,AC River,Frontier,134,103,9,89,115,99,108,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,26,5,Moderate
+2026-27,2026-11-15,AFC Lightning,Southeast,134,107,13,93,118,104,112,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,25,5,Moderate
+2026-27,2026-11-15,ALBION SC Colorado,Frontier,134,46,10,27,70,35,54,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,43,11,Low
+2026-27,2026-11-15,ALBION SC Merced,Northwest,134,68,7,44,85,55,77,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,41,13,Low
+2026-27,2026-11-15,ALBION SC San Diego,Southwest,134,108,11,94,120,101,114,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,26,7,Moderate
+2026-27,2026-11-15,Achilles FC,Mid-Atlantic,134,132,8,126,134,131,133,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,8,1,Low
+2026-27,2026-11-15,Albion SC Las Vegas,Southwest,134,99,13,82,112,97,105,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,30,6,Moderate
+2026-27,2026-11-15,Albion SC Los Angeles,Southwest,134,81,11,61,96,76,89,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,35,8,Moderate
+2026-27,2026-11-15,Alexandria SA,Mid-Atlantic,134,75,11,48,94,64,84,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,46,11,Low
+2026-27,2026-11-15,Athletum FC Academy,Florida,134,48,9,25,74,31,56,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,49,17,Low
+2026-27,2026-11-15,Atlanta United,Southeast,134,2,12,1,3,2,2,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,2,0,Moderate
+2026-27,2026-11-15,Atletico Santa Rosa,Northwest,134,100,8,83,114,97,108,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,31,8,Low
+2026-27,2026-11-15,Austin FC,Frontier,134,22,6,12,44,10,30,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,32,12,Low
+2026-27,2026-11-15,Ballistic United,Northwest,134,76,7,55,91,67,88,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,36,12,Low
+2026-27,2026-11-15,Baltimore Armour,Mid-Atlantic,134,51,13,30,71,42,55,Low,"coverage, stability",Higher,Higher,Low,Low,12,0,0,41,9,Low
+2026-27,2026-11-15,Bavarian United SC,Mid-America,134,131,11,126,133,131,131,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,7,0,Moderate
+2026-27,2026-11-15,Bayside FC,Northeast,134,65,10,44,86,53,77,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,42,12,Low
+2026-27,2026-11-15,Beachside of Connecticut,Northeast,134,45,10,25,69,34,56,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,44,11,Low
+2026-27,2026-11-15,Beadling SC,Mid-Atlantic,134,105,11,88,120,100,113,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,32,8,Moderate
+2026-27,2026-11-15,Bethesda SC,Mid-Atlantic,134,89,11,69,100,80,96,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,31,9,Moderate
+2026-27,2026-11-15,Blau Weiss Gottschee,Northeast,134,80,11,63,96,78,89,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,33,9,Moderate
+2026-27,2026-11-15,Capital City SC,Frontier,134,130,9,122,132,128,130,Low,coverage,Moderate,Moderate,Low,Higher,7,0,0,10,2,Moderate
+2026-27,2026-11-15,Carolina Core FC,Southeast,134,50,9,29,72,39,57,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,43,11,Low
+2026-27,2026-11-15,Cedar Stars Academy Bergen,Northeast,134,78,10,58,97,74,87,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,39,9,Moderate
+2026-27,2026-11-15,Cedar Stars Academy Monmouth,Mid-Atlantic,134,133,10,125,134,131,134,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,9,2,Moderate
+2026-27,2026-11-15,Charlotte Independence Soccer Club,Southeast,134,56,13,35,80,42,67,Low,"coverage, stability",Higher,Higher,Low,Low,11,0,0,45,14,Low
+2026-27,2026-11-15,Chattanooga FC,Southeast,134,98,12,81,111,96,102,Low,coverage,Moderate,Higher,Low,Moderate,12,0,0,30,4,Moderate
+2026-27,2026-11-15,Chicago FC United,Mid-America,134,79,11,60,94,76,89,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,34,10,Moderate
+2026-27,2026-11-15,Chula Vista FC,Southwest,134,53,9,27,78,40,69,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,51,16,Low
+2026-27,2026-11-15,Cincinnati United Soccer Club,Mid-America,134,86,13,62,100,78,96,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,38,10,Moderate
+2026-27,2026-11-15,City SC - San Diego,Southwest,134,37,11,18,59,25,40,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,41,12,Low
+2026-27,2026-11-15,City SC Southwest,Southwest,134,120,12,110,124,115,122,Low,coverage,Moderate,Higher,Low,Higher,12,0,0,14,5,Moderate
+2026-27,2026-11-15,Club Ohio,Mid-America,134,13,13,7,33,11,20,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,26,7,Moderate
+2026-27,2026-11-15,Connecticut United FC,Northeast,134,125,8,110,130,121,130,Low,"games, coverage",Low,Moderate,Low,Higher,8,0,0,20,5,Low
+2026-27,2026-11-15,Coppermine SC,Mid-Atlantic,134,23,8,11,46,14,30,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,35,9,Low
+2026-27,2026-11-15,Dallas Hornets,Frontier,134,117,5,105,124,112,120,Very low,"games, opponents",Very low,Very low,Low,Higher,3,0,0,19,5,Very low
+2026-27,2026-11-15,De Anza Force,Northwest,134,20,8,13,45,11,29,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,32,9,Low
+2026-27,2026-11-15,Downtown United Soccer Club,Northeast,134,112,12,97,122,105,120,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,25,8,Moderate
+2026-27,2026-11-15,FA Euro New York,Northeast,134,115,10,100,127,110,122,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,27,7,Moderate
+2026-27,2026-11-15,FC Bay Area Surf,Northwest,134,32,8,21,52,24,40,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,31,8,Low
+2026-27,2026-11-15,FC Cincinnati,Mid-America,134,62,14,42,80,53,70,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,38,9,Moderate
+2026-27,2026-11-15,FC DELCO,Mid-Atlantic,134,43,10,29,64,38,53,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,35,10,Moderate
+2026-27,2026-11-15,FC Dallas,Frontier,134,19,7,10,44,11,30,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,34,11,Low
+2026-27,2026-11-15,FC Golden State Force,Southwest,134,109,11,92,123,105,120,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,31,11,Low
+2026-27,2026-11-15,FC Greater Boston Bolts,Northeast,134,119,10,106,127,113,126,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,21,7,Moderate
+2026-27,2026-11-15,FC Westchester,Northeast,134,97,12,83,104,96,100,Low,coverage,Moderate,Higher,Low,Moderate,12,0,0,21,3,Moderate
+2026-27,2026-11-15,GFI Academy,Frontier,134,71,7,41,93,56,85,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,52,15,Low
+2026-27,2026-11-15,Hoosier Premier,Mid-America,134,42,11,28,62,38,52,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,34,10,Moderate
+2026-27,2026-11-15,Hoover-Vestavia Soccer,Southeast,134,126,9,106,132,122,131,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,26,5,Moderate
+2026-27,2026-11-15,Houston Rangers,Frontier,134,90,8,76,101,86,97,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,25,7,Low
+2026-27,2026-11-15,Huntsville City FC,Southeast,134,93,10,71,106,82,99,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,35,11,Low
+2026-27,2026-11-15,IMG,Florida,134,124,10,111,129,121,130,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,18,6,Moderate
+2026-27,2026-11-15,IdeaSport SA,Florida,134,69,6,39,91,53,77,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,52,16,Low
+2026-27,2026-11-15,Indy Eleven,Mid-America,134,116,12,103,125,113,122,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,22,6,Moderate
+2026-27,2026-11-15,Inter Atlanta FC,Southeast,134,28,12,17,46,24,38,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,29,10,Moderate
+2026-27,2026-11-15,Inter Miami CF,Florida,134,15,8,7,42,10,25,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,35,10,Low
+2026-27,2026-11-15,Intercontinental Football Academy of New England,Northeast,134,18,11,9,41,12,24,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,32,6,Moderate
+2026-27,2026-11-15,Ironbound Soccer Club,Northeast,134,114,13,99,126,111,122,Low,coverage,Higher,Higher,Low,Moderate,12,0,0,27,8,Moderate
+2026-27,2026-11-15,Jacksonville FC,Florida,134,121,8,103,128,113,129,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,25,8,Low
+2026-27,2026-11-15,KSA,Southeast,134,129,10,116,131,126,131,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,15,3,Moderate
+2026-27,2026-11-15,Keystone FC,Mid-Atlantic,134,127,12,114,131,123,130,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,17,4,Moderate
+2026-27,2026-11-15,LA Galaxy,Southwest,134,24,12,10,48,13,31,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,38,11,Low
+2026-27,2026-11-15,LA Surf Soccer Club,Southwest,134,94,12,71,106,86,99,Low,coverage,Moderate,Higher,Low,Moderate,12,0,0,35,8,Moderate
+2026-27,2026-11-15,Lamorinda Soccer Club,Northwest,134,122,10,109,127,114,127,Low,coverage,Moderate,Moderate,Low,Moderate,7,0,0,18,8,Moderate
+2026-27,2026-11-15,Lanier Soccer Association,Southeast,134,84,8,64,98,76,89,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,34,8,Low
+2026-27,2026-11-15,Las Vegas Sports Academy,Southwest,134,63,13,42,80,55,71,Low,coverage,Higher,Higher,Low,Moderate,11,0,0,38,8,Moderate
+2026-27,2026-11-15,Los Angeles Bulls Soccer Club,Southwest,134,85,11,70,96,78,89,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,26,7,Moderate
+2026-27,2026-11-15,Los Angeles Football Club,Southwest,134,61,11,33,90,50,77,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,57,16,Low
+2026-27,2026-11-15,Los Angeles Sports Club,Southwest,134,36,12,16,62,24,43,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,46,12,Low
+2026-27,2026-11-15,Lou Fusz Athletic,Mid-America,134,83,9,65,97,78,95,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,32,12,Low
+2026-27,2026-11-15,Metropolitan Oval,Northeast,134,77,12,46,97,64,86,Low,"coverage, stability",Moderate,Higher,Low,Low,11,0,0,51,13,Low
+2026-27,2026-11-15,Miami Futbol Academy Rush,Florida,134,33,7,16,61,16,43,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,45,17,Low
+2026-27,2026-11-15,Michigan Jaguars,Mid-America,134,60,11,41,76,53,73,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,35,13,Low
+2026-27,2026-11-15,Michigan Wolves,Mid-America,134,128,10,116,131,124,130,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,15,4,Moderate
+2026-27,2026-11-15,Midwest United FC,Mid-America,134,123,11,113,129,121,129,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,16,6,Moderate
+2026-27,2026-11-15,Modesto Ajax United,Northwest,134,111,7,97,121,103,118,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,24,8,Low
+2026-27,2026-11-15,NEFC,Northeast,134,34,10,19,55,23,40,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,36,11,Low
+2026-27,2026-11-15,Nashville United Soccer Academy (NUSA Next),Southeast,134,88,11,67,101,78,97,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,34,10,Moderate
+2026-27,2026-11-15,New England Revolution,Northeast,134,16,10,9,37,13,28,Low,"coverage, stability",Moderate,Higher,Low,Low,10,0,0,28,12,Low
+2026-27,2026-11-15,New York City FC,Northeast,134,1,11,1,2,1,2,Low,coverage,Moderate,Moderate,Low,Higher,9,0,0,1,1,Moderate
+2026-27,2026-11-15,New York SC,Northeast,134,44,9,25,69,31,52,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,44,13,Low
+2026-27,2026-11-15,Northern Virginia Alliance,Mid-Atlantic,134,21,12,12,41,13,26,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,29,8,Moderate
+2026-27,2026-11-15,One FC,Florida,134,41,9,23,67,34,56,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,44,15,Low
+2026-27,2026-11-15,Orlando City SC,Florida,134,4,8,2,9,3,5,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,7,1,Low
+2026-27,2026-11-15,Orlando City Soccer School South,Florida,134,104,9,90,117,99,112,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,27,8,Moderate
+2026-27,2026-11-15,PA Classics,Mid-Atlantic,134,73,10,52,87,61,77,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,35,12,Low
+2026-27,2026-11-15,Penn Rising XI,Mid-Atlantic,134,59,9,34,83,51,73,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,49,14,Low
+2026-27,2026-11-15,Philadelphia Union,Mid-Atlantic,134,6,10,4,22,5,12,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,18,6,Moderate
+2026-27,2026-11-15,Phoenix Rising FC,Southwest,134,67,10,43,87,53,76,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,44,14,Low
+2026-27,2026-11-15,Players Development Academy,Mid-Atlantic,134,82,11,63,98,78,91,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,35,9,Moderate
+2026-27,2026-11-15,Queen City Mutiny FC,Southeast,134,25,13,15,45,16,30,Low,coverage,Higher,Higher,Low,Moderate,10,0,0,30,9,Moderate
+2026-27,2026-11-15,RSL Arizona,Southwest,134,8,12,4,24,6,11,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,20,3,Moderate
+2026-27,2026-11-15,RSL Arizona Mesa,Southwest,134,134,11,131,134,134,134,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,3,0,Moderate
+2026-27,2026-11-15,Real Futbol Academy,Mid-Atlantic,134,70,11,50,85,60,77,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,35,10,Moderate
+2026-27,2026-11-15,Real Salt Lake,Frontier,134,10,9,5,25,6,13,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,20,4,Moderate
+2026-27,2026-11-15,Red Bull New York,Northeast,134,5,13,3,9,3,5,Low,coverage,Higher,Higher,Low,Higher,13,0,0,6,2,Higher
+2026-27,2026-11-15,SC Del Sol,Southwest,134,95,11,76,105,90,99,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,29,5,Moderate
+2026-27,2026-11-15,SC Wave,Mid-America,134,11,10,6,28,6,14,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,22,5,Moderate
+2026-27,2026-11-15,SGA,Frontier,134,58,7,37,82,45,73,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,5,0,0,45,15,Low
+2026-27,2026-11-15,Sacramento Republic FC,Northwest,134,12,7,8,28,7,15,Low,"games, opponents, coverage",Low,Low,Low,Higher,5,0,0,20,5,Low
+2026-27,2026-11-15,Sacramento United,Northwest,134,29,8,19,44,24,38,Low,"games, opponents, coverage",Low,Low,Low,Moderate,6,0,0,25,9,Low
+2026-27,2026-11-15,San Diego FC,Southwest,134,40,10,19,64,31,51,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,45,11,Low
+2026-27,2026-11-15,San Francisco Glens SC,Northwest,134,101,8,81,118,97,112,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,37,11,Low
+2026-27,2026-11-15,Santa Barbara Soccer Club,Southwest,134,64,13,42,85,56,75,Low,"coverage, stability",Higher,Higher,Low,Low,12,0,0,43,11,Low
+2026-27,2026-11-15,Seacoast United,Northeast,134,87,9,61,105,76,95,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,44,11,Low
+2026-27,2026-11-15,Seminole United,Florida,134,113,8,98,125,105,122,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,0,27,9,Low
+2026-27,2026-11-15,Silicon Valley Soccer Academy,Northwest,134,9,8,6,19,6,12,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,0,13,3,Low
+2026-27,2026-11-15,SoCal Reds FC,Southwest,134,39,12,22,58,31,44,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,36,8,Moderate
+2026-27,2026-11-15,Sockers FC Chicago,Mid-America,134,27,10,15,50,14,34,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,35,13,Low
+2026-27,2026-11-15,Sol SC Florida,Florida,134,30,8,12,58,15,44,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,46,15,Low
+2026-27,2026-11-15,South Florida Football Academy,Florida,134,49,9,26,71,38,56,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,45,11,Low
+2026-27,2026-11-15,Southern Soccer Academy,Southeast,134,7,12,6,16,6,10,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,10,3,Moderate
+2026-27,2026-11-15,Sporting Athletic Club,Mid-Atlantic,134,35,12,20,56,25,40,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,36,10,Moderate
+2026-27,2026-11-15,Sporting City,Mid-America,134,31,7,16,58,20,45,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,42,14,Low
+2026-27,2026-11-15,Springfield SYC,Mid-Atlantic,134,38,9,21,55,26,43,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,34,12,Low
+2026-27,2026-11-15,St. Louis Scott Gallagher,Mid-America,134,52,9,30,71,42,64,Low,"coverage, stability",Moderate,Moderate,Low,Low,7,0,0,41,12,Low
+2026-27,2026-11-15,Strikers FC,Southwest,134,26,10,11,53,13,38,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,42,13,Low
+2026-27,2026-11-15,TSF Academy,Northeast,134,96,9,72,109,88,100,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,37,8,Moderate
+2026-27,2026-11-15,Tampa Bay United,Florida,134,91,7,63,108,78,103,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,45,13,Low
+2026-27,2026-11-15,The Football Academy,Mid-Atlantic,134,14,10,8,38,9,18,Low,coverage,Moderate,Moderate,Low,Moderate,8,0,0,30,5,Moderate
+2026-27,2026-11-15,The Island FC East,Northeast,134,72,9,48,88,61,77,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,40,11,Low
+2026-27,2026-11-15,The Island FC West,Northeast,134,55,10,38,74,42,61,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,36,13,Low
+2026-27,2026-11-15,The Town FC Academy,Northwest,134,106,7,94,116,100,113,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,0,22,7,Low
+2026-27,2026-11-15,Total Futbol Academy,Southwest,134,3,11,3,7,3,4,Low,coverage,Moderate,Higher,Low,Higher,10,0,0,4,1,Moderate
+2026-27,2026-11-15,Triangle United Soccer Association,Southeast,134,102,9,85,114,97,108,Low,coverage,Moderate,Moderate,Low,Moderate,9,0,0,29,6,Moderate
+2026-27,2026-11-15,Tulsa Greenwood SC,Frontier,134,66,7,44,83,55,77,Low,"games, opponents, coverage, stability",Low,Low,Low,Low,6,0,0,39,11,Low
+2026-27,2026-11-15,Valeo Futbol Club,Northeast,134,74,9,46,94,64,86,Low,"coverage, stability",Moderate,Moderate,Low,Low,9,0,0,48,12,Low
+2026-27,2026-11-15,Vardar Soccer Club,Mid-America,134,57,13,38,79,50,66,Low,"coverage, stability",Higher,Higher,Low,Low,10,0,0,41,9,Low
+2026-27,2026-11-15,Ventura County Fusion,Southwest,134,118,9,106,126,113,122,Low,coverage,Moderate,Moderate,Low,Higher,8,0,0,20,5,Moderate
+2026-27,2026-11-15,Wake FC,Southeast,134,47,9,27,70,32,56,Low,"coverage, stability",Moderate,Moderate,Low,Low,8,0,0,43,15,Low
+2026-27,2026-11-15,West Florida Flames,Florida,134,110,11,93,122,103,118,Low,coverage,Moderate,Higher,Low,Moderate,11,0,0,29,8,Moderate
+2026-27,2026-11-15,Weston FC,Florida,134,54,11,35,72,45,64,Low,coverage,Moderate,Higher,Low,Moderate,10,0,0,37,10,Moderate
+2026-27,2026-11-15,Woodside Soccer Club Crush,Northwest,134,92,7,72,104,81,97,Low,"games, coverage, stability",Low,Moderate,Low,Low,7,0,0,32,11,Low
