@@ -50,3 +50,9 @@ class ConfidenceTests(unittest.TestCase):
                        'outside_conferences','indirect_opponents','range_width','max_omit_shift')])
             for key,value in expected.items():
                 self.assertEqual(r[key],value)
+
+    def test_github_snapshot(self):
+        from composite import github_table
+        games = load()
+        expected = github_table(read(ROOT/'composite.csv'), max(g.kickoff[:10] for g in games), len(games))
+        self.assertEqual((ROOT/'RANKINGS.md').read_text(encoding='utf-8'), expected)

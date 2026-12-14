@@ -137,6 +137,32 @@ def analyze(season):
     return bands,omissions,variations
 
 
+def github_table(rows, latest, count):
+    """A readable snapshot that works in the GitHub repository without JavaScript."""
+    factors = dict(games='Games played', opponents='Opponent variety',
+                   coverage='Cross-conference play', stability='Rank sensitivity')
+    lines = [
+        '# MLS NEXT U13 Homegrown boys · National rankings', '',
+        f'**{len(rows)} teams · {count} verified games · Results through {latest}**', '',
+        'The ranking combines 25% schedule-adjusted points, 50% capped Massey and '
+        '25% Bradley–Terry. Confidence describes the evidence behind each rank. '
+        'The weakest check sets the grade and leaves the score unchanged.', '',
+        'The range shows the middle 80% of ranks across 1,000 runs with varied game weights. '
+        'It measures sensitivity to recorded games. Treat nearby places as provisional.', '',
+        '[Method and thresholds](docs/LEAD.md#rank-confidence) · [Match sources](results.csv) · '
+        '[Detailed CSV](composite.csv) · [Offline dashboard](rankings.html)', '',
+        '| Rank | Team | Games | Confidence | 80% range | Limiting evidence |',
+        '| ---: | --- | ---: | --- | ---: | --- |',
+    ]
+    for row in rows:
+        limits = row['confidence_limits']
+        why = ', '.join(factors[key] for key in limits.split(', ')) if limits else '—'
+        team = row['team'].replace('|', r'\|')
+        lines.append(f"| {row['rank']} | {team} | {row['games']} | {row['confidence']} | "
+                     f"{row['p10']}–{row['p90']} | {why} |")
+    return '\n'.join(lines + ['', 'Independent rankings. Unaffiliated with MLS NEXT.', ''])
+
+
 def build_composite(games):
     season = Season(games)
     scores = season.scores()
@@ -165,6 +191,7 @@ def build_composite(games):
     evidence = {r['team']:r for r in build_audit(season)}
     assess(records, games, evidence)
     write(ROOT/'composite.csv', records)
+    (ROOT/'RANKINGS.md').write_text(github_table(records, data['latest'], len(games)), encoding='utf-8')
     # Match the canonical order of the leave-one-out fits before sorting for display.
     logs = [[] for _ in season.names]
     for k,g in enumerate(season.games):
