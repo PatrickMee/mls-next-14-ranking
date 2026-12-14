@@ -9,6 +9,7 @@ import numpy as np
 from common import ROOT, SVSA, write
 from elo import load, replay
 from confidence import assess
+import ranking_history
 from fest_audit import build_audit
 
 ORIGINAL = np.array([.45, .30, .25])
@@ -150,6 +151,7 @@ def github_table(rows, latest, count):
         'The range shows the middle 80% of ranks across 1,000 runs with varied game weights. '
         'It measures sensitivity to recorded games. Treat nearby places as provisional.', '',
         '[Method and thresholds](docs/LEAD.md#ranking-confidence) · [Match sources](results.csv) · '
+        '[Rank history](ranking_history.csv) · [Interactive dashboard](https://patrickmee.github.io/mls-next-14-ranking/) · '
         '[Detailed CSV](composite.csv) · [Offline dashboard](rankings.html)', '',
         '| Rank | Team | Games | Ranking Confidence | 80% range | Limiting evidence |',
         '| ---: | --- | ---: | --- | ---: | --- |',
@@ -192,6 +194,7 @@ def build_composite(games):
     assess(records, games, evidence)
     write(ROOT/'composite.csv', records)
     (ROOT/'RANKINGS.md').write_text(github_table(records, data['latest'], len(games)), encoding='utf-8')
+    data['history'] = ranking_history.record(games, records, Season)
     # Match the canonical order of the leave-one-out fits before sorting for display.
     logs = [[] for _ in season.names]
     for k,g in enumerate(season.games):

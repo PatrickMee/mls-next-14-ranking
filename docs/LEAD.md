@@ -51,3 +51,17 @@ For an exploratory check, we used the [881-game ledger](https://github.com/Patri
 | Dec 12 | 1 | 1 (5 teams) | 3 (41 teams) | 5 (14 teams) |
 
 The two groups overlap and no team in either group had a Very low grade. Moderate teams moved more than Low teams in the two-game comparison. Five Higher teams per row and a single event give little evidence about how the grades work over a season. A stronger test would freeze the grades and compare later movement for teams with similar starting ranks and the same number of new games. Even a stable rank can be wrong.
+
+## Rank history
+
+[National rank history](../ranking_history.csv) uses one fixed model, 25/50/25-v1. Each successful refresh appends all teams under the UTC retrieval timestamp in [sources.json](../sources.json). Rebuilding the same retrieval leaves the history unchanged. Keep this file under version control and carry it forward when switching workspaces. The chart shows the last refresh per UTC day, with better ranks higher up and a scale fitted to the selected team. Its change compares the last two plotted dates. A team can move without playing because every result can change the rest of the field.
+
+- **Snapshot** records the rank, composite score, games, confidence, sensitivity range, largest single-game shift and evidence counts. The first saved point is the December 14 UTC refresh of results through December 13, 2026. The retrieval timestamp identifies the input data and can precede publication.
+- **Replay** reconstructs the preceding Sundays once, using only matches played by each Sunday in the first snapshot's verified ledger. The first comparable Sunday was September 27, when all 134 teams had played. Some teams had only one result. Late reports already present in the initial ledger count in these estimates. Confidence fields stay blank. The older 45/30/25 tables are excluded.
+- **Provenance** includes the last local match date (`through`), matches used, model and SHA-256 of the source ledger at retrieval. Replays reference the initial ledger and use a date cutoff. Keep `results.csv` append-only. Start a separate series if the ranking model changes.
+
+### Confidence follow-up
+
+[Confidence tracking](../confidence_tracking.csv) freezes the first snapshot's rank and confidence for each team. It records the national rank and absolute places moved after 3, 5 and 10 additional games. Blank values mean that milestone has yet to be reached. Compare grades within the same starting rank band where possible. The five bands have 27 teams each except the last with 26. Small groups may be inconclusive.
+
+The study verifies the original 881 games by checksum. It adds only games played after December 13 by local date, fitting the full field through each milestone kickoff, including simultaneous games. This captures milestones even if a team plays multiple games between refreshes. Late reports of earlier games affect live rankings only. Newly reported games played after the cutoff can revise milestone estimates. The recorded snapshots remain unchanged. The test measures stability and cannot establish the true strength of a team.

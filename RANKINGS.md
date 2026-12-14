@@ -6,7 +6,7 @@ The ranking combines 25% schedule-adjusted points, 50% capped Massey and 25% Bra
 
 The range shows the middle 80% of ranks across 1,000 runs with varied game weights. It measures sensitivity to recorded games. Treat nearby places as provisional.
 
-[Method and thresholds](docs/LEAD.md#ranking-confidence) · [Match sources](results.csv) · [Detailed CSV](composite.csv) · [Offline dashboard](rankings.html)
+[Method and thresholds](docs/LEAD.md#ranking-confidence) · [Match sources](results.csv) · [Rank history](ranking_history.csv) · [Interactive dashboard](https://patrickmee.github.io/mls-next-14-ranking/) · [Detailed CSV](composite.csv) · [Offline dashboard](rankings.html)
 
 | Rank | Team | Games | Ranking Confidence | 80% range | Limiting evidence |
 | ---: | --- | ---: | --- | ---: | --- |

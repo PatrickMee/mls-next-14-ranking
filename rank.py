@@ -83,6 +83,6 @@ if __name__=='__main__':
     build()
     folder=ROOT/'snapshots'/sources()['retrieved'].replace(':','-')
     folder.mkdir(parents=True,exist_ok=True)
-    for name in ['national.csv','composite.csv','composite_checks.csv','fest_audit.csv','validation.csv','results.csv','results.excluded.csv','sources.json']:
+    for name in ['national.csv','composite.csv','composite_checks.csv','fest_audit.csv','validation.csv','confidence_tracking.csv','results.csv','results.excluded.csv','sources.json']:
         if not (folder/name).exists():
             shutil.copyfile(ROOT/name,folder/name)
