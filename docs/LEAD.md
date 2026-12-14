@@ -23,3 +23,18 @@ Both blends remain fixed. Running `python rank.py --refresh` rebuilds [validatio
 - **Decision.** Revisit the weights as coverage grows. Look for consistently higher agreement across periods without greater single-game leverage or a material increase in wins that lower rank. Consider changes in schedule strength, team composition and underlying form. No automatic promotion or weight tuning occurs.
 
 The first refresh added [Tracker](https://mlsnexttracker.com/api/fest?age=U13) match 6180166, a December 13 draw between Valeo Futbol Club and ALBION SC Colorado. It counts as a late report. No games from the follow-up period have entered this snapshot. Blank statistics mean no applicable comparison yet.
+
+## Rank confidence
+
+After ranking the field, [confidence.py](../confidence.py) assigns each team the lowest of four grades. This makes the limiting evidence visible. It also means a team cannot overcome a lack of outside results by playing more local games. The [CSV](../composite.csv) includes each grade, the inputs and any limiting factors.
+
+| Check | Higher | Moderate | Low | Very low |
+| --- | --- | --- | --- | --- |
+| Games | 13+ | 9–12 | 6–8 | 1–5 |
+| Distinct opponents | 10+ | 7–9 | 4–6 | 1–3 |
+| Outside conferences faced | 2+ | 1, or 0 with indirect evidence | 0 without indirect evidence | — |
+| Rank sensitivity | Width ≤20 and shift ≤5 | Width ≤40 and shift ≤10 | Width >40 or shift >10 | — |
+
+Use the highest grade satisfied within each row. Repeated meetings count once for opponent diversity. Indirect evidence requires at least three distinct league opponents with verified cross-conference Fest results. Width is the difference between the 90th and 10th percentile ranks from the reweighting runs. Shift is the largest absolute move from the published rank when dropping any one of the team's matches and refitting the field.
+
+These thresholds are provisional judgments. The [short-schedule study](../sample_size/README.md) informed the game counts. The grades describe the available evidence and have no calibrated probability attached. Tight clusters in the middle can move more places than teams near either end. A narrow range can still miss systematic errors such as incomplete results or a poorly connected schedule. Read the grade alongside the range and the match log.

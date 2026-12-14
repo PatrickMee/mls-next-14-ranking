@@ -1,6 +1,10 @@
 # National U13 Homegrown team rankings • 2026–27
 
-Open [rankings.html](rankings.html) offline for the **25/50/25 national ranking**. The [team table](composite.csv) includes the earlier 45/30/25 rank under original and an independent Elo rank. Choose a team to review match sources, each game's effect, Fest coverage and sensitivity. The featured ranking is provisional while we check it on new results.
+Open the [GitHub Pages dashboard](https://patrickmee.github.io/mls-next-14-ranking/) or download [rankings.html](rankings.html) to view the **25/50/25 national ranking** offline. The [team table](composite.csv) includes the earlier 45/30/25 rank under original and an independent Elo rank. Choose a team to review match sources, each game's effect, Fest coverage and sensitivity. The featured ranking is provisional while we check it on new results.
+
+**Rank confidence.** Select a team to see how many games, distinct opponents and outside conferences support its rank, and how far its rank moves when results are reweighted or removed. The weakest of the four checks sets the label. These are [provisional evidence grades](docs/LEAD.md#rank-confidence). They have no effect on scores. Use **Copy team link** on the hosted dashboard to share the selected team.
+
+**Publishing.** GitHub Pages serves the root of `main`. The static entry point preserves team links and opens `rankings.html`. To publish a refresh, review the regenerated results and dashboards, run the tests, then commit and push the updated files. The weekly workspace refresh alone does not update Pages.
 
 **Method.** Standardize each component across all 134 teams before combining 25% schedule-adjusted points, 50% capped Massey and 25% Bradley–Terry. Every verified result has equal weight. The internal schedule adjustment remains 0.45. Keep the five-goal cap, home edges of 0.35 goals and 30 Elo equivalent, and zero venue adjustment at Fest. See [the method and validation plan](docs/LEAD.md).
 

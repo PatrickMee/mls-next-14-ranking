@@ -1,135 +1,135 @@
-rank,team,score,original,elo,shift,games,fest,ppg,sos,adjusted,points_rank,massey,bt,p10,p90,best_omit,worst_omit
-1,New York City FC,2.4795,1,3,2,13,0,3.0,1.653,3.294,1,1,1,1,2,1,1
-2,Atlanta United,2.22591,2,4,2,13,0,3.0,1.648,3.292,2,2,2,1,4,2,2
-3,Red Bull New York,1.92052,3,10,7,13,0,2.769,1.356,2.929,4,3,6,3,8,3,5
-4,Orlando City SC,1.89611,4,12,8,8,0,2.75,1.551,2.998,3,4,10,2,10,3,8
-5,Total Futbol Academy,1.86451,5,2,-3,16,4,2.688,1.426,2.879,6,5,3,3,9,3,6
-6,Philadelphia Union,1.7808,7,6,0,12,0,2.75,1.279,2.876,7,6,8,2,14,3,8
-7,The Football Academy,1.75172,6,1,-6,15,4,2.6,1.642,2.889,5,8,4,3,14,3,8
-8,RSL Arizona,1.67748,8,5,-3,18,4,2.389,1.761,2.732,11,7,7,4,15,6,8
-9,Southern Soccer Academy,1.51167,9,7,-2,16,4,2.562,1.409,2.747,9,10,5,7,16,9,9
-10,Real Salt Lake,1.39424,10,8,-2,14,3,2.571,1.379,2.742,10,13,9,7,22,9,13
-11,New England Revolution,1.38195,12,16,5,12,0,2.167,1.586,2.43,19,9,16,7,23,10,13
-12,Silicon Valley Soccer Academy,1.29448,11,11,-1,13,4,2.462,1.689,2.771,8,20,11,9,25,10,14
-13,LA Galaxy,1.20541,16,9,-4,17,3,2.176,1.382,2.348,22,11,14,8,32,10,18
-14,Inter Miami CF,1.18461,14,27,13,8,0,2.25,1.678,2.555,14,14,17,7,40,10,23
-15,Miami Futbol Academy Rush,1.16537,13,15,0,12,4,2.333,1.675,2.637,12,24,12,11,31,10,18
-16,Sacramento Republic FC,1.1147,15,25,9,7,0,2.286,1.651,2.579,13,18,18,12,34,12,23
-17,Northern Virginia Alliance,1.09956,18,14,-3,15,3,2.267,1.369,2.433,18,16,15,12,33,13,21
-18,Club Ohio,1.08572,17,13,-5,18,4,2.222,1.562,2.475,16,22,13,10,36,13,23
-19,FC Dallas,1.05817,19,18,-1,8,0,2.375,1.109,2.424,20,15,24,10,43,12,26
-20,SC Wave,1.00459,20,17,-3,14,4,2.143,1.416,2.33,23,21,19,14,37,16,25
-21,Intercontinental Football Academy of New England,0.98955,26,20,-1,12,0,2.0,1.359,2.162,30,12,44,11,47,13,26
-22,Strikers FC,0.97282,23,26,4,11,0,2.182,1.273,2.305,24,17,28,11,53,13,27
-23,Springfield SYC,0.95924,24,19,-4,14,4,1.929,1.592,2.195,29,19,21,14,40,18,27
-24,Queen City Mutiny FC,0.9254,21,22,-2,13,0,2.308,1.289,2.438,17,27,20,15,43,16,26
-25,AC Grand Rapids,0.91168,25,21,-4,16,4,1.875,1.72,2.199,28,23,22,15,43,19,26
-26,Austin FC,0.86493,22,39,13,6,0,2.5,1.012,2.505,15,29,35,16,49,14,35
-27,Sporting Athletic Club,0.75994,32,29,2,16,4,1.812,1.48,2.028,43,25,30,20,49,24,35
-28,Beachside of Connecticut,0.73791,30,51,23,12,0,1.833,1.651,2.126,32,28,34,17,57,24,40
-29,Sol SC Florida,0.73112,34,46,17,9,0,2.0,1.236,2.106,35,26,40,14,64,20,48
-30,Sockers FC Chicago,0.72832,27,28,-2,10,0,2.2,1.376,2.369,21,41,29,19,58,21,35
-31,De Anza Force,0.72205,29,24,-7,12,4,2.083,1.289,2.213,27,36,26,21,51,24,35
-32,Coppermine SC,0.71051,31,41,9,13,3,1.846,1.574,2.105,36,35,25,19,58,26,38
-33,Baltimore Armour,0.70175,35,53,20,14,0,1.714,1.85,2.097,37,33,32,18,58,27,41
-34,Los Angeles Sports Club,0.69637,33,42,8,17,4,1.882,1.52,2.116,34,34,31,17,57,26,39
-35,City SC - San Diego,0.69447,28,38,3,15,3,2.067,1.454,2.271,25,44,23,20,58,27,37
-36,Carolina Core FC,0.59447,38,49,13,10,0,1.8,1.539,2.042,42,37,41,21,67,27,50
-37,Sacramento United,0.57328,36,37,0,13,4,2.077,1.358,2.238,26,57,27,24,61,28,51
-38,Chula Vista FC,0.56863,37,30,-8,15,4,1.8,1.632,2.085,38,47,33,24,61,28,51
-39,San Diego FC,0.56039,47,56,17,15,4,1.533,1.642,1.822,57,30,53,22,63,33,52
-40,Inter Atlanta FC,0.53427,40,54,14,17,4,1.765,1.504,1.991,47,42,42,27,63,32,51
-41,SoCal Reds FC,0.52892,39,36,-5,17,3,1.941,1.314,2.083,39,50,37,28,61,35,49
-42,One FC,0.52437,52,57,15,13,4,1.308,1.93,1.726,64,32,49,27,62,36,58
-43,New York SC,0.49112,43,58,15,15,4,1.733,1.554,1.982,48,49,39,27,66,35,57
-44,FC DELCO,0.47824,45,66,22,11,0,1.727,1.524,1.963,49,45,47,27,69,36,59
-45,Sporting City,0.46259,44,35,-10,12,3,1.833,1.366,1.998,45,52,43,26,69,36,60
-46,The Island FC West,0.44904,53,64,18,14,3,1.5,1.703,1.816,58,40,55,30,65,36,58
-47,Wake FC,0.43611,57,52,5,15,4,1.333,1.741,1.667,67,31,62,30,67,36,61
-48,NEFC,0.43537,41,48,0,15,4,2.0,1.279,2.126,33,59,45,27,71,36,58
-49,Weston FC,0.43503,49,34,-15,15,4,1.733,1.478,1.948,50,53,46,30,68,38,60
-50,Charlotte Independence Soccer Club,0.41605,51,44,-6,18,4,1.667,1.497,1.89,52,51,50,30,70,36,60
-51,South Florida Football Academy,0.40915,56,45,-6,13,4,1.615,1.507,1.844,56,48,52,31,72,40,60
-52,Hoosier Premier,0.39266,50,32,-20,17,4,1.882,1.249,1.994,46,54,56,34,67,43,59
-53,Santa Barbara Soccer Club,0.38435,42,31,-22,17,3,2.0,1.333,2.15,31,68,36,31,70,42,60
-54,ALBION SC Colorado,0.37891,48,33,-21,16,4,2.0,1.094,2.042,41,61,48,34,69,40,60
-55,Las Vegas Sports Academy,0.37579,46,23,-32,18,3,1.944,1.256,2.06,40,67,38,33,69,42,60
-56,FC Bay Area Surf,0.3754,58,50,-6,12,4,1.417,1.531,1.656,68,38,60,35,67,45,61
-57,Athletum FC Academy,0.36839,54,55,-2,13,4,1.769,1.334,1.919,51,58,51,27,75,37,61
-58,Bayside FC,0.34084,60,59,1,12,0,1.5,1.487,1.719,65,43,61,30,76,39,67
-59,IdeaSport SA,0.31344,55,40,-19,12,4,1.917,1.192,2.003,44,65,54,33,74,45,64
-60,Penn Rising XI,0.30001,59,61,1,14,4,1.5,1.57,1.756,60,55,57,32,77,45,67
-61,St. Louis Scott Gallagher,0.24308,64,62,1,9,0,1.444,1.338,1.596,70,39,74,35,77,56,69
-62,The Island FC East,0.21875,61,47,-15,15,4,1.667,1.419,1.855,55,66,59,38,79,51,67
-63,Real Futbol Academy,0.20228,63,75,12,11,0,1.636,1.344,1.791,59,60,67,40,80,54,69
-64,Cedar Stars Academy Bergen,0.19201,69,67,3,12,0,1.333,1.466,1.543,74,46,73,37,84,54,73
-65,SGA,0.15829,62,43,-22,13,4,1.615,1.584,1.878,53,72,58,40,81,61,72
-66,Blau Weiss Gottschee,0.13937,71,73,7,16,4,1.188,1.747,1.524,75,56,72,46,80,61,70
-67,Alexandria SA,0.11077,68,70,3,15,4,1.4,1.514,1.631,69,64,63,45,83,62,73
-68,Lanier Soccer Association,0.07131,65,68,0,10,0,1.5,1.516,1.732,63,70,64,48,85,60,73
-69,FC Cincinnati,0.05062,67,65,-4,14,0,1.571,1.376,1.741,62,73,69,45,87,61,73
-70,Phoenix Rising FC,-0.02035,70,63,-7,16,4,1.625,1.281,1.752,61,76,66,49,88,67,76
-71,Metropolitan Oval,-0.02481,66,69,-2,12,0,1.833,1.065,1.863,54,82,65,42,95,64,80
-72,Los Angeles Football Club,-0.03218,75,98,26,13,0,0.923,1.887,1.322,86,62,76,41,96,65,83
-73,Players Development Academy,-0.05564,72,78,5,12,0,1.333,1.577,1.593,71,75,70,55,88,69,78
-74,PA Classics,-0.11177,78,90,16,14,3,1.071,1.667,1.372,79,69,75,60,89,70,80
-75,Albion SC Los Angeles,-0.11792,77,74,-1,13,1,1.231,1.381,1.402,77,71,77,57,91,70,82
-76,Michigan Jaguars,-0.12316,74,87,11,16,4,1.312,1.582,1.574,73,78,71,57,91,73,82
-77,Los Angeles Bulls Soccer Club,-0.16661,73,60,-17,16,4,1.562,1.233,1.667,66,92,68,64,89,74,82
-78,Vardar Soccer Club,-0.2031,76,84,6,17,3,1.471,1.237,1.577,72,80,81,60,93,74,83
-79,Valeo Futbol Club,-0.21527,81,83,4,15,4,1.133,1.441,1.332,85,74,88,62,95,77,88
-80,Ballistic United,-0.25349,79,81,1,12,4,1.333,1.405,1.515,76,86,78,63,95,74,88
-81,Bethesda SC,-0.26443,89,91,10,11,0,0.636,1.809,1.0,101,63,92,63,96,77,90
-82,Tulsa Greenwood SC,-0.27399,80,85,3,13,4,1.077,1.722,1.402,78,85,79,69,95,78,89
-83,ALBION SC Merced,-0.29738,82,82,-1,12,4,1.167,1.413,1.352,81,81,83,64,98,77,90
-84,SC Del Sol,-0.32427,83,72,-12,13,0,1.231,1.258,1.347,83,87,80,69,96,80,90
-85,LA Surf Soccer Club,-0.32881,86,77,-8,18,4,1.111,1.427,1.303,89,79,90,67,99,78,90
-86,Lou Fusz Athletic,-0.33476,84,80,-6,10,0,1.2,1.343,1.354,80,89,82,69,97,79,91
-87,Chicago FC United,-0.35349,85,76,-11,15,4,1.2,1.268,1.32,87,88,84,71,98,80,92
-88,Seacoast United,-0.37454,87,79,-9,11,0,1.273,1.151,1.341,84,90,89,64,106,77,95
-89,GFI Academy,-0.42141,88,104,15,12,4,1.167,1.333,1.317,88,93,85,65,106,79,98
-90,Nashville United Soccer Academy (NUSA Next),-0.42869,90,99,9,12,0,0.917,1.542,1.161,94,84,91,70,103,83,99
-91,TSF Academy,-0.4897,94,102,11,15,4,0.867,1.538,1.109,97,83,98,75,104,89,99
-92,Huntsville City FC,-0.53656,91,97,5,11,0,1.0,1.541,1.244,90,100,86,71,108,88,102
-93,FC Westchester,-0.54645,99,100,7,13,0,0.692,1.525,0.929,106,77,103,81,103,91,100
-94,Cincinnati United Soccer Club,-0.559,95,94,0,17,4,1.118,1.19,1.203,92,94,99,76,106,90,101
-95,AFC Lightning,-0.55966,92,89,-6,18,4,1.056,1.37,1.222,91,96,95,79,107,90,100
-96,Chattanooga FC,-0.61186,98,95,-1,12,0,0.917,1.322,1.062,99,97,94,79,109,91,101
-97,Albion SC Las Vegas,-0.61797,97,93,-4,16,1,1.0,1.272,1.122,95,95,102,79,109,91,102
-98,Tampa Bay United,-0.62315,96,88,-10,8,0,1.0,1.42,1.189,93,102,87,74,113,88,108
-99,Atletico Santa Rosa,-0.65274,93,71,-28,13,4,1.385,0.917,1.347,82,103,97,80,110,92,102
-100,Downtown United Soccer Club,-0.67498,100,92,-8,16,3,0.812,1.248,0.924,107,91,109,83,110,95,102
-101,Triangle United Soccer Association,-0.74383,103,96,-5,9,0,0.778,1.249,0.89,110,98,104,85,113,94,108
-102,Houston Rangers,-0.77327,104,112,10,13,4,0.692,1.452,0.896,109,99,106,89,111,96,106
-103,Orlando City Soccer School South,-0.83586,101,101,-2,9,0,0.889,1.386,1.063,98,109,93,87,116,99,113
-104,Beadling SC,-0.8605,106,119,15,14,2,0.857,1.312,0.998,102,104,107,89,118,100,111
-105,West Florida Flames,-0.87584,107,105,0,12,0,0.75,1.412,0.935,105,106,101,87,117,101,111
-106,Woodside Soccer Club Crush,-0.87855,105,106,0,12,4,0.917,1.196,1.005,100,108,100,91,115,101,109
-107,Ironbound Soccer Club,-0.89565,108,107,0,14,0,0.643,1.441,0.841,112,101,112,90,118,102,112
-108,San Francisco Glens SC,-0.92034,102,86,-22,12,3,1.083,1.084,1.121,96,114,96,90,118,102,113
-109,FC Golden State Force,-1.02837,111,115,6,12,0,0.583,1.587,0.847,111,110,110,93,121,105,116
-110,FC Greater Boston Bolts,-1.03361,112,110,0,11,0,0.545,1.602,0.816,113,107,113,96,121,105,116
-111,AC River,-1.06504,113,114,3,14,4,0.571,1.331,0.72,116,105,118,98,120,109,116
-112,The Town FC Academy,-1.0724,109,118,6,12,4,0.75,1.508,0.978,104,115,108,98,122,108,116
-113,Seminole United,-1.1241,116,103,-10,8,0,0.5,1.286,0.629,119,111,111,99,125,106,122
-114,Modesto Ajax United,-1.1338,110,113,-1,11,3,0.818,1.36,0.98,103,120,105,97,124,109,120
-115,ALBION SC San Diego,-1.16137,115,122,7,17,3,0.588,1.395,0.766,115,113,115,104,123,111,119
-116,Keystone FC,-1.21418,114,109,-7,16,3,0.75,1.325,0.896,108,118,116,105,125,113,120
-117,Jacksonville FC,-1.26903,118,116,-1,8,0,0.375,1.436,0.571,122,116,114,102,127,110,126
-118,City SC Southwest,-1.28459,120,125,7,13,0,0.308,1.589,0.573,121,112,124,110,123,116,121
-119,FA Euro New York,-1.30049,117,126,7,15,4,0.667,1.269,0.788,114,119,119,105,129,115,124
-120,Indy Eleven,-1.32921,119,117,-3,15,2,0.6,1.098,0.644,118,117,120,109,127,117,123
-121,Michigan Wolves,-1.38361,121,108,-13,12,1,0.583,1.171,0.66,117,123,123,108,128,117,127
-122,IMG,-1.39776,122,120,-2,10,0,0.4,1.279,0.525,125,122,117,110,128,118,129
-123,Achilles FC,-1.43769,123,111,-12,11,3,0.364,1.394,0.541,123,124,122,109,130,116,129
-124,KSA,-1.45571,124,123,-1,12,0,0.25,1.62,0.529,124,121,126,113,128,121,129
-125,Hoover-Vestavia Soccer,-1.52011,125,121,-4,10,0,0.3,1.442,0.499,127,126,121,108,132,122,131
-126,Lamorinda Soccer Club,-1.5606,127,124,-2,11,0,0.273,1.423,0.463,129,125,125,116,130,123,129
-127,Ventura County Fusion,-1.59353,128,130,3,14,4,0.429,1.203,0.52,126,127,128,116,131,125,129
-128,Midwest United FC,-1.60049,126,127,-1,16,3,0.5,1.17,0.576,120,128,129,117,131,124,129
-129,Connecticut United FC,-1.61317,129,128,-1,11,2,0.273,1.493,0.495,128,129,127,117,131,125,130
-130,Dallas Hornets,-1.77411,130,131,1,10,4,0.0,1.587,0.264,131,130,131,122,133,126,130
-131,Cedar Stars Academy Monmouth,-1.88864,131,129,-2,11,0,0.273,1.164,0.347,130,133,130,122,134,130,134
-132,Capital City SC,-1.96147,132,132,0,13,3,0.0,1.478,0.215,133,131,134,128,134,131,132
-133,RSL Arizona Mesa,-2.04908,133,134,1,13,0,0.0,1.485,0.218,132,132,133,130,134,133,134
-134,Bavarian United SC,-2.08226,134,133,-1,13,1,0.0,1.362,0.163,134,134,132,130,134,133,134
+rank,team,score,original,elo,shift,games,fest,ppg,sos,adjusted,points_rank,massey,bt,p10,p90,best_omit,worst_omit,confidence,confidence_limits,games_grade,opponents_grade,coverage_grade,stability_grade,distinct_opponents,outside_conferences,indirect_opponents,range_width,max_omit_shift
+1,New York City FC,2.4795,1,3,2,13,0,3.0,1.653,3.294,1,1,1,1,2,1,1,Moderate,coverage,Higher,Higher,Moderate,Higher,11,0,4,1,0
+2,Atlanta United,2.22591,2,4,2,13,0,3.0,1.648,3.292,2,2,2,1,4,2,2,Moderate,coverage,Higher,Higher,Moderate,Higher,11,0,5,3,0
+3,Red Bull New York,1.92052,3,10,7,13,0,2.769,1.356,2.929,4,3,6,3,8,3,5,Moderate,coverage,Higher,Higher,Moderate,Higher,13,0,6,5,2
+4,Orlando City SC,1.89611,4,12,8,8,0,2.75,1.551,2.998,3,4,10,2,10,3,8,Low,"games, opponents, coverage",Low,Low,Low,Higher,6,0,2,8,4
+5,Total Futbol Academy,1.86451,5,2,-3,16,4,2.688,1.426,2.879,6,5,3,3,9,3,6,Higher,,Higher,Higher,Higher,Higher,15,4,8,6,2
+6,Philadelphia Union,1.7808,7,6,0,12,0,2.75,1.279,2.876,7,6,8,2,14,3,8,Moderate,"games, coverage",Moderate,Higher,Moderate,Higher,12,0,6,12,3
+7,The Football Academy,1.75172,6,1,-6,15,4,2.6,1.642,2.889,5,8,4,3,14,3,8,Higher,,Higher,Higher,Higher,Higher,12,4,3,11,4
+8,RSL Arizona,1.67748,8,5,-3,18,4,2.389,1.761,2.732,11,7,7,4,15,6,8,Higher,,Higher,Higher,Higher,Higher,15,4,8,11,2
+9,Southern Soccer Academy,1.51167,9,7,-2,16,4,2.562,1.409,2.747,9,10,5,7,16,9,9,Higher,,Higher,Higher,Higher,Higher,14,4,1,9,0
+10,Real Salt Lake,1.39424,10,8,-2,14,3,2.571,1.379,2.742,10,13,9,7,22,9,13,Higher,,Higher,Higher,Higher,Higher,12,3,7,15,3
+11,New England Revolution,1.38195,12,16,5,12,0,2.167,1.586,2.43,19,9,16,7,23,10,13,Moderate,"games, coverage",Moderate,Higher,Moderate,Higher,12,0,3,16,2
+12,Silicon Valley Soccer Academy,1.29448,11,11,-1,13,4,2.462,1.689,2.771,8,20,11,9,25,10,14,Higher,,Higher,Higher,Higher,Higher,11,4,5,16,2
+13,LA Galaxy,1.20541,16,9,-4,17,3,2.176,1.382,2.348,22,11,14,8,32,10,18,Moderate,stability,Higher,Higher,Higher,Moderate,13,2,6,24,5
+14,Inter Miami CF,1.18461,14,27,13,8,0,2.25,1.678,2.555,14,14,17,7,40,10,23,Low,games,Low,Moderate,Moderate,Moderate,8,0,5,33,9
+15,Miami Futbol Academy Rush,1.16537,13,15,0,12,4,2.333,1.675,2.637,12,24,12,11,31,10,18,Moderate,games,Moderate,Higher,Higher,Higher,11,4,2,20,5
+16,Sacramento Republic FC,1.1147,15,25,9,7,0,2.286,1.651,2.579,13,18,18,12,34,12,23,Low,"games, opponents",Low,Low,Moderate,Moderate,5,0,5,22,7
+17,Northern Virginia Alliance,1.09956,18,14,-3,15,3,2.267,1.369,2.433,18,16,15,12,33,13,21,Moderate,stability,Higher,Higher,Higher,Moderate,14,3,5,21,4
+18,Club Ohio,1.08572,17,13,-5,18,4,2.222,1.562,2.475,16,22,13,10,36,13,23,Moderate,stability,Higher,Higher,Higher,Moderate,16,4,9,26,5
+19,FC Dallas,1.05817,19,18,-1,8,0,2.375,1.109,2.424,20,15,24,10,43,12,26,Low,games,Low,Moderate,Moderate,Moderate,7,0,7,33,7
+20,SC Wave,1.00459,20,17,-3,14,4,2.143,1.416,2.33,23,21,19,14,37,16,25,Moderate,stability,Higher,Higher,Higher,Moderate,14,4,9,23,5
+21,Intercontinental Football Academy of New England,0.98955,26,20,-1,12,0,2.0,1.359,2.162,30,12,44,11,47,13,26,Moderate,"games, coverage, stability",Moderate,Higher,Moderate,Moderate,11,0,5,36,8
+22,Strikers FC,0.97282,23,26,4,11,0,2.182,1.273,2.305,24,17,28,11,53,13,27,Low,stability,Moderate,Higher,Moderate,Low,10,0,6,42,9
+23,Springfield SYC,0.95924,24,19,-4,14,4,1.929,1.592,2.195,29,19,21,14,40,18,27,Moderate,stability,Higher,Higher,Higher,Moderate,12,4,6,26,5
+24,Queen City Mutiny FC,0.9254,21,22,-2,13,0,2.308,1.289,2.438,17,27,20,15,43,16,26,Moderate,"coverage, stability",Higher,Higher,Moderate,Moderate,10,0,4,28,8
+25,AC Grand Rapids,0.91168,25,21,-4,16,4,1.875,1.72,2.199,28,23,22,15,43,19,26,Moderate,stability,Higher,Higher,Higher,Moderate,14,3,7,28,6
+26,Austin FC,0.86493,22,39,13,6,0,2.5,1.012,2.505,15,29,35,16,49,14,35,Low,"games, opponents, stability",Low,Low,Moderate,Low,5,0,5,33,12
+27,Sporting Athletic Club,0.75994,32,29,2,16,4,1.812,1.48,2.028,43,25,30,20,49,24,35,Moderate,stability,Higher,Higher,Higher,Moderate,14,4,6,29,8
+28,Beachside of Connecticut,0.73791,30,51,23,12,0,1.833,1.651,2.126,32,28,34,17,57,24,40,Low,stability,Moderate,Higher,Moderate,Low,10,0,4,40,12
+29,Sol SC Florida,0.73112,34,46,17,9,0,2.0,1.236,2.106,35,26,40,14,64,20,48,Low,stability,Moderate,Moderate,Moderate,Low,7,0,3,50,19
+30,Sockers FC Chicago,0.72832,27,28,-2,10,0,2.2,1.376,2.369,21,41,29,19,58,21,35,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,8,0,5,39,9
+31,De Anza Force,0.72205,29,24,-7,12,4,2.083,1.289,2.213,27,36,26,21,51,24,35,Moderate,"games, stability",Moderate,Higher,Higher,Moderate,11,4,6,30,7
+32,Coppermine SC,0.71051,31,41,9,13,3,1.846,1.574,2.105,36,35,25,19,58,26,38,Moderate,stability,Higher,Higher,Higher,Moderate,10,3,4,39,6
+33,Baltimore Armour,0.70175,35,53,20,14,0,1.714,1.85,2.097,37,33,32,18,58,27,41,Moderate,"coverage, stability",Higher,Higher,Moderate,Moderate,12,0,8,40,8
+34,Los Angeles Sports Club,0.69637,33,42,8,17,4,1.882,1.52,2.116,34,34,31,17,57,26,39,Moderate,stability,Higher,Higher,Higher,Moderate,16,4,8,40,8
+35,City SC - San Diego,0.69447,28,38,3,15,3,2.067,1.454,2.271,25,44,23,20,58,27,37,Moderate,stability,Higher,Higher,Higher,Moderate,12,3,7,38,8
+36,Carolina Core FC,0.59447,38,49,13,10,0,1.8,1.539,2.042,42,37,41,21,67,27,50,Low,stability,Moderate,Moderate,Moderate,Low,9,0,4,46,14
+37,Sacramento United,0.57328,36,37,0,13,4,2.077,1.358,2.238,26,57,27,24,61,28,51,Low,stability,Higher,Higher,Higher,Low,11,4,6,37,14
+38,Chula Vista FC,0.56863,37,30,-8,15,4,1.8,1.632,2.085,38,47,33,24,61,28,51,Low,stability,Higher,Higher,Higher,Low,12,4,8,37,13
+39,San Diego FC,0.56039,47,56,17,15,4,1.533,1.642,1.822,57,30,53,22,63,33,52,Low,stability,Higher,Higher,Higher,Low,14,3,8,41,13
+40,Inter Atlanta FC,0.53427,40,54,14,17,4,1.765,1.504,1.991,47,42,42,27,63,32,51,Low,stability,Higher,Higher,Higher,Low,15,4,2,36,11
+41,SoCal Reds FC,0.52892,39,36,-5,17,3,1.941,1.314,2.083,39,50,37,28,61,35,49,Moderate,stability,Higher,Higher,Higher,Moderate,15,3,8,33,8
+42,One FC,0.52437,52,57,15,13,4,1.308,1.93,1.726,64,32,49,27,62,36,58,Low,stability,Higher,Higher,Higher,Low,12,4,4,35,16
+43,New York SC,0.49112,43,58,15,15,4,1.733,1.554,1.982,48,49,39,27,66,35,57,Low,stability,Higher,Higher,Higher,Low,14,4,5,39,14
+44,FC DELCO,0.47824,45,66,22,11,0,1.727,1.524,1.963,49,45,47,27,69,36,59,Low,stability,Moderate,Higher,Moderate,Low,10,0,6,42,15
+45,Sporting City,0.46259,44,35,-10,12,3,1.833,1.366,1.998,45,52,43,26,69,36,60,Low,stability,Moderate,Higher,Higher,Low,12,2,6,43,15
+46,The Island FC West,0.44904,53,64,18,14,3,1.5,1.703,1.816,58,40,55,30,65,36,58,Low,stability,Higher,Higher,Higher,Low,13,3,3,35,12
+47,Wake FC,0.43611,57,52,5,15,4,1.333,1.741,1.667,67,31,62,30,67,36,61,Low,stability,Higher,Higher,Higher,Low,14,4,3,37,14
+48,NEFC,0.43537,41,48,0,15,4,2.0,1.279,2.126,33,59,45,27,71,36,58,Low,stability,Higher,Higher,Higher,Low,13,4,4,44,12
+49,Weston FC,0.43503,49,34,-15,15,4,1.733,1.478,1.948,50,53,46,30,68,38,60,Low,stability,Higher,Higher,Higher,Low,14,4,2,38,11
+50,Charlotte Independence Soccer Club,0.41605,51,44,-6,18,4,1.667,1.497,1.89,52,51,50,30,70,36,60,Low,stability,Higher,Higher,Higher,Low,16,4,3,40,14
+51,South Florida Football Academy,0.40915,56,45,-6,13,4,1.615,1.507,1.844,56,48,52,31,72,40,60,Low,stability,Higher,Higher,Higher,Low,12,4,4,41,11
+52,Hoosier Premier,0.39266,50,32,-20,17,4,1.882,1.249,1.994,46,54,56,34,67,43,59,Moderate,stability,Higher,Higher,Higher,Moderate,16,4,11,33,9
+53,Santa Barbara Soccer Club,0.38435,42,31,-22,17,3,2.0,1.333,2.15,31,68,36,31,70,42,60,Low,stability,Higher,Higher,Higher,Low,16,2,9,39,11
+54,ALBION SC Colorado,0.37891,48,33,-21,16,4,2.0,1.094,2.042,41,61,48,34,69,40,60,Low,stability,Higher,Higher,Higher,Low,13,4,8,35,14
+55,Las Vegas Sports Academy,0.37579,46,23,-32,18,3,1.944,1.256,2.06,40,67,38,33,69,42,60,Low,stability,Higher,Higher,Higher,Low,15,3,9,36,13
+56,FC Bay Area Surf,0.3754,58,50,-6,12,4,1.417,1.531,1.656,68,38,60,35,67,45,61,Low,stability,Moderate,Higher,Higher,Low,11,4,5,32,11
+57,Athletum FC Academy,0.36839,54,55,-2,13,4,1.769,1.334,1.919,51,58,51,27,75,37,61,Low,stability,Higher,Higher,Higher,Low,11,4,3,48,20
+58,Bayside FC,0.34084,60,59,1,12,0,1.5,1.487,1.719,65,43,61,30,76,39,67,Low,stability,Moderate,Higher,Moderate,Low,10,0,4,46,19
+59,IdeaSport SA,0.31344,55,40,-19,12,4,1.917,1.192,2.003,44,65,54,33,74,45,64,Low,stability,Moderate,Higher,Higher,Low,11,3,3,41,14
+60,Penn Rising XI,0.30001,59,61,1,14,4,1.5,1.57,1.756,60,55,57,32,77,45,67,Low,stability,Higher,Higher,Higher,Low,12,3,4,45,15
+61,St. Louis Scott Gallagher,0.24308,64,62,1,9,0,1.444,1.338,1.596,70,39,74,35,77,56,69,Low,stability,Moderate,Moderate,Moderate,Low,7,0,4,42,8
+62,The Island FC East,0.21875,61,47,-15,15,4,1.667,1.419,1.855,55,66,59,38,79,51,67,Low,stability,Higher,Higher,Higher,Low,14,4,5,41,11
+63,Real Futbol Academy,0.20228,63,75,12,11,0,1.636,1.344,1.791,59,60,67,40,80,54,69,Moderate,"games, coverage, stability",Moderate,Higher,Moderate,Moderate,10,0,6,40,9
+64,Cedar Stars Academy Bergen,0.19201,69,67,3,12,0,1.333,1.466,1.543,74,46,73,37,84,54,73,Low,stability,Moderate,Higher,Moderate,Low,11,0,4,47,10
+65,SGA,0.15829,62,43,-22,13,4,1.615,1.584,1.878,53,72,58,40,81,61,72,Low,stability,Higher,Higher,Higher,Low,11,4,5,41,7
+66,Blau Weiss Gottschee,0.13937,71,73,7,16,4,1.188,1.747,1.524,75,56,72,46,80,61,70,Moderate,stability,Higher,Higher,Higher,Moderate,14,4,5,34,5
+67,Alexandria SA,0.11077,68,70,3,15,4,1.4,1.514,1.631,69,64,63,45,83,62,73,Moderate,stability,Higher,Higher,Higher,Moderate,13,3,5,38,6
+68,Lanier Soccer Association,0.07131,65,68,0,10,0,1.5,1.516,1.732,63,70,64,48,85,60,73,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,9,0,4,37,8
+69,FC Cincinnati,0.05062,67,65,-4,14,0,1.571,1.376,1.741,62,73,69,45,87,61,73,Low,stability,Higher,Higher,Moderate,Low,12,0,10,42,8
+70,Phoenix Rising FC,-0.02035,70,63,-7,16,4,1.625,1.281,1.752,61,76,66,49,88,67,76,Moderate,stability,Higher,Higher,Higher,Moderate,15,4,9,39,6
+71,Metropolitan Oval,-0.02481,66,69,-2,12,0,1.833,1.065,1.863,54,82,65,42,95,64,80,Low,stability,Moderate,Higher,Moderate,Low,11,0,7,53,9
+72,Los Angeles Football Club,-0.03218,75,98,26,13,0,0.923,1.887,1.322,86,62,76,41,96,65,83,Low,stability,Higher,Moderate,Moderate,Low,9,0,7,55,11
+73,Players Development Academy,-0.05564,72,78,5,12,0,1.333,1.577,1.593,71,75,70,55,88,69,78,Moderate,"games, coverage, stability",Moderate,Higher,Moderate,Moderate,11,0,7,33,5
+74,PA Classics,-0.11177,78,90,16,14,3,1.071,1.667,1.372,79,69,75,60,89,70,80,Moderate,stability,Higher,Higher,Higher,Moderate,12,3,5,29,6
+75,Albion SC Los Angeles,-0.11792,77,74,-1,13,1,1.231,1.381,1.402,77,71,77,57,91,70,82,Moderate,"coverage, stability",Higher,Higher,Moderate,Moderate,12,1,8,34,7
+76,Michigan Jaguars,-0.12316,74,87,11,16,4,1.312,1.582,1.574,73,78,71,57,91,73,82,Moderate,stability,Higher,Higher,Higher,Moderate,15,4,10,34,6
+77,Los Angeles Bulls Soccer Club,-0.16661,73,60,-17,16,4,1.562,1.233,1.667,66,92,68,64,89,74,82,Moderate,stability,Higher,Higher,Higher,Moderate,15,4,6,25,5
+78,Vardar Soccer Club,-0.2031,76,84,6,17,3,1.471,1.237,1.577,72,80,81,60,93,74,83,Moderate,stability,Higher,Higher,Higher,Moderate,13,3,7,33,5
+79,Valeo Futbol Club,-0.21527,81,83,4,15,4,1.133,1.441,1.332,85,74,88,62,95,77,88,Moderate,stability,Higher,Higher,Higher,Moderate,15,4,6,33,9
+80,Ballistic United,-0.25349,79,81,1,12,4,1.333,1.405,1.515,76,86,78,63,95,74,88,Moderate,"games, stability",Moderate,Higher,Higher,Moderate,10,4,4,32,8
+81,Bethesda SC,-0.26443,89,91,10,11,0,0.636,1.809,1.0,101,63,92,63,96,77,90,Moderate,"games, coverage, stability",Moderate,Higher,Moderate,Moderate,11,0,8,33,9
+82,Tulsa Greenwood SC,-0.27399,80,85,3,13,4,1.077,1.722,1.402,78,85,79,69,95,78,89,Moderate,stability,Higher,Higher,Higher,Moderate,12,4,6,26,7
+83,ALBION SC Merced,-0.29738,82,82,-1,12,4,1.167,1.413,1.352,81,81,83,64,98,77,90,Moderate,"games, stability",Moderate,Higher,Higher,Moderate,10,4,5,34,7
+84,SC Del Sol,-0.32427,83,72,-12,13,0,1.231,1.258,1.347,83,87,80,69,96,80,90,Moderate,"coverage, stability",Higher,Higher,Moderate,Moderate,11,0,9,27,6
+85,LA Surf Soccer Club,-0.32881,86,77,-8,18,4,1.111,1.427,1.303,89,79,90,67,99,78,90,Moderate,stability,Higher,Higher,Higher,Moderate,18,4,12,32,7
+86,Lou Fusz Athletic,-0.33476,84,80,-6,10,0,1.2,1.343,1.354,80,89,82,69,97,79,91,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,9,0,7,28,7
+87,Chicago FC United,-0.35349,85,76,-11,15,4,1.2,1.268,1.32,87,88,84,71,98,80,92,Moderate,stability,Higher,Higher,Higher,Moderate,15,4,9,27,7
+88,Seacoast United,-0.37454,87,79,-9,11,0,1.273,1.151,1.341,84,90,89,64,106,77,95,Low,stability,Moderate,Higher,Moderate,Low,10,0,4,42,11
+89,GFI Academy,-0.42141,88,104,15,12,4,1.167,1.333,1.317,88,93,85,65,106,79,98,Low,stability,Moderate,Higher,Higher,Low,11,4,7,41,10
+90,Nashville United Soccer Academy (NUSA Next),-0.42869,90,99,9,12,0,0.917,1.542,1.161,94,84,91,70,103,83,99,Moderate,"games, coverage, stability",Moderate,Higher,Moderate,Moderate,11,0,5,33,9
+91,TSF Academy,-0.4897,94,102,11,15,4,0.867,1.538,1.109,97,83,98,75,104,89,99,Moderate,stability,Higher,Higher,Higher,Moderate,14,4,5,29,8
+92,Huntsville City FC,-0.53656,91,97,5,11,0,1.0,1.541,1.244,90,100,86,71,108,88,102,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,9,0,5,37,10
+93,FC Westchester,-0.54645,99,100,7,13,0,0.692,1.525,0.929,106,77,103,81,103,91,100,Moderate,"coverage, stability",Higher,Higher,Moderate,Moderate,13,0,6,22,7
+94,Cincinnati United Soccer Club,-0.559,95,94,0,17,4,1.118,1.19,1.203,92,94,99,76,106,90,101,Moderate,stability,Higher,Higher,Higher,Moderate,14,3,7,30,7
+95,AFC Lightning,-0.55966,92,89,-6,18,4,1.056,1.37,1.222,91,96,95,79,107,90,100,Moderate,stability,Higher,Higher,Higher,Moderate,17,4,3,28,5
+96,Chattanooga FC,-0.61186,98,95,-1,12,0,0.917,1.322,1.062,99,97,94,79,109,91,101,Moderate,"games, coverage, stability",Moderate,Higher,Moderate,Moderate,12,0,5,30,5
+97,Albion SC Las Vegas,-0.61797,97,93,-4,16,1,1.0,1.272,1.122,95,95,102,79,109,91,102,Moderate,"coverage, stability",Higher,Higher,Moderate,Moderate,13,1,8,30,6
+98,Tampa Bay United,-0.62315,96,88,-10,8,0,1.0,1.42,1.189,93,102,87,74,113,88,108,Low,"games, coverage",Low,Moderate,Low,Moderate,7,0,2,39,10
+99,Atletico Santa Rosa,-0.65274,93,71,-28,13,4,1.385,0.917,1.347,82,103,97,80,110,92,102,Moderate,stability,Higher,Higher,Higher,Moderate,12,3,7,30,7
+100,Downtown United Soccer Club,-0.67498,100,92,-8,16,3,0.812,1.248,0.924,107,91,109,83,110,95,102,Moderate,stability,Higher,Higher,Higher,Moderate,15,2,5,27,5
+101,Triangle United Soccer Association,-0.74383,103,96,-5,9,0,0.778,1.249,0.89,110,98,104,85,113,94,108,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,9,0,4,28,7
+102,Houston Rangers,-0.77327,104,112,10,13,4,0.692,1.452,0.896,109,99,106,89,111,96,106,Moderate,stability,Higher,Higher,Higher,Moderate,11,4,6,22,6
+103,Orlando City Soccer School South,-0.83586,101,101,-2,9,0,0.889,1.386,1.063,98,109,93,87,116,99,113,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,8,0,3,29,10
+104,Beadling SC,-0.8605,106,119,15,14,2,0.857,1.312,0.998,102,104,107,89,118,100,111,Moderate,stability,Higher,Higher,Higher,Moderate,14,2,8,29,7
+105,West Florida Flames,-0.87584,107,105,0,12,0,0.75,1.412,0.935,105,106,101,87,117,101,111,Moderate,"games, coverage, stability",Moderate,Higher,Moderate,Moderate,11,0,5,30,6
+106,Woodside Soccer Club Crush,-0.87855,105,106,0,12,4,0.917,1.196,1.005,100,108,100,91,115,101,109,Moderate,"games, stability",Moderate,Higher,Higher,Moderate,12,4,8,24,5
+107,Ironbound Soccer Club,-0.89565,108,107,0,14,0,0.643,1.441,0.841,112,101,112,90,118,102,112,Moderate,"coverage, stability",Higher,Higher,Moderate,Moderate,12,0,4,28,5
+108,San Francisco Glens SC,-0.92034,102,86,-22,12,3,1.083,1.084,1.121,96,114,96,90,118,102,113,Moderate,"games, stability",Moderate,Higher,Higher,Moderate,10,3,6,28,6
+109,FC Golden State Force,-1.02837,111,115,6,12,0,0.583,1.587,0.847,111,110,110,93,121,105,116,Moderate,"games, coverage, stability",Moderate,Higher,Moderate,Moderate,11,0,8,28,7
+110,FC Greater Boston Bolts,-1.03361,112,110,0,11,0,0.545,1.602,0.816,113,107,113,96,121,105,116,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,9,0,4,25,6
+111,AC River,-1.06504,113,114,3,14,4,0.571,1.331,0.72,116,105,118,98,120,109,116,Moderate,stability,Higher,Higher,Higher,Moderate,13,3,7,22,5
+112,The Town FC Academy,-1.0724,109,118,6,12,4,0.75,1.508,0.978,104,115,108,98,122,108,116,Moderate,"games, stability",Moderate,Higher,Higher,Moderate,12,4,7,24,4
+113,Seminole United,-1.1241,116,103,-10,8,0,0.5,1.286,0.629,119,111,111,99,125,106,122,Low,"games, coverage",Low,Moderate,Low,Moderate,8,0,2,26,9
+114,Modesto Ajax United,-1.1338,110,113,-1,11,3,0.818,1.36,0.98,103,120,105,97,124,109,120,Moderate,"games, opponents, stability",Moderate,Moderate,Higher,Moderate,9,2,5,27,6
+115,ALBION SC San Diego,-1.16137,115,122,7,17,3,0.588,1.395,0.766,115,113,115,104,123,111,119,Higher,,Higher,Higher,Higher,Higher,16,3,11,19,4
+116,Keystone FC,-1.21418,114,109,-7,16,3,0.75,1.325,0.896,108,118,116,105,125,113,120,Higher,,Higher,Higher,Higher,Higher,14,3,5,20,4
+117,Jacksonville FC,-1.26903,118,116,-1,8,0,0.375,1.436,0.571,122,116,114,102,127,110,126,Low,games,Low,Moderate,Moderate,Moderate,7,0,4,25,9
+118,City SC Southwest,-1.28459,120,125,7,13,0,0.308,1.589,0.573,121,112,124,110,123,116,121,Moderate,coverage,Higher,Higher,Moderate,Higher,12,0,9,13,3
+119,FA Euro New York,-1.30049,117,126,7,15,4,0.667,1.269,0.788,114,119,119,105,129,115,124,Moderate,stability,Higher,Higher,Higher,Moderate,15,4,6,24,5
+120,Indy Eleven,-1.32921,119,117,-3,15,2,0.6,1.098,0.644,118,117,120,109,127,117,123,Higher,,Higher,Higher,Higher,Higher,12,2,9,18,3
+121,Michigan Wolves,-1.38361,121,108,-13,12,1,0.583,1.171,0.66,117,123,123,108,128,117,127,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,9,1,7,20,6
+122,IMG,-1.39776,122,120,-2,10,0,0.4,1.279,0.525,125,122,117,110,128,118,129,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,9,0,3,18,7
+123,Achilles FC,-1.43769,123,111,-12,11,3,0.364,1.394,0.541,123,124,122,109,130,116,129,Moderate,"games, stability",Moderate,Higher,Higher,Moderate,11,3,3,21,7
+124,KSA,-1.45571,124,123,-1,12,0,0.25,1.62,0.529,124,121,126,113,128,121,129,Moderate,"games, coverage",Moderate,Higher,Moderate,Higher,11,0,4,15,5
+125,Hoover-Vestavia Soccer,-1.52011,125,121,-4,10,0,0.3,1.442,0.499,127,126,121,108,132,122,131,Moderate,"games, opponents, coverage, stability",Moderate,Moderate,Moderate,Moderate,9,0,4,24,6
+126,Lamorinda Soccer Club,-1.5606,127,124,-2,11,0,0.273,1.423,0.463,129,125,125,116,130,123,129,Moderate,"games, opponents, coverage",Moderate,Moderate,Moderate,Higher,8,0,8,14,3
+127,Ventura County Fusion,-1.59353,128,130,3,14,4,0.429,1.203,0.52,126,127,128,116,131,125,129,Higher,,Higher,Higher,Higher,Higher,13,4,7,15,2
+128,Midwest United FC,-1.60049,126,127,-1,16,3,0.5,1.17,0.576,120,128,129,117,131,124,129,Higher,,Higher,Higher,Higher,Higher,13,3,9,14,4
+129,Connecticut United FC,-1.61317,129,128,-1,11,2,0.273,1.493,0.495,128,129,127,117,131,125,130,Moderate,games,Moderate,Higher,Higher,Higher,10,2,2,14,4
+130,Dallas Hornets,-1.77411,130,131,1,10,4,0.0,1.587,0.264,131,130,131,122,133,126,130,Moderate,"games, opponents",Moderate,Moderate,Higher,Higher,7,3,3,11,4
+131,Cedar Stars Academy Monmouth,-1.88864,131,129,-2,11,0,0.273,1.164,0.347,130,133,130,122,134,130,134,Moderate,"games, opponents, coverage",Moderate,Moderate,Moderate,Higher,9,0,6,12,3
+132,Capital City SC,-1.96147,132,132,0,13,3,0.0,1.478,0.215,133,131,134,128,134,131,132,Higher,,Higher,Higher,Higher,Higher,10,3,5,6,1
+133,RSL Arizona Mesa,-2.04908,133,134,1,13,0,0.0,1.485,0.218,132,132,133,130,134,133,134,Moderate,coverage,Higher,Higher,Moderate,Higher,12,0,10,4,1
+134,Bavarian United SC,-2.08226,134,133,-1,13,1,0.0,1.362,0.163,134,134,132,130,134,133,134,Moderate,coverage,Higher,Higher,Moderate,Higher,10,1,6,4,1

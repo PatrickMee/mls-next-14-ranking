@@ -8,6 +8,7 @@ import numpy as np
 
 from common import ROOT, SVSA, write
 from elo import load, replay
+from confidence import assess
 from fest_audit import build_audit
 
 ORIGINAL = np.array([.45, .30, .25])
@@ -157,12 +158,13 @@ def build_composite(games):
             massey=int(order[1][i]),bt=int(order[2][i]),p10=int(bands[0,i]),p90=int(bands[1,i]),
             best_omit=min(drops[i]),worst_omit=max(drops[i])))
     records.sort(key=lambda t:t['rank'])
-    write(ROOT/'composite.csv',records)
     from tracking import evaluate
     validation = evaluate(season, drops, ORIGINAL)
     data=dict(validation=validation,rows=records,start=SVSA,latest=max(g.kickoff[:10] for g in games),games=len(games))
     template=ROOT/'composite.html.in'
     evidence = {r['team']:r for r in build_audit(season)}
+    assess(records, games, evidence)
+    write(ROOT/'composite.csv', records)
     # Match the canonical order of the leave-one-out fits before sorting for display.
     logs = [[] for _ in season.names]
     for k,g in enumerate(season.games):

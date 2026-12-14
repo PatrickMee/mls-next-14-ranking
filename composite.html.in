@@ -1,38 +1,130 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>U13 Homegrown · National team rankings · 25/50/25</title>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Independent MLS NEXT U13 Homegrown boys team rankings, confidence indicators and verified match results.">
+<title>U13 Homegrown · National team rankings</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#eff3f4;font:15px/1.55 system-ui;color:#153449;font-variant-numeric:tabular-nums}main,header div{max-width:1140px;padding:22px;margin:auto}header{background:#102c40;color:white;border-top:5px solid #46d6ba}header b{color:#70ebce;letter-spacing:1.6px;font-size:12px}h1,h2,p{margin:5px 0 10px}h1{line-height:1.25}p,small{color:#476374}section{padding:20px;background:white;border-radius:13px;border:1px solid #d7e2e6;margin-bottom:15px}section:first-child{border-left:5px solid #078975}
-.stats,.controls{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}.stats>div{flex:1;min-width:110px}.stats strong{display:block;font-size:23px}
-.scroll{overflow:auto;max-height:70vh}table{border-collapse:collapse;white-space:nowrap;width:100%;text-align:right;font-size:14px}th,td{padding:10px;border-bottom:1px solid #e1e9ed}th{position:sticky;top:0;background:#eaf0f4;font-size:12px}td:nth-child(2),th:nth-child(2){text-align:left}tr.active,tr:hover{background:#dcf6ee}
-input,select,button{font:inherit;max-width:100%;border:1px solid #bfd2dc;color:inherit;border-radius:7px;background:white;padding:8px 10px}button,summary,select{cursor:pointer}td button{padding:0;background:none;border:none;font-weight:650}a,button,summary{color:#05689f}.up{color:#057b61}.down{color:#ac4b28}summary{font-weight:650}button:hover{text-decoration:underline}@media(max-width:630px){main,header div,section{padding:13px}h1{font-size:25px}.stats strong{font-size:20px}}
-</style><header><div><b>MLS NEXT &nbsp; / &nbsp; U13 HOMEGROWN BOYS</b><h1>National team rankings · 25/50/25</h1><span id="date"></span></div></header>
-<main><section><div id="profile"></div>
-<div id="coverage"></div>
+*{box-sizing:border-box}
+:root{--ink:#122f40;--soft:#506879;--teal:#006c60;--edge:#d9e3e6;--wash:#f3f7f8}
+body{margin:0;background:var(--wash);font:15px/1.48 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+header{background:linear-gradient(110deg,#0d2438,#10394a 68%,#115151);color:#fff}
+.wrap{width:min(1420px,100%);margin:auto;padding:22px 3%}
+header .wrap{position:relative;overflow:hidden;padding-block:28px}
+header svg{position:absolute;right:4%;top:-26px;height:240px;opacity:.24;transform:rotate(-12deg)}
+header .text{position:relative}
+.eyebrow{font-weight:720;letter-spacing:1.6px;font-size:12px;text-transform:uppercase;color:var(--teal)}
+header .eyebrow{color:#74e4cb}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(26px,3.5vw,42px);letter-spacing:-1.4px;line-height:1.15;margin:7px 0 10px}
+h2{font-size:21px;letter-spacing:-.55px;line-height:1.22}h3{font-size:16px}
+p,small{color:var(--soft)}small{font-size:13px}
+#date{color:#def2f0;font-size:14px}
+.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(350px,1fr);gap:20px;align-items:start}
+.card{background:#fff;border:1px solid var(--edge);border-radius:14px;min-width:0;box-shadow:0 3px 8px #102f4204}
+.pad{padding:20px}
+.line{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.line h2{margin:0}
+a,summary{color:#006b76}summary{cursor:pointer;font-weight:670}
+details{padding:13px 0;border-top:1px solid var(--edge)}
+details[open] summary{margin-bottom:12px}details:last-child{padding-bottom:0}
+input,select,button{font:inherit;font-size:14px;padding:9px 10px;max-width:100%;background:white;color:var(--ink);border:1px solid #c5d4d9;border-radius:8px}
+button,select{cursor:pointer}button:hover,select:hover{border-color:var(--teal)}:focus-visible{outline:3px solid #1da790;outline-offset:2px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+#search{width:100%;background:var(--wash)}
+.controls select{flex:1;min-width:125px}
+.scroll{max-height:clamp(420px,65vh,850px);overflow:auto;border-radius:0 0 14px 14px}
+table{border-collapse:separate;border-spacing:0;width:100%;text-align:right;font-size:14px;white-space:nowrap}
+th,td{padding:11px 10px;border-bottom:1px solid #e6edef}
+th{position:sticky;top:0;background:#eaf0f2;font-size:12px;color:#405968;z-index:1}
+td:first-child,th:first-child{padding-left:16px}
+td:last-child,th:last-child{padding-right:16px}
+td:nth-child(2),th:nth-child(2){text-align:left}
+#rows td:first-child{font-weight:720}
+#rows tr{cursor:pointer}#rows tr:hover,#rows .active{background:#e5f7f2}
+#rows .active td:first-child{box-shadow:inset 4px 0 #0a937e;color:var(--teal)}
+#rows td button{border:none;padding:0;background:none;font-weight:640;white-space:normal;text-align:left}
+#rows td:nth-child(2){min-width:155px}
+#rows td:nth-child(3){text-align:center}
+.badge{font-size:12px;line-height:1.5;display:inline-flex;align-items:center;gap:5px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap}
+.badge:before{content:'';width:6px;height:6px;background:currentColor;border-radius:100%}
+.higher{color:#006349;background:#dbf6e9}.moderate{color:#28568a;background:#e5effd}.low{color:#895000;background:#fff0cc}.verylow{color:#942e32;background:#ffe7e6}
+#teamCard{scroll-margin-top:12px;border-top:4px solid #119780}
+#teamCard h2{font-size:25px;margin-top:12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 16px}
+.stats div{background:var(--wash);border-radius:8px;padding:10px}
+.stats strong{display:block;font-size:20px}
+#confidenceBox{border:1px solid var(--edge);border-radius:10px;padding:14px;margin:15px 0}
+#confidenceBox h3{margin:0}
+#confidenceBox p{font-size:14px;margin:8px 0 10px}
+.factor{border-top:1px solid #ecf1f3;padding:8px 0;display:flex;align-items:center;justify-content:space-between;font-size:13px;gap:10px}
+.factor b{font-size:13px}
+#coverage p,#profile p{font-size:14px}
+#share{padding:0;font-weight:600;color:#076c76;border:none}
+#guide{margin-top:20px;scroll-margin-top:10px}
+#guide p{max-width:105ch}
+footer{padding:22px 0;color:var(--soft);font-size:13px}
+#back{display:none}
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1.4fr) minmax(340px,1fr)}.extra{display:none}.pad{padding:15px}th,td{padding:10px 7px}}
+@media(max-width:850px){.layout{display:flex;flex-direction:column;gap:14px}.card{width:100%}#back{display:inline-block;margin-top:14px}.wrap{padding:14px}header .wrap{padding-block:20px}header svg{opacity:.10;right:-70px}.scroll{max-height:54vh}#rows td:nth-child(2){min-width:108px}#rows td:nth-child(3){text-align:right}}
+@media(max-width:530px){.wrap{padding-inline:10px}.pad{padding:12px}.smallhide{display:none}td:first-child,th:first-child{padding-left:8px}td:last-child,th:last-child{padding-right:8px}th,td{font-size:12px;padding:11px 5px}#rows td button{font-size:13px}.badge{font-size:11px;padding:3px 7px}.controls select{font-size:13px}.stats div{padding:7px}.stats small{font-size:11px}.stats strong{font-size:18px}#date{font-size:13px}#search{font-size:16px}.eyebrow{font-size:11px}#rows td:nth-child(2){min-width:86px}}
+</style>
+<header><div class="wrap">
+<svg aria-hidden="true" viewBox="0 0 420 260" fill="none" stroke="#83ffe0" stroke-width="2">
+<rect x="8" y="8" width="404" height="244" rx="2"/><path d="M210 8v244M8 52h66v156H8M412 52h-66v156h66M8 97h22v66H8M412 97h-22v66h22"/><circle cx="210" cy="130" r="37"/><circle cx="210" cy="130" r="2"/><path d="M74 98q35 32 0 64M346 98q-35 32 0 64"/></svg>
+<div class="text"><div class="eyebrow">MLS NEXT &nbsp; / &nbsp; U13 Homegrown boys</div><h1>National team rankings</h1><div id="date"></div></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<section class="card" id="standings">
+<div class="pad"><div class="line"><h2>Standings</h2><small id="count" aria-live="polite"></small></div>
+<div class="controls"><input type="search" aria-label="Search teams" placeholder="Find a team" id="search">
+<select aria-label="Sort teams" id="sort"><option value="rank">National rank</option><option value="confidence">Confidence</option><option value="stability">Narrowest range</option><option value="original">Original 45/30/25</option><option value="blendDiff">Biggest change from original</option><option value="elo">Elo rank</option><option value="diff">Biggest difference from Elo</option><option value="points_rank">Adjusted PPG</option><option value="massey">Capped Massey</option><option value="bt">Bradley–Terry</option><option value="festShift">Largest Fest impact</option><option value="sos">Hardest schedule</option></select>
+<select aria-label="Confidence" id="level"><option value="all">All confidence levels</option><option>Higher</option><option>Moderate</option><option>Low</option><option>Very low</option></select>
+<select aria-label="Fest coverage" id="filter"><option value="all">All teams</option><option value="none">No direct Fest results</option><option value="direct">With Fest results</option></select>
+</div></div>
+<div class="scroll" id="gridWrap"><table><thead><tr><th>Rank</th><th>Team</th><th>Confidence</th><th>80% range</th><th class="smallhide">GP</th><th class="extra">Fest</th><th class="extra">Elo #</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<section class="card pad" id="teamCard">
+<div class="line"><span class="eyebrow" id="national"></span><button id="share">Copy team link</button></div>
+<div id="profile"></div><div id="confidenceBox"></div>
 <details><summary>Match history and sources</summary>
 <div class="scroll"><table><thead><tr><th>Date</th><th>Opponent</th><th>Event</th><th>Site</th><th>Score</th><th>Rank without game</th></tr></thead><tbody id="matches"></tbody></table></div>
-<small>Each date links to the source. Score is shown from the selected team’s perspective. The last column removes that result and recalculates the entire 25/50/25 table.</small></details>
+<small>Dates link to the source. Scores are from the selected team’s perspective. The last column removes that result and recalculates the entire 25/50/25 table.</small></details>
+<details><summary>Components and Fest results</summary><div id="components"></div><div id="coverage"></div></details>
 <details><summary>How sensitive is this ranking?</summary><div id="variations" class="stats"></div>
-<small>Each test changes one setting. Schedule 0.675 raises the adjustment inside the points component and keeps the blend fixed. League only removes all Fest games. Double Fest gives each Fest match twice the weight of a league match.</small></details></section>
-<section><h2>National table</h2><p>Select a team to see its component ranks. The lead ranking uses 25/50/25. Compare it with the original 45/30/25 on the same results or open the <a href="elo.html">Elo dashboard</a>.</p>
-<div class="controls"><input type="search" aria-label="Search teams" placeholder="Search teams" id="search">
-<select aria-label="Sort teams" id="sort"><option value="rank">Composite rank</option><option value="original">Original 45/30/25</option><option value="blendDiff">Largest changes from original</option><option value="elo">Elo rank</option><option value="diff">Largest differences from Elo</option><option value="points_rank">Adjusted PPG</option><option value="massey">Capped Massey</option><option value="bt">Bradley–Terry</option><option value="festShift">Largest Fest impact</option><option value="sos">Hardest schedule</option></select>
-<select aria-label="Fest coverage" id="filter"><option value="all">All teams</option><option value="none">No direct Fest results</option><option value="direct">With Fest results</option></select>
-<button data-team="Silicon Valley Soccer Academy">SVSA</button><button data-team="One FC">One FC</button></div>
-<div class="scroll"><table><thead><tr><th>Rank</th><th>Team</th><th>45/30/25</th><th>Elo #</th><th>80% range</th><th>GP</th><th>Fest GP</th><th>Without own Fest #</th><th>Rivals at Fest</th><th>Score</th><th>Adj. PPG #</th><th>Massey #</th><th>BT #</th></tr></thead><tbody id="rows"></tbody></table></div></section>
-<section><h2>Check against new results</h2><p id="validation"></p><small>Both blends are fixed. Movement measures how far each participant’s rank changes when one new result is omitted. Smaller changes indicate greater stability. Late reports for earlier games count in the rankings only.</small></section>
-<section><h2>What does Fest tell us?</h2>
-<p>Fest GP counts eligible cross-conference games with verified scores. Zero means we have no direct result in this table. Rivals at Fest counts distinct league opponents with such games out of all league opponents.</p>
-<p>Without own Fest removes only that team’s Fest matches and recalculates the full ranking. Each row is a separate test. Other teams can move too. Coverage never adds or deducts points. Exact national positions remain provisional.</p></section>
-<section><h2>How the score works</h2>
-<p>All included matches count equally. Each component is standardized across the full field. A composite score of zero represents the field average.</p>
-<p><b>25% adjusted points per game.</b> Add 0.45 × (opponents’ other PPG − 1) to the team’s PPG. Each opponent’s average excludes every game against this team.</p>
+<small>Each test changes one setting. Schedule 0.675 increases the adjustment inside the points component. League only removes all Fest games. Double Fest gives each Fest game twice the weight of a league match.</small></details>
+<a id="back" href="#standings">Back to standings ↑</a>
+</section></div>
+<section class="card pad" id="guide">
+<h2>Reading the table</h2>
+<p>Confidence describes the evidence behind a team’s national position. It never changes the ranking. The range shows the middle 80% of ranks from 1,000 runs that vary the weight of each game. It measures sensitivity to the results we have. It cannot say how likely a team is to occupy a given place.</p>
+<details id="rules"><summary>How confidence is assigned</summary>
+<p>Each team takes the lowest of its four grades. These provisional cutoffs describe the strength of the evidence. A team with no cross-conference results can reach Moderate through its opponents.</p>
+<div class="scroll"><table><thead><tr><th>Evidence</th><th>Higher</th><th>Moderate</th><th>Low</th><th>Very low</th></tr></thead><tbody>
+<tr><td>Games</td><td>13+</td><td>9–12</td><td>6–8</td><td>1–5</td></tr>
+<tr><td>Distinct opponents</td><td>10+</td><td>7–9</td><td>4–6</td><td>1–3</td></tr>
+<tr><td>Outside conferences faced</td><td>2+</td><td>1 or indirect*</td><td>None and little indirect play</td><td>—</td></tr>
+<tr><td>Range width / largest shift</td><td>≤20 / ≤5</td><td>≤40 / ≤10</td><td>Either above 40 / 10</td><td>—</td></tr></tbody></table></div>
+<small>* Indirect means at least three distinct league opponents have recorded cross-conference Fest games. Stability uses the highest tier meeting both limits. Width is the difference between the range endpoints. Largest shift removes one match at a time.</small></details>
+<details><summary>Ranking formula and coverage</summary>
+<p>All verified games count equally. We standardize each component across the field, then combine scores. Ties use alphabetical order.</p>
+<p><b>25% adjusted points per game.</b> Add 0.45 × (opponents’ other PPG − 1) to the team’s PPG. Each opponent’s average excludes every meeting with this team.</p>
 <p><b>50% Massey.</b> Fit goal differences capped at five. Allow 0.35 goals for the home team.</p>
-<p><b>25% Bradley–Terry.</b> Fit wins, draws and losses with a home advantage equivalent to 30 Elo points. Both fitted components treat Fest as neutral and shrink estimates toward average.</p>
-<p>The 80% range shows the middle 80% of ranks in 1,000 runs that vary the importance of each observed game. The range measures sensitivity to those results. Limited play between regions adds further uncertainty.</p></section></main>
+<p><b>25% Bradley–Terry.</b> Fit wins, draws and losses with a home advantage equivalent to 30 Elo points. Both fitted components treat Fest as neutral and pull estimates toward average.</p>
+<p>Only scored cross-conference Fest games between teams in this field count. An empty Fest record means there is no qualifying score in this dataset. Limited cross-region play makes exact positions uncertain.</p></details>
+<details><summary>Check against new results</summary><p id="validation"></p><small>Both blends are fixed. Movement measures the change in each participant’s rank when one new result is omitted. Late reports of earlier games count in the rankings only.</small></details>
+</section>
+<footer class="line"><span>Independent rankings. Unaffiliated with MLS NEXT.</span><span><a href="elo.html">Elo comparison</a> &nbsp; · &nbsp; <a href="composite.csv" download>Download CSV</a> &nbsp; · &nbsp; <a href="https://github.com/PatrickMee/mls-next-14-ranking">GitHub</a></span></footer>
+</main>
 <script>
 const d=__DATA__, byId=id=>document.getElementById(id);
-let selected=d.start;
-byId('date').textContent=d.rows.length+' teams · '+d.games+' games · Through '+d.latest;
+const labels=['Higher','Moderate','Low','Very low'];
+const badge=v=>'<span class="badge '+v.toLowerCase().replace(' ','')+'">'+v+'</span>';
+function hashTeam(){
+ const name=new URLSearchParams(location.hash.slice(1)).get('team');
+ return d.rows.find(t=>t.team===name);
+}
+let selected=hashTeam()||d.rows[0];
+byId('date').textContent=d.rows.length+' teams  ·  '+d.games+' games  ·  Results through '+d.latest;
 const v=d.validation[0];
 byId('validation').textContent=v.new_games
  ? v.new_games+' games played after '+v.after+' across '+v.teams+' teams. '+d.validation.map(r=>r.model+' moved '+r.mean_abs_move+' places on average. '+(r.decisive?r.winner_lower+' of '+r.decisive+' winners ranked lower with their win included.':'No decisive games yet.')).join(' ')
@@ -42,10 +134,21 @@ function stats(items){
  return items.map(([label,value])=>'<div><small>'+label+'</small><strong>'+value+'</strong></div>').join('');
 }
 function profile(){
- const t=d.rows.find(r=>r.team===selected);
- byId('profile').innerHTML='<small>25/50/25 #'+t.rank+' · ORIGINAL 45/30/25 #'+t.original+' · ELO #'+t.elo+'</small><h2></h2><div class="stats">'+stats([
- ['Adjusted PPG · 25%','#'+t.points_rank],['Massey · 50%','#'+t.massey],['Bradley–Terry · 25%','#'+t.bt],['80% rank range',t.p10+'–'+t.p90]])+'</div><p>All-game PPG '+t.ppg+' · Opponents’ other PPG '+t.sos+' · Adjusted PPG '+t.adjusted+'. Removing one team result at a time gives ranks '+t.best_omit+'–'+t.worst_omit+'.</p>';
+ const t=selected, f=t.evidence;
+ byId('national').textContent='National rank #'+t.rank;
+ byId('profile').innerHTML='<h2></h2><small>'+t.games+' games · '+t.distinct_opponents+' opponents · '+t.fest+' Fest games</small><div class="stats">'+stats([['80% range',t.p10+'–'+t.p90],['45/30/25','#'+t.original],['Elo','#'+t.elo]])+'</div>';
  byId('profile').querySelector('h2').textContent=t.team;
+ const reasons={games:'games played',opponents:'distinct opponents',coverage:'cross-conference play',stability:'rank sensitivity'};
+ const limits=t.confidence_limits.split(', ').filter(Boolean).map(x=>reasons[x]);
+ const why=limits.length?'Limited by '+new Intl.ListFormat('en').format(limits)+'.':'All four checks meet the higher thresholds. Exact placement remains uncertain.';
+ const factor=(title,grade)=>'<div class="factor"><span>'+title+'</span>'+badge(grade)+'</div>';
+ byId('confidenceBox').innerHTML='<div class="line"><h3>Rank confidence</h3>'+badge(t.confidence)+'</div><p>'+why+'</p>'+
+ factor(t.games+' verified games',t.games_grade)+factor(t.distinct_opponents+' distinct opponents',t.opponents_grade)+
+ factor(t.outside_conferences+' outside conferences faced<br>'+t.indirect_opponents+' league rivals with Fest results',t.coverage_grade)+
+ factor('Range width of '+t.range_width+' · Largest shift of '+t.max_omit_shift,t.stability_grade)+
+ '<small>Removing a single game gives ranks '+t.best_omit+'–'+t.worst_omit+'. <a href="#guide" id="why">How it works</a></small>';
+ byId('why').onclick=()=>{byId('rules').open=true};
+ byId('components').innerHTML='<div class="stats">'+stats([['PPG · 25%','#'+t.points_rank],['Massey · 50%','#'+t.massey],['BT · 25%','#'+t.bt]])+'</div><p>Score '+t.score.toFixed(3)+' · All-game PPG '+t.ppg+' · Opponents’ other PPG '+t.sos+' · Adjusted PPG '+t.adjusted+'.</p>';
  const matches=byId('matches');matches.replaceChildren();
  for(const g of t.results){
   const row=matches.insertRow(),link=document.createElement('a');
@@ -53,36 +156,48 @@ function profile(){
   row.insertCell().append(link);
   for(const value of [g.opponent,g.event,g.site,g.score,'#'+g.without])row.insertCell().textContent=value;
  }
- const f=t.evidence;
- const direct=t.fest ? 'With '+t.fest+' recorded Fest '+(t.fest===1?'game':'games')+', this team ranks #'+t.rank+'. Without those games it ranks #'+f.without_own_fest+'.' : 'No direct Fest results in this table. National comparisons rely on other teams’ games.';
+ const direct=t.fest?'Without its own Fest results the team ranks #'+f.without_own_fest+'.':'No eligible Fest results for this team.';
  const record=[f.opponents_fest_wins,f.opponents_fest_draws,f.opponents_fest_losses].join('–');
  byId('coverage').innerHTML='<b>Fest evidence</b><p>'+direct+' '+f.opponents_with_fest+' of '+f.league_opponents+' league opponents have Fest results ('+record+' combined W–D–L). Removing those opponents’ Fest results gives rank #'+f.without_opponents_fest+'.</p>';
  byId('variations').innerHTML=stats([['Schedule 0.675',f.schedule_0675],['League only',t.tests.league_only],['Double Fest',t.tests.double_fest],['No home bonus',t.tests.home_0],['Home +60',t.tests.home_60],['Three-goal cap',t.tests.cap_3],['Uncapped',t.tests.uncapped],['Equal weights',t.tests.equal_weights]]);
 }
 function grid(){
- const key=byId('sort').value;
- const filter=byId('filter').value;
- const value=t=>key==='blendDiff'?-Math.abs(t.original-t.rank):key==='festShift'?-Math.abs(t.evidence.places_gained):key==='diff'?-Math.abs(t.shift):key==='sos'?-t.sos:t[key];
- const q=byId('search').value.toLowerCase(),exact=d.rows.some(t=>t.team.toLowerCase()===q);
- const rows=d.rows.filter(t=>filter==='all'||(filter==='direct')===(t.fest>0)).filter(t=>exact?t.team.toLowerCase()===q:t.team.toLowerCase().includes(q)).sort((a,b)=>value(a)-value(b));
+ const key=byId('sort').value, level=byId('level').value, filter=byId('filter').value;
+ const value=t=>key==='confidence'?labels.indexOf(t.confidence):key==='stability'?t.range_width:key==='blendDiff'?-Math.abs(t.original-t.rank):key==='festShift'?-Math.abs(t.evidence.places_gained):key==='diff'?-Math.abs(t.shift):key==='sos'?-t.sos:t[key];
+ const q=byId('search').value.trim().toLowerCase(),exact=d.rows.some(t=>t.team.toLowerCase()===q);
+ const rows=d.rows.filter(t=>filter==='all'||(filter==='direct')===(t.fest>0)).filter(t=>level==='all'||t.confidence===level).filter(t=>exact?t.team.toLowerCase()===q:t.team.toLowerCase().includes(q)||(q==='svsa'&&t.team===d.start)).sort((a,b)=>value(a)-value(b));
+ byId('count').textContent=rows.length+' of '+d.rows.length+' teams';
  byId('rows').replaceChildren();
  for(const t of rows){
   const tr=byId('rows').insertRow();
-  if(t.team===selected)tr.className='active';
+  if(t===selected)tr.className='active';
   tr.insertCell().textContent=t.rank;
   const btn=document.createElement('button');
-  btn.dataset.team=btn.textContent=t.team;
+  btn.textContent=t.team;
   tr.insertCell().append(btn);
-  for(const v of [t.original,t.elo,t.p10+'–'+t.p90,t.games,t.fest,t.fest?t.evidence.without_own_fest:'—',t.evidence.opponents_with_fest+'/'+t.evidence.league_opponents,t.score.toFixed(3),t.points_rank,t.massey,t.bt])
-   tr.insertCell().textContent=v;
+  tr.onclick=()=>choose(t,true);
+  tr.insertCell().innerHTML=badge(t.confidence);
+  tr.insertCell().textContent=t.p10+'–'+t.p90;
+  for(const [n,c] of [[t.games,'smallhide'],[t.fest,'extra'],[t.elo,'extra']]){
+   const td=tr.insertCell();td.className=c;td.textContent=n;
+  }
  }
+ if(!rows.length){const td=byId('rows').insertRow().insertCell();td.colSpan=7;td.textContent='No teams match. Try clearing a filter.'}
 }
-document.onclick=e=>{
- if(!e.target.dataset.team)return;
- selected=e.target.dataset.team;
- byId('search').value='';
- if(!e.target.closest('table'))byId('filter').value='all';
- profile();grid();byId('profile').scrollIntoView();
+function teamHash(t){return '#'+new URLSearchParams({team:t.team})}
+function choose(t,save){
+ selected=t;profile();grid();
+ if(save&&location.hash!==teamHash(t))history.pushState(null,'',teamHash(t));
+ if(matchMedia('(max-width:850px)').matches)byId('teamCard').scrollIntoView();
+}
+byId('share').hidden=location.protocol==='file:';
+byId('share').onclick=async()=>{
+ const link=location.href.split('#')[0]+teamHash(selected);
+ try{await navigator.clipboard.writeText(link);byId('share').textContent='Copied';setTimeout(()=>byId('share').textContent='Copy team link',1800)}
+ catch{prompt('Copy team link',link)}
 };
-byId('search').oninput=grid;byId('sort').onchange=grid;byId('filter').onchange=grid;profile();grid();
+for(const key of ['search','sort','filter','level'])byId(key).oninput=()=>{grid();byId('gridWrap').scrollTop=0};
+window.addEventListener('hashchange',()=>{if(hashTeam())choose(hashTeam(),false);else if(!location.hash)choose(d.rows[0],false)});
+profile();grid();
+if(hashTeam()&&matchMedia('(max-width:850px)').matches)requestAnimationFrame(()=>byId('teamCard').scrollIntoView());
 </script></html>
