@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Same 880 games · U13 Homegrown rankings</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf3f4;color:#17364b;font:15px/1.5 system-ui;font-variant-numeric:tabular-nums}header{background:#102c40;color:white;border-top:5px solid #46d6ba}header div,main{max-width:1080px;margin:auto;padding:22px}header b{letter-spacing:1.5px;color:#70ebce;font-size:12px}h1,h2,p{margin:5px 0 12px}h1{line-height:1.2}h2{font-size:21px}section{padding:20px;background:white;border-radius:13px;border:1px solid #d7e2e6;margin-bottom:16px}p,small{color:#476374}select,input,button{font:inherit;color:inherit;padding:8px;border:1px solid #bed3d9;border-radius:7px;background:white;max-width:100%}select,button{cursor:pointer}a,button{color:#076492}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-bottom:12px}.scroll{overflow:auto;max-height:62vh}table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;white-space:nowrap}td,th{padding:10px;border-bottom:1px solid #e1e9ed}th{position:sticky;top:0;background:#e9f1f3}td:first-child,th:first-child{text-align:left}tr:hover{background:#e9f8f3}tr.picked{background:#dff7f1}.bar{display:grid;grid-template-columns:130px 1fr 42px;gap:12px;align-items:center;margin-bottom:12px}.bar div{height:13px;background:#edf3f4;border-radius:5px;overflow:hidden}.bar span{display:block;height:100%;background:#0d8578}td button{font:inherit;padding:0;border:none;background:transparent;font-weight:600} @media(max-width:620px){header div,main,section{padding:13px}h1{font-size:25px}.bar{font-size:13px;grid-template-columns:108px 1fr 40px}}
+</style>
+<header><div><b>U13 HOMEGROWN BOYS &nbsp; / &nbsp; DEC 13, 2026</b><h1>Same results, different rankings</h1>134 teams · 736 league games · 144 Fest games</div></header>
+<main><section><h2>How consistent is each method?</h2>
+<p>Each method ranked the teams twice using two disjoint halves of the ledger. Bars show average rank correlation across 300 splits. A value of 1 means identical order.</p>
+<div class="controls"><select id="split" aria-label="Split type"><option value="half_rho">Split by game</option><option value="rematch_rho">Keep rematches together</option></select></div>
+<div id="bars"></div>
+<p>The margin model is the most stable of these four. In 75 of 762 decisive games, including the win left the winner lower in its table than omitting that match. That happened 5 times for the composite and 4 times for the 25/50/25 blend.</p>
+<small>Margin only approximates the within-league part of <a href="https://myleaguerankings.com/rankings/how-it-works/">MyLeagueRankings’ national method</a>. Flight blend adapts its division formula to this pool. Both are reconstructions. The 25/50/25 experiment weights points, margins and results respectively.</small></section>
+<section><h2 id="name"></h2><div class="scroll"><table><thead><tr><th>Method</th><th>All games</th><th>Without own Fest</th><th>Places gained</th></tr></thead><tbody id="profile"></tbody></table></div>
+<p id="tie"></p><small>Each omission removes only the selected team’s Fest games and refits the full field. Positive means the team ranked higher with those games.</small></section>
+<section><h2>All teams</h2><div class="controls">
+<input type="search" id="query" placeholder="Search teams" aria-label="Search teams">
+<select id="order" aria-label="Sort order"><option value="composite">Current composite</option><option value="diff">Largest margin disagreements</option><option value="margin">Margin only</option><option value="half_margin">25/50/25</option></select>
+<button data-name="Silicon Valley Soccer Academy">SVSA</button><button data-name="One FC">One FC</button></div>
+<div class="scroll" id="grid"><table><thead><tr><th>Team</th><th>Composite</th><th>Flight blend</th><th>Margin only</th><th>25/50/25</th></tr></thead><tbody id="rows"></tbody></table></div>
+<small>Select a team to inspect its Fest results above. All columns use the underlying order before grouping near-ties.</small></section></main>
+<script>
+const d=__DATA__,el=id=>document.getElementById(id);
+const models={composite:'Composite',flight:'Flight blend',margin:'Margin only',half_margin:'25/50/25'};
+let nameChosen='Silicon Valley Soccer Academy';
+function cells(tr,values){for(const v of values)tr.insertCell().textContent=v}
+function bars(){
+ el('bars').innerHTML=Object.entries(models).map(([k,v])=>{
+  const r=+d.summary.find(s=>s.method===k)[el('split').value];
+  return '<div class="bar"><b>'+v+'</b><div><span style="width:'+100*r+'%"></span></div>'+r.toFixed(3)+'</div>';
+ }).join('');
+}
+function show(){
+ const t=d.teams.find(x=>x.team===nameChosen);
+ el('name').textContent=t.team;
+ el('profile').replaceChildren();
+ for(const [k,label] of Object.entries(models)){
+  const n=t['without_fest_'+k], delta=n-t[k];
+  cells(el('profile').insertRow(),[label,t[k],n,delta>0?'+'+delta:delta]);
+ }
+ el('tie').textContent=+t.flight_tie_size>1?'Under the flight tie rule, this team shares #'+t.flight_shared+' with '+(t.flight_tie_size-1)+' other team(s).':'No shared position under the flight tie rule.';
+ const q=el('query').value.toLowerCase(), order=el('order').value;
+ const key=r=>order==='diff'?-Math.abs(+r.gain_vs_margin):+r[order];
+ el('rows').replaceChildren();
+ const exact=d.teams.some(r=>r.team.toLowerCase()===q);
+ for(const r of d.teams.filter(r=>exact?r.team.toLowerCase()===q:r.team.toLowerCase().includes(q)).sort((a,b)=>key(a)-key(b))){
+  const tr=el('rows').insertRow(), btn=document.createElement('button');
+  if(r.team===nameChosen)tr.className='picked';
+  btn.textContent=btn.dataset.name=r.team;tr.insertCell().append(btn);
+  cells(tr,Object.keys(models).map(k=>r[k]));
+ }
+}
+document.onclick=e=>{if(e.target.dataset.name){nameChosen=e.target.dataset.name;el('query').value='';show();el('name').scrollIntoView()}};
+el('query').oninput=el('order').onchange=()=>{show();el('grid').scrollTop=0};
+el('split').onchange=bars;bars();show();
+</script></html>

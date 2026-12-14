@@ -40,3 +40,7 @@ The [December 13 benchmark](benchmark/README.md) compares the national composite
 ## Short schedules
 
 The [sample-size study](sample_size/README.md) checks how much national ranks move when a team has just 5–12 results. Use the [interactive comparison](sample_size/index.html) locally. Run `python sample_size.py` for the December 13 snapshot or `python sample_size.py --current` for a separate report on the latest ledger. Experimental adjustments leave published rankings unchanged.
+
+## Same-game comparison
+
+The [controlled experiment](same_games/README.md) uses the same 880 games to compare the composite, approximations of MyLeagueRankings’ national and division methods, and an experimental 25/50/25 blend. Open [the dashboard](same_games/index.html) locally or rerun `python same_games.py`. The live ranking formulas are unchanged.
