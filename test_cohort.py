@@ -83,6 +83,41 @@ class CohortTests(unittest.TestCase):
                 r.update(continuity='new', club_id=r['team'].lower())
         write(self.file, rows)
 
+    def test_generation_and_team_keys(self):
+        self.assertEqual(self.first.identity('svsa'), dict(club_id='svsa', birth_year=2014,
+                         cohort_id='svsa-2014', team_id='svsa-2014-2026-27'))
+        generations = {s.identity('svsa')['cohort_id'] for s in cohort.campaigns(self.base)}
+        self.assertEqual(generations, {'svsa-2014'})
+        self.assertEqual(self.second.identity('svsa')['team_id'], 'svsa-2014-2027-28')
+        self.assertNotEqual(replace(self.first, birth_year=2015).identity('svsa')['cohort_id'],
+                            self.first.identity('svsa')['cohort_id'])
+
+    def test_published_birth_year_locked(self):
+        import_feed(self.first, self.before)
+        rank.build(self.first)
+        path = self.base/'cohort.json'
+        config = json.loads(path.read_text())
+        config.update(id='homegrown-2015', birth_year=2015)
+        path.write_text(json.dumps(config))
+        with self.assertRaisesRegex(ValueError, 'Conflicting birth_year'):
+            cohort.publish(self.base)
+
+    def test_identity_upgrade_keeps_previous_snapshots(self):
+        import_feed(self.first, self.before)
+        rank.build(self.first)
+        path = self.base/'cohort_history.csv'
+        expected = path.read_bytes()
+        old = [{k:v for k,v in row.items() if k not in ('team_id','cohort_id','birth_year')}
+               for row in read(path)]
+        write(path, old)
+        cohort.publish(self.base)
+        self.assertEqual(expected, path.read_bytes())
+        tampered = read(path)
+        tampered[0]['team_id'] = 'different-2014-2026-27'
+        write(path, tampered)
+        with self.assertRaisesRegex(ValueError, 'history would change'):
+            cohort.publish(self.base)
+
     def test_rollover(self):
         import_feed(self.first, self.before)
         self.assertTrue(rank.build(self.first))
@@ -102,7 +137,17 @@ class CohortTests(unittest.TestCase):
         summary = read(self.base/'cohort_seasons.csv')
         self.assertEqual([(r['team'],r['age'],r['field']) for r in summary if r['club_id']=='a'],
                          [('Club a','U13','4'),('Renamed','U14','5')])
-        self.assertEqual([r['age'] for r in summary if r['club_id']=='cd'], ['U14'])
+        self.assertEqual([r['team_id'] for r in summary if r['cohort_id']=='a-2014'],
+                         ['a-2014-2026-27','a-2014-2027-28'])
+        self.assertEqual(len({r['team_id'] for r in summary}),len(summary))
+        self.assertEqual([r['age'] for r in summary if r['cohort_id']=='cd-2014'], ['U14'])
+        for spec in (self.first, self.second):
+            ids = {r['team']:r['team_id'] for r in summary if r['season']==spec.season}
+            for filename in ('composite.csv','national.csv','history.csv'):
+                for row in read(spec.folder/filename):
+                    self.assertEqual(row['team_id'], ids[row['team']])
+                    if filename=='history.csv':
+                        self.assertEqual(row['opponent_team_id'], ids[row['opponent']])
         self.assertEqual([r['age'] for r in summary if r['club_id']=='c'], ['U13'])
         self.assertEqual(cohort.select(base=self.base), self.second)
         self.assertIn('seasons/2027-28/rankings.html', (self.base/'index.html').read_text())

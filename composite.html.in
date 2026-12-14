@@ -95,6 +95,7 @@ footer{padding:22px 0;color:var(--soft);font-size:13px}
 <section class="card pad" id="teamCard">
 <div class="line"><span class="eyebrow" id="national"></span><button id="share">Copy team link</button></div>
 <div id="profile"></div>
+<small id="teamId" style="display:block;overflow-wrap:anywhere;margin-bottom:5px"></small>
 <a id="career" href="__ROOT__cohort.html">View club across seasons →</a>
 <section id="trend" aria-label="National rank history">
 <div class="line"><h3>National rank over time</h3><span id="movement"></span></div>
@@ -139,8 +140,9 @@ const d=__DATA__, byId=id=>document.getElementById(id);
 const labels=['Higher','Moderate','Low','Very low'];
 const badge=v=>'<span class="badge '+v.toLowerCase().replace(' ','')+'">'+v+'</span>';
 function hashTeam(){
- const name=new URLSearchParams(location.hash.slice(1)).get('team');
- return d.rows.find(t=>t.team===name);
+ const params=new URLSearchParams(location.hash.slice(1));
+ if(params.has('team_id'))return d.rows.find(t=>t.team_id===params.get('team_id'));
+ return d.rows.find(t=>t.team===params.get('team'));
 }
 let selected=hashTeam()||d.rows[0];
 byId('date').textContent=d.rows.length+' teams  ·  '+d.games+' games  ·  Results through '+d.latest;
@@ -210,7 +212,9 @@ function profile(){
  byId('profile').innerHTML='<h2></h2><small>'+t.games+' games · '+t.distinct_opponents+' opponents · '+t.fest+' Fest games</small><div class="stats">'+stats([['80% range',t.p10+'–'+t.p90],['45/30/25','#'+t.original],['Elo','#'+t.elo]])+'</div>';
  byId('profile').querySelector('h2').textContent=t.team;
  trend(t.team);
- byId('career').href='__ROOT__cohort.html#'+new URLSearchParams({club:t.club_id});
+ byId('career').href='__ROOT__cohort.html#'+new URLSearchParams({cohort:t.cohort_id});
+ byId('career').textContent='View '+t.birth_year+' cohort across seasons →';
+ byId('teamId').textContent='Team ID · '+t.team_id;
  const reasons={games:'games played',opponents:'distinct opponents',coverage:'cross-conference play',stability:'rank sensitivity'};
  const limits=t.confidence_limits.split(', ').filter(Boolean).map(x=>reasons[x]);
  const why=limits.length?'Limited by '+new Intl.ListFormat('en').format(limits)+'.':'All four checks meet the higher thresholds. Exact placement remains uncertain.';
@@ -238,7 +242,7 @@ function grid(){
  const key=byId('sort').value, level=byId('level').value, filter=byId('filter').value;
  const value=t=>key==='confidence'?labels.indexOf(t.confidence):key==='stability'?t.range_width:key==='blendDiff'?-Math.abs(t.original-t.rank):key==='festShift'?-Math.abs(t.evidence.places_gained):key==='diff'?-Math.abs(t.shift):key==='sos'?-t.sos:t[key];
  const q=byId('search').value.trim().toLowerCase(),exact=d.rows.some(t=>t.team.toLowerCase()===q);
- const rows=d.rows.filter(t=>filter==='all'||(filter==='direct')===(t.fest>0)).filter(t=>level==='all'||t.confidence===level).filter(t=>exact?t.team.toLowerCase()===q:t.team.toLowerCase().includes(q)||(q==='svsa'&&t.team===d.start)).sort((a,b)=>value(a)-value(b));
+ const rows=d.rows.filter(t=>filter==='all'||(filter==='direct')===(t.fest>0)).filter(t=>level==='all'||t.confidence===level).filter(t=>exact?t.team.toLowerCase()===q:t.team.toLowerCase().includes(q)||[t.club_id,t.cohort_id,t.team_id].includes(q)).sort((a,b)=>value(a)-value(b));
  byId('count').textContent=rows.length+' of '+d.rows.length+' teams';
  byId('rows').replaceChildren();
  for(const t of rows){
@@ -257,7 +261,7 @@ function grid(){
  }
  if(!rows.length){const td=byId('rows').insertRow().insertCell();td.colSpan=7;td.textContent='No teams match. Try clearing a filter.'}
 }
-function teamHash(t){return '#'+new URLSearchParams({team:t.team})}
+function teamHash(t){return '#'+new URLSearchParams({team_id:t.team_id})}
 function choose(t,save){
  selected=t;profile();grid();
  if(save&&location.hash!==teamHash(t))history.pushState(null,'',teamHash(t));

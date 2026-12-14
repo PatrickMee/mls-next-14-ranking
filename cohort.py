@@ -17,7 +17,16 @@ class Campaign:
     base: Path
     season: str
     age: str
+    birth_year: int
     fest: dict | None = None
+    eligibility_start: str | None = None
+    eligibility_end: str | None = None
+
+    def identity(self, club_id):
+        """Derive both IDs from reviewed keys, independent of team names or age labels."""
+        cohort_id = f'{club_id}-{self.birth_year}'
+        return dict(club_id=club_id, birth_year=self.birth_year, cohort_id=cohort_id,
+                    team_id=f'{cohort_id}-{self.season}')
 
     @property
     def year(self):
@@ -42,11 +51,19 @@ class Campaign:
 
 def campaigns(base=ROOT):
     config=json.loads((base/'cohort.json').read_text())
-    specs=[Campaign(base,**r) for r in config['seasons']]
+    birth_year = config.get('birth_year')
+    if (type(birth_year) is not int or not 1000 <= birth_year <= 9999
+            or config.get('id') != f'homegrown-{birth_year}'):
+        raise ValueError('Invalid cohort birth year or series ID')
+    specs=[Campaign(base, birth_year=birth_year, **r) for r in config['seasons']]
     for i,s in enumerate(specs):
         if s.season!=f'{2026+i}-{(27+i)%100:02}' or s.age!=f'U{13+i}':
             raise ValueError('Season and age must follow the original U13 cohort')
-    if not specs or config['id']!='homegrown-2026-u13':
+        if s.eligibility_start is not None or s.eligibility_end is not None:
+            if (not s.eligibility_start or not s.eligibility_end
+                    or date.fromisoformat(s.eligibility_start) > date.fromisoformat(s.eligibility_end)):
+                raise ValueError('Provide both eligibility dates in order')
+    if not specs:
         raise ValueError('Missing cohort configuration')
     return specs
 
@@ -63,6 +80,13 @@ def select(label=None, refresh=False, base=ROOT, today=None):
         elif (s.folder/'rankings.html').is_file():
             return s
     raise ValueError('No matching cohort season. Review cohort.json before continuing.')
+
+
+def check_identity(spec, row, club_id):
+    expected = spec.identity(club_id)
+    for field, value in expected.items():
+        if field in row and row[field] != str(value):
+            raise ValueError(f"Conflicting {field} for {row['team']} in {spec.season}")
 
 
 def roster(spec):
@@ -87,6 +111,10 @@ def roster(spec):
         recorded={r['team']:r['club_id'] for r in saved if r['season']==s.season}
         if recorded and recorded!={r['team']:r['club_id'] for r in entries}:
             raise ValueError('Published club assignments would change. Review the roster.')
+        # Older exports carried only club_id. Once present, each ID is immutable.
+        for row in saved:
+            if row['season'] == s.season:
+                check_identity(s, row, row['club_id'])
         ids={r['club_id'] for r in entries}
         if not entries or len(clubs)!=len(entries) or len(ids)!=len(entries):
             raise ValueError('Team names and IDs must be unique within the season')
@@ -190,16 +218,19 @@ def assemble(base=ROOT):
             club=clubs[r['team']]
             if not s.contains(r['through']):
                 raise ValueError('History includes matches from another season')
-            history.append(dict(season=s.season,age=s.age,club_id=club['club_id'],
+            history.append(dict(season=s.season,age=s.age,**s.identity(club['club_id']),
                                 field=len(clubs),**r))
             latest[r['team']]=r
         for r in current:
             team=r['team']
             club=clubs[team]
+            check_identity(s, r, club['club_id'])
             snap=latest[team]
             if any(snap[k]!=r[k] for k in ('rank','score','games','confidence')):
                 raise ValueError('Inconsistent latest ranking and snapshot')
-            summary.append(dict(club_id=club['club_id'],season=s.season,age=s.age,team=team,
+            summary.append(dict(**s.identity(club['club_id']),season=s.season,age=s.age,team=team,
+                division='Homegrown', conference=club['conference'],
+                eligibility_start=s.eligibility_start, eligibility_end=s.eligibility_end,
                 rank=int(r['rank']),field=len(clubs),games=int(r['games']),elo_rank=int(r['elo']),
                 confidence=r['confidence'],through=snap['through'],continuity=club['continuity'],
                 predecessors=club['predecessors']))
@@ -226,11 +257,11 @@ def publish(base=ROOT):
     write(base/'cohort_seasons.csv',summary)
     points=defaultdict(dict)
     for r in history:
-        points[r['club_id']][r['season'],r['date']]=dict(
+        points[r['cohort_id']][r['team_id'],r['date']]=dict(
             season=r['season'],day=r['date'],kind=r['kind'],rank=int(r['rank']),games=int(r['games']))
-    data=dict(seasons=timeline,rows=summary,points={k:list(v.values()) for k,v in points.items()})
+    data=dict(birth_year=summary[0]['birth_year'],seasons=timeline,rows=summary,points={k:list(v.values()) for k,v in points.items()})
     html=(ROOT/'cohort.html.in').read_text(encoding='utf-8')
-    (base/'cohort.html').write_text(html.replace('__DATA__',json.dumps(data, separators=(',',':'))
+    (base/'cohort.html').write_text(html.replace('__BIRTH_YEAR__',str(data['birth_year'])).replace('__DATA__',json.dumps(data, separators=(',',':'))
         .replace('<',r'\u003c')),encoding='utf-8')
     home=(ROOT/'index.html.in').read_text(encoding='utf-8')
     (base/'index.html').write_text(home.replace('__LINK__',latest['url'])

@@ -1,5 +1,6 @@
 {
-  "id": "homegrown-2026-u13",
+  "id": "homegrown-2014",
+  "birth_year": 2014,
   "seasons": [
     {"season": "2026-27", "age": "U13", "fest": {"bracket": "hdshowcase", "zone": "America/Phoenix"}},
     {"season": "2027-28", "age": "U14"},

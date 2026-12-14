@@ -1,8 +1,24 @@
-# Following the 2026–27 U13 cohort
+# Following the 2014 cohort from U13 in 2026–27
 
-Open [SVSA’s club history](https://patrickmee.github.io/mls-next-14-ranking/cohort.html#club=svsa) or select **View club across seasons** on any team's ranking page. The link follows a club ID even if the team's public name changes. The project follows club entries at successive ages. It cannot establish how many of the same players stayed with a club.
+Open [SVSA’s club history](https://patrickmee.github.io/mls-next-14-ranking/cohort.html#cohort=svsa-2014) or select **View 2014 cohort across seasons** on any team's ranking page. The link follows a club’s 2014 cohort even if the team’s public name changes. The project follows club entries at successive ages. It cannot establish how many of the same players stayed with a club.
 
 [cohort.json](../cohort.json) pairs U13 in 2026–27 with U14 in 2027–28, U15 in 2028–29, U16 in 2029–30 and U17 in 2030–31. These are planned divisions. Verify the competition structure each summer, especially before adding an older or combined age group. Earlier U13 calibration data belongs to a different cohort.
+
+## Club, cohort and team identities
+
+| Key | Example | Scope |
+| --- | --- | --- |
+| `club_id` | `svsa` | Organization, including a reviewed rename |
+| `cohort_id` | `svsa-2014` | One club and birth-year designation across seasons |
+| `team_id` | `svsa-2014-2026-27` | One entry in a season, currently U13 |
+
+Use the cohort ID to follow a club across seasons and the team ID to join records within a season. A returning SVSA in 2027–28 would have the same cohort ID and a new team ID, `svsa-2014-2027-28`. A merger gets a new club ID and cohort ID. Team names, conference assignments and age labels can change without changing the keys. Use the columns directly because club IDs can contain hyphens.
+
+The project uses 2014 as a common generation label for this field. It makes no claim about individual birth dates or the official eligibility window. The `birth_year` in `cohort.json` belongs to the series. Only add optional `eligibility_start` and `eligibility_end` dates to a season after verifying its rules. Both use YYYY-MM-DD. Unknown dates stay blank in the season export. Each run covers one generation with one team per club per season.
+
+The reviewed roster supplies the club ID. The builder derives the other IDs and checks them against published history. The [season table](../cohort_seasons.csv), [combined history](../cohort_history.csv), composite and Elo exports carry all three keys. The Elo game log also gives the opponent’s `opponent_team_id`. The original source ledger and within-season snapshot file remain unchanged. To match the source ledger, use the season's `history.csv` and its `match_id`.
+
+Share a [cohort](https://patrickmee.github.io/mls-next-14-ranking/cohort.html#cohort=svsa-2014) or [seasonal team](https://patrickmee.github.io/mls-next-14-ranking/rankings.html#team_id=svsa-2014-2026-27) directly. Previous links with `#club=` or `#team=` remain supported. The national table accepts club, cohort and team IDs in its search box.
 
 ## Reading the chart
 

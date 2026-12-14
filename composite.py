@@ -206,6 +206,8 @@ def build_composite(games, spec=None):
     template=ROOT/'composite.html.in'
     evidence = {r['team']:r for r in build_audit(season, folder)}
     assess(records, games, evidence)
+    for row in records:
+        row.update(spec.identity(clubs[row['team']]['club_id']))
     write(folder/'composite.csv', records)
     if folder == ROOT:
         (ROOT/'RANKINGS.md').write_text(github_table(records, data['latest'], len(games)), encoding='utf-8')
@@ -220,7 +222,6 @@ def build_composite(games, spec=None):
                                 event=g.competition,score=f'{gf}–{ga}',source=g.source_url,
                                 without=drops[i][len(logs[i])]))
     for row in records:
-        row['club_id'] = clubs[row['team']]['club_id']
         row['evidence'] = evidence[row['team']]
         idx = season.names.index(row['team'])
         row['results'] = sorted(logs[idx],key=lambda g:g['time'],reverse=True)

@@ -28,6 +28,7 @@ def build(spec=None):
         print('Scores saved. Waiting for two results including a league game per team for omission checks.')
         return False
     focus = next((n for n,c in clubs.items() if c['club_id']=='svsa'), next(iter(teams)))
+    identities = {name: spec.identity(c['club_id']) for name, c in clubs.items()}
     ranks = positions(teams)
     latest = max(g.time.date() for g in games)
     cutoff = latest - timedelta(days=7)
@@ -51,7 +52,8 @@ def build(spec=None):
                 site='neutral' if g.venue_type=='neutral' else 'home' if n==g.home else 'away',
                 gf=a, ga=b, competition=g.competition, change=round(live[n].last,2),
                 rating=round(live[n].rating,2), rank_without_match=without[n],
-                source=g.source_url,match_id=g.match_id))
+                source=g.source_url,match_id=g.match_id,**identities[n],
+                opponent_team_id=identities[o]['team_id']))
 
     table=[]
     for n,t in teams.items():
@@ -70,6 +72,7 @@ def build(spec=None):
         r['team'] for r in sorted(table,key=lambda r:(-r['sos'],r['team'])))
     for r in table:
         r['sos_rank']=schedule[r['team']]
+        r.update(identities[r['team']])
     write(folder/'national.csv',table)
     write(folder/'history.csv',[row for n in teams for row in logs[n]])
     payload=dict(table=table,logs=logs,latest=str(latest),cutoff=str(cutoff),count=len(games),start=focus)
