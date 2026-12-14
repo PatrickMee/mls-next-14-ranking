@@ -1,5 +1,7 @@
 # Season-wide composite • December 13, 2026
 
+> Historical study. The [live ranking](LEAD.md) now features 25/50/25. References to the original composite in this study use 45/30/25.
+
 This study uses the 19:30 UTC snapshot. See the [updated Fest audit](FEST.md) for the 22:27 UTC snapshot and current coverage.
 
 This experimental ranking adapts the published [MyLeagueRankings flight blend](https://myleaguerankings.com/rankings/how-it-works/) to all 134 Homegrown U13 teams in one field. MyLeagueRankings uses a separate national system. This implementation makes its own choices about venue, regularization and match coverage.

@@ -285,7 +285,7 @@ AC Grand Rapids,2026-10-31,Hoosier Premier,home,2,1,league,11.38,1583.25,22,http
 AC Grand Rapids,2026-11-08,Indy Eleven,away,4,0,league,17.35,1600.59,22,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29829
 AC Grand Rapids,2026-11-21,Club Ohio,home,2,4,league,-23.27,1577.32,16,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30535
 AC Grand Rapids,2026-12-11,Real Salt Lake,neutral,1,3,Fest,-21.95,1555.37,16,https://mlsnexttracker.com/api/fest?age=U13,fest__6163506
-AC Grand Rapids,2026-12-11,San Diego FC,neutral,4,0,Fest,41.44,1596.81,32,https://mlsnexttracker.com/api/fest?age=U13,fest__6158043
+AC Grand Rapids,2026-12-11,San Diego FC,neutral,4,0,Fest,41.44,1596.81,31,https://mlsnexttracker.com/api/fest?age=U13,fest__6158043
 AC Grand Rapids,2026-12-12,The Island FC West,neutral,1,0,Fest,16.71,1613.53,23,https://mlsnexttracker.com/api/fest?age=U13,fest__6163406
 AC Grand Rapids,2026-12-13,LA Galaxy,neutral,2,2,Fest,4.43,1617.96,22,https://mlsnexttracker.com/api/fest?age=U13,fest__6180580
 Queen City Mutiny FC,2026-09-05,Huntsville City FC,away,2,0,league,26.35,1526.35,22,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__26074
@@ -316,14 +316,14 @@ Las Vegas Sports Academy,2026-11-14,RSL Arizona,away,1,6,league,-18.18,1538.45,2
 Las Vegas Sports Academy,2026-11-15,SC Del Sol,away,3,2,league,15.46,1553.92,24,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30435
 Las Vegas Sports Academy,2026-11-21,LA Surf Soccer Club,home,6,1,league,15.89,1569.81,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30725
 Las Vegas Sports Academy,2026-11-22,ALBION SC San Diego,home,3,1,league,7.52,1577.33,24,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30905
-Las Vegas Sports Academy,2026-12-11,San Francisco Glens SC,neutral,5,2,Fest,24.14,1601.47,30,https://mlsnexttracker.com/api/fest?age=U13,fest__6163657
+Las Vegas Sports Academy,2026-12-11,San Francisco Glens SC,neutral,5,2,Fest,24.14,1601.47,29,https://mlsnexttracker.com/api/fest?age=U13,fest__6163657
 Las Vegas Sports Academy,2026-12-11,Chicago FC United,neutral,2,2,Fest,-6.13,1595.35,23,https://mlsnexttracker.com/api/fest?age=U13,fest__6157938
 Las Vegas Sports Academy,2026-12-12,Capital City SC,neutral,3,0,Fest,9.54,1604.89,24,https://mlsnexttracker.com/api/fest?age=U13,fest__6158398
 De Anza Force,2026-09-12,The Town FC Academy,home,3,0,league,21.76,1521.76,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26522
 De Anza Force,2026-09-19,Ballistic United,away,5,2,league,28.28,1550.04,26,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26977
 De Anza Force,2026-09-26,Lamorinda Soccer Club,away,5,2,league,21.88,1571.91,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27395
 De Anza Force,2026-10-03,Atletico Santa Rosa,home,4,2,league,10.83,1582.75,24,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27847
-De Anza Force,2026-10-17,Modesto Ajax United,away,4,0,league,27.09,1609.84,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__28392
+De Anza Force,2026-10-17,Modesto Ajax United,away,4,0,league,27.09,1609.84,29,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__28392
 De Anza Force,2026-10-24,San Francisco Glens SC,home,5,0,league,13.01,1622.85,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__28886
 De Anza Force,2026-10-31,FC Bay Area Surf,home,2,1,league,9.87,1632.72,24,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__29317
 De Anza Force,2026-11-14,San Francisco Glens SC,away,1,2,league,-20.27,1612.45,22,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__30160
@@ -332,17 +332,17 @@ De Anza Force,2026-12-11,Sporting Athletic Club,neutral,0,0,Fest,-1.65,1613.9,24
 De Anza Force,2026-12-12,One FC,neutral,1,1,Fest,-3.69,1610.21,23,https://mlsnexttracker.com/api/fest?age=U13,fest__6158615
 De Anza Force,2026-12-13,Tulsa Greenwood SC,neutral,1,1,Fest,-8.67,1601.54,23,https://mlsnexttracker.com/api/fest?age=U13,fest__6180208
 Sacramento Republic FC,2026-09-19,Silicon Valley Soccer Academy,away,3,5,league,-15.72,1484.28,24,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26997
-Sacramento Republic FC,2026-09-20,FC Bay Area Surf,home,2,1,league,14.12,1498.4,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26528
+Sacramento Republic FC,2026-09-20,FC Bay Area Surf,home,2,1,league,14.12,1498.4,29,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26528
 Sacramento Republic FC,2026-10-03,Ballistic United,away,4,0,league,29.9,1528.3,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27841
 Sacramento Republic FC,2026-10-17,The Town FC Academy,home,7,0,league,21.33,1549.63,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__28398
 Sacramento Republic FC,2026-10-31,Modesto Ajax United,away,7,1,league,31.26,1580.89,42,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__29323
 Sacramento Republic FC,2026-11-07,Silicon Valley Soccer Academy,home,1,1,league,-1.5,1579.39,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__29727
-Sacramento Republic FC,2026-11-14,Ballistic United,home,4,2,league,13.07,1592.46,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__30148
+Sacramento Republic FC,2026-11-14,Ballistic United,home,4,2,league,13.07,1592.46,32,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__30148
 Strikers FC,2026-09-06,LA Galaxy,away,3,0,league,30.55,1530.55,36,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26353
 Strikers FC,2026-09-13,Los Angeles Bulls Soccer Club,home,7,1,league,23.53,1554.08,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26802
 Strikers FC,2026-09-20,City SC Southwest,away,2,0,league,20.38,1574.46,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27222
-Strikers FC,2026-09-26,RSL Arizona Mesa,home,6,0,league,12.84,1587.31,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27490
-Strikers FC,2026-10-17,Albion SC Las Vegas,home,3,1,league,12.39,1599.7,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28466
+Strikers FC,2026-09-26,RSL Arizona Mesa,home,6,0,league,12.84,1587.31,32,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27490
+Strikers FC,2026-10-17,Albion SC Las Vegas,home,3,1,league,12.39,1599.7,32,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28466
 Strikers FC,2026-10-18,RSL Arizona,home,0,3,league,-30.23,1569.48,23,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28683
 Strikers FC,2026-10-25,Total Futbol Academy,home,0,2,league,-22.38,1547.1,24,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29147
 Strikers FC,2026-10-31,Los Angeles Football Club,away,1,6,league,-28.38,1518.72,23,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29369
@@ -357,21 +357,6 @@ Inter Miami CF,2026-10-17,One FC,home,3,1,league,18.77,1570.14,39,https://league
 Inter Miami CF,2026-10-18,South Florida Football Academy,home,5,0,league,20.12,1590.26,42,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__28489
 Inter Miami CF,2026-10-24,West Florida Flames,home,11,1,league,16.18,1606.44,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__27944
 Inter Miami CF,2026-11-13,Weston FC,home,0,1,league,-20.95,1585.49,23,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__30004
-ALBION SC Colorado,2026-09-05,Real Salt Lake,away,0,3,league,-21.76,1478.24,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__30048
-ALBION SC Colorado,2026-09-19,FC Dallas,home,0,3,league,-29.13,1449.11,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__26868
-ALBION SC Colorado,2026-09-20,Tulsa Greenwood SC,home,3,2,league,14.61,1463.72,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__27088
-ALBION SC Colorado,2026-10-03,Houston Rangers,home,2,1,league,14.21,1477.93,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__27718
-ALBION SC Colorado,2026-10-04,GFI Academy,home,1,3,league,-23.75,1454.17,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__27950
-ALBION SC Colorado,2026-10-18,AC River,home,6,1,league,24.64,1478.82,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__33180
-ALBION SC Colorado,2026-10-24,Dallas Hornets,away,5,2,league,28.94,1507.76,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__28753
-ALBION SC Colorado,2026-10-25,Tulsa Greenwood SC,away,4,3,league,18.86,1526.62,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__29008
-ALBION SC Colorado,2026-11-07,Dallas Hornets,home,5,0,league,17.02,1543.64,37,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__29601
-ALBION SC Colorado,2026-11-08,Capital City SC,home,2,0,league,8.37,1552.01,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__29811
-ALBION SC Colorado,2026-11-21,Capital City SC,away,5,1,league,15.41,1567.43,38,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__30508
-ALBION SC Colorado,2026-11-22,SGA,away,1,0,league,16.42,1583.85,40,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__30770
-ALBION SC Colorado,2026-12-11,FC Bay Area Surf,neutral,2,2,Fest,-0.88,1582.98,28,https://mlsnexttracker.com/api/fest?age=U13,fest__6158549
-ALBION SC Colorado,2026-12-11,Miami Futbol Academy Rush,neutral,0,1,Fest,-19.92,1563.05,24,https://mlsnexttracker.com/api/fest?age=U13,fest__6159161
-ALBION SC Colorado,2026-12-12,PA Classics,neutral,2,0,Fest,21.45,1584.5,43,https://mlsnexttracker.com/api/fest?age=U13,fest__6157913
 Sockers FC Chicago,2026-09-06,Cincinnati United Soccer Club,home,3,1,league,17.21,1517.21,34,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__32763
 Sockers FC Chicago,2026-09-20,Lou Fusz Athletic,away,4,1,league,29.31,1546.52,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27101
 Sockers FC Chicago,2026-09-26,Sporting City,home,1,3,league,-29.35,1517.16,24,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27326
@@ -382,23 +367,23 @@ Sockers FC Chicago,2026-10-17,Bavarian United SC,away,8,2,league,22.52,1566.04,4
 Sockers FC Chicago,2026-11-08,St. Louis Scott Gallagher,away,5,4,league,15.15,1581.19,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29837
 Sockers FC Chicago,2026-11-14,Club Ohio,away,1,6,league,-22.54,1558.65,23,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30053
 Sockers FC Chicago,2026-11-15,FC Cincinnati,away,2,0,league,25.63,1584.28,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30281
-Sporting Athletic Club,2026-09-06,Bethesda SC,away,2,2,league,2.56,1502.56,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__26241
+Sporting Athletic Club,2026-09-06,Bethesda SC,away,2,2,league,2.56,1502.56,29,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__26241
 Sporting Athletic Club,2026-09-13,Springfield SYC,home,2,0,league,18.49,1521.06,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__26696
 Sporting Athletic Club,2026-09-19,FC DELCO,home,2,2,league,-3.26,1517.79,28,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__27009
 Sporting Athletic Club,2026-09-20,Cedar Stars Academy Monmouth,home,7,0,league,23.94,1541.73,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__27199
-Sporting Athletic Club,2026-09-26,Coppermine SC,home,2,1,league,11.21,1552.94,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__27545
+Sporting Athletic Club,2026-09-26,Coppermine SC,home,2,1,league,11.21,1552.94,32,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__27545
 Sporting Athletic Club,2026-09-27,Alexandria SA,away,3,0,league,33.29,1586.23,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__34159
-Sporting Athletic Club,2026-10-04,Springfield SYC,away,2,2,league,0.22,1586.45,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__28106
+Sporting Athletic Club,2026-10-04,Springfield SYC,away,2,2,league,0.22,1586.45,29,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__28106
 Sporting Athletic Club,2026-10-17,Keystone FC,home,5,0,league,11.14,1597.59,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__28645
 Sporting Athletic Club,2026-10-24,Baltimore Armour,away,1,2,league,-16.36,1581.24,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__28941
 Sporting Athletic Club,2026-11-01,Achilles FC,away,6,1,league,20.29,1601.53,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__29503
 Sporting Athletic Club,2026-11-08,Alexandria SA,home,2,0,league,10.49,1612.02,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30094
 Sporting Athletic Club,2026-11-15,Beadling SC,away,0,1,league,-22.4,1589.62,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__32701
 Sporting Athletic Club,2026-12-11,One FC,neutral,2,2,Fest,-2.87,1586.75,27,https://mlsnexttracker.com/api/fest?age=U13,fest__6158528
-Sporting Athletic Club,2026-12-11,De Anza Force,neutral,0,0,Fest,1.65,1588.4,31,https://mlsnexttracker.com/api/fest?age=U13,fest__6157983
+Sporting Athletic Club,2026-12-11,De Anza Force,neutral,0,0,Fest,1.65,1588.4,30,https://mlsnexttracker.com/api/fest?age=U13,fest__6157983
 Sporting Athletic Club,2026-12-12,Southern Soccer Academy,neutral,0,2,Fest,-24.15,1564.26,23,https://mlsnexttracker.com/api/fest?age=U13,fest__6157703
 Sporting Athletic Club,2026-12-13,New York SC,neutral,1,0,Fest,19.18,1583.43,42,https://mlsnexttracker.com/api/fest?age=U13,fest__6180169
-Chula Vista FC,2026-09-05,Las Vegas Sports Academy,home,4,4,league,-2.56,1497.44,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26173
+Chula Vista FC,2026-09-05,Las Vegas Sports Academy,home,4,4,league,-2.56,1497.44,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26173
 Chula Vista FC,2026-09-20,Santa Barbara Soccer Club,home,3,1,league,17.01,1514.44,34,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27216
 Chula Vista FC,2026-10-11,Ventura County Fusion,home,11,0,league,29.54,1543.98,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27462
 Chula Vista FC,2026-10-17,Total Futbol Academy,away,0,5,league,-20.83,1523.15,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28472
@@ -411,8 +396,8 @@ Chula Vista FC,2026-11-21,RSL Arizona,away,0,3,league,-13.73,1525.37,26,https://
 Chula Vista FC,2026-11-22,Phoenix Rising FC,away,3,0,league,29.54,1554.9,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30913
 Chula Vista FC,2026-12-11,Valeo Futbol Club,neutral,1,0,Fest,15.16,1570.06,39,https://mlsnexttracker.com/api/fest?age=U13,fest__6158749
 Chula Vista FC,2026-12-11,Vardar Soccer Club,neutral,3,2,Fest,15.98,1586.04,39,https://mlsnexttracker.com/api/fest?age=U13,fest__6158833
-Chula Vista FC,2026-12-12,Wake FC,neutral,2,2,Fest,-1.68,1584.36,30,https://mlsnexttracker.com/api/fest?age=U13,fest__6157640
-Chula Vista FC,2026-12-13,FC Bay Area Surf,neutral,2,2,Fest,-2.23,1582.13,29,https://mlsnexttracker.com/api/fest?age=U13,fest__6180345
+Chula Vista FC,2026-12-12,Wake FC,neutral,2,2,Fest,-1.68,1584.36,29,https://mlsnexttracker.com/api/fest?age=U13,fest__6157640
+Chula Vista FC,2026-12-13,FC Bay Area Surf,neutral,2,2,Fest,-2.23,1582.13,28,https://mlsnexttracker.com/api/fest?age=U13,fest__6180345
 Santa Barbara Soccer Club,2026-09-05,Los Angeles Sports Club,home,5,2,league,21.76,1521.76,36,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26359
 Santa Barbara Soccer Club,2026-09-13,LA Galaxy,away,0,5,league,-29.66,1492.1,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26791
 Santa Barbara Soccer Club,2026-09-19,San Diego FC,away,1,5,league,-21.23,1470.87,26,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27057
@@ -420,7 +405,7 @@ Santa Barbara Soccer Club,2026-09-20,Chula Vista FC,away,1,3,league,-17.01,1453.
 Santa Barbara Soccer Club,2026-09-27,LA Galaxy,home,4,6,league,-22.06,1431.81,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27666
 Santa Barbara Soccer Club,2026-10-17,City SC - San Diego,home,3,1,league,27.08,1458.89,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28460
 Santa Barbara Soccer Club,2026-10-18,SC Del Sol,home,3,0,league,21.52,1480.41,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28677
-Santa Barbara Soccer Club,2026-10-24,Los Angeles Football Club,home,4,4,league,-1.55,1478.86,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28968
+Santa Barbara Soccer Club,2026-10-24,Los Angeles Football Club,home,4,4,league,-1.55,1478.86,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28968
 Santa Barbara Soccer Club,2026-10-31,LA Surf Soccer Club,away,4,3,league,16.43,1495.29,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29371
 Santa Barbara Soccer Club,2026-11-07,Las Vegas Sports Academy,home,1,3,league,-23.67,1471.62,24,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29779
 Santa Barbara Soccer Club,2026-11-08,RSL Arizona Mesa,home,2,0,league,8.33,1479.95,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29963
@@ -432,7 +417,7 @@ Santa Barbara Soccer Club,2026-12-11,Achilles FC,neutral,2,0,Fest,14.25,1567.08,
 Santa Barbara Soccer Club,2026-12-12,Beadling SC,neutral,3,1,Fest,14.49,1581.57,41,https://mlsnexttracker.com/api/fest?age=U13,fest__6164027
 Hoosier Premier,2026-09-05,Bavarian United SC,away,7,1,league,37.33,1537.33,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26035
 Hoosier Premier,2026-09-06,SC Wave,away,2,5,league,-22.91,1514.41,26,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26212
-Hoosier Premier,2026-09-13,FC Cincinnati,away,1,1,league,0.91,1515.32,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26618
+Hoosier Premier,2026-09-13,FC Cincinnati,away,1,1,league,0.91,1515.32,32,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26618
 Hoosier Premier,2026-09-26,Club Ohio,home,4,5,league,-18.11,1497.21,26,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27323
 Hoosier Premier,2026-10-17,Vardar Soccer Club,away,4,3,league,18.32,1515.53,37,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__28308
 Hoosier Premier,2026-10-24,Midwest United FC,home,6,2,league,13.02,1528.55,35,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__28793
@@ -447,6 +432,22 @@ Hoosier Premier,2026-12-11,Dallas Hornets,neutral,5,1,Fest,18.61,1600.28,42,http
 Hoosier Premier,2026-12-11,The Town FC Academy,neutral,2,0,Fest,13.56,1613.84,39,https://mlsnexttracker.com/api/fest?age=U13,fest__6163409
 Hoosier Premier,2026-12-12,The Island FC East,neutral,1,2,Fest,-24.8,1589.04,24,https://mlsnexttracker.com/api/fest?age=U13,fest__6158272
 Hoosier Premier,2026-12-13,AFC Lightning,neutral,0,0,Fest,-8.49,1580.54,26,https://mlsnexttracker.com/api/fest?age=U13,fest__6180387
+ALBION SC Colorado,2026-09-05,Real Salt Lake,away,0,3,league,-21.76,1478.24,27,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__30048
+ALBION SC Colorado,2026-09-19,FC Dallas,home,0,3,league,-29.13,1449.11,26,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__26868
+ALBION SC Colorado,2026-09-20,Tulsa Greenwood SC,home,3,2,league,14.61,1463.72,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__27088
+ALBION SC Colorado,2026-10-03,Houston Rangers,home,2,1,league,14.21,1477.93,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__27718
+ALBION SC Colorado,2026-10-04,GFI Academy,home,1,3,league,-23.75,1454.17,26,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__27950
+ALBION SC Colorado,2026-10-18,AC River,home,6,1,league,24.64,1478.82,42,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__33180
+ALBION SC Colorado,2026-10-24,Dallas Hornets,away,5,2,league,28.94,1507.76,45,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__28753
+ALBION SC Colorado,2026-10-25,Tulsa Greenwood SC,away,4,3,league,18.86,1526.62,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__29008
+ALBION SC Colorado,2026-11-07,Dallas Hornets,home,5,0,league,17.02,1543.64,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__29601
+ALBION SC Colorado,2026-11-08,Capital City SC,home,2,0,league,8.37,1552.01,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__29811
+ALBION SC Colorado,2026-11-21,Capital City SC,away,5,1,league,15.41,1567.43,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__30508
+ALBION SC Colorado,2026-11-22,SGA,away,1,0,league,16.42,1583.85,43,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__30770
+ALBION SC Colorado,2026-12-11,FC Bay Area Surf,neutral,2,2,Fest,-0.88,1582.98,33,https://mlsnexttracker.com/api/fest?age=U13,fest__6158549
+ALBION SC Colorado,2026-12-11,Miami Futbol Academy Rush,neutral,0,1,Fest,-19.92,1563.05,25,https://mlsnexttracker.com/api/fest?age=U13,fest__6159161
+ALBION SC Colorado,2026-12-12,PA Classics,neutral,2,0,Fest,21.45,1584.5,46,https://mlsnexttracker.com/api/fest?age=U13,fest__6157913
+ALBION SC Colorado,2026-12-13,Valeo Futbol Club,neutral,1,1,Fest,-7.19,1577.31,28,https://mlsnexttracker.com/api/fest?age=U13,fest__6180166
 Weston FC,2026-09-12,Seminole United,home,3,1,league,18.65,1518.65,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26424
 Weston FC,2026-09-19,One FC,away,3,3,league,3.43,1522.08,36,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26838
 Weston FC,2026-09-20,Orlando City SC,away,1,5,league,-21.98,1500.11,27,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__27086
@@ -460,27 +461,27 @@ Weston FC,2026-11-13,Inter Miami CF,away,1,0,league,20.95,1541.53,46,https://lea
 Weston FC,2026-11-15,IMG,home,4,0,league,11.21,1552.74,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__29595
 Weston FC,2026-12-11,SGA,neutral,1,0,Fest,18.35,1571.09,46,https://mlsnexttracker.com/api/fest?age=U13,fest__6158019
 Weston FC,2026-12-11,NEFC,neutral,1,2,Fest,-21.84,1549.25,25,https://mlsnexttracker.com/api/fest?age=U13,fest__6157604
-Weston FC,2026-12-12,RSL Arizona,neutral,0,1,Fest,-10.28,1538.97,29,https://mlsnexttracker.com/api/fest?age=U13,fest__6158570
+Weston FC,2026-12-12,RSL Arizona,neutral,0,1,Fest,-10.28,1538.97,28,https://mlsnexttracker.com/api/fest?age=U13,fest__6158570
 Weston FC,2026-12-13,Sacramento United,neutral,2,0,Fest,35.98,1574.95,54,https://mlsnexttracker.com/api/fest?age=U13,fest__6180251
 Sporting City,2026-09-13,Lou Fusz Athletic,home,2,2,league,-2.77,1497.23,34,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26630
 Sporting City,2026-09-26,Sockers FC Chicago,away,3,1,league,29.35,1526.58,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27326
 Sporting City,2026-09-27,Chicago FC United,away,1,1,league,2.17,1528.75,36,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27510
 Sporting City,2026-10-17,St. Louis Scott Gallagher,home,1,0,league,12.86,1541.61,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__28305
-Sporting City,2026-10-25,Vardar Soccer Club,away,1,2,league,-13.6,1528.01,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27108
+Sporting City,2026-10-25,Vardar Soccer Club,away,1,2,league,-13.6,1528.01,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27108
 Sporting City,2026-11-07,Indy Eleven,away,4,1,league,21.5,1549.51,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29632
 Sporting City,2026-11-08,Hoosier Premier,away,3,1,league,27.0,1576.5,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29827
 Sporting City,2026-11-21,Michigan Jaguars,away,3,1,league,22.82,1599.32,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30541
-Sporting City,2026-11-22,Midwest United FC,away,0,0,league,-8.41,1590.91,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30787
+Sporting City,2026-11-22,Midwest United FC,away,0,0,league,-8.41,1590.91,32,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30787
 Sporting City,2026-12-11,LA Galaxy,neutral,0,4,Fest,-29.95,1560.96,25,https://mlsnexttracker.com/api/fest?age=U13,fest__6163636
 Sporting City,2026-12-12,Connecticut United FC,neutral,5,0,Fest,16.37,1577.34,46,https://mlsnexttracker.com/api/fest?age=U13,fest__6163723
-Sporting City,2026-12-13,San Diego FC,neutral,2,2,Fest,-2.61,1574.73,34,https://mlsnexttracker.com/api/fest?age=U13,fest__6180583
-SoCal Reds FC,2026-09-06,Total Futbol Academy,away,1,4,league,-21.76,1478.24,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26361
+Sporting City,2026-12-13,San Diego FC,neutral,2,2,Fest,-2.61,1574.73,33,https://mlsnexttracker.com/api/fest?age=U13,fest__6180583
+SoCal Reds FC,2026-09-06,Total Futbol Academy,away,1,4,league,-21.76,1478.24,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26361
 SoCal Reds FC,2026-09-12,Ventura County Fusion,away,6,2,league,34.82,1513.06,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26577
 SoCal Reds FC,2026-09-20,Los Angeles Football Club,home,4,2,league,17.88,1530.94,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27246
 SoCal Reds FC,2026-09-26,City SC Southwest,home,3,0,league,15.57,1546.51,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27484
 SoCal Reds FC,2026-09-27,SC Del Sol,home,3,1,league,14.89,1561.4,41,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27668
-SoCal Reds FC,2026-10-03,Los Angeles Sports Club,away,4,6,league,-18.04,1543.37,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27915
-SoCal Reds FC,2026-10-17,Los Angeles Football Club,away,1,2,league,-14.73,1528.64,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28444
+SoCal Reds FC,2026-10-03,Los Angeles Sports Club,away,4,6,league,-18.04,1543.37,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27915
+SoCal Reds FC,2026-10-17,Los Angeles Football Club,away,1,2,league,-14.73,1528.64,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28444
 SoCal Reds FC,2026-10-24,LA Surf Soccer Club,home,3,2,league,9.76,1538.39,40,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28971
 SoCal Reds FC,2026-11-01,Los Angeles Sports Club,home,3,1,league,21.41,1559.8,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29533
 SoCal Reds FC,2026-11-07,San Diego FC,away,4,3,league,16.95,1576.75,43,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29777
@@ -507,7 +508,7 @@ Sacramento United,2026-12-13,Weston FC,neutral,0,2,Fest,-35.98,1573.17,23,https:
 City SC - San Diego,2026-09-05,RSL Arizona Mesa,home,6,1,league,24.87,1524.87,42,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26175
 City SC - San Diego,2026-09-06,Albion SC Las Vegas,home,2,1,league,11.41,1536.28,39,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26351
 City SC - San Diego,2026-09-13,LA Surf Soccer Club,home,6,0,league,23.26,1559.54,43,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26783
-City SC - San Diego,2026-09-19,RSL Arizona,away,1,4,league,-24.74,1534.79,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27055
+City SC - San Diego,2026-09-19,RSL Arizona,away,1,4,league,-24.74,1534.79,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27055
 City SC - San Diego,2026-09-20,RSL Arizona Mesa,away,13,0,league,39.89,1574.68,47,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27242
 City SC - San Diego,2026-09-26,Albion SC Las Vegas,away,1,0,league,13.1,1587.78,42,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27456
 City SC - San Diego,2026-09-27,Las Vegas Sports Academy,away,2,1,league,14.84,1602.62,42,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27646
@@ -525,9 +526,9 @@ Austin FC,2026-10-03,Capital City SC,home,8,1,league,17.97,1557.8,46,https://lea
 Austin FC,2026-10-17,Capital City SC,away,5,0,league,22.23,1580.03,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__29206
 Austin FC,2026-11-01,Real Salt Lake,home,1,4,league,-28.59,1551.44,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__29397
 Austin FC,2026-11-14,Tulsa Greenwood SC,home,6,2,league,20.92,1572.36,47,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__30034
-IdeaSport SA,2026-09-27,Inter Miami CF,home,1,3,league,-24.65,1475.35,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__27503
+IdeaSport SA,2026-09-27,Inter Miami CF,home,1,3,league,-24.65,1475.35,32,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__27503
 IdeaSport SA,2026-10-17,West Florida Flames,away,2,0,league,23.89,1499.24,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__28267
-IdeaSport SA,2026-10-24,Athletum FC Academy,home,0,2,league,-24.72,1474.52,32,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__28723
+IdeaSport SA,2026-10-24,Athletum FC Academy,home,0,2,league,-24.72,1474.52,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__28723
 IdeaSport SA,2026-10-31,IMG,away,5,0,league,28.84,1503.36,48,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__29167
 IdeaSport SA,2026-11-07,One FC,home,3,2,league,12.95,1516.31,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__29571
 IdeaSport SA,2026-11-15,South Florida Football Academy,home,1,3,league,-25.45,1490.86,28,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__29998
@@ -546,7 +547,7 @@ Coppermine SC,2026-10-25,Baltimore Armour,away,3,1,league,24.16,1580.94,48,https
 Coppermine SC,2026-11-01,Springfield SYC,away,1,0,league,16.36,1597.3,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__29647
 Coppermine SC,2026-11-15,Alexandria SA,home,0,0,league,-8.2,1589.1,37,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30337
 Coppermine SC,2026-11-21,Baltimore Armour,home,0,4,league,-39.36,1549.74,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30703
-Coppermine SC,2026-11-22,Springfield SYC,home,0,1,league,-17.1,1532.64,32,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__28637
+Coppermine SC,2026-11-22,Springfield SYC,home,0,1,league,-17.1,1532.64,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__28637
 Coppermine SC,2026-12-11,Houston Rangers,neutral,1,0,Fest,15.01,1547.64,46,https://mlsnexttracker.com/api/fest?age=U13,fest__6158845
 Coppermine SC,2026-12-11,SoCal Reds FC,neutral,1,0,Fest,22.02,1569.66,50,https://mlsnexttracker.com/api/fest?age=U13,fest__6159149
 Coppermine SC,2026-12-12,South Florida Football Academy,neutral,1,1,Fest,-2.25,1567.41,40,https://mlsnexttracker.com/api/fest?age=U13,fest__6158110
@@ -558,9 +559,9 @@ Los Angeles Sports Club,2026-10-03,SoCal Reds FC,home,6,4,league,18.04,1589.31,4
 Los Angeles Sports Club,2026-10-17,SC Del Sol,home,5,2,league,13.75,1603.06,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28446
 Los Angeles Sports Club,2026-10-18,Albion SC Las Vegas,home,8,2,league,15.57,1618.63,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28663
 Los Angeles Sports Club,2026-10-24,LA Galaxy,home,3,7,league,-37.14,1581.5,27,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28964
-Los Angeles Sports Club,2026-11-01,SoCal Reds FC,away,1,3,league,-21.41,1560.09,34,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29533
+Los Angeles Sports Club,2026-11-01,SoCal Reds FC,away,1,3,league,-21.41,1560.09,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29533
 Los Angeles Sports Club,2026-11-08,LA Surf Soccer Club,home,5,1,league,14.46,1574.55,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29961
-Los Angeles Sports Club,2026-11-14,San Diego FC,away,1,4,league,-25.21,1549.34,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30237
+Los Angeles Sports Club,2026-11-14,San Diego FC,away,1,4,league,-25.21,1549.34,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30237
 Los Angeles Sports Club,2026-11-15,City SC Southwest,away,2,0,league,14.04,1563.38,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30426
 Los Angeles Sports Club,2026-11-21,Los Angeles Football Club,away,4,1,league,24.03,1587.41,50,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30733
 Los Angeles Sports Club,2026-12-11,Athletum FC Academy,neutral,1,0,Fest,18.62,1606.03,48,https://mlsnexttracker.com/api/fest?age=U13,fest__6158395
@@ -577,7 +578,7 @@ SGA,2026-10-31,GFI Academy,home,4,2,league,19.49,1520.09,47,https://leaguetables
 SGA,2026-11-21,AC River,away,3,1,league,20.42,1540.51,49,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__30502
 SGA,2026-11-22,ALBION SC Colorado,home,0,1,league,-16.42,1524.08,34,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,homegrown__30770
 SGA,2026-12-11,Weston FC,neutral,0,1,Fest,-18.35,1505.73,34,https://mlsnexttracker.com/api/fest?age=U13,fest__6158019
-SGA,2026-12-11,RSL Arizona,neutral,0,6,Fest,-19.68,1486.05,34,https://mlsnexttracker.com/api/fest?age=U13,fest__6157697
+SGA,2026-12-11,RSL Arizona,neutral,0,6,Fest,-19.68,1486.05,33,https://mlsnexttracker.com/api/fest?age=U13,fest__6157697
 SGA,2026-12-12,NEFC,neutral,4,2,Fest,36.36,1522.4,60,https://mlsnexttracker.com/api/fest?age=U13,fest__6157616
 SGA,2026-12-13,Inter Atlanta FC,neutral,4,1,Fest,40.77,1563.17,64,https://mlsnexttracker.com/api/fest?age=U13,fest__6180292
 Charlotte Independence Soccer Club,2026-09-06,Atlanta United,away,1,8,league,-27.98,1472.02,40,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__26240
@@ -589,25 +590,25 @@ Charlotte Independence Soccer Club,2026-09-26,Lanier Soccer Association,away,3,2
 Charlotte Independence Soccer Club,2026-10-17,Huntsville City FC,away,6,1,league,31.6,1522.87,50,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__28547
 Charlotte Independence Soccer Club,2026-10-24,Chattanooga FC,home,5,1,league,20.59,1543.46,47,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__28946
 Charlotte Independence Soccer Club,2026-10-25,Huntsville City FC,home,1,1,league,-7.28,1536.18,42,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__27153
-Charlotte Independence Soccer Club,2026-10-31,Hoover-Vestavia Soccer,away,2,5,league,-34.24,1501.94,31,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__29438
+Charlotte Independence Soccer Club,2026-10-31,Hoover-Vestavia Soccer,away,2,5,league,-34.24,1501.94,30,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__29438
 Charlotte Independence Soccer Club,2026-11-01,Inter Atlanta FC,away,0,2,league,-13.55,1488.39,40,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__29506
 Charlotte Independence Soccer Club,2026-11-14,Triangle United Soccer Association,away,1,0,league,15.69,1504.08,47,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__30341
 Charlotte Independence Soccer Club,2026-11-15,Nashville United Soccer Academy (NUSA Next),home,4,1,league,18.33,1522.41,49,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__32049
 Charlotte Independence Soccer Club,2026-11-21,Wake FC,away,1,1,league,2.9,1525.31,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__33302
 Charlotte Independence Soccer Club,2026-12-11,SC Wave,neutral,1,1,Fest,6.5,1531.81,46,https://mlsnexttracker.com/api/fest?age=U13,fest__6158534
-Charlotte Independence Soccer Club,2026-12-11,Silicon Valley Soccer Academy,neutral,0,2,Fest,-23.66,1508.15,31,https://mlsnexttracker.com/api/fest?age=U13,fest__6157469
+Charlotte Independence Soccer Club,2026-12-11,Silicon Valley Soccer Academy,neutral,0,2,Fest,-23.66,1508.15,30,https://mlsnexttracker.com/api/fest?age=U13,fest__6157469
 Charlotte Independence Soccer Club,2026-12-12,TSF Academy,neutral,3,2,Fest,13.18,1521.33,48,https://mlsnexttracker.com/api/fest?age=U13,fest__6157355
 Charlotte Independence Soccer Club,2026-12-13,Athletum FC Academy,neutral,3,0,Fest,40.75,1562.08,65,https://mlsnexttracker.com/api/fest?age=U13,fest__6180163
 South Florida Football Academy,2026-09-05,Athletum FC Academy,home,0,1,league,-17.56,1482.44,40,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26029
 South Florida Football Academy,2026-09-12,Orlando City Soccer School South,away,8,1,league,40.92,1523.36,52,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26406
 South Florida Football Academy,2026-09-19,Athletum FC Academy,away,2,1,league,17.32,1540.68,46,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26826
-South Florida Football Academy,2026-09-26,Miami Futbol Academy Rush,home,0,2,league,-28.53,1512.15,34,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__27282
+South Florida Football Academy,2026-09-26,Miami Futbol Academy Rush,home,0,2,league,-28.53,1512.15,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__27282
 South Florida Football Academy,2026-10-10,One FC,home,2,2,league,-0.85,1511.3,44,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__34225
 South Florida Football Academy,2026-10-18,Inter Miami CF,away,0,5,league,-20.12,1491.18,36,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__28489
 South Florida Football Academy,2026-10-24,Seminole United,home,3,1,league,14.94,1506.12,47,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__28739
 South Florida Football Academy,2026-10-31,West Florida Flames,away,4,0,league,24.34,1530.46,51,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__29191
 South Florida Football Academy,2026-11-15,IdeaSport SA,away,3,1,league,25.45,1555.91,51,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__29998
-South Florida Football Academy,2026-12-11,SoCal Reds FC,neutral,0,1,Fest,-19.58,1536.34,34,https://mlsnexttracker.com/api/fest?age=U13,fest__6158935
+South Florida Football Academy,2026-12-11,SoCal Reds FC,neutral,0,1,Fest,-19.58,1536.34,33,https://mlsnexttracker.com/api/fest?age=U13,fest__6158935
 South Florida Football Academy,2026-12-11,Houston Rangers,neutral,1,1,Fest,-5.99,1530.35,42,https://mlsnexttracker.com/api/fest?age=U13,fest__6159330
 South Florida Football Academy,2026-12-12,Coppermine SC,neutral,1,1,Fest,2.25,1532.6,46,https://mlsnexttracker.com/api/fest?age=U13,fest__6158110
 South Florida Football Academy,2026-12-13,Blau Weiss Gottschee,neutral,2,0,Fest,29.3,1561.9,56,https://mlsnexttracker.com/api/fest?age=U13,fest__6180372
@@ -619,7 +620,7 @@ Sol SC Florida,2026-10-11,Jacksonville FC,home,5,2,league,13.39,1574.91,48,https
 Sol SC Florida,2026-10-17,Miami Futbol Academy Rush,away,4,0,league,29.65,1604.56,55,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__28247
 Sol SC Florida,2026-10-31,Seminole United,home,7,2,league,11.51,1616.07,48,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__29179
 Sol SC Florida,2026-11-14,One FC,away,0,6,league,-36.74,1579.33,25,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__30016
-Sol SC Florida,2026-11-21,Miami Futbol Academy Rush,home,1,2,league,-18.72,1560.61,34,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__30490
+Sol SC Florida,2026-11-21,Miami Futbol Academy Rush,home,1,2,league,-18.72,1560.61,33,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__30490
 The Island FC East,2026-09-06,New York SC,away,1,3,league,-18.81,1481.19,47,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__26293
 The Island FC East,2026-09-13,Blau Weiss Gottschee,home,2,1,league,12.26,1493.44,50,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__26493
 The Island FC East,2026-10-03,Ironbound Soccer Club,away,4,2,league,21.55,1514.99,51,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__27813
@@ -648,7 +649,7 @@ NEFC,2026-11-07,FC Greater Boston Bolts,away,4,2,league,15.87,1611.04,53,https:/
 NEFC,2026-11-21,Bayside FC,home,1,7,league,-47.63,1563.41,28,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30601
 NEFC,2026-12-11,RSL Arizona,neutral,0,4,Fest,-24.44,1538.96,40,https://mlsnexttracker.com/api/fest?age=U13,fest__6157907
 NEFC,2026-12-11,Weston FC,neutral,2,1,Fest,21.84,1560.81,56,https://mlsnexttracker.com/api/fest?age=U13,fest__6157604
-NEFC,2026-12-12,SGA,neutral,2,4,Fest,-36.36,1524.45,30,https://mlsnexttracker.com/api/fest?age=U13,fest__6157616
+NEFC,2026-12-12,SGA,neutral,2,4,Fest,-36.36,1524.45,29,https://mlsnexttracker.com/api/fest?age=U13,fest__6157616
 NEFC,2026-12-13,Michigan Jaguars,neutral,2,0,Fest,26.18,1550.63,62,https://mlsnexttracker.com/api/fest?age=U13,fest__6180267
 Carolina Core FC,2026-09-13,Queen City Mutiny FC,home,3,2,league,12.69,1512.69,51,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__26690
 Carolina Core FC,2026-09-19,AFC Lightning,away,3,1,league,22.73,1535.42,55,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__26922
@@ -729,7 +730,7 @@ Inter Atlanta FC,2026-11-22,KSA,away,3,0,league,11.93,1620.98,60,https://leaguet
 Inter Atlanta FC,2026-12-11,Michigan Jaguars,neutral,0,1,Fest,-26.77,1594.22,46,https://mlsnexttracker.com/api/fest?age=U13,fest__6158173
 Inter Atlanta FC,2026-12-11,Sacramento United,neutral,0,0,Fest,-0.49,1593.73,54,https://mlsnexttracker.com/api/fest?age=U13,fest__6158170
 Inter Atlanta FC,2026-12-12,The Football Academy,neutral,1,2,Fest,-13.51,1580.22,48,https://mlsnexttracker.com/api/fest?age=U13,fest__6157727
-Inter Atlanta FC,2026-12-13,SGA,neutral,1,4,Fest,-40.77,1539.45,34,https://mlsnexttracker.com/api/fest?age=U13,fest__6180292
+Inter Atlanta FC,2026-12-13,SGA,neutral,1,4,Fest,-40.77,1539.45,33,https://mlsnexttracker.com/api/fest?age=U13,fest__6180292
 Athletum FC Academy,2026-09-05,South Florida Football Academy,away,1,0,league,17.56,1517.56,60,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26029
 Athletum FC Academy,2026-09-19,South Florida Football Academy,home,1,2,league,-17.32,1500.24,51,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26826
 Athletum FC Academy,2026-09-26,Orlando City Soccer School South,away,6,1,league,31.04,1531.28,64,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__27270
@@ -742,7 +743,7 @@ Athletum FC Academy,2026-11-15,Jacksonville FC,away,2,0,league,15.99,1563.41,62,
 Athletum FC Academy,2026-12-11,Los Angeles Sports Club,neutral,0,1,Fest,-18.62,1544.79,46,https://mlsnexttracker.com/api/fest?age=U13,fest__6158395
 Athletum FC Academy,2026-12-11,Springfield SYC,neutral,0,0,Fest,3.47,1548.26,55,https://mlsnexttracker.com/api/fest?age=U13,fest__6158652
 Athletum FC Academy,2026-12-12,GFI Academy,neutral,4,0,Fest,30.69,1578.95,67,https://mlsnexttracker.com/api/fest?age=U13,fest__6157932
-Athletum FC Academy,2026-12-13,Charlotte Independence Soccer Club,neutral,0,3,Fest,-40.75,1538.19,34,https://mlsnexttracker.com/api/fest?age=U13,fest__6180163
+Athletum FC Academy,2026-12-13,Charlotte Independence Soccer Club,neutral,0,3,Fest,-40.75,1538.19,33,https://mlsnexttracker.com/api/fest?age=U13,fest__6180163
 San Diego FC,2026-09-05,RSL Arizona,home,2,3,league,-17.56,1482.44,54,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26187
 San Diego FC,2026-09-12,City SC Southwest,away,5,0,league,36.59,1519.02,66,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26789
 San Diego FC,2026-09-19,Santa Barbara Soccer Club,home,5,1,league,21.23,1540.26,62,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27057
@@ -981,7 +982,7 @@ Blau Weiss Gottschee,2026-11-15,Ironbound Soccer Club,home,4,1,league,17.49,1456
 Blau Weiss Gottschee,2026-11-21,Valeo Futbol Club,away,4,3,league,19.84,1476.44,76,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30620
 Blau Weiss Gottschee,2026-12-11,ALBION SC Merced,neutral,3,2,Fest,21.15,1497.59,77,https://mlsnexttracker.com/api/fest?age=U13,fest__6158447
 Blau Weiss Gottschee,2026-12-11,Northern Virginia Alliance,neutral,2,3,Fest,-13.78,1483.81,68,https://mlsnexttracker.com/api/fest?age=U13,fest__6159014
-Blau Weiss Gottschee,2026-12-12,City SC - San Diego,neutral,2,0,Fest,40.68,1524.49,83,https://mlsnexttracker.com/api/fest?age=U13,fest__6157935
+Blau Weiss Gottschee,2026-12-12,City SC - San Diego,neutral,2,0,Fest,40.68,1524.49,84,https://mlsnexttracker.com/api/fest?age=U13,fest__6157935
 Blau Weiss Gottschee,2026-12-13,South Florida Football Academy,neutral,0,2,Fest,-29.3,1495.19,63,https://mlsnexttracker.com/api/fest?age=U13,fest__6180372
 Albion SC Los Angeles,2026-09-12,LA Galaxy,away,3,3,league,1.16,1501.16,74,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__26573
 Albion SC Los Angeles,2026-09-19,Total Futbol Academy,home,2,4,league,-22.64,1478.52,68,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__27035
@@ -1037,7 +1038,7 @@ LA Surf Soccer Club,2026-11-15,Los Angeles Football Club,home,5,4,league,15.35,1
 LA Surf Soccer Club,2026-11-21,Las Vegas Sports Academy,away,1,6,league,-15.89,1420.7,76,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30725
 LA Surf Soccer Club,2026-11-22,Albion SC Las Vegas,away,6,2,league,34.72,1455.42,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30897
 LA Surf Soccer Club,2026-12-11,Woodside Soccer Club Crush,neutral,3,0,Fest,37.23,1492.65,87,https://mlsnexttracker.com/api/fest?age=U13,fest__6163976
-LA Surf Soccer Club,2026-12-11,AC River,neutral,3,0,Fest,24.64,1517.29,84,https://mlsnexttracker.com/api/fest?age=U13,fest__6164051
+LA Surf Soccer Club,2026-12-11,AC River,neutral,3,0,Fest,24.64,1517.29,85,https://mlsnexttracker.com/api/fest?age=U13,fest__6164051
 LA Surf Soccer Club,2026-12-12,IdeaSport SA,neutral,0,1,Fest,-18.0,1499.29,74,https://mlsnexttracker.com/api/fest?age=U13,fest__6163961
 LA Surf Soccer Club,2026-12-13,Alexandria SA,neutral,0,1,Fest,-21.22,1478.07,70,https://mlsnexttracker.com/api/fest?age=U13,fest__6180260
 Players Development Academy,2026-09-06,The Football Academy,away,0,3,league,-21.76,1478.24,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__26250
@@ -1049,17 +1050,17 @@ Players Development Academy,2026-10-18,The Football Academy,home,0,6,league,-27.
 Players Development Academy,2026-10-24,Northern Virginia Alliance,away,0,3,league,-15.23,1424.11,76,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__28948
 Players Development Academy,2026-10-25,Alexandria SA,away,4,3,league,20.6,1444.71,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__29135
 Players Development Academy,2026-11-01,FC DELCO,home,1,2,league,-14.94,1429.77,76,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__29511
-Players Development Academy,2026-11-07,Cedar Stars Academy Monmouth,home,6,0,league,21.03,1450.8,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__29875
-Players Development Academy,2026-11-14,PA Classics,home,3,1,league,22.81,1473.61,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30338
+Players Development Academy,2026-11-07,Cedar Stars Academy Monmouth,home,6,0,league,21.03,1450.8,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__29875
+Players Development Academy,2026-11-14,PA Classics,home,3,1,league,22.81,1473.61,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30338
 Players Development Academy,2026-11-20,Penn Rising XI,away,0,0,league,3.95,1477.56,79,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30706
 Seacoast United,2026-09-06,FA Euro New York,away,1,2,league,-12.44,1487.56,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__26277
 Seacoast United,2026-09-13,NEFC,away,0,3,league,-20.86,1466.71,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__26716
 Seacoast United,2026-10-04,Cedar Stars Academy Bergen,away,2,1,league,18.31,1485.02,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28050
 Seacoast United,2026-10-18,FC Westchester,home,1,1,league,-5.53,1479.49,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28613
 Seacoast United,2026-10-24,Metropolitan Oval,away,0,5,league,-24.69,1454.81,74,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28846
-Seacoast United,2026-10-25,Downtown United Soccer Club,away,3,1,league,22.67,1477.47,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__29076
+Seacoast United,2026-10-25,Downtown United Soccer Club,away,3,1,league,22.67,1477.47,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__29076
 Seacoast United,2026-11-01,FC Greater Boston Bolts,home,3,0,league,19.73,1497.21,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__29469
-Seacoast United,2026-11-14,Valeo Futbol Club,home,3,2,league,13.68,1510.89,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30119
+Seacoast United,2026-11-14,Valeo Futbol Club,home,3,2,league,13.68,1510.89,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30119
 Seacoast United,2026-11-15,New England Revolution,away,1,4,league,-16.82,1494.07,75,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28354
 Seacoast United,2026-11-21,FC Greater Boston Bolts,away,0,1,league,-17.67,1476.4,75,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30593
 Seacoast United,2026-11-22,Bayside FC,home,0,0,league,-0.26,1476.14,79,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__27592
@@ -1067,29 +1068,29 @@ Lou Fusz Athletic,2026-09-05,SC Wave,away,0,3,league,-21.76,1478.24,77,https://l
 Lou Fusz Athletic,2026-09-06,Bavarian United SC,away,6,5,league,16.91,1495.15,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26208
 Lou Fusz Athletic,2026-09-13,Sporting City,away,2,2,league,2.77,1497.91,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26630
 Lou Fusz Athletic,2026-09-20,Sockers FC Chicago,home,1,4,league,-29.31,1468.6,75,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27101
-Lou Fusz Athletic,2026-09-27,Vardar Soccer Club,home,2,0,league,22.29,1490.9,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27514
+Lou Fusz Athletic,2026-09-27,Vardar Soccer Club,home,2,0,league,22.29,1490.9,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27514
 Lou Fusz Athletic,2026-10-18,Chicago FC United,home,2,2,league,-2.91,1487.99,80,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__28513
 Lou Fusz Athletic,2026-10-24,Cincinnati United Soccer Club,away,4,4,league,3.21,1491.2,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__28781
 Lou Fusz Athletic,2026-10-25,Club Ohio,away,0,3,league,-14.11,1477.09,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29020
 Lou Fusz Athletic,2026-11-15,St. Louis Scott Gallagher,away,1,4,league,-19.56,1457.53,76,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30288
-Lou Fusz Athletic,2026-11-21,Bavarian United SC,home,7,1,league,13.93,1471.47,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30529
+Lou Fusz Athletic,2026-11-21,Bavarian United SC,home,7,1,league,13.93,1471.47,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30529
 Ballistic United,2026-09-12,Sacramento United,away,0,1,league,-11.35,1488.65,80,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26534
 Ballistic United,2026-09-19,De Anza Force,home,2,5,league,-28.28,1460.38,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26977
 Ballistic United,2026-10-03,Sacramento Republic FC,home,0,4,league,-29.9,1430.47,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27841
-Ballistic United,2026-10-24,The Town FC Academy,away,4,2,league,26.49,1456.97,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__28912
+Ballistic United,2026-10-24,The Town FC Academy,away,4,2,league,26.49,1456.97,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__28912
 Ballistic United,2026-10-31,Sacramento United,home,1,1,league,2.83,1459.79,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__29311
-Ballistic United,2026-11-07,Woodside Soccer Club Crush,home,3,0,league,24.52,1484.31,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__29704
+Ballistic United,2026-11-07,Woodside Soccer Club Crush,home,3,0,league,24.52,1484.31,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__29704
 Ballistic United,2026-11-14,Sacramento Republic FC,away,2,4,league,-13.07,1471.23,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__30148
 Ballistic United,2026-11-21,Lamorinda Soccer Club,home,5,2,league,12.76,1483.99,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__30651
 Ballistic United,2026-12-11,Los Angeles Bulls Soccer Club,neutral,1,3,Fest,-29.9,1454.09,73,https://mlsnexttracker.com/api/fest?age=U13,fest__6159324
 Ballistic United,2026-12-11,Cincinnati United Soccer Club,neutral,3,2,Fest,21.03,1475.12,87,https://mlsnexttracker.com/api/fest?age=U13,fest__6163940
 Ballistic United,2026-12-12,Alexandria SA,neutral,2,3,Fest,-21.04,1454.08,75,https://mlsnexttracker.com/api/fest?age=U13,fest__6163375
-Ballistic United,2026-12-13,AC River,neutral,3,2,Fest,16.77,1470.85,85,https://mlsnexttracker.com/api/fest?age=U13,fest__6180298
+Ballistic United,2026-12-13,AC River,neutral,3,2,Fest,16.77,1470.85,86,https://mlsnexttracker.com/api/fest?age=U13,fest__6180298
 ALBION SC Merced,2026-09-05,Silicon Valley Soccer Academy,away,3,5,league,-18.65,1481.35,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26143
 ALBION SC Merced,2026-09-12,Lamorinda Soccer Club,home,4,2,league,18.17,1499.52,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26510
-ALBION SC Merced,2026-09-19,San Francisco Glens SC,home,5,0,league,25.13,1524.65,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26971
+ALBION SC Merced,2026-09-19,San Francisco Glens SC,home,5,0,league,25.13,1524.65,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26971
 ALBION SC Merced,2026-09-26,Silicon Valley Soccer Academy,home,0,4,league,-29.82,1494.84,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27383
-ALBION SC Merced,2026-10-03,Lamorinda Soccer Club,away,4,2,league,20.88,1515.71,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27853
+ALBION SC Merced,2026-10-03,Lamorinda Soccer Club,away,4,2,league,20.88,1515.71,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27853
 ALBION SC Merced,2026-10-24,Sacramento United,away,0,0,league,5.48,1521.19,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__28898
 ALBION SC Merced,2026-11-08,FC Bay Area Surf,away,2,6,league,-21.16,1500.03,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__29712
 ALBION SC Merced,2026-11-21,Woodside Soccer Club Crush,home,1,1,league,-3.64,1496.39,80,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__30639
@@ -1097,11 +1098,26 @@ ALBION SC Merced,2026-12-11,Blau Weiss Gottschee,neutral,2,3,Fest,-21.15,1475.24
 ALBION SC Merced,2026-12-11,City SC - San Diego,neutral,0,2,Fest,-20.21,1455.03,77,https://mlsnexttracker.com/api/fest?age=U13,fest__6158830
 ALBION SC Merced,2026-12-12,Northern Virginia Alliance,neutral,0,4,Fest,-20.65,1434.38,76,https://mlsnexttracker.com/api/fest?age=U13,fest__6157796
 ALBION SC Merced,2026-12-13,Houston Rangers,neutral,4,0,Fest,36.16,1470.54,91,https://mlsnexttracker.com/api/fest?age=U13,fest__6180375
+Valeo Futbol Club,2026-09-20,FA Euro New York,away,3,0,league,32.81,1532.81,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__27172
+Valeo Futbol Club,2026-09-27,NEFC,home,2,4,league,-26.83,1505.98,80,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__27594
+Valeo Futbol Club,2026-10-04,Bayside FC,away,0,1,league,-11.74,1494.24,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28042
+Valeo Futbol Club,2026-10-17,Downtown United Soccer Club,home,3,3,league,-5.92,1488.31,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28365
+Valeo Futbol Club,2026-10-24,The Island FC East,away,1,0,league,19.12,1507.44,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28865
+Valeo Futbol Club,2026-10-25,Metropolitan Oval,away,0,1,league,-12.48,1494.96,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__29084
+Valeo Futbol Club,2026-11-01,FC Westchester,home,1,0,league,9.94,1504.9,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__29475
+Valeo Futbol Club,2026-11-07,Intercontinental Football Academy of New England,away,2,1,league,21.74,1526.63,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__29681
+Valeo Futbol Club,2026-11-14,Seacoast United,away,2,3,league,-13.68,1512.95,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30119
+Valeo Futbol Club,2026-11-21,Blau Weiss Gottschee,home,3,4,league,-19.84,1493.11,80,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30620
+Valeo Futbol Club,2026-11-22,New York SC,home,0,2,league,-24.0,1469.11,77,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30853
+Valeo Futbol Club,2026-12-11,Chula Vista FC,neutral,0,1,Fest,-15.16,1453.95,80,https://mlsnexttracker.com/api/fest?age=U13,fest__6158749
+Valeo Futbol Club,2026-12-11,Wake FC,neutral,0,2,Fest,-23.24,1430.7,77,https://mlsnexttracker.com/api/fest?age=U13,fest__6158944
+Valeo Futbol Club,2026-12-12,Vardar Soccer Club,neutral,1,0,Fest,23.0,1453.7,90,https://mlsnexttracker.com/api/fest?age=U13,fest__6157877
+Valeo Futbol Club,2026-12-13,ALBION SC Colorado,neutral,1,1,Fest,7.19,1460.9,87,https://mlsnexttracker.com/api/fest?age=U13,fest__6180166
 Vardar Soccer Club,2026-09-06,Midwest United FC,away,3,1,league,26.35,1526.35,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__32128
 Vardar Soccer Club,2026-09-13,Indy Eleven,away,3,1,league,25.78,1552.12,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26620
 Vardar Soccer Club,2026-09-26,St. Louis Scott Gallagher,away,0,5,league,-26.7,1525.42,80,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27328
 Vardar Soccer Club,2026-09-27,Lou Fusz Athletic,away,0,2,league,-22.29,1503.13,81,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27514
-Vardar Soccer Club,2026-10-10,Cincinnati United Soccer Club,home,5,4,league,12.34,1515.46,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26045
+Vardar Soccer Club,2026-10-10,Cincinnati United Soccer Club,home,5,4,league,12.34,1515.46,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__26045
 Vardar Soccer Club,2026-10-17,Hoosier Premier,home,3,4,league,-18.32,1497.14,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__28308
 Vardar Soccer Club,2026-10-18,Indy Eleven,home,3,1,league,16.95,1514.09,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__28520
 Vardar Soccer Club,2026-10-25,Sporting City,home,2,1,league,13.6,1527.7,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__27108
@@ -1109,7 +1125,7 @@ Vardar Soccer Club,2026-11-01,Michigan Wolves,home,6,0,league,14.05,1541.75,87,h
 Vardar Soccer Club,2026-11-07,Cincinnati United Soccer Club,away,4,2,league,24.57,1566.32,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29622
 Vardar Soccer Club,2026-11-08,FC Cincinnati,away,1,4,league,-25.94,1540.38,78,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29825
 Vardar Soccer Club,2026-11-14,Midwest United FC,home,5,1,league,11.31,1551.69,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30073
-Vardar Soccer Club,2026-11-15,SC Wave,home,2,2,league,1.39,1553.08,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30290
+Vardar Soccer Club,2026-11-15,SC Wave,home,2,2,league,1.39,1553.08,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30290
 Vardar Soccer Club,2026-11-22,Hoosier Premier,away,2,5,league,-21.22,1531.85,79,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30779
 Vardar Soccer Club,2026-12-11,Wake FC,neutral,1,3,Fest,-32.67,1499.19,76,https://mlsnexttracker.com/api/fest?age=U13,fest__6158921
 Vardar Soccer Club,2026-12-11,Chula Vista FC,neutral,2,3,Fest,-15.98,1483.21,80,https://mlsnexttracker.com/api/fest?age=U13,fest__6158833
@@ -1127,15 +1143,15 @@ Tulsa Greenwood SC,2026-12-11,Total Futbol Academy,neutral,0,5,Fest,-17.25,1456.
 Tulsa Greenwood SC,2026-12-11,New York SC,neutral,2,2,Fest,6.87,1462.9,87,https://mlsnexttracker.com/api/fest?age=U13,fest__6158628
 Tulsa Greenwood SC,2026-12-12,Club Ohio,neutral,0,2,Fest,-14.01,1448.89,81,https://mlsnexttracker.com/api/fest?age=U13,fest__6157424
 Tulsa Greenwood SC,2026-12-13,De Anza Force,neutral,1,1,Fest,8.67,1457.57,87,https://mlsnexttracker.com/api/fest?age=U13,fest__6180208
-San Francisco Glens SC,2026-09-12,Woodside Soccer Club Crush,away,3,3,league,2.67,1502.67,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26545
+San Francisco Glens SC,2026-09-12,Woodside Soccer Club Crush,away,3,3,league,2.67,1502.67,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26545
 San Francisco Glens SC,2026-09-19,ALBION SC Merced,away,0,5,league,-25.13,1477.54,82,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__26971
-San Francisco Glens SC,2026-09-26,Modesto Ajax United,home,2,2,league,-1.24,1476.3,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27401
+San Francisco Glens SC,2026-09-26,Modesto Ajax United,home,2,2,league,-1.24,1476.3,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27401
 San Francisco Glens SC,2026-10-03,The Town FC Academy,away,2,3,league,-13.97,1462.33,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__27864
 San Francisco Glens SC,2026-10-17,Lamorinda Soccer Club,away,3,4,league,-15.58,1446.74,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__28386
 San Francisco Glens SC,2026-10-24,De Anza Force,away,0,5,league,-13.01,1433.73,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__28886
 San Francisco Glens SC,2026-10-31,Atletico Santa Rosa,home,3,2,league,11.52,1445.26,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__29329
 San Francisco Glens SC,2026-11-14,De Anza Force,home,2,1,league,20.27,1465.53,89,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__30160
-San Francisco Glens SC,2026-11-21,Modesto Ajax United,away,2,2,league,0.37,1465.9,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__30657
+San Francisco Glens SC,2026-11-21,Modesto Ajax United,away,2,2,league,0.37,1465.9,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,homegrown__30657
 San Francisco Glens SC,2026-12-11,Las Vegas Sports Academy,neutral,2,5,Fest,-24.14,1441.75,79,https://mlsnexttracker.com/api/fest?age=U13,fest__6163657
 San Francisco Glens SC,2026-12-11,Capital City SC,neutral,2,1,Fest,11.6,1453.36,87,https://mlsnexttracker.com/api/fest?age=U13,fest__6163554
 San Francisco Glens SC,2026-12-12,Chicago FC United,neutral,1,1,Fest,2.54,1455.89,87,https://mlsnexttracker.com/api/fest?age=U13,fest__6158435
@@ -1146,36 +1162,22 @@ Michigan Jaguars,2026-09-26,Chicago FC United,away,4,2,league,27.49,1553.75,88,h
 Michigan Jaguars,2026-10-02,Michigan Wolves,away,2,1,league,11.94,1565.69,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30785
 Michigan Jaguars,2026-10-18,Bavarian United SC,away,4,2,league,13.36,1579.05,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__28507
 Michigan Jaguars,2026-10-24,Club Ohio,away,2,2,league,3.8,1582.85,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__28787
-Michigan Jaguars,2026-10-31,FC Cincinnati,home,3,3,league,-6.18,1576.67,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29228
+Michigan Jaguars,2026-10-31,FC Cincinnati,home,3,3,league,-6.18,1576.67,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29228
 Michigan Jaguars,2026-11-07,Hoosier Premier,away,0,3,league,-24.86,1551.81,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__29630
 Michigan Jaguars,2026-11-14,SC Wave,home,0,2,league,-21.84,1529.97,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30061
-Michigan Jaguars,2026-11-15,Indy Eleven,home,0,0,league,-8.53,1521.44,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30285
+Michigan Jaguars,2026-11-15,Indy Eleven,home,0,0,league,-8.53,1521.44,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30285
 Michigan Jaguars,2026-11-21,Sporting City,home,1,3,league,-22.82,1498.62,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,homegrown__30541
 Michigan Jaguars,2026-12-11,Inter Atlanta FC,neutral,1,0,Fest,26.77,1525.38,93,https://mlsnexttracker.com/api/fest?age=U13,fest__6158173
 Michigan Jaguars,2026-12-11,The Football Academy,neutral,0,5,Fest,-22.52,1502.86,80,https://mlsnexttracker.com/api/fest?age=U13,fest__6157904
 Michigan Jaguars,2026-12-12,Sacramento United,neutral,1,3,Fest,-22.94,1479.92,80,https://mlsnexttracker.com/api/fest?age=U13,fest__6157901
 Michigan Jaguars,2026-12-13,NEFC,neutral,0,2,Fest,-26.18,1453.75,77,https://mlsnexttracker.com/api/fest?age=U13,fest__6180267
-Valeo Futbol Club,2026-09-20,FA Euro New York,away,3,0,league,32.81,1532.81,90,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__27172
-Valeo Futbol Club,2026-09-27,NEFC,home,2,4,league,-26.83,1505.98,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__27594
-Valeo Futbol Club,2026-10-04,Bayside FC,away,0,1,league,-11.74,1494.24,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28042
-Valeo Futbol Club,2026-10-17,Downtown United Soccer Club,home,3,3,league,-5.92,1488.31,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28365
-Valeo Futbol Club,2026-10-24,The Island FC East,away,1,0,league,19.12,1507.44,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__28865
-Valeo Futbol Club,2026-10-25,Metropolitan Oval,away,0,1,league,-12.48,1494.96,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__29084
-Valeo Futbol Club,2026-11-01,FC Westchester,home,1,0,league,9.94,1504.9,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__29475
-Valeo Futbol Club,2026-11-07,Intercontinental Football Academy of New England,away,2,1,league,21.74,1526.63,90,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__29681
-Valeo Futbol Club,2026-11-14,Seacoast United,away,2,3,league,-13.68,1512.95,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30119
-Valeo Futbol Club,2026-11-21,Blau Weiss Gottschee,home,3,4,league,-19.84,1493.11,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30620
-Valeo Futbol Club,2026-11-22,New York SC,home,0,2,league,-24.0,1469.11,80,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,homegrown__30853
-Valeo Futbol Club,2026-12-11,Chula Vista FC,neutral,0,1,Fest,-15.16,1453.95,83,https://mlsnexttracker.com/api/fest?age=U13,fest__6158749
-Valeo Futbol Club,2026-12-11,Wake FC,neutral,0,2,Fest,-23.24,1430.7,80,https://mlsnexttracker.com/api/fest?age=U13,fest__6158944
-Valeo Futbol Club,2026-12-12,Vardar Soccer Club,neutral,1,0,Fest,23.0,1453.7,94,https://mlsnexttracker.com/api/fest?age=U13,fest__6157877
 Tampa Bay United,2026-09-05,Orlando City Soccer School South,away,2,2,league,2.56,1502.56,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26011
 Tampa Bay United,2026-09-26,IMG,away,3,1,league,23.94,1526.5,94,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__27262
 Tampa Bay United,2026-10-18,Seminole United,away,2,2,league,-1.65,1524.85,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__28261
 Tampa Bay United,2026-10-24,Orlando City SC,home,1,9,league,-31.93,1492.92,83,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__28745
 Tampa Bay United,2026-11-07,Athletum FC Academy,away,4,2,league,30.75,1523.67,100,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__29565
 Tampa Bay United,2026-11-14,West Florida Flames,away,1,4,league,-31.94,1491.73,80,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__30028
-Tampa Bay United,2026-11-15,Orlando City SC,away,0,7,league,-14.89,1476.84,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__30482
+Tampa Bay United,2026-11-15,Orlando City SC,away,0,7,league,-14.89,1476.84,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__30482
 Tampa Bay United,2026-11-22,IdeaSport SA,home,1,5,league,-32.34,1444.5,78,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26856
 AFC Lightning,2026-09-06,Inter Atlanta FC,away,0,2,league,-18.65,1481.35,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__26244
 AFC Lightning,2026-09-13,Charlotte Independence Soccer Club,away,0,6,league,-25.14,1456.21,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__26692
@@ -1183,7 +1185,7 @@ AFC Lightning,2026-09-19,Carolina Core FC,home,1,3,league,-22.73,1433.48,88,http
 AFC Lightning,2026-09-20,Triangle United Soccer Association,home,3,0,league,26.21,1459.69,95,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__36793
 AFC Lightning,2026-09-27,Queen City Mutiny FC,away,0,2,league,-14.74,1444.94,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__27794
 AFC Lightning,2026-10-04,Atlanta United,away,0,5,league,-12.28,1432.67,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__28095
-AFC Lightning,2026-10-17,Wake FC,home,1,5,league,-27.52,1405.15,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__28544
+AFC Lightning,2026-10-17,Wake FC,home,1,5,league,-27.52,1405.15,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__28544
 AFC Lightning,2026-10-24,Nashville United Soccer Academy (NUSA Next),home,1,2,league,-13.83,1391.32,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__28939
 AFC Lightning,2026-10-25,Queen City Mutiny FC,home,1,4,league,-16.07,1375.25,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__29134
 AFC Lightning,2026-11-01,Lanier Soccer Association,away,0,2,league,-12.67,1362.58,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,homegrown__29508
@@ -1201,11 +1203,11 @@ PA Classics,2026-09-19,Coppermine SC,away,1,1,league,0.79,1542.49,90,https://lea
 PA Classics,2026-09-26,Penn Rising XI,home,2,2,league,-3.87,1538.62,89,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__27543
 PA Classics,2026-10-03,Beadling SC,away,2,0,league,20.72,1559.33,95,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__28097
 PA Classics,2026-10-17,Cedar Stars Academy Monmouth,home,8,0,league,17.11,1576.44,94,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__28548
-PA Classics,2026-10-24,The Football Academy,away,1,10,league,-28.58,1547.86,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__29250
+PA Classics,2026-10-24,The Football Academy,away,1,10,league,-28.58,1547.86,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__29250
 PA Classics,2026-11-01,Philadelphia Union,home,0,2,league,-20.18,1527.68,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__29510
 PA Classics,2026-11-08,Springfield SYC,away,1,2,league,-12.08,1515.6,88,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30095
-PA Classics,2026-11-14,Players Development Academy,away,1,3,league,-22.81,1492.79,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30338
-PA Classics,2026-11-21,The Football Academy,home,0,5,league,-23.62,1469.18,84,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30875
+PA Classics,2026-11-14,Players Development Academy,away,1,3,league,-22.81,1492.79,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30338
+PA Classics,2026-11-21,The Football Academy,home,0,5,league,-23.62,1469.18,85,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,homegrown__30875
 PA Classics,2026-12-11,Miami Futbol Academy Rush,neutral,0,1,Fest,-14.36,1454.82,88,https://mlsnexttracker.com/api/fest?age=U13,fest__6159041
 PA Classics,2026-12-11,FC Bay Area Surf,neutral,1,1,Fest,6.37,1461.19,92,https://mlsnexttracker.com/api/fest?age=U13,fest__6159306
 PA Classics,2026-12-12,ALBION SC Colorado,neutral,0,2,Fest,-21.45,1439.74,83,https://mlsnexttracker.com/api/fest?age=U13,fest__6157913
@@ -1245,7 +1247,7 @@ Albion SC Las Vegas,2026-10-03,Phoenix Rising FC,away,3,4,league,-11.47,1459.14,
 Albion SC Las Vegas,2026-10-04,RSL Arizona Mesa,away,2,0,league,20.14,1479.27,99,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28150
 Albion SC Las Vegas,2026-10-17,Strikers FC,away,1,3,league,-12.39,1466.88,89,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28466
 Albion SC Las Vegas,2026-10-18,Los Angeles Sports Club,away,2,8,league,-15.57,1451.3,89,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__28663
-Albion SC Las Vegas,2026-10-25,FC Golden State Force,home,1,3,league,-31.42,1419.89,86,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29137
+Albion SC Las Vegas,2026-10-25,FC Golden State Force,home,1,3,league,-31.42,1419.89,87,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29137
 Albion SC Las Vegas,2026-11-01,Chula Vista FC,home,2,0,league,25.5,1445.39,102,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29519
 Albion SC Las Vegas,2026-11-07,Los Angeles Bulls Soccer Club,away,1,2,league,-10.67,1434.72,89,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__29769
 Albion SC Las Vegas,2026-11-14,Chula Vista FC,away,0,1,league,-8.7,1426.03,89,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,homegrown__30225
@@ -1382,7 +1384,7 @@ GFI Academy,2026-11-21,Houston Rangers,home,1,0,league,10.82,1505.12,104,https:/
 GFI Academy,2026-12-11,Springfield SYC,neutral,0,3,Fest,-27.78,1477.35,97,https://mlsnexttracker.com/api/fest?age=U13,fest__6158492
 GFI Academy,2026-12-11,Los Angeles Sports Club,neutral,1,1,Fest,7.09,1484.43,104,https://mlsnexttracker.com/api/fest?age=U13,fest__6158927
 GFI Academy,2026-12-12,Athletum FC Academy,neutral,0,4,Fest,-30.69,1453.74,92,https://mlsnexttracker.com/api/fest?age=U13,fest__6157932
-GFI Academy,2026-12-13,TSF Academy,neutral,0,4,Fest,-46.22,1407.53,87,https://mlsnexttracker.com/api/fest?age=U13,fest__6180217
+GFI Academy,2026-12-13,TSF Academy,neutral,0,4,Fest,-46.22,1407.53,88,https://mlsnexttracker.com/api/fest?age=U13,fest__6180217
 West Florida Flames,2026-09-05,Miami Futbol Academy Rush,away,0,4,league,-23.32,1476.68,104,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26001
 West Florida Flames,2026-09-19,Sol SC Florida,away,0,3,league,-19.07,1457.61,104,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__26850
 West Florida Flames,2026-09-26,Jacksonville FC,home,2,4,league,-27.26,1430.36,104,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,homegrown__27288

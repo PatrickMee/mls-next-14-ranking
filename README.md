@@ -1,6 +1,10 @@
 # National U13 Homegrown team rankings • 2026–27
 
-Open rankings.html offline. Select a team and expand its results to review source links, rating changes and the effect of omitting each match. national.csv contains one row per team, history.csv one per team per match. This version focuses on completed games.
+Open [rankings.html](rankings.html) offline for the **25/50/25 national ranking**. The [team table](composite.csv) includes the earlier 45/30/25 rank under original and an independent Elo rank. Choose a team to review match sources, each game's effect, Fest coverage and sensitivity. The featured ranking is provisional while we check it on new results.
+
+**Method.** Standardize each component across all 134 teams before combining 25% schedule-adjusted points, 50% capped Massey and 25% Bradley–Terry. Every verified result has equal weight. The internal schedule adjustment remains 0.45. Keep the five-goal cap, home edges of 0.35 goals and 30 Elo equivalent, and zero venue adjustment at Fest. See [the method and validation plan](docs/LEAD.md).
+
+**Elo comparison.** Open [elo.html](elo.html) for chronological updates. For compatibility, national.csv and history.csv remain the Elo team and game exports.
 
 Python 3.10+ with NumPy. From the extracted directory run:
 
@@ -11,13 +15,13 @@ Python 3.10+ with NumPy. From the extracted directory run:
 
 Only --refresh needs internet after installation. It reads the season-specific LeagueTables U13 Homegrown pages and MLS NEXT Tracker Homegrown Showcase feed, checks standings, and appends unseen results. The included ledger records dates, scores, IDs and source URLs. Retain snapshots when updating. Corrections and missing IDs require manual review. The weekly chat task updates a separate workspace copy. Replaying an earlier date uses the latest known scores for games played through that date. Snapshots preserve previously published versions.
 
-**Primary ranking** uses the original Elo rules. Start at 1500, replay chronologically, add 60 to home expectancy only, none at neutral Fest. For home minus away rating D including any bonus, E = 1/(1+10^(-D/400)). Add K × G × (actual − E) to home and subtract from away. Actual is 1, 0.5 or 0, ignoring shootouts. K is 30 league, 40 cross-conference Fest. G is 1 for margins 0–1, 1.5 for 2, then (11+margin)/8. Rank by unrounded rating. Positive move counts positions gained vs seven days before the latest match date, including other teams' movement.
+**Elo benchmark** uses the original Elo rules. Start at 1500, replay chronologically, add 60 to home expectancy only, none at neutral Fest. For home minus away rating D including any bonus, E = 1/(1+10^(-D/400)). Add K × G × (actual − E) to home and subtract from away. Actual is 1, 0.5 or 0, ignoring shootouts. K is 30 league, 40 cross-conference Fest. G is 1 for margins 0–1, 1.5 for 2, then (11+margin)/8. Rank by unrounded rating. Positive move counts positions gained vs seven days before the latest match date, including other teams' movement.
 
-**Schedule** is the average final Elo of opponents, recalculated separately for each team after removing all games involving that team. Each meeting has equal weight. Higher is tougher. This helps avoid depressing an opponent's rating by beating them and then being assigned a weaker schedule. Schedule Elo is descriptive only. Schedule ranks use the displayed tenth and alphabetical ties.
+**Elo schedule** is the average final Elo of opponents, recalculated separately for each team after removing all games involving that team. Each meeting has equal weight. Higher is tougher. This helps avoid depressing an opponent's rating by beating them and then being assigned a weaker schedule. Schedule Elo is descriptive only. Schedule ranks use the displayed tenth and alphabetical ties.
 
 **Cross-checks** use the same verified ledger. Massey minimizes squared goal-margin errors with zero mean per connected component. The Bayesian rank orders estimated attack plus defensive strength from a regularized Poisson fit with venue and event terms, independent normal team effects of SD 0.5 and a Laplace approximation. League PPG uses GD/game then alphabetical order. League-only Elo excludes every Fest game. Neither secondary rank adds points to Elo. The omission range recomputes all teams after dropping one selected team's game at a time. It measures single-game leverage, not statistical confidence.
 
-**Coverage** includes 736 league and 144 cross-conference Fest games in the Dec 13, 22:27 UTC snapshot. See results.excluded.csv for six future-dated league scores and all omitted showcase fixtures. The feed was incomplete and tournament participation uneven. Elo is sensitive to games played, order and event weight. Limited cross-region play can make exact national positions unreliable. Treat nearby ranks as provisional.
+**Coverage** includes 736 league and 145 cross-conference Fest games in the Dec 14, 00:53 UTC snapshot. See results.excluded.csv for six future-dated league scores and all omitted showcase fixtures. The feed was incomplete and tournament participation uneven. Elo is sensitive to games played, order and event weight. Limited cross-region play can make exact national positions unreliable. Treat nearby ranks as provisional.
 
 ## Project notes and license
 
@@ -27,7 +31,7 @@ The original code and documentation are available under the [MIT License](LICENS
 
 ## Season-wide composite
 
-Open [composite.html](composite.html) locally for the sortable comparison, with [national ranks](composite.csv), [sensitivity checks](composite_checks.csv) and [methodology and findings](docs/COMPOSITE.md). Running `python rank.py` rebuilds both tables. Use `python composite.py` to regenerate just the composite, or `python -m unittest` to check the calculations.
+Open [composite.html](composite.html) locally for the sortable comparison, with [national ranks](composite.csv), [sensitivity checks](composite_checks.csv) and [original blend study](docs/COMPOSITE.md). Running `python rank.py` rebuilds both tables. Use `python composite.py` to regenerate just the composite, or `python -m unittest` to check the calculations.
 
 ## Fest coverage
 
@@ -43,4 +47,4 @@ The [sample-size study](sample_size/README.md) checks how much national ranks mo
 
 ## Same-game comparison
 
-The [controlled experiment](same_games/README.md) uses the same 880 games to compare the composite, approximations of MyLeagueRankings’ national and division methods, and an experimental 25/50/25 blend. Open [the dashboard](same_games/index.html) locally or rerun `python same_games.py`. The live ranking formulas are unchanged.
+The [controlled experiment](same_games/README.md) uses the same 880 games to compare the composite, approximations of MyLeagueRankings’ national and division methods, and an experimental 25/50/25 blend. Open [the dashboard](same_games/index.html) locally or rerun `python same_games.py`. That experiment led to featuring 25/50/25. The historical study still uses 45/30/25 as its reference.

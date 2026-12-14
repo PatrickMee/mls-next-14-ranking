@@ -1,5 +1,7 @@
 # External ranking benchmark · December 13, 2026
 
+> Historical study. The [live ranking](../docs/LEAD.md) now features 25/50/25. References to the original composite in this study use 45/30/25.
+
 **Keep the composite as the leading candidate and retain Elo as a separate check.** The composite tracks all four outside rankings more closely. The sites share many of the same results, and some cover much less of the season. Agreement alone cannot tell us which model gives the fairest national order.
 
 Open [the interactive comparison](index.html) locally. Select a team pool, model and outside source. The table links to the original data. No outside scores or ranks enter either model.

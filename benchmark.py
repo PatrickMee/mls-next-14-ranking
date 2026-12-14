@@ -6,7 +6,7 @@ from collections import defaultdict
 from hashlib import sha256
 
 from common import ROOT, read, write
-from composite import Season, np
+from composite import OriginalSeason as Season, np
 from elo import Game, replay
 
 OUT = ROOT / 'benchmark'

@@ -67,10 +67,11 @@ def build():
     write(ROOT/'history.csv',[row for n in teams for row in logs[n]])
     payload=dict(table=table,logs=logs,latest=str(latest),cutoff=str(cutoff),count=len(games),start=SVSA)
     template=(ROOT/'table.html.in').read_text(encoding='utf-8')
-    (ROOT/'rankings.html').write_text(template.replace('__DATA__',
+    (ROOT/'elo.html').write_text(template.replace('__DATA__',
         json.dumps(payload,separators=(',',':')).replace('<',r'\u003c')),encoding='utf-8')
-    build_composite(games)
-    print(next(r for r in table if r['team']==SVSA))
+    featured = build_composite(games)
+    svsa = next(r for r in featured if r['team']==SVSA)
+    print('SVSA · 25/50/25', svsa['rank'], '· 45/30/25', svsa['original'], '· Elo', svsa['elo'])
 
 
 if __name__=='__main__':
@@ -82,6 +83,6 @@ if __name__=='__main__':
     build()
     folder=ROOT/'snapshots'/sources()['retrieved'].replace(':','-')
     folder.mkdir(parents=True,exist_ok=True)
-    for name in ['national.csv','composite.csv','composite_checks.csv','fest_audit.csv','results.csv','results.excluded.csv','sources.json']:
+    for name in ['national.csv','composite.csv','composite_checks.csv','fest_audit.csv','validation.csv','results.csv','results.excluded.csv','sources.json']:
         if not (folder/name).exists():
             shutil.copyfile(ROOT/name,folder/name)

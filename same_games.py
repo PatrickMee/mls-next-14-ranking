@@ -5,7 +5,7 @@ from math import log
 
 from benchmark import frozen_games
 from common import ROOT, write, read
-from composite import Season, WEIGHTS, np, ranks
+from composite import OriginalSeason as Season, ORIGINAL as WEIGHTS, np, ranks
 
 OUT = ROOT / 'same_games'
 SEED = 20261214

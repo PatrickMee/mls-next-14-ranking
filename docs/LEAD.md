@@ -1,0 +1,25 @@
+# National ranking and follow-up checks
+
+The featured model is **25/50/25**, starting with the December 14, 2026 refresh. We selected it after the [same-game experiment](../same_games/README.md). It is a provisional choice. We changed the weights after inspecting those 880 matches, so the same games cannot independently confirm it.
+
+## What counts
+
+Use verified league matches from LeagueTables and cross-conference neutral Fest games from MLS NEXT Tracker. See the [ledger](../results.csv), [sources](../sources.json) and [exclusions](../results.excluded.csv). Score tied regulation games as draws. No shootout bonus. Every game counts once. All teams are rated together.
+
+1. **25% adjusted PPG.** Use 3/1/0 points for wins, draws and losses. Add 0.45 times the difference between average opponent PPG and 1. Exclude all of each opponent's meetings with the team before calculating opponent PPG. Use 1 if the opponent has no other games. Each meeting counts once in the average.
+2. **50% capped Massey.** Model home minus away goal margins capped at ±5 before subtracting 0.35 for a designated home side. Fit team rating differences by least squares with a unit penalty on squared ratings.
+3. **25% Bradley–Terry.** Fit wins, half-credit draws and losses with logistic team rating differences. Add 30 × ln(10)/400 for the home side and penalize by half the sum of squared team ratings. Both fitted components give zero home advantage at Fest.
+
+Center each component and divide by its population standard deviation, then combine the scores. Higher is better. Resolve exact ties alphabetically. The original blend uses the same inputs and changes only the first two weights to 45% and 30%. The [Elo table](../elo.html) remains independent.
+
+[Rankings](../rankings.html) and [composite.html](../composite.html) show the same featured model. The middle 80% range comes from 1,000 runs with randomly varied match weights, seed 134. It describes sensitivity to observed games. Selection effects, unplayed opponents and model uncertainty can widen the actual uncertainty. Each match's omission rank removes that game for both sides and refits the entire field.
+
+## How the new model will be checked
+
+Both blends remain fixed. Running `python rank.py --refresh` rebuilds [validation.csv](../validation.csv) and saves the report alongside that refresh's snapshot. Only games played after December 13 by local kickoff date enter the follow-up sample. Late reports of older games affect live rankings and are counted separately. The original 880-game reference is protected by a checksum.
+
+- **Single-game influence.** Omit each new game in turn, keeping every other result in the current ledger. Report the average absolute movement of its two participants, and count decisive games in which the winning team ranks lower with the win included. These metrics are cumulative and may change when the field is refit. Small movement on its own does not prove better rankings.
+- **Consistency across periods.** Independently rank the original 880 games and the post-cutoff games. Fit each table on its own games, then rerank the common teams with at least six new results within that group. Calculate Spearman rank correlation for each blend once two teams qualify. The six-game threshold is a reporting choice informed by the [sample-size study](../sample_size/README.md). Interpret only alongside the number of teams, the reach of the schedule and the other diagnostics. Tiny or disconnected samples cannot support a national conclusion.
+- **Decision.** Revisit the weights as coverage grows. Look for consistently higher agreement across periods without greater single-game leverage or a material increase in wins that lower rank. Consider changes in schedule strength, team composition and underlying form. No automatic promotion or weight tuning occurs.
+
+The first refresh added [Tracker](https://mlsnexttracker.com/api/fest?age=U13) match 6180166, a December 13 draw between Valeo Futbol Club and ALBION SC Colorado. It counts as a late report. No games from the follow-up period have entered this snapshot. Blank statistics mean no applicable comparison yet.

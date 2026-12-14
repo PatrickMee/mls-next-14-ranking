@@ -1,5 +1,7 @@
 # Do short schedules inflate national rankings?
 
+> Historical study. The [live ranking](../docs/LEAD.md) now features 25/50/25. References to the original composite in this study use 45/30/25.
+
 **Keep the composite unchanged. Show games played and how sensitive the ranking is to the chosen games.** The main problem with six games is how widely the rank can move. Strong starts sometimes flatter teams, but an across-the-board penalty would push down some genuine leaders too.
 
 This study uses the first 880 entries of the [verified U13 ledger](../results.csv) from December 13, 2026. All 134 teams are in each refit. Only one team, Austin FC, has exactly six results in the full ledger. We therefore tested the same teams with shorter records, using observed scores only. [Open the dashboard locally](index.html) to switch adjustments and look up teams.

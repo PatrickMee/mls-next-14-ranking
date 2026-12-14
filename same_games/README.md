@@ -1,5 +1,7 @@
 # Same 880 games, different ranking methods
 
+> Historical study. The [live ranking](../docs/LEAD.md) now features 25/50/25. References to the original composite in this study use 45/30/25.
+
 **The goal-margin model was more stable. The existing composite gave more consistent credit for wins.** A 25/50/25 blend improved stability while keeping the same 20 teams at the top. I would evaluate that blend on a later snapshot before replacing the published method.
 
 This is a controlled comparison of ranking ideas. The MyLeagueRankings columns are approximations implemented here. The provider did not run its production system on this ledger. [Open the interactive table locally](index.html) or [view the 134 team rows](teams.csv).

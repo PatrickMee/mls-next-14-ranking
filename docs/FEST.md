@@ -1,5 +1,7 @@
 # How much do Fest games change national team ranks?
 
+> Historical study. The [live ranking](LEAD.md) now features 25/50/25. References to the original composite in this study use 45/30/25.
+
 **Keep the ranking formula unchanged and show the evidence alongside it.** The first two teams have compelling league records. Both lack a direct cross-conference comparison in this dataset. Neither a penalty for missing games nor a bonus for appearing at Fest is justified by this audit.
 
 ## Evidence through December 13, 2026

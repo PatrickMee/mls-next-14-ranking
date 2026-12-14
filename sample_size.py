@@ -6,7 +6,7 @@ from statistics import mean, median
 
 from benchmark import frozen_games
 from common import ROOT, read, write
-from composite import Season, WEIGHTS, np, ranks
+from composite import OriginalSeason as Season, ORIGINAL as WEIGHTS, np, ranks
 from elo import load
 
 SEED = 20261214

@@ -10,7 +10,8 @@ from common import ROOT, SVSA, write
 from elo import load, replay
 from fest_audit import build_audit
 
-WEIGHTS = np.array([.45, .30, .25])
+ORIGINAL = np.array([.45, .30, .25])
+WEIGHTS = np.array([.25, .50, .25])
 
 
 def ranks(values):
@@ -19,7 +20,8 @@ def ranks(values):
 
 
 class Season:
-    def __init__(self, games):
+    def __init__(self, games, blend=WEIGHTS):
+        self.blend = blend
         self.games = sorted(games, key=lambda g: g.match_id)
         self.names = sorted({n for g in games for n in (g.home, g.away)})
         self.n = len(self.names)
@@ -86,10 +88,18 @@ class Season:
     def order(self, w=None, **options):
         return ranks(self.scores(w, **options))
 
-    def scores(self,w=None,blend=WEIGHTS,**options):
+    def scores(self,w=None,blend=None,**options):
+        if blend is None:
+            blend = self.blend
         components = self.components(w,**options)
         sd = components.std(axis=0)
         return (components-components.mean(axis=0))/np.where(sd>0,sd,1) @ blend
+
+
+class OriginalSeason(Season):
+    """Freeze the 45/30/25 model used in the historical experiments."""
+    def __init__(self,games):
+        super().__init__(games, blend=ORIGINAL)
 
 
 def analyze(season):
@@ -109,7 +119,7 @@ def analyze(season):
             omissions[j].append(int(reduced[j]))
     shifts = [abs(rank-base[i]) for i,values in enumerate(omissions) for rank in values]
     print("Mean absolute rank movement on removing a participant's game:",np.mean(shifts))
-    variations = {}
+    variations = {"original":season.order(blend=ORIGINAL)}
     for bonus in (0,20,40,60):
         variations[f'home_{bonus}'] = ranks(season.scores(bonus=bonus))
     for cap in (3,4,6,100):
@@ -141,23 +151,37 @@ def build_composite(games):
         name = season.names[i]
         t = elo[name]
         records.append(dict(rank=int(place[i]),team=name,score=round(float(scores[i]),5),
-            elo=elo_order[name],shift=elo_order[name]-int(place[i]),games=t.played,
+            original=int(variations['original'][i]),elo=elo_order[name],shift=elo_order[name]-int(place[i]),games=t.played,
             fest=t.played-t.league_games,ppg=round(float(raw[i]),3),sos=round(float(sos[i]),3),
             adjusted=round(float(components[i,0]),3),points_rank=int(order[0][i]),
             massey=int(order[1][i]),bt=int(order[2][i]),p10=int(bands[0,i]),p90=int(bands[1,i]),
             best_omit=min(drops[i]),worst_omit=max(drops[i])))
     records.sort(key=lambda t:t['rank'])
     write(ROOT/'composite.csv',records)
-    data=dict(rows=records,start=SVSA,latest=max(g.kickoff[:10] for g in games),games=len(games))
+    from tracking import evaluate
+    validation = evaluate(season, drops, ORIGINAL)
+    data=dict(validation=validation,rows=records,start=SVSA,latest=max(g.kickoff[:10] for g in games),games=len(games))
     template=ROOT/'composite.html.in'
     evidence = {r['team']:r for r in build_audit(season)}
+    # Match the canonical order of the leave-one-out fits before sorting for display.
+    logs = [[] for _ in season.names]
+    for k,g in enumerate(season.games):
+        for i,opp,gf,ga,site in [(season.h[k],g.away,g.home_goals,g.away_goals,'home'),
+                                 (season.a[k],g.home,g.away_goals,g.home_goals,'away')]:
+            logs[i].append(dict(date=g.kickoff[:10],time=g.time.timestamp(),opponent=opp,
+                                site='neutral' if g.venue_type=='neutral' else site,
+                                event=g.competition,score=f'{gf}–{ga}',source=g.source_url,
+                                without=drops[i][len(logs[i])]))
     for row in records:
         row['evidence'] = evidence[row['team']]
         idx = season.names.index(row['team'])
+        row['results'] = sorted(logs[idx],key=lambda g:g['time'],reverse=True)
         row['tests'] = {name:int(values[idx]) for name,values in variations.items()}
     if template.exists():
         html=template.read_text(encoding='utf-8').replace('__DATA__',json.dumps(data).replace('<',r'\u003c'))
-        (ROOT/'composite.html').write_text(html,encoding='utf-8')
+        for filename in ('rankings.html','composite.html'):
+            (ROOT/filename).write_text(html,encoding='utf-8')
+    return records
 
 
 if __name__=='__main__':
