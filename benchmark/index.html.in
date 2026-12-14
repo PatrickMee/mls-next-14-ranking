@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>U13 Homegrown · External ranking comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;color:#17364b;font:15px/1.5 system-ui;font-variant-numeric:tabular-nums}header{background:#102c40;color:white;border-top:5px solid #46d6ba}
+header div,main{max-width:1150px;margin:auto;padding:22px}header b{letter-spacing:1.5px;color:#70ebce;font-size:12px}h1,h2,p{margin:5px 0 12px}h1{line-height:1.2}h2{font-size:21px}section{padding:20px;background:white;border-radius:13px;border:1px solid #d7e2e6;margin-bottom:16px}p,small{color:#476374}label{display:inline-block;font-size:13px;font-weight:650}
+select,input,button{font:inherit;color:inherit;padding:8px;border:1px solid #bed3d9;border-radius:7px;background:white;max-width:100%}select{display:block;font-size:15px;font-weight:400}button,select{cursor:pointer}a,button{color:#076492}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-bottom:16px}.scroll{overflow:auto;max-height:62vh}table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;white-space:nowrap}td,th{padding:10px;border-bottom:1px solid #e1e9ed}th{position:sticky;top:0;background:#e9f1f3}td:first-child,th:first-child{text-align:left}tr:hover{background:#e9f8f3}.up{color:#067055}.down{color:#a14124}.focus{background:#dff7f1}#status{font-size:14px} @media(max-width:620px){header div,main,section{padding:12px}h1{font-size:25px}}
+</style>
+<header><div><b>U13 HOMEGROWN BOYS &nbsp; / &nbsp; 13 DEC 2026</b><h1>How the rankings compare</h1>134 teams · 880 verified games · 4 outside sources</div></header>
+<main><section><h2>Agreement across the table</h2>
+<div class="controls"><label>Team pool<select id="panel"><option value="matched">All matched teams per source</option><option value="common">Same 71 teams across all four</option></select></label>
+<label>Compare against<select id="model"><option value="composite">Composite</option><option value="elo">Elo</option><option value="league_only">League only</option><option value="october">Through Oct 25</option><option value="schedule_0675">Schedule 0.675</option><option value="no_home">No home advantage</option><option value="home_60">Home +60</option><option value="cap_3">Three-goal cap</option><option value="double_fest">Double Fest weight</option></select></label></div>
+<div class="scroll"><table><thead><tr><th>Source</th><th>Teams</th><th>Rank correlation</th><th>Mean absolute gap</th><th>Top 20 shared</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p>Each comparison ranks the same teams on both sides. A correlation of 1 means identical order. Agreement can reflect shared scores and coverage. It cannot establish which ranking is best.</p></section>
+<section><h2>Team comparisons</h2>
+<div class="controls"><label>Source<select id="source"><option>Tracker</option><option>USYS</option><option>MyLeagueRankings</option><option>Ollie</option></select></label>
+<label>Order<select id="sort"><option value="gap">Largest differences</option><option value="local">Our rank</option><option value="external">External rank</option></select></label>
+<input id="search" type="search" placeholder="Search teams" aria-label="Search teams"><button id="svsa">SVSA</button><button id="one">One FC</button><button id="reset">All</button></div>
+<p id="status"></p>
+<div class="scroll" id="teams"><table><thead><tr><th>Team · source link</th><th>Ours</th><th>External</th><th>Places higher</th><th>Source GP</th><th>Published #</th><th>Composite / 134</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Positive means our selected model ranks the team higher. Published # uses the original source pool. Composite / 134 always shows the baseline with Fest. Source GP reflects the record displayed by that provider.</p>
+<small>Tracker and USYS use MLS NEXT tables. MyLeagueRankings uses a national pool of 5,709. Ollie uses a national list filtered to teams with matching league records and goals. Team links open live sources that may have changed since collection.</small></section></main>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), val=id=>el(id).value;
+function cells(tr,values){for(const v of values)tr.insertCell().textContent=v}
+function draw(){
+ const source=val('source'), panel=val('panel'), model=val('model'), q=val('search').toLowerCase(), sort=val('sort');
+ el('metrics').replaceChildren();
+ for(const r of data.summary.filter(r=>r.panel===panel&&r.model===model)){
+  const tr=el('metrics').insertRow();
+  if(r.source===source)tr.className='focus';
+  cells(tr,[r.source,r.teams,r.spearman.toFixed(3),r.mean_abs_gap.toFixed(2),r.top_20_overlap+' / 20']);
+ }
+ const pool=data.rows.filter(r=>r.panel===panel&&r.source===source);
+ const key=r=>sort==='gap'?-Math.abs(r.external-r[model]):sort==='local'?r[model]:r.external;
+ const exact=pool.some(r=>r.team.toLowerCase()===q);
+ const filtered=pool.filter(r=>exact?r.team.toLowerCase()===q:r.team.toLowerCase().includes(q)).sort((a,b)=>key(a)-key(b)||a.team.localeCompare(b.team));
+ el('status').textContent=filtered.length+' of '+pool.length+' teams · Ranks stay fixed when searching.';
+ el('rows').replaceChildren();el('teams').scrollTop=0;
+ for(const r of filtered){
+  const tr=el('rows').insertRow(), link=document.createElement('a'), diff=r.external-r[model];
+  link.href=r.url;link.textContent=r.team;link.target='_blank';link.rel='noopener';tr.insertCell().append(link);
+  cells(tr,[r[model],r.external,(diff>0?'+':'')+diff,r.gp,r.published,r.full_composite]);
+  tr.cells[3].className=diff>0?'up':diff<0?'down':'';
+ }
+}
+for(const id of ['panel','model','source','sort','search'])el(id).oninput=draw;
+for(const [id,name] of [['svsa','Silicon Valley Soccer Academy'],['one','One FC'],['reset','']])el(id).onclick=()=>{el('search').value=name;draw()};
+draw();
+</script></html>

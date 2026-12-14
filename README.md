@@ -32,3 +32,7 @@ Open [composite.html](composite.html) locally for the sortable comparison, with 
 ## Fest coverage
 
 See the [Fest audit](docs/FEST.md) and [all 134 teams](fest_audit.csv). Filter the composite dashboard by direct results and see the effect of removing a team's Fest games or its league opponents' Fest games. The 0.675 schedule adjustment runs alongside the baseline of 0.45. These diagnostics do not award points for participation. Run `python fest_audit.py` to refresh just the audit.
+
+## External rankings
+
+The [December 13 benchmark](benchmark/README.md) compares the national composite and Elo with MLS NEXT Tracker, National Youth Soccer Rankings, MyLeagueRankings and Ollie Sports. Open [the offline comparison](benchmark/index.html) locally or run `python benchmark.py` to reproduce it from the saved observations. The benchmark is pinned to the 880-game ledger. External rankings do not affect team scores.
