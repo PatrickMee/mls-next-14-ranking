@@ -38,6 +38,7 @@ th{position:sticky;top:0;background:#eaf0f2;font-size:12px;color:#405968;z-index
 td:first-child,th:first-child{padding-left:16px}
 td:last-child,th:last-child{padding-right:16px}
 td:nth-child(2),th:nth-child(2){text-align:left}
+#gridWrap th:nth-child(3){white-space:normal}
 #rows td:first-child{font-weight:720}
 #rows tr{cursor:pointer}#rows tr:hover,#rows .active{background:#e5f7f2}
 #rows .active td:first-child{box-shadow:inset 4px 0 #0a937e;color:var(--teal)}
@@ -77,11 +78,11 @@ footer{padding:22px 0;color:var(--soft);font-size:13px}
 <section class="card" id="standings">
 <div class="pad"><div class="line"><h2>Standings</h2><small id="count" aria-live="polite"></small></div>
 <div class="controls"><input type="search" aria-label="Search teams" placeholder="Find a team" id="search">
-<select aria-label="Sort teams" id="sort"><option value="rank">National rank</option><option value="confidence">Confidence</option><option value="stability">Narrowest range</option><option value="original">Original 45/30/25</option><option value="blendDiff">Biggest change from original</option><option value="elo">Elo rank</option><option value="diff">Biggest difference from Elo</option><option value="points_rank">Adjusted PPG</option><option value="massey">Capped Massey</option><option value="bt">Bradley–Terry</option><option value="festShift">Largest Fest impact</option><option value="sos">Hardest schedule</option></select>
-<select aria-label="Confidence" id="level"><option value="all">All confidence levels</option><option>Higher</option><option>Moderate</option><option>Low</option><option>Very low</option></select>
+<select aria-label="Sort teams" id="sort"><option value="rank">National rank</option><option value="confidence">Ranking Confidence</option><option value="stability">Narrowest range</option><option value="original">Original 45/30/25</option><option value="blendDiff">Biggest change from original</option><option value="elo">Elo rank</option><option value="diff">Biggest difference from Elo</option><option value="points_rank">Adjusted PPG</option><option value="massey">Capped Massey</option><option value="bt">Bradley–Terry</option><option value="festShift">Largest Fest impact</option><option value="sos">Hardest schedule</option></select>
+<select aria-label="Ranking Confidence" id="level"><option value="all">All confidence levels</option><option>Higher</option><option>Moderate</option><option>Low</option><option>Very low</option></select>
 <select aria-label="Fest coverage" id="filter"><option value="all">All teams</option><option value="none">No direct Fest results</option><option value="direct">With Fest results</option></select>
 </div></div>
-<div class="scroll" id="gridWrap"><table><thead><tr><th>Rank</th><th>Team</th><th>Confidence</th><th>80% range</th><th class="smallhide">GP</th><th class="extra">Fest</th><th class="extra">Elo #</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="scroll" id="gridWrap"><table><thead><tr><th>Rank</th><th>Team</th><th>Ranking Confidence</th><th>80% range</th><th class="smallhide">GP</th><th class="extra">Fest</th><th class="extra">Elo #</th></tr></thead><tbody id="rows"></tbody></table></div>
 </section>
 <section class="card pad" id="teamCard">
 <div class="line"><span class="eyebrow" id="national"></span><button id="share">Copy team link</button></div>
@@ -96,8 +97,8 @@ footer{padding:22px 0;color:var(--soft);font-size:13px}
 </section></div>
 <section class="card pad" id="guide">
 <h2>Reading the table</h2>
-<p>Confidence describes the evidence behind a team’s national position. It never changes the ranking. The range shows the middle 80% of ranks from 1,000 runs that vary the weight of each game. It measures sensitivity to the results we have. It cannot say how likely a team is to occupy a given place.</p>
-<details id="rules"><summary>How confidence is assigned</summary>
+<p>Ranking confidence describes the evidence behind a team’s national position. It never changes the ranking. The range shows the middle 80% of ranks from 1,000 runs that vary the weight of each game. It measures sensitivity to the results we have. It cannot say how likely a team is to occupy a given place.</p>
+<details id="rules"><summary>How ranking confidence is assigned</summary>
 <p>Each team takes the lowest of its four grades. These provisional cutoffs describe the strength of the evidence. A team with no cross-conference results can reach Moderate through its opponents.</p>
 <div class="scroll"><table><thead><tr><th>Evidence</th><th>Higher</th><th>Moderate</th><th>Low</th><th>Very low</th></tr></thead><tbody>
 <tr><td>Games</td><td>13+</td><td>9–12</td><td>6–8</td><td>1–5</td></tr>
@@ -142,7 +143,7 @@ function profile(){
  const limits=t.confidence_limits.split(', ').filter(Boolean).map(x=>reasons[x]);
  const why=limits.length?'Limited by '+new Intl.ListFormat('en').format(limits)+'.':'All four checks meet the higher thresholds. Exact placement remains uncertain.';
  const factor=(title,grade)=>'<div class="factor"><span>'+title+'</span>'+badge(grade)+'</div>';
- byId('confidenceBox').innerHTML='<div class="line"><h3>Rank confidence</h3>'+badge(t.confidence)+'</div><p>'+why+'</p>'+
+ byId('confidenceBox').innerHTML='<div class="line"><h3>Ranking Confidence</h3>'+badge(t.confidence)+'</div><p>'+why+'</p>'+
  factor(t.games+' verified games',t.games_grade)+factor(t.distinct_opponents+' distinct opponents',t.opponents_grade)+
  factor(t.outside_conferences+' outside conferences faced<br>'+t.indirect_opponents+' league rivals with Fest results',t.coverage_grade)+
  factor('Range width of '+t.range_width+' · Largest shift of '+t.max_omit_shift,t.stability_grade)+

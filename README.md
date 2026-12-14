@@ -2,7 +2,7 @@
 
 View the [national rankings on GitHub](RANKINGS.md) or download [rankings.html](rankings.html) to view the **25/50/25 national ranking** offline. The [team table](composite.csv) includes the earlier 45/30/25 rank under original and an independent Elo rank. Choose a team to review match sources, each game's effect, Fest coverage and sensitivity. The featured ranking is provisional while we check it on new results.
 
-**Rank confidence.** Select a team to see how many games, distinct opponents and outside conferences support its rank, and how far its rank moves when results are reweighted or removed. The weakest of the four checks sets the label. These are [provisional evidence grades](docs/LEAD.md#rank-confidence). They have no effect on scores. Use **Copy team link** on the hosted dashboard to share the selected team.
+**Ranking Confidence.** Select a team to see how many games, distinct opponents and outside conferences support its rank, and how far its rank moves when results are reweighted or removed. The weakest of the four checks sets the label. These are [provisional evidence grades](docs/LEAD.md#ranking-confidence). They have no effect on scores. Use **Copy team link** on the hosted dashboard to share the selected team.
 
 **Publishing.** To enable the interactive site, open repository Settings → Pages → Deploy from a branch, choose `main` and `/(root)`, then save. The static entry point preserves team links and opens `rankings.html`. The [GitHub table](RANKINGS.md) is always readable without Pages. To publish a refresh, review the regenerated results and dashboards, run the tests, then commit and push the updated files. The weekly workspace refresh alone does not update Pages.
 

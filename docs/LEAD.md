@@ -24,7 +24,7 @@ Both blends remain fixed. Running `python rank.py --refresh` rebuilds [validatio
 
 The first refresh added [Tracker](https://mlsnexttracker.com/api/fest?age=U13) match 6180166, a December 13 draw between Valeo Futbol Club and ALBION SC Colorado. It counts as a late report. No games from the follow-up period have entered this snapshot. Blank statistics mean no applicable comparison yet.
 
-## Rank confidence
+## Ranking Confidence
 
 After ranking the field, [confidence.py](../confidence.py) assigns each team the lowest of four grades. This makes the limiting evidence visible. It also means a team cannot overcome a lack of outside results by playing more local games. The [CSV](../composite.csv) includes each grade, the inputs and any limiting factors.
 
@@ -38,3 +38,16 @@ After ranking the field, [confidence.py](../confidence.py) assigns each team the
 Use the highest grade satisfied within each row. Repeated meetings count once for opponent diversity. Indirect evidence requires at least three distinct league opponents with verified cross-conference Fest results. Width is the difference between the 90th and 10th percentile ranks from the reweighting runs. Shift is the largest absolute move from the published rank when dropping any one of the team's matches and refitting the field.
 
 These thresholds are provisional judgments. The [short-schedule study](../sample_size/README.md) informed the game counts. The grades describe the available evidence and have no calibrated probability attached. Tight clusters in the middle can move more places than teams near either end. A narrow range can still miss systematic errors such as incomplete results or a poorly connected schedule. Read the grade alongside the range and the match log.
+
+### What we have tested
+
+The short-schedule study tested one ingredient using the earlier blend. It did not evaluate the combined grades. We chose the cutoffs after reviewing the season's results through December 13. The [model comparison](../validation.csv) tracks the two blends separately from the confidence grades.
+
+For an exploratory check, we used the [881-game ledger](https://github.com/PatrickMee/mls-next-14-ranking/blob/ced2678/results.csv). We rebuilt the 25/50/25 rankings and all four checks using games through each cutoff by local kickoff date. We then compared each team's rank with its December 13 rank across the same 134 teams. Each row includes only teams that played the specified number of additional games. Cells show median absolute movement in places and the number of teams.
+
+| Cutoff | Additional games | Higher | Moderate | Low |
+| --- | ---: | ---: | ---: | ---: |
+| Dec 11 | 2 | 1 (5 teams) | 6 (35 teams) | 2 (19 teams) |
+| Dec 12 | 1 | 1 (5 teams) | 3 (41 teams) | 5 (14 teams) |
+
+The two groups overlap and no team in either group had a Very low grade. Moderate teams moved more than Low teams in the two-game comparison. Five Higher teams per row and a single event give little evidence about how the grades work over a season. A stronger test would freeze the grades and compare later movement for teams with similar starting ranks and the same number of new games. Even a stable rank can be wrong.

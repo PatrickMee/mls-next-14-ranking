@@ -145,13 +145,13 @@ def github_table(rows, latest, count):
         '# MLS NEXT U13 Homegrown boys · National rankings', '',
         f'**{len(rows)} teams · {count} verified games · Results through {latest}**', '',
         'The ranking combines 25% schedule-adjusted points, 50% capped Massey and '
-        '25% Bradley–Terry. Confidence describes the evidence behind each rank. '
+        '25% Bradley–Terry. Ranking confidence describes the evidence behind each rank. '
         'The weakest check sets the grade and leaves the score unchanged.', '',
         'The range shows the middle 80% of ranks across 1,000 runs with varied game weights. '
         'It measures sensitivity to recorded games. Treat nearby places as provisional.', '',
-        '[Method and thresholds](docs/LEAD.md#rank-confidence) · [Match sources](results.csv) · '
+        '[Method and thresholds](docs/LEAD.md#ranking-confidence) · [Match sources](results.csv) · '
         '[Detailed CSV](composite.csv) · [Offline dashboard](rankings.html)', '',
-        '| Rank | Team | Games | Confidence | 80% range | Limiting evidence |',
+        '| Rank | Team | Games | Ranking Confidence | 80% range | Limiting evidence |',
         '| ---: | --- | ---: | --- | ---: | --- |',
     ]
     for row in rows:
