@@ -2,7 +2,7 @@
 
 **Goal.** Follow the 2014 Homegrown cohort with defensible, reproducible national rankings. Hold the existing leaderboard, snapshots, weekly job and preview steady until review. The baseline is commit b684619 with results through December 13, 2026.
 
-**Handoff.** Phases 1–3 are complete on the local review branch. The [candidate review](../v1/README.md) is pending publication approval. Phase 3B is complete through the available data. The [study](../phase3b/README.md) supports keeping the current model and eight-game cutoff. The prospective check is awaiting new games. Phase 4 is ready for review in the [separate family preview](../preview/v1/README.md). Phase 5 remains pending approval. Production remains unchanged.
+**Release.** Phases 1–5 are implemented for the 2026–27 U13 season. The [family dashboard](https://patrickmee.github.io/mls-next-14-ranking/family/) uses the [reviewed ledger](../v1/README.md) and eight-game policy. The [shrinkage study](../phase3b/README.md) retained the existing formula. Its prospective check awaits new games. See [weekly operations](WEEKLY.md) for refresh, audit, recovery and season rollover.
 
 ## Approved ranking eligibility policy
 
@@ -48,9 +48,11 @@ Default to ranked teams. Keep provisional teams searchable and offer a “Show p
 
 **Phase 4 result.** The separate preview uses the December 13 review ledger. It displays 132 ranked teams and three provisional teams. It reconstructs weekly eligible rankings without changing published history. The original dashboard and first preview remain available. Automated browser checks cover 320, 390, 768, 1024 and 1360 pixel widths.
 
-## Phase 5 — Operations, deferred
+## Phase 5 — Operations, released for U13
 
 Integrate the approved policy into the weekly refresh. Test the 0, 1, 7 and 8 game boundaries, consecutive numbering, season resets and corrections. Save eligibility and game counts with each new snapshot. Validate source revisions, duplicates, provisional entries and incomplete schedules. Keep append-only snapshots and an audit log. Reconcile each new season's competition entries. Test, back up, document and release the approved version on GitHub Pages.
+
+**Release checks.** The first saved snapshot covers 894 verified games, 132 numbered teams and three provisional teams. The original dashboard remains available. The scheduled report stays private. New seasons and corrections require reconciliation.
 
 ## Scope
 

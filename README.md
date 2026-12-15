@@ -1,5 +1,11 @@
 # MLS NEXT Homegrown national rankings · 2014 cohort
 
+**[Open the family dashboard](https://patrickmee.github.io/mls-next-14-ranking/family/)** · [SVSA](https://patrickmee.github.io/mls-next-14-ranking/family/#team/svsa-2014-2026-27) · [Standings CSV](family/standings.csv) · [Refresh guide](docs/WEEKLY.md)
+
+The family rankings count verified Homegrown results from the first game and assign a number after eight games each season. Search includes provisional teams. Open a team to check counted and excluded games, confidence, saved updates and weekly rank trends. Run `python weekly.py --refresh` to update this version.
+
+## Original dashboard and comparison studies
+
 [Follow SVSA across seasons](https://patrickmee.github.io/mls-next-14-ranking/cohort.html#cohort=svsa-2014) or [choose a club](https://patrickmee.github.io/mls-next-14-ranking/cohort.html). The [SVSA U13 team](https://patrickmee.github.io/mls-next-14-ranking/rankings.html#team_id=svsa-2014-2026-27) has a seasonal ID (`svsa-2014-2026-27`), a cohort ID (`svsa-2014`) and a permanent club ID (`svsa`). The year labels the group being followed. No individual player data is collected. Ratings start fresh every year. The [season guide](docs/COHORT.md) covers roster review, renames, mergers and how to add future results. Download [season standings](cohort_seasons.csv) or the [full rank history](cohort_history.csv).
 
 ## 2026–27 U13 season

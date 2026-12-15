@@ -55,7 +55,14 @@ def run(browser, width):
     check_width(p)
     p.click('nav [href="#history"]')
     p.wait_for_selector('#switch')
-    assert p.locator('tbody tr').count()==1 and 'Provisional' in p.inner_text('tbody')
+    tables = p.locator('#app table')
+    saved = p.get_by_text('Saved updates',exact=True).count()
+    assert tables.count() == 1+saved
+    for table in tables.all():
+        cells = table.locator('tbody tr td:nth-child(2)').all_inner_texts()
+        assert cells and all(cell=='Provisional' for cell in cells)
+    if EXPORT and EXPORT.name=='index.html' and EXPORT.parent.name=='family':
+        assert saved and 'Weekly replay' in p.inner_text('#app')
     check_width(p)
     p.click('nav [href="#rankings"]')
     p.click('#clear')

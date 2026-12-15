@@ -1,6 +1,6 @@
 # 2014 Homegrown • Version 1.0 review
 
-**Decision pending.** This is a research build for the December 2026 U13 field. No new rankings have been published. See the [execution plan](../docs/V1-PLAN.md), [national comparison](comparison.csv) and [source manifest](input/sources.json).
+**Release note.** This research build records the December 2026 U13 comparison. The [family dashboard](../family/index.html) adopted the candidate with the eight-game display rule. The tables below retain full-field research positions. See the [execution plan](../docs/V1-PLAN.md), [national comparison](comparison.csv) and [source manifest](input/sources.json).
 
 ## Decision
 
