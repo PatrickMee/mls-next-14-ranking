@@ -2,7 +2,7 @@
 
 **[Open the family dashboard](https://patrickmee.github.io/mls-next-14-ranking/family/)** · [SVSA](https://patrickmee.github.io/mls-next-14-ranking/family/#team/svsa-2014-2026-27) · [Standings CSV](family/standings.csv) · [Refresh guide](docs/WEEKLY.md)
 
-The family rankings count verified Homegrown results from the first game and assign a number after eight games each season. Search includes provisional teams. Open a team to check counted and excluded games, confidence, saved updates and weekly rank trends. Run `python weekly.py --refresh` to update this version.
+The family rankings count verified Homegrown results from the first game and assign a number after eight games each season. Search includes provisional teams. Open a team to check counted and excluded games, confidence, saved updates and weekly rank trends. GitHub Actions refreshes this version every Thursday at 4 p.m. Pacific. [Run a refresh or inspect its status](https://github.com/PatrickMee/mls-next-14-ranking/actions/workflows/weekly.yml).
 
 ## Original dashboard and comparison studies
 
@@ -18,7 +18,7 @@ Open the [interactive rankings](https://patrickmee.github.io/mls-next-14-ranking
 
 **Stability calibration.** The [five-game study](calibration/README.md) checks how often teams finish within ten places of their starting rank. Open the [team lookup](https://patrickmee.github.io/mls-next-14-ranking/calibration/) or run `python calibrate.py` to reproduce the study. The [follow-up](calibration/followup.csv) updates during each ranking refresh. This experiment leaves scores and evidence grades unchanged.
 
-**Publishing.** GitHub Pages serves the root of `main`. The static entry point opens the latest published season. Use the club history link for a bookmark across seasons. The [GitHub table](RANKINGS.md) is always readable without Pages. To publish a refresh, carry forward the weekly copy of `ranking_history.csv` with the updated ledger, metadata, reports and dashboards. Review the changes, run the tests, then commit and push the updated files. The weekly workspace refresh alone does not update Pages.
+**Publishing.** GitHub Pages serves the root of `main`. The static entry point opens the latest published season. Use the club history link for a bookmark across seasons. The [GitHub table](RANKINGS.md) is always readable without Pages. To publish a refresh, carry forward the weekly copy of `ranking_history.csv` with the updated ledger, metadata, reports and dashboards. Review the changes, run the tests, then commit and push the updated files. The automated family refresh only changes files under `family/`.
 
 **Method.** Standardize each component across all 134 teams before combining 25% schedule-adjusted points, 50% capped Massey and 25% Bradley–Terry. Every verified result has equal weight. The internal schedule adjustment remains 0.45. Keep the five-goal cap, home edges of 0.35 goals and 30 Elo equivalent, and zero venue adjustment at Fest. See [the method and validation plan](docs/LEAD.md).
 
@@ -31,7 +31,7 @@ Python 3.10+ with NumPy. From the extracted directory run:
     python rank.py --refresh
     python elo.py --as-of 2026-12-06
 
-After installation, `--prepare` and `--refresh` need internet. Refresh reads the selected LeagueTables Homegrown pages and the MLS NEXT Tracker Homegrown Showcase feed when configured. It checks standings and appends unseen results. The included ledger records dates, scores, IDs and source URLs. Retain snapshots when updating. Corrections and missing IDs require manual review. The weekly chat task updates a separate workspace copy. Replaying an earlier date uses the latest known scores for games played through that date. Snapshots preserve previously published versions.
+After installation, `--prepare` and `--refresh` need internet. Refresh reads the selected LeagueTables Homegrown pages and the MLS NEXT Tracker Homegrown Showcase feed when configured. It checks standings and appends unseen results. The included ledger records dates, scores, IDs and source URLs. Retain snapshots when updating. Corrections and missing IDs require manual review. Replaying an earlier date uses the latest known scores for games played through that date. Snapshots preserve previously published versions.
 
 **Elo benchmark** uses the original Elo rules. Start at 1500, replay chronologically, add 60 to home expectancy only, none at neutral Fest. For home minus away rating D including any bonus, E = 1/(1+10^(-D/400)). Add K × G × (actual − E) to home and subtract from away. Actual is 1, 0.5 or 0, ignoring shootouts. K is 30 league, 40 cross-conference Fest. G is 1 for margins 0–1, 1.5 for 2, then (11+margin)/8. Rank by unrounded rating. Positive move counts positions gained vs seven days before the latest match date, including other teams' movement.
 

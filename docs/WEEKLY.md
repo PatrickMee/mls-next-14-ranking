@@ -21,7 +21,13 @@ The first command checks the saved hashes offline. The second retrieves current 
 
 ## Delivery and recovery
 
-The Thursday workspace task prepares a private report and ZIP. It does not automatically push future refreshes. For a release, review the complete family directory together and publish it on main. GitHub Pages serves /family/ independently of the original root and /preview/ pages. Compare the served HTML hash with the latest audit row. Keep the prior Git commit for rollback. The self-contained family/index.html also opens offline.
+[Refresh Homegrown rankings](https://github.com/PatrickMee/mls-next-14-ranking/actions/workflows/weekly.yml) runs on Thursdays at 4 p.m. Los Angeles time, with automatic daylight saving changes. GitHub may delay scheduled jobs. For an extra update, choose **Run workflow**, select **main** and confirm. Changes to the workflow file on main also trigger a run. A concurrency group prevents overlapping refreshes.
+
+Each run checks the previous release, refreshes the feeds, runs the Python suite and verifies append-only prefixes. A failed validation stops before the commit. The workflow commits only the seven family outputs, requests a branch-based Pages build and compares the served HTML with the committed file. It uses the built-in GitHub token with contents and Pages write permissions. The original site and preview stay separate.
+
+Check the Actions summary for result counts and SVSA's eligible rank. If publication fails after the commit, compare the Pages deployment and main branch before retrying. A publication failure can leave the site behind the ledger. Restore the previous good family directory through a reviewed revert if needed, preserving the old commits. The self-contained family/index.html opens offline.
+
+Enable Actions failure notifications in GitHub's notification settings if desired. GitHub can disable schedules in public repositories after 60 days without repository activity. Check the workflow before each season and re-enable it if necessary. The current adapter stops at the season boundary. The original weekly chat report is retired.
 
 For browser testing, install Playwright separately and run the following with Chromium available.
 

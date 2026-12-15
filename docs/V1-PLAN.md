@@ -52,7 +52,7 @@ Default to ranked teams. Keep provisional teams searchable and offer a “Show p
 
 Integrate the approved policy into the weekly refresh. Test the 0, 1, 7 and 8 game boundaries, consecutive numbering, season resets and corrections. Save eligibility and game counts with each new snapshot. Validate source revisions, duplicates, provisional entries and incomplete schedules. Keep append-only snapshots and an audit log. Reconcile each new season's competition entries. Test, back up, document and release the approved version on GitHub Pages.
 
-**Release checks.** The first saved snapshot covers 894 verified games, 132 numbered teams and three provisional teams. The original dashboard remains available. The scheduled report stays private. New seasons and corrections require reconciliation.
+**Release checks.** The first saved snapshot covers 894 verified games, 132 numbered teams and three provisional teams. The original dashboard remains available. GitHub Actions updates the family dashboard on Thursdays and verifies the published HTML. New seasons and corrections require reconciliation.
 
 ## Scope
 
