@@ -1,0 +1,135 @@
+team,before,before_paired,before_paired_low,before_paired_high,after,after_paired,after_paired_low,after_paired_high,changed,both_grades_reproduced
+New York City FC,Moderate,Moderate,1,2,Moderate,Moderate,1,2,False,True
+Atlanta United,Moderate,Moderate,1,4,Moderate,Moderate,1,5,False,True
+Red Bull New York,Moderate,Moderate,3,8,Moderate,Moderate,3,9,False,True
+Orlando City SC,Low,Low,2,10,Low,Low,2,10,False,True
+Total Futbol Academy,Higher,Higher,3,9,Higher,Higher,3,10,False,True
+Philadelphia Union,Moderate,Moderate,3,13,Moderate,Moderate,3,13,False,True
+The Football Academy,Higher,Higher,3,14,Higher,Higher,3,14,False,True
+RSL Arizona,Higher,Higher,4,14,Higher,Higher,4,15,False,True
+Southern Soccer Academy,Higher,Higher,7,16,Higher,Higher,7,17,False,True
+Real Salt Lake,Higher,Higher,7,23,Moderate,Higher,9,29,True,False
+New England Revolution,Moderate,Moderate,7,24,Moderate,Moderate,7,24,False,True
+Silicon Valley Soccer Academy,Higher,Higher,9,25,Higher,Higher,9,25,False,True
+LA Galaxy,Moderate,Moderate,8,31,Moderate,Moderate,10,34,False,True
+Inter Miami CF,Low,Low,7,42,Low,Low,8,42,False,True
+Miami Futbol Academy Rush,Moderate,Moderate,11,33,Moderate,Moderate,11,34,False,True
+Sacramento Republic FC,Low,Low,12,36,Low,Low,12,35,False,True
+Northern Virginia Alliance,Moderate,Moderate,11,34,Higher,Higher,11,31,True,True
+Club Ohio,Moderate,Moderate,11,36,Moderate,Moderate,12,37,False,True
+FC Dallas,Low,Low,10,42,Low,Low,11,44,False,True
+SC Wave,Moderate,Moderate,13,36,Moderate,Moderate,14,37,False,True
+Intercontinental Football Academy of New England,Moderate,Moderate,11,46,Moderate,Moderate,12,47,False,True
+Strikers FC,Low,Moderate,10,48,Moderate,Moderate,11,48,True,False
+Springfield SYC,Moderate,Moderate,14,41,Moderate,Moderate,15,42,False,True
+Queen City Mutiny FC,Moderate,Moderate,14,43,Moderate,Moderate,15,43,False,True
+AC Grand Rapids,Moderate,Moderate,16,43,Moderate,Moderate,17,45,False,True
+Austin FC,Low,Low,16,48,Low,Low,17,51,False,True
+Sporting Athletic Club,Moderate,Moderate,19,51,Moderate,Moderate,20,52,False,True
+Beachside of Connecticut,Low,Low,17,57,Moderate,Moderate,18,57,True,True
+Sol SC Florida,Low,Low,14,64,Low,Low,15,65,False,True
+Sockers FC Chicago,Moderate,Low,18,59,Low,Low,20,61,True,False
+De Anza Force,Moderate,Moderate,22,52,Moderate,Moderate,23,54,False,True
+Coppermine SC,Moderate,Moderate,18,57,Moderate,Low,21,62,False,False
+Baltimore Armour,Moderate,Low,18,59,Low,Low,19,60,True,False
+Los Angeles Sports Club,Moderate,Low,17,58,Low,Low,19,60,True,False
+City SC - San Diego,Moderate,Moderate,19,57,Moderate,Moderate,18,53,False,True
+Carolina Core FC,Low,Low,21,66,Low,Low,21,67,False,True
+Sacramento United,Low,Low,23,60,Low,Low,24,61,False,True
+Chula Vista FC,Low,Low,25,62,Low,Low,26,62,False,True
+San Diego FC,Low,Low,23,63,Low,Low,24,64,False,True
+Inter Atlanta FC,Low,Low,26,62,Moderate,Moderate,27,63,True,True
+SoCal Reds FC,Moderate,Moderate,28,61,Low,Low,32,66,True,True
+One FC,Low,Low,27,62,Low,Low,27,63,False,True
+New York SC,Low,Low,27,64,Low,Low,28,64,False,True
+FC DELCO,Low,Low,26,67,Low,Low,27,68,False,True
+Sporting City,Low,Low,25,71,Low,Low,31,75,False,True
+The Island FC West,Low,Low,30,67,Low,Low,32,67,False,True
+Wake FC,Low,Low,30,68,Low,Low,30,68,False,True
+NEFC,Low,Low,28,70,Low,Low,28,71,False,True
+Weston FC,Low,Low,30,68,Low,Low,30,69,False,True
+Charlotte Independence Soccer Club,Low,Low,31,68,Low,Low,31,69,False,True
+South Florida Football Academy,Low,Low,28,70,Low,Low,30,72,False,True
+Hoosier Premier,Moderate,Moderate,34,65,Moderate,Moderate,35,67,False,True
+Santa Barbara Soccer Club,Low,Low,32,70,Low,Low,33,71,False,True
+ALBION SC Colorado,Low,Low,35,68,Low,Low,36,70,False,True
+Las Vegas Sports Academy,Low,Low,33,69,Low,Low,35,70,False,True
+FC Bay Area Surf,Low,Low,35,67,Moderate,Moderate,36,68,True,True
+Athletum FC Academy,Low,Low,29,75,Low,Low,30,76,False,True
+Bayside FC,Low,Low,29,76,Low,Low,30,77,False,True
+IdeaSport SA,Low,Low,34,74,Low,Low,34,75,False,True
+Penn Rising XI,Low,Low,33,77,Low,Low,34,78,False,True
+St. Louis Scott Gallagher,Low,Low,35,78,Low,Low,37,80,False,True
+The Island FC East,Low,Low,40,80,Low,Low,41,81,False,True
+Real Futbol Academy,Moderate,Low,40,81,Low,Low,40,81,True,False
+Cedar Stars Academy Bergen,Low,Low,37,82,Low,Low,37,83,False,True
+SGA,Low,Low,40,82,Low,Low,41,84,False,True
+Blau Weiss Gottschee,Moderate,Moderate,44,80,Moderate,Moderate,44,81,False,True
+Alexandria SA,Moderate,Moderate,43,83,Moderate,Moderate,44,84,False,True
+Lanier Soccer Association,Moderate,Moderate,46,85,Low,Moderate,47,86,True,False
+FC Cincinnati,Low,Low,45,87,Low,Low,45,88,False,True
+Phoenix Rising FC,Moderate,Moderate,50,88,Moderate,Moderate,51,89,False,True
+Metropolitan Oval,Low,Low,44,95,Low,Low,44,96,False,True
+Los Angeles Football Club,Low,Low,45,96,Low,Low,46,98,False,True
+Players Development Academy,Moderate,Moderate,56,88,Moderate,Moderate,56,89,False,True
+PA Classics,Moderate,Moderate,60,89,Moderate,Moderate,61,90,False,True
+Albion SC Los Angeles,Moderate,Moderate,56,91,Moderate,Moderate,58,92,False,True
+Michigan Jaguars,Moderate,Moderate,59,91,Moderate,Moderate,60,92,False,True
+Los Angeles Bulls Soccer Club,Moderate,Moderate,63,90,Moderate,Moderate,64,91,False,True
+Vardar Soccer Club,Moderate,Moderate,61,93,Moderate,Moderate,62,94,False,True
+Valeo Futbol Club,Moderate,Moderate,62,94,Moderate,Moderate,63,95,False,True
+Ballistic United,Moderate,Moderate,63,96,Moderate,Moderate,63,97,False,True
+Bethesda SC,Moderate,Moderate,63,97,Moderate,Moderate,64,98,False,True
+Tulsa Greenwood SC,Moderate,Moderate,67,96,Moderate,Moderate,68,97,False,True
+ALBION SC Merced,Moderate,Moderate,64,98,Moderate,Moderate,65,99,False,True
+SC Del Sol,Moderate,Moderate,69,97,Moderate,Moderate,69,98,False,True
+LA Surf Soccer Club,Moderate,Moderate,67,100,Moderate,Moderate,67,101,False,True
+Lou Fusz Athletic,Moderate,Moderate,69,98,Moderate,Moderate,71,100,False,True
+Chicago FC United,Moderate,Moderate,69,98,Moderate,Moderate,71,99,False,True
+Seacoast United,Low,Low,64,104,Low,Low,65,105,False,True
+GFI Academy,Low,Low,65,106,Moderate,Moderate,67,107,True,True
+Nashville United Soccer Academy (NUSA Next),Moderate,Moderate,71,104,Moderate,Moderate,72,104,False,True
+TSF Academy,Moderate,Moderate,75,105,Moderate,Moderate,76,106,False,True
+Huntsville City FC,Moderate,Moderate,72,108,Moderate,Moderate,73,109,False,True
+FC Westchester,Moderate,Moderate,79,103,Moderate,Moderate,80,104,False,True
+Cincinnati United Soccer Club,Moderate,Moderate,77,106,Moderate,Moderate,77,108,False,True
+AFC Lightning,Moderate,Moderate,78,107,Moderate,Moderate,79,108,False,True
+Chattanooga FC,Moderate,Moderate,81,109,Moderate,Moderate,82,110,False,True
+Albion SC Las Vegas,Moderate,Moderate,79,109,Moderate,Moderate,80,110,False,True
+Tampa Bay United,Low,Low,71,113,Low,Low,72,114,False,True
+Atletico Santa Rosa,Moderate,Moderate,80,110,Moderate,Moderate,80,111,False,True
+Downtown United Soccer Club,Moderate,Moderate,81,111,Moderate,Moderate,82,112,False,True
+Triangle United Soccer Association,Moderate,Moderate,84,113,Moderate,Moderate,84,114,False,True
+Houston Rangers,Moderate,Moderate,90,111,Moderate,Moderate,92,114,False,True
+Orlando City Soccer School South,Moderate,Moderate,86,116,Moderate,Moderate,87,117,False,True
+Beadling SC,Moderate,Moderate,87,118,Moderate,Moderate,92,121,False,True
+West Florida Flames,Moderate,Moderate,89,117,Moderate,Moderate,89,118,False,True
+Woodside Soccer Club Crush,Moderate,Moderate,91,115,Moderate,Moderate,92,116,False,True
+Ironbound Soccer Club,Moderate,Moderate,88,119,Moderate,Moderate,89,120,False,True
+San Francisco Glens SC,Moderate,Moderate,92,118,Moderate,Moderate,96,123,False,True
+FC Golden State Force,Moderate,Moderate,94,122,Moderate,Moderate,95,124,False,True
+FC Greater Boston Bolts,Moderate,Moderate,96,121,Moderate,Moderate,97,122,False,True
+AC River,Moderate,Moderate,98,121,Moderate,Moderate,99,122,False,True
+The Town FC Academy,Moderate,Moderate,99,122,Moderate,Moderate,100,124,False,True
+Seminole United,Low,Low,97,124,Low,Low,98,126,False,True
+Modesto Ajax United,Moderate,Moderate,98,124,Moderate,Moderate,93,122,False,True
+ALBION SC San Diego,Higher,Higher,102,122,Moderate,Moderate,104,124,True,True
+Keystone FC,Higher,Moderate,104,125,Higher,Moderate,105,126,False,False
+Jacksonville FC,Low,Low,103,127,Low,Low,104,128,False,True
+City SC Southwest,Moderate,Moderate,110,124,Moderate,Moderate,109,124,False,True
+FA Euro New York,Moderate,Moderate,105,128,Moderate,Moderate,106,129,False,True
+Indy Eleven,Higher,Higher,109,126,Higher,Higher,111,128,False,True
+Michigan Wolves,Moderate,Moderate,108,128,Moderate,Moderate,107,128,False,True
+IMG,Moderate,Moderate,110,128,Moderate,Moderate,111,129,False,True
+Achilles FC,Moderate,Moderate,109,130,Moderate,Moderate,103,129,False,True
+KSA,Moderate,Moderate,112,129,Moderate,Moderate,114,130,False,True
+Hoover-Vestavia Soccer,Moderate,Moderate,110,131,Moderate,Moderate,111,132,False,True
+Lamorinda Soccer Club,Moderate,Moderate,116,130,Moderate,Moderate,118,131,False,True
+Ventura County Fusion,Higher,Higher,116,131,Higher,Higher,118,132,False,True
+Midwest United FC,Higher,Higher,117,131,Higher,Higher,118,131,False,True
+Connecticut United FC,Moderate,Moderate,116,131,Higher,Higher,118,131,True,True
+Dallas Hornets,Moderate,Moderate,122,133,Moderate,Moderate,124,134,False,True
+Cedar Stars Academy Monmouth,Moderate,Moderate,123,134,Moderate,Moderate,123,135,False,True
+Capital City SC,Higher,Higher,128,134,Higher,Higher,129,135,False,True
+RSL Arizona Mesa,Moderate,Moderate,130,134,Moderate,Moderate,132,135,False,True
+Bavarian United SC,Moderate,Moderate,130,134,Moderate,Moderate,132,135,False,True

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 212" fill="none">
+<defs>
+  <radialGradient id="light" cx=".32" cy=".18" r=".86">
+    <stop stop-color="#ecffa7"/><stop offset=".45" stop-color="#bbf77d"/><stop offset=".78" stop-color="#66d587"/><stop offset="1" stop-color="#16a77d"/>
+  </radialGradient>
+  <pattern id="screen" width="5" height="5" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r=".9" fill="#aaf790"/>
+  </pattern>
+  <clipPath id="edge"><circle r="103"/></clipPath>
+</defs>
+<g transform="rotate(-20 330 120)">
+ <g stroke="#6de3a6" opacity=".28">
+  <path d="M44 52h566M0 62h510m-420 103h520M-40 181h600M86 199h360"/>
+  <circle cx="379" cy="118" r="140"/><circle cx="379" cy="118" r="156"/>
+ </g>
+ <path d="M50 118h509v17H50zM210 30h340v17H210z" fill="url(#screen)" opacity=".38"/>
+ <path d="M136 105l370-37v28zm-94 48 407-46-17 33zm57 37 351-41-34 30z" fill="#078466"/>
+ <path d="M96 145l248-31-8 12zM182 78l224-33-11 18zM185 169l199-19-27 12z" fill="#b8f473"/>
+</g>
+<g transform="translate(366 129) rotate(15)">
+<circle r="110" fill="#073b33"/>
+<g clip-path="url(#edge)">
+<circle r="104" fill="url(#light)"/>
+<g stroke="#063f36" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-14-40-20-76M22-12 66-22M10 32 38 63M-38 29-63 56M-51-17-83-32M-44-89Q-77-76-86-54M1-92Q40-87 58-64M93-7Q95 29 68 58M33 89Q0 99-34 89M-86 53Q-101 12-91-15"/>
+<g fill="#063f36">
+<path d="M-14-40Q9-27 22-12L10 32Q-12 34-38 29L-51-17Z"/>
+<path d="M-20-76-44-89-31-111 6-112 1-92Z"/>
+<path d="M66-22 58-64 80-74 109-34 93-7Z"/>
+<path d="M38 63 68 58 80 78 43 101 33 89Z"/>
+<path d="M-63 56-34 89-38 107-83 84-86 53Z"/>
+<path d="M-83-32-86-54-105-56-107-12-91-15Z"/>
+</g>
+</g></g></g></svg>

@@ -1,0 +1,1756 @@
+model,team,games,full,eligible,through
+control,AC Grand Rapids,16,26,24,2026-12-13
+control,AC River,14,114,111,2026-12-13
+control,AFC Lightning,18,95,92,2026-12-13
+control,ALBION SC Colorado,16,56,53,2026-12-13
+control,ALBION SC Merced,12,84,81,2026-12-13
+control,ALBION SC San Diego,17,116,113,2026-12-13
+control,Achilles FC,12,119,116,2026-12-13
+control,Albion SC Las Vegas,16,98,95,2026-12-13
+control,Albion SC Los Angeles,13,76,73,2026-12-13
+control,Alexandria SA,15,68,65,2026-12-13
+control,Athletum FC Academy,13,55,52,2026-12-13
+control,Atlanta United,13,2,2,2026-12-13
+control,Atletico Santa Rosa,13,100,97,2026-12-13
+control,Austin FC,6,27,,2026-12-13
+control,Ballistic United,12,81,78,2026-12-13
+control,Baltimore Armour,14,34,31,2026-12-13
+control,Bavarian United SC,14,135,132,2026-12-13
+control,Bayside FC,12,59,56,2026-12-13
+control,Beachside of Connecticut,12,30,27,2026-12-13
+control,Beadling SC,15,108,105,2026-12-13
+control,Bethesda SC,11,82,79,2026-12-13
+control,Blau Weiss Gottschee,16,66,63,2026-12-13
+control,Capital City SC,13,133,130,2026-12-13
+control,Carolina Core FC,10,37,34,2026-12-13
+control,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+control,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+control,Charlotte Independence Soccer Club,18,50,47,2026-12-13
+control,Chattanooga FC,12,97,94,2026-12-13
+control,Chicago FC United,15,88,85,2026-12-13
+control,Chula Vista FC,15,39,36,2026-12-13
+control,Cincinnati United Soccer Club,17,96,93,2026-12-13
+control,City SC - San Diego,16,28,25,2026-12-13
+control,City SC Southwest,14,118,115,2026-12-13
+control,Club Ohio,18,19,17,2026-12-13
+control,Connecticut United FC,13,128,125,2026-12-13
+control,Coppermine SC,14,36,33,2026-12-13
+control,Dallas Hornets,10,131,128,2026-12-13
+control,De Anza Force,12,32,29,2026-12-13
+control,Downtown United Soccer Club,16,101,98,2026-12-13
+control,FA Euro New York,15,122,119,2026-12-13
+control,FC Bay Area Surf,12,53,50,2026-12-13
+control,FC Cincinnati,14,70,67,2026-12-13
+control,FC DELCO,11,44,41,2026-12-13
+control,FC Dallas,8,20,18,2026-12-13
+control,FC Golden State Force,12,112,109,2026-12-13
+control,FC Greater Boston Bolts,11,111,108,2026-12-13
+control,FC Westchester,13,94,91,2026-12-13
+control,GFI Academy,12,91,88,2026-12-13
+control,Hoosier Premier,17,52,49,2026-12-13
+control,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+control,Houston Rangers,13,103,100,2026-12-13
+control,Huntsville City FC,11,93,90,2026-12-13
+control,IMG,10,124,121,2026-12-13
+control,IdeaSport SA,12,60,57,2026-12-13
+control,Indy Eleven,16,123,120,2026-12-13
+control,Inter Atlanta FC,17,41,38,2026-12-13
+control,Inter Miami CF,8,14,13,2026-12-13
+control,Intercontinental Football Academy of New England,12,22,20,2026-12-13
+control,Ironbound Soccer Club,14,107,104,2026-12-13
+control,Jacksonville FC,8,120,117,2026-12-13
+control,KSA,12,125,122,2026-12-13
+control,Keystone FC,16,117,114,2026-12-13
+control,LA Galaxy,18,17,16,2026-12-13
+control,LA Surf Soccer Club,18,86,83,2026-12-13
+control,Lamorinda Soccer Club,11,127,124,2026-12-13
+control,Lanier Soccer Association,10,69,66,2026-12-13
+control,Las Vegas Sports Academy,19,57,54,2026-12-13
+control,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+control,Los Angeles Football Club,13,74,71,2026-12-13
+control,Los Angeles Sports Club,17,35,32,2026-12-13
+control,Lou Fusz Athletic,10,87,84,2026-12-13
+control,Metropolitan Oval,12,71,68,2026-12-13
+control,Miami Futbol Academy Rush,12,15,14,2026-12-13
+control,Michigan Jaguars,16,77,74,2026-12-13
+control,Michigan Wolves,13,121,118,2026-12-13
+control,Midwest United FC,17,129,126,2026-12-13
+control,Modesto Ajax United,12,109,106,2026-12-13
+control,NEFC,15,46,43,2026-12-13
+control,Nashville United Soccer Academy (NUSA Next),12,90,87,2026-12-13
+control,New England Revolution,12,11,10,2026-12-13
+control,New York City FC,13,1,1,2026-12-13
+control,New York SC,15,43,40,2026-12-13
+control,Northern Virginia Alliance,16,16,15,2026-12-13
+control,One FC,13,42,39,2026-12-13
+control,Orlando City SC,8,5,4,2026-12-13
+control,Orlando City Soccer School South,9,104,101,2026-12-13
+control,PA Classics,14,75,72,2026-12-13
+control,Penn Rising XI,14,61,58,2026-12-13
+control,Philadelphia Union,12,7,6,2026-12-13
+control,Phoenix Rising FC,16,72,69,2026-12-13
+control,Players Development Academy,12,73,70,2026-12-13
+control,Queen City Mutiny FC,13,25,23,2026-12-13
+control,RSL Arizona,18,9,8,2026-12-13
+control,RSL Arizona Mesa,14,134,131,2026-12-13
+control,Real Futbol Academy,11,63,60,2026-12-13
+control,Real Salt Lake,15,13,12,2026-12-13
+control,Red Bull New York,13,4,3,2026-12-13
+control,SC Del Sol,13,85,82,2026-12-13
+control,SC Wave,14,21,19,2026-12-13
+control,SGA,13,67,64,2026-12-13
+control,Sacramento Republic FC,7,18,,2026-12-13
+control,Sacramento United,13,38,35,2026-12-13
+control,San Diego FC,15,40,37,2026-12-13
+control,San Francisco Glens SC,13,110,107,2026-12-13
+control,San Jose Earthquakes,4,3,,2026-12-13
+control,Santa Barbara Soccer Club,18,54,51,2026-12-13
+control,Seacoast United,11,89,86,2026-12-13
+control,Seminole United,8,115,112,2026-12-13
+control,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+control,SoCal Reds FC,18,48,45,2026-12-13
+control,Sockers FC Chicago,10,33,30,2026-12-13
+control,Sol SC Florida,9,31,28,2026-12-13
+control,South Florida Football Academy,13,51,48,2026-12-13
+control,Southern Soccer Academy,16,10,9,2026-12-13
+control,Sporting Athletic Club,16,29,26,2026-12-13
+control,Sporting City,13,58,55,2026-12-13
+control,Springfield SYC,14,24,22,2026-12-13
+control,St. Louis Scott Gallagher,9,64,61,2026-12-13
+control,Strikers FC,11,23,21,2026-12-13
+control,TSF Academy,15,92,89,2026-12-13
+control,Tampa Bay United,8,99,96,2026-12-13
+control,The Football Academy,15,8,7,2026-12-13
+control,The Island FC East,15,62,59,2026-12-13
+control,The Island FC West,15,45,42,2026-12-13
+control,The Town FC Academy,12,113,110,2026-12-13
+control,Total Futbol Academy,16,6,5,2026-12-13
+control,Triangle United Soccer Association,9,102,99,2026-12-13
+control,Tulsa Greenwood SC,13,83,80,2026-12-13
+control,Valeo Futbol Club,15,80,77,2026-12-13
+control,Vardar Soccer Club,17,79,76,2026-12-13
+control,Ventura County Fusion,14,130,127,2026-12-13
+control,Wake FC,15,47,44,2026-12-13
+control,West Florida Flames,12,105,102,2026-12-13
+control,Weston FC,15,49,46,2026-12-13
+control,Woodside Soccer Club Crush,12,106,103,2026-12-13
+points_2,AC Grand Rapids,16,26,24,2026-12-13
+points_2,AC River,14,114,111,2026-12-13
+points_2,AFC Lightning,18,95,92,2026-12-13
+points_2,ALBION SC Colorado,16,57,54,2026-12-13
+points_2,ALBION SC Merced,12,84,81,2026-12-13
+points_2,ALBION SC San Diego,17,116,113,2026-12-13
+points_2,Achilles FC,12,120,117,2026-12-13
+points_2,Albion SC Las Vegas,16,99,96,2026-12-13
+points_2,Albion SC Los Angeles,13,77,74,2026-12-13
+points_2,Alexandria SA,15,68,65,2026-12-13
+points_2,Athletum FC Academy,13,56,53,2026-12-13
+points_2,Atlanta United,13,2,2,2026-12-13
+points_2,Atletico Santa Rosa,13,100,97,2026-12-13
+points_2,Austin FC,6,28,,2026-12-13
+points_2,Ballistic United,12,81,78,2026-12-13
+points_2,Baltimore Armour,14,33,30,2026-12-13
+points_2,Bavarian United SC,14,135,132,2026-12-13
+points_2,Bayside FC,12,59,56,2026-12-13
+points_2,Beachside of Connecticut,12,30,27,2026-12-13
+points_2,Beadling SC,15,108,105,2026-12-13
+points_2,Bethesda SC,11,82,79,2026-12-13
+points_2,Blau Weiss Gottschee,16,66,63,2026-12-13
+points_2,Capital City SC,13,133,130,2026-12-13
+points_2,Carolina Core FC,10,37,34,2026-12-13
+points_2,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+points_2,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+points_2,Charlotte Independence Soccer Club,18,50,47,2026-12-13
+points_2,Chattanooga FC,12,98,95,2026-12-13
+points_2,Chicago FC United,15,88,85,2026-12-13
+points_2,Chula Vista FC,15,39,36,2026-12-13
+points_2,Cincinnati United Soccer Club,17,96,93,2026-12-13
+points_2,City SC - San Diego,16,27,25,2026-12-13
+points_2,City SC Southwest,14,118,115,2026-12-13
+points_2,Club Ohio,18,19,17,2026-12-13
+points_2,Connecticut United FC,13,128,125,2026-12-13
+points_2,Coppermine SC,14,36,33,2026-12-13
+points_2,Dallas Hornets,10,131,128,2026-12-13
+points_2,De Anza Force,12,32,29,2026-12-13
+points_2,Downtown United Soccer Club,16,101,98,2026-12-13
+points_2,FA Euro New York,15,122,119,2026-12-13
+points_2,FC Bay Area Surf,12,54,51,2026-12-13
+points_2,FC Cincinnati,14,70,67,2026-12-13
+points_2,FC DELCO,11,44,41,2026-12-13
+points_2,FC Dallas,8,21,19,2026-12-13
+points_2,FC Golden State Force,12,112,109,2026-12-13
+points_2,FC Greater Boston Bolts,11,110,107,2026-12-13
+points_2,FC Westchester,13,94,91,2026-12-13
+points_2,GFI Academy,12,91,88,2026-12-13
+points_2,Hoosier Premier,17,52,49,2026-12-13
+points_2,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+points_2,Houston Rangers,13,103,100,2026-12-13
+points_2,Huntsville City FC,11,93,90,2026-12-13
+points_2,IMG,10,124,121,2026-12-13
+points_2,IdeaSport SA,12,60,57,2026-12-13
+points_2,Indy Eleven,16,123,120,2026-12-13
+points_2,Inter Atlanta FC,17,41,38,2026-12-13
+points_2,Inter Miami CF,8,14,13,2026-12-13
+points_2,Intercontinental Football Academy of New England,12,22,20,2026-12-13
+points_2,Ironbound Soccer Club,14,107,104,2026-12-13
+points_2,Jacksonville FC,8,119,116,2026-12-13
+points_2,KSA,12,125,122,2026-12-13
+points_2,Keystone FC,16,117,114,2026-12-13
+points_2,LA Galaxy,18,17,16,2026-12-13
+points_2,LA Surf Soccer Club,18,86,83,2026-12-13
+points_2,Lamorinda Soccer Club,11,127,124,2026-12-13
+points_2,Lanier Soccer Association,10,69,66,2026-12-13
+points_2,Las Vegas Sports Academy,19,55,52,2026-12-13
+points_2,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+points_2,Los Angeles Football Club,13,74,71,2026-12-13
+points_2,Los Angeles Sports Club,17,35,32,2026-12-13
+points_2,Lou Fusz Athletic,10,87,84,2026-12-13
+points_2,Metropolitan Oval,12,71,68,2026-12-13
+points_2,Miami Futbol Academy Rush,12,15,14,2026-12-13
+points_2,Michigan Jaguars,16,76,73,2026-12-13
+points_2,Michigan Wolves,13,121,118,2026-12-13
+points_2,Midwest United FC,17,129,126,2026-12-13
+points_2,Modesto Ajax United,12,109,106,2026-12-13
+points_2,NEFC,15,47,44,2026-12-13
+points_2,Nashville United Soccer Academy (NUSA Next),12,90,87,2026-12-13
+points_2,New England Revolution,12,11,10,2026-12-13
+points_2,New York City FC,13,1,1,2026-12-13
+points_2,New York SC,15,43,40,2026-12-13
+points_2,Northern Virginia Alliance,16,16,15,2026-12-13
+points_2,One FC,13,42,39,2026-12-13
+points_2,Orlando City SC,8,5,4,2026-12-13
+points_2,Orlando City Soccer School South,9,104,101,2026-12-13
+points_2,PA Classics,14,75,72,2026-12-13
+points_2,Penn Rising XI,14,61,58,2026-12-13
+points_2,Philadelphia Union,12,7,6,2026-12-13
+points_2,Phoenix Rising FC,16,72,69,2026-12-13
+points_2,Players Development Academy,12,73,70,2026-12-13
+points_2,Queen City Mutiny FC,13,25,23,2026-12-13
+points_2,RSL Arizona,18,9,8,2026-12-13
+points_2,RSL Arizona Mesa,14,134,131,2026-12-13
+points_2,Real Futbol Academy,11,63,60,2026-12-13
+points_2,Real Salt Lake,15,13,12,2026-12-13
+points_2,Red Bull New York,13,3,3,2026-12-13
+points_2,SC Del Sol,13,85,82,2026-12-13
+points_2,SC Wave,14,20,18,2026-12-13
+points_2,SGA,13,67,64,2026-12-13
+points_2,Sacramento Republic FC,7,18,,2026-12-13
+points_2,Sacramento United,13,38,35,2026-12-13
+points_2,San Diego FC,15,40,37,2026-12-13
+points_2,San Francisco Glens SC,13,111,108,2026-12-13
+points_2,San Jose Earthquakes,4,4,,2026-12-13
+points_2,Santa Barbara Soccer Club,18,53,50,2026-12-13
+points_2,Seacoast United,11,89,86,2026-12-13
+points_2,Seminole United,8,115,112,2026-12-13
+points_2,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+points_2,SoCal Reds FC,18,48,45,2026-12-13
+points_2,Sockers FC Chicago,10,34,31,2026-12-13
+points_2,Sol SC Florida,9,31,28,2026-12-13
+points_2,South Florida Football Academy,13,51,48,2026-12-13
+points_2,Southern Soccer Academy,16,10,9,2026-12-13
+points_2,Sporting Athletic Club,16,29,26,2026-12-13
+points_2,Sporting City,13,58,55,2026-12-13
+points_2,Springfield SYC,14,23,21,2026-12-13
+points_2,St. Louis Scott Gallagher,9,64,61,2026-12-13
+points_2,Strikers FC,11,24,22,2026-12-13
+points_2,TSF Academy,15,92,89,2026-12-13
+points_2,Tampa Bay United,8,97,94,2026-12-13
+points_2,The Football Academy,15,8,7,2026-12-13
+points_2,The Island FC East,15,62,59,2026-12-13
+points_2,The Island FC West,15,45,42,2026-12-13
+points_2,The Town FC Academy,12,113,110,2026-12-13
+points_2,Total Futbol Academy,16,6,5,2026-12-13
+points_2,Triangle United Soccer Association,9,102,99,2026-12-13
+points_2,Tulsa Greenwood SC,13,83,80,2026-12-13
+points_2,Valeo Futbol Club,15,80,77,2026-12-13
+points_2,Vardar Soccer Club,17,79,76,2026-12-13
+points_2,Ventura County Fusion,14,130,127,2026-12-13
+points_2,Wake FC,15,46,43,2026-12-13
+points_2,West Florida Flames,12,105,102,2026-12-13
+points_2,Weston FC,15,49,46,2026-12-13
+points_2,Woodside Soccer Club Crush,12,106,103,2026-12-13
+both_2,AC Grand Rapids,16,26,24,2026-12-13
+both_2,AC River,14,114,111,2026-12-13
+both_2,AFC Lightning,18,95,92,2026-12-13
+both_2,ALBION SC Colorado,16,55,52,2026-12-13
+both_2,ALBION SC Merced,12,84,81,2026-12-13
+both_2,ALBION SC San Diego,17,116,113,2026-12-13
+both_2,Achilles FC,12,120,117,2026-12-13
+both_2,Albion SC Las Vegas,16,99,96,2026-12-13
+both_2,Albion SC Los Angeles,13,76,73,2026-12-13
+both_2,Alexandria SA,15,68,65,2026-12-13
+both_2,Athletum FC Academy,13,57,54,2026-12-13
+both_2,Atlanta United,13,2,2,2026-12-13
+both_2,Atletico Santa Rosa,13,100,97,2026-12-13
+both_2,Austin FC,6,27,,2026-12-13
+both_2,Ballistic United,12,81,78,2026-12-13
+both_2,Baltimore Armour,14,33,30,2026-12-13
+both_2,Bavarian United SC,14,135,132,2026-12-13
+both_2,Bayside FC,12,58,55,2026-12-13
+both_2,Beachside of Connecticut,12,30,27,2026-12-13
+both_2,Beadling SC,15,108,105,2026-12-13
+both_2,Bethesda SC,11,82,79,2026-12-13
+both_2,Blau Weiss Gottschee,16,67,64,2026-12-13
+both_2,Capital City SC,13,133,130,2026-12-13
+both_2,Carolina Core FC,10,37,34,2026-12-13
+both_2,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+both_2,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+both_2,Charlotte Independence Soccer Club,18,50,47,2026-12-13
+both_2,Chattanooga FC,12,97,94,2026-12-13
+both_2,Chicago FC United,15,88,85,2026-12-13
+both_2,Chula Vista FC,15,39,36,2026-12-13
+both_2,Cincinnati United Soccer Club,17,96,93,2026-12-13
+both_2,City SC - San Diego,16,28,25,2026-12-13
+both_2,City SC Southwest,14,118,115,2026-12-13
+both_2,Club Ohio,18,19,17,2026-12-13
+both_2,Connecticut United FC,13,128,125,2026-12-13
+both_2,Coppermine SC,14,36,33,2026-12-13
+both_2,Dallas Hornets,10,131,128,2026-12-13
+both_2,De Anza Force,12,32,29,2026-12-13
+both_2,Downtown United Soccer Club,16,101,98,2026-12-13
+both_2,FA Euro New York,15,122,119,2026-12-13
+both_2,FC Bay Area Surf,12,54,51,2026-12-13
+both_2,FC Cincinnati,14,70,67,2026-12-13
+both_2,FC DELCO,11,44,41,2026-12-13
+both_2,FC Dallas,8,20,18,2026-12-13
+both_2,FC Golden State Force,12,112,109,2026-12-13
+both_2,FC Greater Boston Bolts,11,111,108,2026-12-13
+both_2,FC Westchester,13,94,91,2026-12-13
+both_2,GFI Academy,12,91,88,2026-12-13
+both_2,Hoosier Premier,17,52,49,2026-12-13
+both_2,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+both_2,Houston Rangers,13,103,100,2026-12-13
+both_2,Huntsville City FC,11,93,90,2026-12-13
+both_2,IMG,10,124,121,2026-12-13
+both_2,IdeaSport SA,12,60,57,2026-12-13
+both_2,Indy Eleven,16,123,120,2026-12-13
+both_2,Inter Atlanta FC,17,41,38,2026-12-13
+both_2,Inter Miami CF,8,15,14,2026-12-13
+both_2,Intercontinental Football Academy of New England,12,22,20,2026-12-13
+both_2,Ironbound Soccer Club,14,107,104,2026-12-13
+both_2,Jacksonville FC,8,119,116,2026-12-13
+both_2,KSA,12,125,122,2026-12-13
+both_2,Keystone FC,16,117,114,2026-12-13
+both_2,LA Galaxy,18,17,16,2026-12-13
+both_2,LA Surf Soccer Club,18,86,83,2026-12-13
+both_2,Lamorinda Soccer Club,11,127,124,2026-12-13
+both_2,Lanier Soccer Association,10,69,66,2026-12-13
+both_2,Las Vegas Sports Academy,19,56,53,2026-12-13
+both_2,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+both_2,Los Angeles Football Club,13,74,71,2026-12-13
+both_2,Los Angeles Sports Club,17,35,32,2026-12-13
+both_2,Lou Fusz Athletic,10,87,84,2026-12-13
+both_2,Metropolitan Oval,12,71,68,2026-12-13
+both_2,Miami Futbol Academy Rush,12,16,15,2026-12-13
+both_2,Michigan Jaguars,16,77,74,2026-12-13
+both_2,Michigan Wolves,13,121,118,2026-12-13
+both_2,Midwest United FC,17,129,126,2026-12-13
+both_2,Modesto Ajax United,12,109,106,2026-12-13
+both_2,NEFC,15,46,43,2026-12-13
+both_2,Nashville United Soccer Academy (NUSA Next),12,90,87,2026-12-13
+both_2,New England Revolution,12,11,10,2026-12-13
+both_2,New York City FC,13,1,1,2026-12-13
+both_2,New York SC,15,43,40,2026-12-13
+both_2,Northern Virginia Alliance,16,14,13,2026-12-13
+both_2,One FC,13,42,39,2026-12-13
+both_2,Orlando City SC,8,6,5,2026-12-13
+both_2,Orlando City Soccer School South,9,104,101,2026-12-13
+both_2,PA Classics,14,75,72,2026-12-13
+both_2,Penn Rising XI,14,61,58,2026-12-13
+both_2,Philadelphia Union,12,7,6,2026-12-13
+both_2,Phoenix Rising FC,16,72,69,2026-12-13
+both_2,Players Development Academy,12,73,70,2026-12-13
+both_2,Queen City Mutiny FC,13,25,23,2026-12-13
+both_2,RSL Arizona,18,9,8,2026-12-13
+both_2,RSL Arizona Mesa,14,134,131,2026-12-13
+both_2,Real Futbol Academy,11,63,60,2026-12-13
+both_2,Real Salt Lake,15,13,12,2026-12-13
+both_2,Red Bull New York,13,3,3,2026-12-13
+both_2,SC Del Sol,13,85,82,2026-12-13
+both_2,SC Wave,14,21,19,2026-12-13
+both_2,SGA,13,66,63,2026-12-13
+both_2,Sacramento Republic FC,7,18,,2026-12-13
+both_2,Sacramento United,13,38,35,2026-12-13
+both_2,San Diego FC,15,40,37,2026-12-13
+both_2,San Francisco Glens SC,13,110,107,2026-12-13
+both_2,San Jose Earthquakes,4,4,,2026-12-13
+both_2,Santa Barbara Soccer Club,18,53,50,2026-12-13
+both_2,Seacoast United,11,89,86,2026-12-13
+both_2,Seminole United,8,115,112,2026-12-13
+both_2,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+both_2,SoCal Reds FC,18,47,44,2026-12-13
+both_2,Sockers FC Chicago,10,34,31,2026-12-13
+both_2,Sol SC Florida,9,31,28,2026-12-13
+both_2,South Florida Football Academy,13,51,48,2026-12-13
+both_2,Southern Soccer Academy,16,10,9,2026-12-13
+both_2,Sporting Athletic Club,16,29,26,2026-12-13
+both_2,Sporting City,13,59,56,2026-12-13
+both_2,Springfield SYC,14,24,22,2026-12-13
+both_2,St. Louis Scott Gallagher,9,64,61,2026-12-13
+both_2,Strikers FC,11,23,21,2026-12-13
+both_2,TSF Academy,15,92,89,2026-12-13
+both_2,Tampa Bay United,8,98,95,2026-12-13
+both_2,The Football Academy,15,8,7,2026-12-13
+both_2,The Island FC East,15,62,59,2026-12-13
+both_2,The Island FC West,15,45,42,2026-12-13
+both_2,The Town FC Academy,12,113,110,2026-12-13
+both_2,Total Futbol Academy,16,5,4,2026-12-13
+both_2,Triangle United Soccer Association,9,102,99,2026-12-13
+both_2,Tulsa Greenwood SC,13,83,80,2026-12-13
+both_2,Valeo Futbol Club,15,80,77,2026-12-13
+both_2,Vardar Soccer Club,17,79,76,2026-12-13
+both_2,Ventura County Fusion,14,130,127,2026-12-13
+both_2,Wake FC,15,49,46,2026-12-13
+both_2,West Florida Flames,12,105,102,2026-12-13
+both_2,Weston FC,15,48,45,2026-12-13
+both_2,Woodside Soccer Club Crush,12,106,103,2026-12-13
+points_5,AC Grand Rapids,16,26,24,2026-12-13
+points_5,AC River,14,115,112,2026-12-13
+points_5,AFC Lightning,18,95,92,2026-12-13
+points_5,ALBION SC Colorado,16,57,54,2026-12-13
+points_5,ALBION SC Merced,12,84,81,2026-12-13
+points_5,ALBION SC San Diego,17,116,113,2026-12-13
+points_5,Achilles FC,12,120,117,2026-12-13
+points_5,Albion SC Las Vegas,16,99,96,2026-12-13
+points_5,Albion SC Los Angeles,13,77,74,2026-12-13
+points_5,Alexandria SA,15,68,65,2026-12-13
+points_5,Athletum FC Academy,13,56,53,2026-12-13
+points_5,Atlanta United,13,2,2,2026-12-13
+points_5,Atletico Santa Rosa,13,100,97,2026-12-13
+points_5,Austin FC,6,30,,2026-12-13
+points_5,Ballistic United,12,82,79,2026-12-13
+points_5,Baltimore Armour,14,31,28,2026-12-13
+points_5,Bavarian United SC,14,135,132,2026-12-13
+points_5,Bayside FC,12,59,56,2026-12-13
+points_5,Beachside of Connecticut,12,29,27,2026-12-13
+points_5,Beadling SC,15,108,105,2026-12-13
+points_5,Bethesda SC,11,81,78,2026-12-13
+points_5,Blau Weiss Gottschee,16,66,63,2026-12-13
+points_5,Capital City SC,13,133,130,2026-12-13
+points_5,Carolina Core FC,10,37,34,2026-12-13
+points_5,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+points_5,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+points_5,Charlotte Independence Soccer Club,18,50,47,2026-12-13
+points_5,Chattanooga FC,12,98,95,2026-12-13
+points_5,Chicago FC United,15,88,85,2026-12-13
+points_5,Chula Vista FC,15,38,35,2026-12-13
+points_5,Cincinnati United Soccer Club,17,96,93,2026-12-13
+points_5,City SC - San Diego,16,27,25,2026-12-13
+points_5,City SC Southwest,14,119,116,2026-12-13
+points_5,Club Ohio,18,18,17,2026-12-13
+points_5,Connecticut United FC,13,128,125,2026-12-13
+points_5,Coppermine SC,14,36,33,2026-12-13
+points_5,Dallas Hornets,10,131,128,2026-12-13
+points_5,De Anza Force,12,32,29,2026-12-13
+points_5,Downtown United Soccer Club,16,101,98,2026-12-13
+points_5,FA Euro New York,15,122,119,2026-12-13
+points_5,FC Bay Area Surf,12,53,50,2026-12-13
+points_5,FC Cincinnati,14,70,67,2026-12-13
+points_5,FC DELCO,11,44,41,2026-12-13
+points_5,FC Dallas,8,22,20,2026-12-13
+points_5,FC Golden State Force,12,111,108,2026-12-13
+points_5,FC Greater Boston Bolts,11,110,107,2026-12-13
+points_5,FC Westchester,13,94,91,2026-12-13
+points_5,GFI Academy,12,91,88,2026-12-13
+points_5,Hoosier Premier,17,54,51,2026-12-13
+points_5,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+points_5,Houston Rangers,13,103,100,2026-12-13
+points_5,Huntsville City FC,11,93,90,2026-12-13
+points_5,IMG,10,123,120,2026-12-13
+points_5,IdeaSport SA,12,61,58,2026-12-13
+points_5,Indy Eleven,16,124,121,2026-12-13
+points_5,Inter Atlanta FC,17,42,39,2026-12-13
+points_5,Inter Miami CF,8,16,15,2026-12-13
+points_5,Intercontinental Football Academy of New England,12,21,19,2026-12-13
+points_5,Ironbound Soccer Club,14,107,104,2026-12-13
+points_5,Jacksonville FC,8,117,114,2026-12-13
+points_5,KSA,12,125,122,2026-12-13
+points_5,Keystone FC,16,118,115,2026-12-13
+points_5,LA Galaxy,18,17,16,2026-12-13
+points_5,LA Surf Soccer Club,18,86,83,2026-12-13
+points_5,Lamorinda Soccer Club,11,127,124,2026-12-13
+points_5,Lanier Soccer Association,10,69,66,2026-12-13
+points_5,Las Vegas Sports Academy,19,55,52,2026-12-13
+points_5,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+points_5,Los Angeles Football Club,13,73,70,2026-12-13
+points_5,Los Angeles Sports Club,17,34,31,2026-12-13
+points_5,Lou Fusz Athletic,10,87,84,2026-12-13
+points_5,Metropolitan Oval,12,74,71,2026-12-13
+points_5,Miami Futbol Academy Rush,12,14,13,2026-12-13
+points_5,Michigan Jaguars,16,76,73,2026-12-13
+points_5,Michigan Wolves,13,121,118,2026-12-13
+points_5,Midwest United FC,17,129,126,2026-12-13
+points_5,Modesto Ajax United,12,109,106,2026-12-13
+points_5,NEFC,15,49,46,2026-12-13
+points_5,Nashville United Soccer Academy (NUSA Next),12,90,87,2026-12-13
+points_5,New England Revolution,12,11,10,2026-12-13
+points_5,New York City FC,13,1,1,2026-12-13
+points_5,New York SC,15,43,40,2026-12-13
+points_5,Northern Virginia Alliance,16,15,14,2026-12-13
+points_5,One FC,13,41,38,2026-12-13
+points_5,Orlando City SC,8,5,5,2026-12-13
+points_5,Orlando City Soccer School South,9,104,101,2026-12-13
+points_5,PA Classics,14,75,72,2026-12-13
+points_5,Penn Rising XI,14,60,57,2026-12-13
+points_5,Philadelphia Union,12,8,7,2026-12-13
+points_5,Phoenix Rising FC,16,72,69,2026-12-13
+points_5,Players Development Academy,12,71,68,2026-12-13
+points_5,Queen City Mutiny FC,13,25,23,2026-12-13
+points_5,RSL Arizona,18,9,8,2026-12-13
+points_5,RSL Arizona Mesa,14,134,131,2026-12-13
+points_5,Real Futbol Academy,11,63,60,2026-12-13
+points_5,Real Salt Lake,15,13,12,2026-12-13
+points_5,Red Bull New York,13,3,3,2026-12-13
+points_5,SC Del Sol,13,85,82,2026-12-13
+points_5,SC Wave,14,20,18,2026-12-13
+points_5,SGA,13,67,64,2026-12-13
+points_5,Sacramento Republic FC,7,19,,2026-12-13
+points_5,Sacramento United,13,39,36,2026-12-13
+points_5,San Diego FC,15,40,37,2026-12-13
+points_5,San Francisco Glens SC,13,112,109,2026-12-13
+points_5,San Jose Earthquakes,4,6,,2026-12-13
+points_5,Santa Barbara Soccer Club,18,52,49,2026-12-13
+points_5,Seacoast United,11,89,86,2026-12-13
+points_5,Seminole United,8,114,111,2026-12-13
+points_5,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+points_5,SoCal Reds FC,18,47,44,2026-12-13
+points_5,Sockers FC Chicago,10,35,32,2026-12-13
+points_5,Sol SC Florida,9,33,30,2026-12-13
+points_5,South Florida Football Academy,13,51,48,2026-12-13
+points_5,Southern Soccer Academy,16,10,9,2026-12-13
+points_5,Sporting Athletic Club,16,28,26,2026-12-13
+points_5,Sporting City,13,58,55,2026-12-13
+points_5,Springfield SYC,14,23,21,2026-12-13
+points_5,St. Louis Scott Gallagher,9,64,61,2026-12-13
+points_5,Strikers FC,11,24,22,2026-12-13
+points_5,TSF Academy,15,92,89,2026-12-13
+points_5,Tampa Bay United,8,97,94,2026-12-13
+points_5,The Football Academy,15,7,6,2026-12-13
+points_5,The Island FC East,15,62,59,2026-12-13
+points_5,The Island FC West,15,45,42,2026-12-13
+points_5,The Town FC Academy,12,113,110,2026-12-13
+points_5,Total Futbol Academy,16,4,4,2026-12-13
+points_5,Triangle United Soccer Association,9,102,99,2026-12-13
+points_5,Tulsa Greenwood SC,13,83,80,2026-12-13
+points_5,Valeo Futbol Club,15,79,76,2026-12-13
+points_5,Vardar Soccer Club,17,80,77,2026-12-13
+points_5,Ventura County Fusion,14,130,127,2026-12-13
+points_5,Wake FC,15,46,43,2026-12-13
+points_5,West Florida Flames,12,105,102,2026-12-13
+points_5,Weston FC,15,48,45,2026-12-13
+points_5,Woodside Soccer Club Crush,12,106,103,2026-12-13
+both_5,AC Grand Rapids,16,26,24,2026-12-13
+both_5,AC River,14,115,112,2026-12-13
+both_5,AFC Lightning,18,95,92,2026-12-13
+both_5,ALBION SC Colorado,16,55,52,2026-12-13
+both_5,ALBION SC Merced,12,83,80,2026-12-13
+both_5,ALBION SC San Diego,17,116,113,2026-12-13
+both_5,Achilles FC,12,120,117,2026-12-13
+both_5,Albion SC Las Vegas,16,99,96,2026-12-13
+both_5,Albion SC Los Angeles,13,76,73,2026-12-13
+both_5,Alexandria SA,15,68,65,2026-12-13
+both_5,Athletum FC Academy,13,56,53,2026-12-13
+both_5,Atlanta United,13,2,2,2026-12-13
+both_5,Atletico Santa Rosa,13,100,97,2026-12-13
+both_5,Austin FC,6,29,,2026-12-13
+both_5,Ballistic United,12,81,78,2026-12-13
+both_5,Baltimore Armour,14,33,30,2026-12-13
+both_5,Bavarian United SC,14,135,132,2026-12-13
+both_5,Bayside FC,12,58,55,2026-12-13
+both_5,Beachside of Connecticut,12,30,27,2026-12-13
+both_5,Beadling SC,15,108,105,2026-12-13
+both_5,Bethesda SC,11,82,79,2026-12-13
+both_5,Blau Weiss Gottschee,16,67,64,2026-12-13
+both_5,Capital City SC,13,133,130,2026-12-13
+both_5,Carolina Core FC,10,37,34,2026-12-13
+both_5,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+both_5,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+both_5,Charlotte Independence Soccer Club,18,50,47,2026-12-13
+both_5,Chattanooga FC,12,97,94,2026-12-13
+both_5,Chicago FC United,15,89,86,2026-12-13
+both_5,Chula Vista FC,15,39,36,2026-12-13
+both_5,Cincinnati United Soccer Club,17,96,93,2026-12-13
+both_5,City SC - San Diego,16,27,25,2026-12-13
+both_5,City SC Southwest,14,119,116,2026-12-13
+both_5,Club Ohio,18,18,17,2026-12-13
+both_5,Connecticut United FC,13,128,125,2026-12-13
+both_5,Coppermine SC,14,36,33,2026-12-13
+both_5,Dallas Hornets,10,131,128,2026-12-13
+both_5,De Anza Force,12,31,28,2026-12-13
+both_5,Downtown United Soccer Club,16,101,98,2026-12-13
+both_5,FA Euro New York,15,122,119,2026-12-13
+both_5,FC Bay Area Surf,12,57,54,2026-12-13
+both_5,FC Cincinnati,14,70,67,2026-12-13
+both_5,FC DELCO,11,44,41,2026-12-13
+both_5,FC Dallas,8,21,19,2026-12-13
+both_5,FC Golden State Force,12,112,109,2026-12-13
+both_5,FC Greater Boston Bolts,11,111,108,2026-12-13
+both_5,FC Westchester,13,94,91,2026-12-13
+both_5,GFI Academy,12,91,88,2026-12-13
+both_5,Hoosier Premier,17,52,49,2026-12-13
+both_5,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+both_5,Houston Rangers,13,103,100,2026-12-13
+both_5,Huntsville City FC,11,93,90,2026-12-13
+both_5,IMG,10,124,121,2026-12-13
+both_5,IdeaSport SA,12,60,57,2026-12-13
+both_5,Indy Eleven,16,123,120,2026-12-13
+both_5,Inter Atlanta FC,17,41,38,2026-12-13
+both_5,Inter Miami CF,8,16,15,2026-12-13
+both_5,Intercontinental Football Academy of New England,12,22,20,2026-12-13
+both_5,Ironbound Soccer Club,14,107,104,2026-12-13
+both_5,Jacksonville FC,8,117,114,2026-12-13
+both_5,KSA,12,125,122,2026-12-13
+both_5,Keystone FC,16,118,115,2026-12-13
+both_5,LA Galaxy,18,17,16,2026-12-13
+both_5,LA Surf Soccer Club,18,86,83,2026-12-13
+both_5,Lamorinda Soccer Club,11,127,124,2026-12-13
+both_5,Lanier Soccer Association,10,69,66,2026-12-13
+both_5,Las Vegas Sports Academy,19,54,51,2026-12-13
+both_5,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+both_5,Los Angeles Football Club,13,74,71,2026-12-13
+both_5,Los Angeles Sports Club,17,34,31,2026-12-13
+both_5,Lou Fusz Athletic,10,87,84,2026-12-13
+both_5,Metropolitan Oval,12,71,68,2026-12-13
+both_5,Miami Futbol Academy Rush,12,15,14,2026-12-13
+both_5,Michigan Jaguars,16,77,74,2026-12-13
+both_5,Michigan Wolves,13,121,118,2026-12-13
+both_5,Midwest United FC,17,129,126,2026-12-13
+both_5,Modesto Ajax United,12,109,106,2026-12-13
+both_5,NEFC,15,45,42,2026-12-13
+both_5,Nashville United Soccer Academy (NUSA Next),12,90,87,2026-12-13
+both_5,New England Revolution,12,11,10,2026-12-13
+both_5,New York City FC,13,1,1,2026-12-13
+both_5,New York SC,15,43,40,2026-12-13
+both_5,Northern Virginia Alliance,16,14,13,2026-12-13
+both_5,One FC,13,42,39,2026-12-13
+both_5,Orlando City SC,8,5,5,2026-12-13
+both_5,Orlando City Soccer School South,9,104,101,2026-12-13
+both_5,PA Classics,14,75,72,2026-12-13
+both_5,Penn Rising XI,14,61,58,2026-12-13
+both_5,Philadelphia Union,12,7,6,2026-12-13
+both_5,Phoenix Rising FC,16,72,69,2026-12-13
+both_5,Players Development Academy,12,73,70,2026-12-13
+both_5,Queen City Mutiny FC,13,25,23,2026-12-13
+both_5,RSL Arizona,18,9,8,2026-12-13
+both_5,RSL Arizona Mesa,14,134,131,2026-12-13
+both_5,Real Futbol Academy,11,63,60,2026-12-13
+both_5,Real Salt Lake,15,13,12,2026-12-13
+both_5,Red Bull New York,13,3,3,2026-12-13
+both_5,SC Del Sol,13,85,82,2026-12-13
+both_5,SC Wave,14,20,18,2026-12-13
+both_5,SGA,13,66,63,2026-12-13
+both_5,Sacramento Republic FC,7,19,,2026-12-13
+both_5,Sacramento United,13,38,35,2026-12-13
+both_5,San Diego FC,15,40,37,2026-12-13
+both_5,San Francisco Glens SC,13,110,107,2026-12-13
+both_5,San Jose Earthquakes,4,6,,2026-12-13
+both_5,Santa Barbara Soccer Club,18,53,50,2026-12-13
+both_5,Seacoast United,11,88,85,2026-12-13
+both_5,Seminole United,8,114,111,2026-12-13
+both_5,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+both_5,SoCal Reds FC,18,46,43,2026-12-13
+both_5,Sockers FC Chicago,10,35,32,2026-12-13
+both_5,Sol SC Florida,9,32,29,2026-12-13
+both_5,South Florida Football Academy,13,51,48,2026-12-13
+both_5,Southern Soccer Academy,16,10,9,2026-12-13
+both_5,Sporting Athletic Club,16,28,26,2026-12-13
+both_5,Sporting City,13,59,56,2026-12-13
+both_5,Springfield SYC,14,23,21,2026-12-13
+both_5,St. Louis Scott Gallagher,9,64,61,2026-12-13
+both_5,Strikers FC,11,24,22,2026-12-13
+both_5,TSF Academy,15,92,89,2026-12-13
+both_5,Tampa Bay United,8,98,95,2026-12-13
+both_5,The Football Academy,15,8,7,2026-12-13
+both_5,The Island FC East,15,62,59,2026-12-13
+both_5,The Island FC West,15,47,44,2026-12-13
+both_5,The Town FC Academy,12,113,110,2026-12-13
+both_5,Total Futbol Academy,16,4,4,2026-12-13
+both_5,Triangle United Soccer Association,9,102,99,2026-12-13
+both_5,Tulsa Greenwood SC,13,84,81,2026-12-13
+both_5,Valeo Futbol Club,15,80,77,2026-12-13
+both_5,Vardar Soccer Club,17,79,76,2026-12-13
+both_5,Ventura County Fusion,14,130,127,2026-12-13
+both_5,Wake FC,15,49,46,2026-12-13
+both_5,West Florida Flames,12,105,102,2026-12-13
+both_5,Weston FC,15,48,45,2026-12-13
+both_5,Woodside Soccer Club Crush,12,106,103,2026-12-13
+points_10,AC Grand Rapids,16,23,21,2026-12-13
+points_10,AC River,14,115,112,2026-12-13
+points_10,AFC Lightning,18,95,92,2026-12-13
+points_10,ALBION SC Colorado,16,59,56,2026-12-13
+points_10,ALBION SC Merced,12,84,81,2026-12-13
+points_10,ALBION SC San Diego,17,117,114,2026-12-13
+points_10,Achilles FC,12,120,117,2026-12-13
+points_10,Albion SC Las Vegas,16,99,96,2026-12-13
+points_10,Albion SC Los Angeles,13,77,74,2026-12-13
+points_10,Alexandria SA,15,68,65,2026-12-13
+points_10,Athletum FC Academy,13,56,53,2026-12-13
+points_10,Atlanta United,13,2,2,2026-12-13
+points_10,Atletico Santa Rosa,13,100,97,2026-12-13
+points_10,Austin FC,6,34,,2026-12-13
+points_10,Ballistic United,12,82,79,2026-12-13
+points_10,Baltimore Armour,14,30,28,2026-12-13
+points_10,Bavarian United SC,14,135,132,2026-12-13
+points_10,Bayside FC,12,58,55,2026-12-13
+points_10,Beachside of Connecticut,12,29,27,2026-12-13
+points_10,Beadling SC,15,108,105,2026-12-13
+points_10,Bethesda SC,11,79,76,2026-12-13
+points_10,Blau Weiss Gottschee,16,66,63,2026-12-13
+points_10,Capital City SC,13,133,130,2026-12-13
+points_10,Carolina Core FC,10,38,35,2026-12-13
+points_10,Cedar Stars Academy Bergen,12,64,61,2026-12-13
+points_10,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+points_10,Charlotte Independence Soccer Club,18,49,46,2026-12-13
+points_10,Chattanooga FC,12,98,95,2026-12-13
+points_10,Chicago FC United,15,88,85,2026-12-13
+points_10,Chula Vista FC,15,37,34,2026-12-13
+points_10,Cincinnati United Soccer Club,17,97,94,2026-12-13
+points_10,City SC - San Diego,16,27,25,2026-12-13
+points_10,City SC Southwest,14,118,115,2026-12-13
+points_10,Club Ohio,18,18,17,2026-12-13
+points_10,Connecticut United FC,13,128,125,2026-12-13
+points_10,Coppermine SC,14,36,33,2026-12-13
+points_10,Dallas Hornets,10,131,128,2026-12-13
+points_10,De Anza Force,12,32,30,2026-12-13
+points_10,Downtown United Soccer Club,16,101,98,2026-12-13
+points_10,FA Euro New York,15,122,119,2026-12-13
+points_10,FC Bay Area Surf,12,53,50,2026-12-13
+points_10,FC Cincinnati,14,70,67,2026-12-13
+points_10,FC DELCO,11,44,41,2026-12-13
+points_10,FC Dallas,8,25,23,2026-12-13
+points_10,FC Golden State Force,12,110,107,2026-12-13
+points_10,FC Greater Boston Bolts,11,109,106,2026-12-13
+points_10,FC Westchester,13,94,91,2026-12-13
+points_10,GFI Academy,12,91,88,2026-12-13
+points_10,Hoosier Premier,17,54,51,2026-12-13
+points_10,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+points_10,Houston Rangers,13,103,100,2026-12-13
+points_10,Huntsville City FC,11,93,90,2026-12-13
+points_10,IMG,10,123,120,2026-12-13
+points_10,IdeaSport SA,12,61,58,2026-12-13
+points_10,Indy Eleven,16,125,122,2026-12-13
+points_10,Inter Atlanta FC,17,42,39,2026-12-13
+points_10,Inter Miami CF,8,17,16,2026-12-13
+points_10,Intercontinental Football Academy of New England,12,21,19,2026-12-13
+points_10,Ironbound Soccer Club,14,106,103,2026-12-13
+points_10,Jacksonville FC,8,116,113,2026-12-13
+points_10,KSA,12,124,121,2026-12-13
+points_10,Keystone FC,16,119,116,2026-12-13
+points_10,LA Galaxy,18,16,15,2026-12-13
+points_10,LA Surf Soccer Club,18,86,83,2026-12-13
+points_10,Lamorinda Soccer Club,11,127,124,2026-12-13
+points_10,Lanier Soccer Association,10,69,66,2026-12-13
+points_10,Las Vegas Sports Academy,19,55,52,2026-12-13
+points_10,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+points_10,Los Angeles Football Club,13,71,68,2026-12-13
+points_10,Los Angeles Sports Club,17,31,29,2026-12-13
+points_10,Lou Fusz Athletic,10,87,84,2026-12-13
+points_10,Metropolitan Oval,12,74,71,2026-12-13
+points_10,Miami Futbol Academy Rush,12,14,13,2026-12-13
+points_10,Michigan Jaguars,16,76,73,2026-12-13
+points_10,Michigan Wolves,13,121,118,2026-12-13
+points_10,Midwest United FC,17,130,127,2026-12-13
+points_10,Modesto Ajax United,12,111,108,2026-12-13
+points_10,NEFC,15,50,47,2026-12-13
+points_10,Nashville United Soccer Academy (NUSA Next),12,90,87,2026-12-13
+points_10,New England Revolution,12,11,10,2026-12-13
+points_10,New York City FC,13,1,1,2026-12-13
+points_10,New York SC,15,43,40,2026-12-13
+points_10,Northern Virginia Alliance,16,15,14,2026-12-13
+points_10,One FC,13,39,36,2026-12-13
+points_10,Orlando City SC,8,5,5,2026-12-13
+points_10,Orlando City Soccer School South,9,104,101,2026-12-13
+points_10,PA Classics,14,75,72,2026-12-13
+points_10,Penn Rising XI,14,60,57,2026-12-13
+points_10,Philadelphia Union,12,9,8,2026-12-13
+points_10,Phoenix Rising FC,16,73,70,2026-12-13
+points_10,Players Development Academy,12,72,69,2026-12-13
+points_10,Queen City Mutiny FC,13,26,24,2026-12-13
+points_10,RSL Arizona,18,8,7,2026-12-13
+points_10,RSL Arizona Mesa,14,134,131,2026-12-13
+points_10,Real Futbol Academy,11,63,60,2026-12-13
+points_10,Real Salt Lake,15,13,12,2026-12-13
+points_10,Red Bull New York,13,3,3,2026-12-13
+points_10,SC Del Sol,13,85,82,2026-12-13
+points_10,SC Wave,14,20,18,2026-12-13
+points_10,SGA,13,67,64,2026-12-13
+points_10,Sacramento Republic FC,7,19,,2026-12-13
+points_10,Sacramento United,13,40,37,2026-12-13
+points_10,San Diego FC,15,41,38,2026-12-13
+points_10,San Francisco Glens SC,13,112,109,2026-12-13
+points_10,San Jose Earthquakes,4,7,,2026-12-13
+points_10,Santa Barbara Soccer Club,18,52,49,2026-12-13
+points_10,Seacoast United,11,89,86,2026-12-13
+points_10,Seminole United,8,114,111,2026-12-13
+points_10,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+points_10,SoCal Reds FC,18,48,45,2026-12-13
+points_10,Sockers FC Chicago,10,35,32,2026-12-13
+points_10,Sol SC Florida,9,33,31,2026-12-13
+points_10,South Florida Football Academy,13,51,48,2026-12-13
+points_10,Southern Soccer Academy,16,10,9,2026-12-13
+points_10,Sporting Athletic Club,16,28,26,2026-12-13
+points_10,Sporting City,13,57,54,2026-12-13
+points_10,Springfield SYC,14,22,20,2026-12-13
+points_10,St. Louis Scott Gallagher,9,65,62,2026-12-13
+points_10,Strikers FC,11,24,22,2026-12-13
+points_10,TSF Academy,15,92,89,2026-12-13
+points_10,Tampa Bay United,8,96,93,2026-12-13
+points_10,The Football Academy,15,6,6,2026-12-13
+points_10,The Island FC East,15,62,59,2026-12-13
+points_10,The Island FC West,15,46,43,2026-12-13
+points_10,The Town FC Academy,12,113,110,2026-12-13
+points_10,Total Futbol Academy,16,4,4,2026-12-13
+points_10,Triangle United Soccer Association,9,102,99,2026-12-13
+points_10,Tulsa Greenwood SC,13,83,80,2026-12-13
+points_10,Valeo Futbol Club,15,80,77,2026-12-13
+points_10,Vardar Soccer Club,17,81,78,2026-12-13
+points_10,Ventura County Fusion,14,129,126,2026-12-13
+points_10,Wake FC,15,45,42,2026-12-13
+points_10,West Florida Flames,12,105,102,2026-12-13
+points_10,Weston FC,15,47,44,2026-12-13
+points_10,Woodside Soccer Club Crush,12,107,104,2026-12-13
+both_10,AC Grand Rapids,16,26,24,2026-12-13
+both_10,AC River,14,115,112,2026-12-13
+both_10,AFC Lightning,18,96,93,2026-12-13
+both_10,ALBION SC Colorado,16,55,52,2026-12-13
+both_10,ALBION SC Merced,12,83,80,2026-12-13
+both_10,ALBION SC San Diego,17,117,114,2026-12-13
+both_10,Achilles FC,12,120,117,2026-12-13
+both_10,Albion SC Las Vegas,16,99,96,2026-12-13
+both_10,Albion SC Los Angeles,13,76,73,2026-12-13
+both_10,Alexandria SA,15,68,65,2026-12-13
+both_10,Athletum FC Academy,13,56,53,2026-12-13
+both_10,Atlanta United,13,2,2,2026-12-13
+both_10,Atletico Santa Rosa,13,100,97,2026-12-13
+both_10,Austin FC,6,30,,2026-12-13
+both_10,Ballistic United,12,82,79,2026-12-13
+both_10,Baltimore Armour,14,34,31,2026-12-13
+both_10,Bavarian United SC,14,135,132,2026-12-13
+both_10,Bayside FC,12,58,55,2026-12-13
+both_10,Beachside of Connecticut,12,29,27,2026-12-13
+both_10,Beadling SC,15,108,105,2026-12-13
+both_10,Bethesda SC,11,81,78,2026-12-13
+both_10,Blau Weiss Gottschee,16,67,64,2026-12-13
+both_10,Capital City SC,13,133,130,2026-12-13
+both_10,Carolina Core FC,10,38,35,2026-12-13
+both_10,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+both_10,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+both_10,Charlotte Independence Soccer Club,18,50,47,2026-12-13
+both_10,Chattanooga FC,12,98,95,2026-12-13
+both_10,Chicago FC United,15,89,86,2026-12-13
+both_10,Chula Vista FC,15,39,36,2026-12-13
+both_10,Cincinnati United Soccer Club,17,95,92,2026-12-13
+both_10,City SC - San Diego,16,27,25,2026-12-13
+both_10,City SC Southwest,14,119,116,2026-12-13
+both_10,Club Ohio,18,18,17,2026-12-13
+both_10,Connecticut United FC,13,128,125,2026-12-13
+both_10,Coppermine SC,14,36,33,2026-12-13
+both_10,Dallas Hornets,10,131,128,2026-12-13
+both_10,De Anza Force,12,31,28,2026-12-13
+both_10,Downtown United Soccer Club,16,101,98,2026-12-13
+both_10,FA Euro New York,15,122,119,2026-12-13
+both_10,FC Bay Area Surf,12,57,54,2026-12-13
+both_10,FC Cincinnati,14,70,67,2026-12-13
+both_10,FC DELCO,11,44,41,2026-12-13
+both_10,FC Dallas,8,22,20,2026-12-13
+both_10,FC Golden State Force,12,112,109,2026-12-13
+both_10,FC Greater Boston Bolts,11,111,108,2026-12-13
+both_10,FC Westchester,13,94,91,2026-12-13
+both_10,GFI Academy,12,91,88,2026-12-13
+both_10,Hoosier Premier,17,52,49,2026-12-13
+both_10,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+both_10,Houston Rangers,13,104,101,2026-12-13
+both_10,Huntsville City FC,11,93,90,2026-12-13
+both_10,IMG,10,123,120,2026-12-13
+both_10,IdeaSport SA,12,60,57,2026-12-13
+both_10,Indy Eleven,16,124,121,2026-12-13
+both_10,Inter Atlanta FC,17,40,37,2026-12-13
+both_10,Inter Miami CF,8,17,16,2026-12-13
+both_10,Intercontinental Football Academy of New England,12,21,19,2026-12-13
+both_10,Ironbound Soccer Club,14,107,104,2026-12-13
+both_10,Jacksonville FC,8,116,113,2026-12-13
+both_10,KSA,12,125,122,2026-12-13
+both_10,Keystone FC,16,118,115,2026-12-13
+both_10,LA Galaxy,18,15,14,2026-12-13
+both_10,LA Surf Soccer Club,18,86,83,2026-12-13
+both_10,Lamorinda Soccer Club,11,127,124,2026-12-13
+both_10,Lanier Soccer Association,10,69,66,2026-12-13
+both_10,Las Vegas Sports Academy,19,54,51,2026-12-13
+both_10,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+both_10,Los Angeles Football Club,13,74,71,2026-12-13
+both_10,Los Angeles Sports Club,17,33,30,2026-12-13
+both_10,Lou Fusz Athletic,10,87,84,2026-12-13
+both_10,Metropolitan Oval,12,72,69,2026-12-13
+both_10,Miami Futbol Academy Rush,12,16,15,2026-12-13
+both_10,Michigan Jaguars,16,77,74,2026-12-13
+both_10,Michigan Wolves,13,121,118,2026-12-13
+both_10,Midwest United FC,17,130,127,2026-12-13
+both_10,Modesto Ajax United,12,109,106,2026-12-13
+both_10,NEFC,15,46,43,2026-12-13
+both_10,Nashville United Soccer Academy (NUSA Next),12,90,87,2026-12-13
+both_10,New England Revolution,12,11,10,2026-12-13
+both_10,New York City FC,13,1,1,2026-12-13
+both_10,New York SC,15,43,40,2026-12-13
+both_10,Northern Virginia Alliance,16,14,13,2026-12-13
+both_10,One FC,13,42,39,2026-12-13
+both_10,Orlando City SC,8,5,5,2026-12-13
+both_10,Orlando City Soccer School South,9,103,100,2026-12-13
+both_10,PA Classics,14,75,72,2026-12-13
+both_10,Penn Rising XI,14,61,58,2026-12-13
+both_10,Philadelphia Union,12,7,7,2026-12-13
+both_10,Phoenix Rising FC,16,71,68,2026-12-13
+both_10,Players Development Academy,12,73,70,2026-12-13
+both_10,Queen City Mutiny FC,13,25,23,2026-12-13
+both_10,RSL Arizona,18,9,8,2026-12-13
+both_10,RSL Arizona Mesa,14,134,131,2026-12-13
+both_10,Real Futbol Academy,11,63,60,2026-12-13
+both_10,Real Salt Lake,15,13,12,2026-12-13
+both_10,Red Bull New York,13,3,3,2026-12-13
+both_10,SC Del Sol,13,85,82,2026-12-13
+both_10,SC Wave,14,20,18,2026-12-13
+both_10,SGA,13,66,63,2026-12-13
+both_10,Sacramento Republic FC,7,19,,2026-12-13
+both_10,Sacramento United,13,37,34,2026-12-13
+both_10,San Diego FC,15,41,38,2026-12-13
+both_10,San Francisco Glens SC,13,110,107,2026-12-13
+both_10,San Jose Earthquakes,4,8,,2026-12-13
+both_10,Santa Barbara Soccer Club,18,51,48,2026-12-13
+both_10,Seacoast United,11,88,85,2026-12-13
+both_10,Seminole United,8,113,110,2026-12-13
+both_10,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+both_10,SoCal Reds FC,18,45,42,2026-12-13
+both_10,Sockers FC Chicago,10,35,32,2026-12-13
+both_10,Sol SC Florida,9,32,29,2026-12-13
+both_10,South Florida Football Academy,13,53,50,2026-12-13
+both_10,Southern Soccer Academy,16,10,9,2026-12-13
+both_10,Sporting Athletic Club,16,28,26,2026-12-13
+both_10,Sporting City,13,59,56,2026-12-13
+both_10,Springfield SYC,14,23,21,2026-12-13
+both_10,St. Louis Scott Gallagher,9,64,61,2026-12-13
+both_10,Strikers FC,11,24,22,2026-12-13
+both_10,TSF Academy,15,92,89,2026-12-13
+both_10,Tampa Bay United,8,97,94,2026-12-13
+both_10,The Football Academy,15,6,6,2026-12-13
+both_10,The Island FC East,15,62,59,2026-12-13
+both_10,The Island FC West,15,47,44,2026-12-13
+both_10,The Town FC Academy,12,114,111,2026-12-13
+both_10,Total Futbol Academy,16,4,4,2026-12-13
+both_10,Triangle United Soccer Association,9,102,99,2026-12-13
+both_10,Tulsa Greenwood SC,13,84,81,2026-12-13
+both_10,Valeo Futbol Club,15,80,77,2026-12-13
+both_10,Vardar Soccer Club,17,79,76,2026-12-13
+both_10,Ventura County Fusion,14,129,126,2026-12-13
+both_10,Wake FC,15,49,46,2026-12-13
+both_10,West Florida Flames,12,105,102,2026-12-13
+both_10,Weston FC,15,48,45,2026-12-13
+both_10,Woodside Soccer Club Crush,12,106,103,2026-12-13
+massey_0.5,AC Grand Rapids,16,26,24,2026-12-13
+massey_0.5,AC River,14,113,110,2026-12-13
+massey_0.5,AFC Lightning,18,95,92,2026-12-13
+massey_0.5,ALBION SC Colorado,16,57,54,2026-12-13
+massey_0.5,ALBION SC Merced,12,84,81,2026-12-13
+massey_0.5,ALBION SC San Diego,17,116,113,2026-12-13
+massey_0.5,Achilles FC,12,119,116,2026-12-13
+massey_0.5,Albion SC Las Vegas,16,98,95,2026-12-13
+massey_0.5,Albion SC Los Angeles,13,76,73,2026-12-13
+massey_0.5,Alexandria SA,15,68,65,2026-12-13
+massey_0.5,Athletum FC Academy,13,55,52,2026-12-13
+massey_0.5,Atlanta United,13,2,2,2026-12-13
+massey_0.5,Atletico Santa Rosa,13,101,98,2026-12-13
+massey_0.5,Austin FC,6,27,,2026-12-13
+massey_0.5,Ballistic United,12,82,79,2026-12-13
+massey_0.5,Baltimore Armour,14,32,29,2026-12-13
+massey_0.5,Bavarian United SC,14,135,132,2026-12-13
+massey_0.5,Bayside FC,12,52,49,2026-12-13
+massey_0.5,Beachside of Connecticut,12,28,25,2026-12-13
+massey_0.5,Beadling SC,15,108,105,2026-12-13
+massey_0.5,Bethesda SC,11,81,78,2026-12-13
+massey_0.5,Blau Weiss Gottschee,16,66,63,2026-12-13
+massey_0.5,Capital City SC,13,133,130,2026-12-13
+massey_0.5,Carolina Core FC,10,37,34,2026-12-13
+massey_0.5,Cedar Stars Academy Bergen,12,63,60,2026-12-13
+massey_0.5,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+massey_0.5,Charlotte Independence Soccer Club,18,50,47,2026-12-13
+massey_0.5,Chattanooga FC,12,97,94,2026-12-13
+massey_0.5,Chicago FC United,15,89,86,2026-12-13
+massey_0.5,Chula Vista FC,15,39,36,2026-12-13
+massey_0.5,Cincinnati United Soccer Club,17,96,93,2026-12-13
+massey_0.5,City SC - San Diego,16,29,26,2026-12-13
+massey_0.5,City SC Southwest,14,118,115,2026-12-13
+massey_0.5,Club Ohio,18,19,17,2026-12-13
+massey_0.5,Connecticut United FC,13,127,124,2026-12-13
+massey_0.5,Coppermine SC,14,36,33,2026-12-13
+massey_0.5,Dallas Hornets,10,131,128,2026-12-13
+massey_0.5,De Anza Force,12,33,30,2026-12-13
+massey_0.5,Downtown United Soccer Club,16,100,97,2026-12-13
+massey_0.5,FA Euro New York,15,120,117,2026-12-13
+massey_0.5,FC Bay Area Surf,12,54,51,2026-12-13
+massey_0.5,FC Cincinnati,14,70,67,2026-12-13
+massey_0.5,FC DELCO,11,44,41,2026-12-13
+massey_0.5,FC Dallas,8,20,18,2026-12-13
+massey_0.5,FC Golden State Force,12,111,108,2026-12-13
+massey_0.5,FC Greater Boston Bolts,11,109,106,2026-12-13
+massey_0.5,FC Westchester,13,93,90,2026-12-13
+massey_0.5,GFI Academy,12,91,88,2026-12-13
+massey_0.5,Hoosier Premier,17,56,53,2026-12-13
+massey_0.5,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+massey_0.5,Houston Rangers,13,103,100,2026-12-13
+massey_0.5,Huntsville City FC,11,94,91,2026-12-13
+massey_0.5,IMG,10,124,121,2026-12-13
+massey_0.5,IdeaSport SA,12,61,58,2026-12-13
+massey_0.5,Indy Eleven,16,123,120,2026-12-13
+massey_0.5,Inter Atlanta FC,17,41,38,2026-12-13
+massey_0.5,Inter Miami CF,8,14,13,2026-12-13
+massey_0.5,Intercontinental Football Academy of New England,12,21,19,2026-12-13
+massey_0.5,Ironbound Soccer Club,14,105,102,2026-12-13
+massey_0.5,Jacksonville FC,8,121,118,2026-12-13
+massey_0.5,KSA,12,125,122,2026-12-13
+massey_0.5,Keystone FC,16,117,114,2026-12-13
+massey_0.5,LA Galaxy,18,18,16,2026-12-13
+massey_0.5,LA Surf Soccer Club,18,86,83,2026-12-13
+massey_0.5,Lamorinda Soccer Club,11,128,125,2026-12-13
+massey_0.5,Lanier Soccer Association,10,69,66,2026-12-13
+massey_0.5,Las Vegas Sports Academy,19,58,55,2026-12-13
+massey_0.5,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+massey_0.5,Los Angeles Football Club,13,74,71,2026-12-13
+massey_0.5,Los Angeles Sports Club,17,35,32,2026-12-13
+massey_0.5,Lou Fusz Athletic,10,88,85,2026-12-13
+massey_0.5,Metropolitan Oval,12,71,68,2026-12-13
+massey_0.5,Miami Futbol Academy Rush,12,15,14,2026-12-13
+massey_0.5,Michigan Jaguars,16,77,74,2026-12-13
+massey_0.5,Michigan Wolves,13,122,119,2026-12-13
+massey_0.5,Midwest United FC,17,129,126,2026-12-13
+massey_0.5,Modesto Ajax United,12,110,107,2026-12-13
+massey_0.5,NEFC,15,46,43,2026-12-13
+massey_0.5,Nashville United Soccer Academy (NUSA Next),12,90,87,2026-12-13
+massey_0.5,New England Revolution,12,11,10,2026-12-13
+massey_0.5,New York City FC,13,1,1,2026-12-13
+massey_0.5,New York SC,15,43,40,2026-12-13
+massey_0.5,Northern Virginia Alliance,16,16,15,2026-12-13
+massey_0.5,One FC,13,42,39,2026-12-13
+massey_0.5,Orlando City SC,8,5,4,2026-12-13
+massey_0.5,Orlando City Soccer School South,9,104,101,2026-12-13
+massey_0.5,PA Classics,14,75,72,2026-12-13
+massey_0.5,Penn Rising XI,14,60,57,2026-12-13
+massey_0.5,Philadelphia Union,12,7,6,2026-12-13
+massey_0.5,Phoenix Rising FC,16,73,70,2026-12-13
+massey_0.5,Players Development Academy,12,72,69,2026-12-13
+massey_0.5,Queen City Mutiny FC,13,25,23,2026-12-13
+massey_0.5,RSL Arizona,18,9,8,2026-12-13
+massey_0.5,RSL Arizona Mesa,14,134,131,2026-12-13
+massey_0.5,Real Futbol Academy,11,64,61,2026-12-13
+massey_0.5,Real Salt Lake,15,13,12,2026-12-13
+massey_0.5,Red Bull New York,13,4,3,2026-12-13
+massey_0.5,SC Del Sol,13,85,82,2026-12-13
+massey_0.5,SC Wave,14,22,20,2026-12-13
+massey_0.5,SGA,13,67,64,2026-12-13
+massey_0.5,Sacramento Republic FC,7,17,,2026-12-13
+massey_0.5,Sacramento United,13,38,35,2026-12-13
+massey_0.5,San Diego FC,15,40,37,2026-12-13
+massey_0.5,San Francisco Glens SC,13,112,109,2026-12-13
+massey_0.5,San Jose Earthquakes,4,3,,2026-12-13
+massey_0.5,Santa Barbara Soccer Club,18,53,50,2026-12-13
+massey_0.5,Seacoast United,11,87,84,2026-12-13
+massey_0.5,Seminole United,8,115,112,2026-12-13
+massey_0.5,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+massey_0.5,SoCal Reds FC,18,49,46,2026-12-13
+massey_0.5,Sockers FC Chicago,10,34,31,2026-12-13
+massey_0.5,Sol SC Florida,9,31,28,2026-12-13
+massey_0.5,South Florida Football Academy,13,51,48,2026-12-13
+massey_0.5,Southern Soccer Academy,16,10,9,2026-12-13
+massey_0.5,Sporting Athletic Club,16,30,27,2026-12-13
+massey_0.5,Sporting City,13,59,56,2026-12-13
+massey_0.5,Springfield SYC,14,24,22,2026-12-13
+massey_0.5,St. Louis Scott Gallagher,9,65,62,2026-12-13
+massey_0.5,Strikers FC,11,23,21,2026-12-13
+massey_0.5,TSF Academy,15,92,89,2026-12-13
+massey_0.5,Tampa Bay United,8,99,96,2026-12-13
+massey_0.5,The Football Academy,15,8,7,2026-12-13
+massey_0.5,The Island FC East,15,62,59,2026-12-13
+massey_0.5,The Island FC West,15,45,42,2026-12-13
+massey_0.5,The Town FC Academy,12,114,111,2026-12-13
+massey_0.5,Total Futbol Academy,16,6,5,2026-12-13
+massey_0.5,Triangle United Soccer Association,9,102,99,2026-12-13
+massey_0.5,Tulsa Greenwood SC,13,83,80,2026-12-13
+massey_0.5,Valeo Futbol Club,15,79,76,2026-12-13
+massey_0.5,Vardar Soccer Club,17,80,77,2026-12-13
+massey_0.5,Ventura County Fusion,14,130,127,2026-12-13
+massey_0.5,Wake FC,15,47,44,2026-12-13
+massey_0.5,West Florida Flames,12,106,103,2026-12-13
+massey_0.5,Weston FC,15,48,45,2026-12-13
+massey_0.5,Woodside Soccer Club Crush,12,107,104,2026-12-13
+bt_0.5,AC Grand Rapids,16,26,24,2026-12-13
+bt_0.5,AC River,14,113,110,2026-12-13
+bt_0.5,AFC Lightning,18,95,92,2026-12-13
+bt_0.5,ALBION SC Colorado,16,56,53,2026-12-13
+bt_0.5,ALBION SC Merced,12,84,81,2026-12-13
+bt_0.5,ALBION SC San Diego,17,116,113,2026-12-13
+bt_0.5,Achilles FC,12,120,117,2026-12-13
+bt_0.5,Albion SC Las Vegas,16,98,95,2026-12-13
+bt_0.5,Albion SC Los Angeles,13,76,73,2026-12-13
+bt_0.5,Alexandria SA,15,68,65,2026-12-13
+bt_0.5,Athletum FC Academy,13,53,50,2026-12-13
+bt_0.5,Atlanta United,13,2,2,2026-12-13
+bt_0.5,Atletico Santa Rosa,13,100,97,2026-12-13
+bt_0.5,Austin FC,6,27,,2026-12-13
+bt_0.5,Ballistic United,12,82,79,2026-12-13
+bt_0.5,Baltimore Armour,14,32,29,2026-12-13
+bt_0.5,Bavarian United SC,14,135,132,2026-12-13
+bt_0.5,Bayside FC,12,57,54,2026-12-13
+bt_0.5,Beachside of Connecticut,12,30,27,2026-12-13
+bt_0.5,Beadling SC,15,108,105,2026-12-13
+bt_0.5,Bethesda SC,11,81,78,2026-12-13
+bt_0.5,Blau Weiss Gottschee,16,66,63,2026-12-13
+bt_0.5,Capital City SC,13,133,130,2026-12-13
+bt_0.5,Carolina Core FC,10,37,34,2026-12-13
+bt_0.5,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+bt_0.5,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+bt_0.5,Charlotte Independence Soccer Club,18,50,47,2026-12-13
+bt_0.5,Chattanooga FC,12,97,94,2026-12-13
+bt_0.5,Chicago FC United,15,89,86,2026-12-13
+bt_0.5,Chula Vista FC,15,39,36,2026-12-13
+bt_0.5,Cincinnati United Soccer Club,17,96,93,2026-12-13
+bt_0.5,City SC - San Diego,16,28,25,2026-12-13
+bt_0.5,City SC Southwest,14,118,115,2026-12-13
+bt_0.5,Club Ohio,18,19,17,2026-12-13
+bt_0.5,Connecticut United FC,13,128,125,2026-12-13
+bt_0.5,Coppermine SC,14,36,33,2026-12-13
+bt_0.5,Dallas Hornets,10,131,128,2026-12-13
+bt_0.5,De Anza Force,12,33,30,2026-12-13
+bt_0.5,Downtown United Soccer Club,16,101,98,2026-12-13
+bt_0.5,FA Euro New York,15,121,118,2026-12-13
+bt_0.5,FC Bay Area Surf,12,52,49,2026-12-13
+bt_0.5,FC Cincinnati,14,70,67,2026-12-13
+bt_0.5,FC DELCO,11,43,40,2026-12-13
+bt_0.5,FC Dallas,8,20,18,2026-12-13
+bt_0.5,FC Golden State Force,12,111,108,2026-12-13
+bt_0.5,FC Greater Boston Bolts,11,110,107,2026-12-13
+bt_0.5,FC Westchester,13,94,91,2026-12-13
+bt_0.5,GFI Academy,12,91,88,2026-12-13
+bt_0.5,Hoosier Premier,17,54,51,2026-12-13
+bt_0.5,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+bt_0.5,Houston Rangers,13,103,100,2026-12-13
+bt_0.5,Huntsville City FC,11,93,90,2026-12-13
+bt_0.5,IMG,10,124,121,2026-12-13
+bt_0.5,IdeaSport SA,12,61,58,2026-12-13
+bt_0.5,Indy Eleven,16,123,120,2026-12-13
+bt_0.5,Inter Atlanta FC,17,42,39,2026-12-13
+bt_0.5,Inter Miami CF,8,14,13,2026-12-13
+bt_0.5,Intercontinental Football Academy of New England,12,21,19,2026-12-13
+bt_0.5,Ironbound Soccer Club,14,106,103,2026-12-13
+bt_0.5,Jacksonville FC,8,119,116,2026-12-13
+bt_0.5,KSA,12,125,122,2026-12-13
+bt_0.5,Keystone FC,16,117,114,2026-12-13
+bt_0.5,LA Galaxy,18,18,16,2026-12-13
+bt_0.5,LA Surf Soccer Club,18,85,82,2026-12-13
+bt_0.5,Lamorinda Soccer Club,11,127,124,2026-12-13
+bt_0.5,Lanier Soccer Association,10,69,66,2026-12-13
+bt_0.5,Las Vegas Sports Academy,19,58,55,2026-12-13
+bt_0.5,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+bt_0.5,Los Angeles Football Club,13,73,70,2026-12-13
+bt_0.5,Los Angeles Sports Club,17,35,32,2026-12-13
+bt_0.5,Lou Fusz Athletic,10,87,84,2026-12-13
+bt_0.5,Metropolitan Oval,12,72,69,2026-12-13
+bt_0.5,Miami Futbol Academy Rush,12,15,14,2026-12-13
+bt_0.5,Michigan Jaguars,16,77,74,2026-12-13
+bt_0.5,Michigan Wolves,13,122,119,2026-12-13
+bt_0.5,Midwest United FC,17,129,126,2026-12-13
+bt_0.5,Modesto Ajax United,12,109,106,2026-12-13
+bt_0.5,NEFC,15,49,46,2026-12-13
+bt_0.5,Nashville United Soccer Academy (NUSA Next),12,90,87,2026-12-13
+bt_0.5,New England Revolution,12,11,10,2026-12-13
+bt_0.5,New York City FC,13,1,1,2026-12-13
+bt_0.5,New York SC,15,44,41,2026-12-13
+bt_0.5,Northern Virginia Alliance,16,16,15,2026-12-13
+bt_0.5,One FC,13,41,38,2026-12-13
+bt_0.5,Orlando City SC,8,5,4,2026-12-13
+bt_0.5,Orlando City Soccer School South,9,104,101,2026-12-13
+bt_0.5,PA Classics,14,75,72,2026-12-13
+bt_0.5,Penn Rising XI,14,60,57,2026-12-13
+bt_0.5,Philadelphia Union,12,7,6,2026-12-13
+bt_0.5,Phoenix Rising FC,16,74,71,2026-12-13
+bt_0.5,Players Development Academy,12,71,68,2026-12-13
+bt_0.5,Queen City Mutiny FC,13,25,23,2026-12-13
+bt_0.5,RSL Arizona,18,9,8,2026-12-13
+bt_0.5,RSL Arizona Mesa,14,134,131,2026-12-13
+bt_0.5,Real Futbol Academy,11,62,59,2026-12-13
+bt_0.5,Real Salt Lake,15,13,12,2026-12-13
+bt_0.5,Red Bull New York,13,4,3,2026-12-13
+bt_0.5,SC Del Sol,13,86,83,2026-12-13
+bt_0.5,SC Wave,14,22,20,2026-12-13
+bt_0.5,SGA,13,67,64,2026-12-13
+bt_0.5,Sacramento Republic FC,7,17,,2026-12-13
+bt_0.5,Sacramento United,13,38,35,2026-12-13
+bt_0.5,San Diego FC,15,40,37,2026-12-13
+bt_0.5,San Francisco Glens SC,13,112,109,2026-12-13
+bt_0.5,San Jose Earthquakes,4,3,,2026-12-13
+bt_0.5,Santa Barbara Soccer Club,18,55,52,2026-12-13
+bt_0.5,Seacoast United,11,88,85,2026-12-13
+bt_0.5,Seminole United,8,115,112,2026-12-13
+bt_0.5,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+bt_0.5,SoCal Reds FC,18,48,45,2026-12-13
+bt_0.5,Sockers FC Chicago,10,34,31,2026-12-13
+bt_0.5,Sol SC Florida,9,31,28,2026-12-13
+bt_0.5,South Florida Football Academy,13,51,48,2026-12-13
+bt_0.5,Southern Soccer Academy,16,10,9,2026-12-13
+bt_0.5,Sporting Athletic Club,16,29,26,2026-12-13
+bt_0.5,Sporting City,13,59,56,2026-12-13
+bt_0.5,Springfield SYC,14,24,22,2026-12-13
+bt_0.5,St. Louis Scott Gallagher,9,64,61,2026-12-13
+bt_0.5,Strikers FC,11,23,21,2026-12-13
+bt_0.5,TSF Academy,15,92,89,2026-12-13
+bt_0.5,Tampa Bay United,8,99,96,2026-12-13
+bt_0.5,The Football Academy,15,8,7,2026-12-13
+bt_0.5,The Island FC East,15,63,60,2026-12-13
+bt_0.5,The Island FC West,15,46,43,2026-12-13
+bt_0.5,The Town FC Academy,12,114,111,2026-12-13
+bt_0.5,Total Futbol Academy,16,6,5,2026-12-13
+bt_0.5,Triangle United Soccer Association,9,102,99,2026-12-13
+bt_0.5,Tulsa Greenwood SC,13,83,80,2026-12-13
+bt_0.5,Valeo Futbol Club,15,79,76,2026-12-13
+bt_0.5,Vardar Soccer Club,17,80,77,2026-12-13
+bt_0.5,Ventura County Fusion,14,130,127,2026-12-13
+bt_0.5,Wake FC,15,45,42,2026-12-13
+bt_0.5,West Florida Flames,12,105,102,2026-12-13
+bt_0.5,Weston FC,15,47,44,2026-12-13
+bt_0.5,Woodside Soccer Club Crush,12,107,104,2026-12-13
+massey_2,AC Grand Rapids,16,26,24,2026-12-13
+massey_2,AC River,14,114,111,2026-12-13
+massey_2,AFC Lightning,18,95,92,2026-12-13
+massey_2,ALBION SC Colorado,16,56,53,2026-12-13
+massey_2,ALBION SC Merced,12,82,79,2026-12-13
+massey_2,ALBION SC San Diego,17,116,113,2026-12-13
+massey_2,Achilles FC,12,121,118,2026-12-13
+massey_2,Albion SC Las Vegas,16,98,95,2026-12-13
+massey_2,Albion SC Los Angeles,13,75,72,2026-12-13
+massey_2,Alexandria SA,15,68,65,2026-12-13
+massey_2,Athletum FC Academy,13,57,54,2026-12-13
+massey_2,Atlanta United,13,2,2,2026-12-13
+massey_2,Atletico Santa Rosa,13,97,94,2026-12-13
+massey_2,Austin FC,6,27,,2026-12-13
+massey_2,Ballistic United,12,81,78,2026-12-13
+massey_2,Baltimore Armour,14,35,32,2026-12-13
+massey_2,Bavarian United SC,14,135,132,2026-12-13
+massey_2,Bayside FC,12,60,57,2026-12-13
+massey_2,Beachside of Connecticut,12,34,31,2026-12-13
+massey_2,Beadling SC,15,108,105,2026-12-13
+massey_2,Bethesda SC,11,84,81,2026-12-13
+massey_2,Blau Weiss Gottschee,16,67,64,2026-12-13
+massey_2,Capital City SC,13,133,130,2026-12-13
+massey_2,Carolina Core FC,10,38,35,2026-12-13
+massey_2,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+massey_2,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+massey_2,Charlotte Independence Soccer Club,18,49,46,2026-12-13
+massey_2,Chattanooga FC,12,100,97,2026-12-13
+massey_2,Chicago FC United,15,88,85,2026-12-13
+massey_2,Chula Vista FC,15,39,36,2026-12-13
+massey_2,Cincinnati United Soccer Club,17,93,90,2026-12-13
+massey_2,City SC - San Diego,16,28,25,2026-12-13
+massey_2,City SC Southwest,14,118,115,2026-12-13
+massey_2,Club Ohio,18,19,17,2026-12-13
+massey_2,Connecticut United FC,13,130,127,2026-12-13
+massey_2,Coppermine SC,14,36,33,2026-12-13
+massey_2,Dallas Hornets,10,131,128,2026-12-13
+massey_2,De Anza Force,12,30,27,2026-12-13
+massey_2,Downtown United Soccer Club,16,101,98,2026-12-13
+massey_2,FA Euro New York,15,123,120,2026-12-13
+massey_2,FC Bay Area Surf,12,53,50,2026-12-13
+massey_2,FC Cincinnati,14,69,66,2026-12-13
+massey_2,FC DELCO,11,43,40,2026-12-13
+massey_2,FC Dallas,8,20,18,2026-12-13
+massey_2,FC Golden State Force,12,111,108,2026-12-13
+massey_2,FC Greater Boston Bolts,11,112,109,2026-12-13
+massey_2,FC Westchester,13,96,93,2026-12-13
+massey_2,GFI Academy,12,90,87,2026-12-13
+massey_2,Hoosier Premier,17,50,47,2026-12-13
+massey_2,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+massey_2,Houston Rangers,13,103,100,2026-12-13
+massey_2,Huntsville City FC,11,94,91,2026-12-13
+massey_2,IMG,10,124,121,2026-12-13
+massey_2,IdeaSport SA,12,59,56,2026-12-13
+massey_2,Indy Eleven,16,122,119,2026-12-13
+massey_2,Inter Atlanta FC,17,41,38,2026-12-13
+massey_2,Inter Miami CF,8,14,13,2026-12-13
+massey_2,Intercontinental Football Academy of New England,12,23,21,2026-12-13
+massey_2,Ironbound Soccer Club,14,107,104,2026-12-13
+massey_2,Jacksonville FC,8,119,116,2026-12-13
+massey_2,KSA,12,125,122,2026-12-13
+massey_2,Keystone FC,16,117,114,2026-12-13
+massey_2,LA Galaxy,18,17,16,2026-12-13
+massey_2,LA Surf Soccer Club,18,86,83,2026-12-13
+massey_2,Lamorinda Soccer Club,11,127,124,2026-12-13
+massey_2,Lanier Soccer Association,10,70,67,2026-12-13
+massey_2,Las Vegas Sports Academy,19,54,51,2026-12-13
+massey_2,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+massey_2,Los Angeles Football Club,13,74,71,2026-12-13
+massey_2,Los Angeles Sports Club,17,33,30,2026-12-13
+massey_2,Lou Fusz Athletic,10,87,84,2026-12-13
+massey_2,Metropolitan Oval,12,72,69,2026-12-13
+massey_2,Miami Futbol Academy Rush,12,16,15,2026-12-13
+massey_2,Michigan Jaguars,16,76,73,2026-12-13
+massey_2,Michigan Wolves,13,120,117,2026-12-13
+massey_2,Midwest United FC,17,128,125,2026-12-13
+massey_2,Modesto Ajax United,12,109,106,2026-12-13
+massey_2,NEFC,15,47,44,2026-12-13
+massey_2,Nashville United Soccer Academy (NUSA Next),12,91,88,2026-12-13
+massey_2,New England Revolution,12,11,10,2026-12-13
+massey_2,New York City FC,13,1,1,2026-12-13
+massey_2,New York SC,15,44,41,2026-12-13
+massey_2,Northern Virginia Alliance,16,15,14,2026-12-13
+massey_2,One FC,13,42,39,2026-12-13
+massey_2,Orlando City SC,8,6,5,2026-12-13
+massey_2,Orlando City Soccer School South,9,104,101,2026-12-13
+massey_2,PA Classics,14,77,74,2026-12-13
+massey_2,Penn Rising XI,14,61,58,2026-12-13
+massey_2,Philadelphia Union,12,7,6,2026-12-13
+massey_2,Phoenix Rising FC,16,71,68,2026-12-13
+massey_2,Players Development Academy,12,73,70,2026-12-13
+massey_2,Queen City Mutiny FC,13,25,23,2026-12-13
+massey_2,RSL Arizona,18,9,8,2026-12-13
+massey_2,RSL Arizona Mesa,14,134,131,2026-12-13
+massey_2,Real Futbol Academy,11,63,60,2026-12-13
+massey_2,Real Salt Lake,15,13,12,2026-12-13
+massey_2,Red Bull New York,13,3,3,2026-12-13
+massey_2,SC Del Sol,13,85,82,2026-12-13
+massey_2,SC Wave,14,21,19,2026-12-13
+massey_2,SGA,13,66,63,2026-12-13
+massey_2,Sacramento Republic FC,7,18,,2026-12-13
+massey_2,Sacramento United,13,37,34,2026-12-13
+massey_2,San Diego FC,15,40,37,2026-12-13
+massey_2,San Francisco Glens SC,13,110,107,2026-12-13
+massey_2,San Jose Earthquakes,4,4,,2026-12-13
+massey_2,Santa Barbara Soccer Club,18,55,52,2026-12-13
+massey_2,Seacoast United,11,89,86,2026-12-13
+massey_2,Seminole United,8,115,112,2026-12-13
+massey_2,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+massey_2,SoCal Reds FC,18,45,42,2026-12-13
+massey_2,Sockers FC Chicago,10,32,29,2026-12-13
+massey_2,Sol SC Florida,9,31,28,2026-12-13
+massey_2,South Florida Football Academy,13,52,49,2026-12-13
+massey_2,Southern Soccer Academy,16,10,9,2026-12-13
+massey_2,Sporting Athletic Club,16,29,26,2026-12-13
+massey_2,Sporting City,13,58,55,2026-12-13
+massey_2,Springfield SYC,14,24,22,2026-12-13
+massey_2,St. Louis Scott Gallagher,9,62,59,2026-12-13
+massey_2,Strikers FC,11,22,20,2026-12-13
+massey_2,TSF Academy,15,92,89,2026-12-13
+massey_2,Tampa Bay United,8,99,96,2026-12-13
+massey_2,The Football Academy,15,8,7,2026-12-13
+massey_2,The Island FC East,15,64,61,2026-12-13
+massey_2,The Island FC West,15,51,48,2026-12-13
+massey_2,The Town FC Academy,12,113,110,2026-12-13
+massey_2,Total Futbol Academy,16,5,4,2026-12-13
+massey_2,Triangle United Soccer Association,9,102,99,2026-12-13
+massey_2,Tulsa Greenwood SC,13,83,80,2026-12-13
+massey_2,Valeo Futbol Club,15,80,77,2026-12-13
+massey_2,Vardar Soccer Club,17,79,76,2026-12-13
+massey_2,Ventura County Fusion,14,129,126,2026-12-13
+massey_2,Wake FC,15,48,45,2026-12-13
+massey_2,West Florida Flames,12,106,103,2026-12-13
+massey_2,Weston FC,15,46,43,2026-12-13
+massey_2,Woodside Soccer Club Crush,12,105,102,2026-12-13
+bt_2,AC Grand Rapids,16,26,24,2026-12-13
+bt_2,AC River,14,114,111,2026-12-13
+bt_2,AFC Lightning,18,96,93,2026-12-13
+bt_2,ALBION SC Colorado,16,55,52,2026-12-13
+bt_2,ALBION SC Merced,12,82,79,2026-12-13
+bt_2,ALBION SC San Diego,17,116,113,2026-12-13
+bt_2,Achilles FC,12,119,116,2026-12-13
+bt_2,Albion SC Las Vegas,16,100,97,2026-12-13
+bt_2,Albion SC Los Angeles,13,75,72,2026-12-13
+bt_2,Alexandria SA,15,68,65,2026-12-13
+bt_2,Athletum FC Academy,13,56,53,2026-12-13
+bt_2,Atlanta United,13,2,2,2026-12-13
+bt_2,Atletico Santa Rosa,13,98,95,2026-12-13
+bt_2,Austin FC,6,27,,2026-12-13
+bt_2,Ballistic United,12,81,78,2026-12-13
+bt_2,Baltimore Armour,14,35,32,2026-12-13
+bt_2,Bavarian United SC,14,135,132,2026-12-13
+bt_2,Bayside FC,12,59,56,2026-12-13
+bt_2,Beachside of Connecticut,12,31,28,2026-12-13
+bt_2,Beadling SC,15,108,105,2026-12-13
+bt_2,Bethesda SC,11,83,80,2026-12-13
+bt_2,Blau Weiss Gottschee,16,67,64,2026-12-13
+bt_2,Capital City SC,13,133,130,2026-12-13
+bt_2,Carolina Core FC,10,38,35,2026-12-13
+bt_2,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+bt_2,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+bt_2,Charlotte Independence Soccer Club,18,49,46,2026-12-13
+bt_2,Chattanooga FC,12,97,94,2026-12-13
+bt_2,Chicago FC United,15,88,85,2026-12-13
+bt_2,Chula Vista FC,15,39,36,2026-12-13
+bt_2,Cincinnati United Soccer Club,17,93,90,2026-12-13
+bt_2,City SC - San Diego,16,28,25,2026-12-13
+bt_2,City SC Southwest,14,118,115,2026-12-13
+bt_2,Club Ohio,18,19,17,2026-12-13
+bt_2,Connecticut United FC,13,130,127,2026-12-13
+bt_2,Coppermine SC,14,36,33,2026-12-13
+bt_2,Dallas Hornets,10,131,128,2026-12-13
+bt_2,De Anza Force,12,30,27,2026-12-13
+bt_2,Downtown United Soccer Club,16,101,98,2026-12-13
+bt_2,FA Euro New York,15,122,119,2026-12-13
+bt_2,FC Bay Area Surf,12,57,54,2026-12-13
+bt_2,FC Cincinnati,14,69,66,2026-12-13
+bt_2,FC DELCO,11,44,41,2026-12-13
+bt_2,FC Dallas,8,20,18,2026-12-13
+bt_2,FC Golden State Force,12,112,109,2026-12-13
+bt_2,FC Greater Boston Bolts,11,111,108,2026-12-13
+bt_2,FC Westchester,13,95,92,2026-12-13
+bt_2,GFI Academy,12,90,87,2026-12-13
+bt_2,Hoosier Premier,17,51,48,2026-12-13
+bt_2,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+bt_2,Houston Rangers,13,103,100,2026-12-13
+bt_2,Huntsville City FC,11,94,91,2026-12-13
+bt_2,IMG,10,124,121,2026-12-13
+bt_2,IdeaSport SA,12,60,57,2026-12-13
+bt_2,Indy Eleven,16,123,120,2026-12-13
+bt_2,Inter Atlanta FC,17,40,37,2026-12-13
+bt_2,Inter Miami CF,8,15,14,2026-12-13
+bt_2,Intercontinental Football Academy of New England,12,22,20,2026-12-13
+bt_2,Ironbound Soccer Club,14,107,104,2026-12-13
+bt_2,Jacksonville FC,8,120,117,2026-12-13
+bt_2,KSA,12,125,122,2026-12-13
+bt_2,Keystone FC,16,117,114,2026-12-13
+bt_2,LA Galaxy,18,17,16,2026-12-13
+bt_2,LA Surf Soccer Club,18,87,84,2026-12-13
+bt_2,Lamorinda Soccer Club,11,127,124,2026-12-13
+bt_2,Lanier Soccer Association,10,70,67,2026-12-13
+bt_2,Las Vegas Sports Academy,19,53,50,2026-12-13
+bt_2,Los Angeles Bulls Soccer Club,16,78,75,2026-12-13
+bt_2,Los Angeles Football Club,13,74,71,2026-12-13
+bt_2,Los Angeles Sports Club,17,34,31,2026-12-13
+bt_2,Lou Fusz Athletic,10,86,83,2026-12-13
+bt_2,Metropolitan Oval,12,71,68,2026-12-13
+bt_2,Miami Futbol Academy Rush,12,16,15,2026-12-13
+bt_2,Michigan Jaguars,16,76,73,2026-12-13
+bt_2,Michigan Wolves,13,121,118,2026-12-13
+bt_2,Midwest United FC,17,128,125,2026-12-13
+bt_2,Modesto Ajax United,12,109,106,2026-12-13
+bt_2,NEFC,15,45,42,2026-12-13
+bt_2,Nashville United Soccer Academy (NUSA Next),12,91,88,2026-12-13
+bt_2,New England Revolution,12,11,10,2026-12-13
+bt_2,New York City FC,13,1,1,2026-12-13
+bt_2,New York SC,15,43,40,2026-12-13
+bt_2,Northern Virginia Alliance,16,14,13,2026-12-13
+bt_2,One FC,13,42,39,2026-12-13
+bt_2,Orlando City SC,8,5,4,2026-12-13
+bt_2,Orlando City Soccer School South,9,104,101,2026-12-13
+bt_2,PA Classics,14,77,74,2026-12-13
+bt_2,Penn Rising XI,14,61,58,2026-12-13
+bt_2,Philadelphia Union,12,7,6,2026-12-13
+bt_2,Phoenix Rising FC,16,72,69,2026-12-13
+bt_2,Players Development Academy,12,73,70,2026-12-13
+bt_2,Queen City Mutiny FC,13,25,23,2026-12-13
+bt_2,RSL Arizona,18,9,8,2026-12-13
+bt_2,RSL Arizona Mesa,14,134,131,2026-12-13
+bt_2,Real Futbol Academy,11,64,61,2026-12-13
+bt_2,Real Salt Lake,15,13,12,2026-12-13
+bt_2,Red Bull New York,13,4,3,2026-12-13
+bt_2,SC Del Sol,13,85,82,2026-12-13
+bt_2,SC Wave,14,21,19,2026-12-13
+bt_2,SGA,13,66,63,2026-12-13
+bt_2,Sacramento Republic FC,7,18,,2026-12-13
+bt_2,Sacramento United,13,37,34,2026-12-13
+bt_2,San Diego FC,15,41,38,2026-12-13
+bt_2,San Francisco Glens SC,13,110,107,2026-12-13
+bt_2,San Jose Earthquakes,4,3,,2026-12-13
+bt_2,Santa Barbara Soccer Club,18,54,51,2026-12-13
+bt_2,Seacoast United,11,89,86,2026-12-13
+bt_2,Seminole United,8,115,112,2026-12-13
+bt_2,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+bt_2,SoCal Reds FC,18,46,43,2026-12-13
+bt_2,Sockers FC Chicago,10,33,30,2026-12-13
+bt_2,Sol SC Florida,9,32,29,2026-12-13
+bt_2,South Florida Football Academy,13,52,49,2026-12-13
+bt_2,Southern Soccer Academy,16,10,9,2026-12-13
+bt_2,Sporting Athletic Club,16,29,26,2026-12-13
+bt_2,Sporting City,13,58,55,2026-12-13
+bt_2,Springfield SYC,14,24,22,2026-12-13
+bt_2,St. Louis Scott Gallagher,9,62,59,2026-12-13
+bt_2,Strikers FC,11,23,21,2026-12-13
+bt_2,TSF Academy,15,92,89,2026-12-13
+bt_2,Tampa Bay United,8,99,96,2026-12-13
+bt_2,The Football Academy,15,8,7,2026-12-13
+bt_2,The Island FC East,15,63,60,2026-12-13
+bt_2,The Island FC West,15,47,44,2026-12-13
+bt_2,The Town FC Academy,12,113,110,2026-12-13
+bt_2,Total Futbol Academy,16,6,5,2026-12-13
+bt_2,Triangle United Soccer Association,9,102,99,2026-12-13
+bt_2,Tulsa Greenwood SC,13,84,81,2026-12-13
+bt_2,Valeo Futbol Club,15,80,77,2026-12-13
+bt_2,Vardar Soccer Club,17,79,76,2026-12-13
+bt_2,Ventura County Fusion,14,129,126,2026-12-13
+bt_2,Wake FC,15,50,47,2026-12-13
+bt_2,West Florida Flames,12,106,103,2026-12-13
+bt_2,Weston FC,15,48,45,2026-12-13
+bt_2,Woodside Soccer Club Crush,12,105,102,2026-12-13
+massey_4,AC Grand Rapids,16,26,24,2026-12-13
+massey_4,AC River,14,113,110,2026-12-13
+massey_4,AFC Lightning,18,96,93,2026-12-13
+massey_4,ALBION SC Colorado,16,53,50,2026-12-13
+massey_4,ALBION SC Merced,12,82,79,2026-12-13
+massey_4,ALBION SC San Diego,17,116,113,2026-12-13
+massey_4,Achilles FC,12,121,118,2026-12-13
+massey_4,Albion SC Las Vegas,16,98,95,2026-12-13
+massey_4,Albion SC Los Angeles,13,75,72,2026-12-13
+massey_4,Alexandria SA,15,68,65,2026-12-13
+massey_4,Athletum FC Academy,13,55,52,2026-12-13
+massey_4,Atlanta United,13,2,2,2026-12-13
+massey_4,Atletico Santa Rosa,13,93,90,2026-12-13
+massey_4,Austin FC,6,27,,2026-12-13
+massey_4,Ballistic United,12,80,77,2026-12-13
+massey_4,Baltimore Armour,14,34,31,2026-12-13
+massey_4,Bavarian United SC,14,135,132,2026-12-13
+massey_4,Bayside FC,12,60,57,2026-12-13
+massey_4,Beachside of Connecticut,12,36,33,2026-12-13
+massey_4,Beadling SC,15,109,106,2026-12-13
+massey_4,Bethesda SC,11,88,85,2026-12-13
+massey_4,Blau Weiss Gottschee,16,69,66,2026-12-13
+massey_4,Capital City SC,13,133,130,2026-12-13
+massey_4,Carolina Core FC,10,39,36,2026-12-13
+massey_4,Cedar Stars Academy Bergen,12,67,64,2026-12-13
+massey_4,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+massey_4,Charlotte Independence Soccer Club,18,51,48,2026-12-13
+massey_4,Chattanooga FC,12,99,96,2026-12-13
+massey_4,Chicago FC United,15,85,82,2026-12-13
+massey_4,Chula Vista FC,15,38,35,2026-12-13
+massey_4,Cincinnati United Soccer Club,17,92,89,2026-12-13
+massey_4,City SC - San Diego,16,28,25,2026-12-13
+massey_4,City SC Southwest,14,120,117,2026-12-13
+massey_4,Club Ohio,18,16,15,2026-12-13
+massey_4,Connecticut United FC,13,130,127,2026-12-13
+massey_4,Coppermine SC,14,37,34,2026-12-13
+massey_4,Dallas Hornets,10,131,128,2026-12-13
+massey_4,De Anza Force,12,29,26,2026-12-13
+massey_4,Downtown United Soccer Club,16,101,98,2026-12-13
+massey_4,FA Euro New York,15,123,120,2026-12-13
+massey_4,FC Bay Area Surf,12,52,49,2026-12-13
+massey_4,FC Cincinnati,14,66,63,2026-12-13
+massey_4,FC DELCO,11,46,43,2026-12-13
+massey_4,FC Dallas,8,21,19,2026-12-13
+massey_4,FC Golden State Force,12,111,108,2026-12-13
+massey_4,FC Greater Boston Bolts,11,115,112,2026-12-13
+massey_4,FC Westchester,13,100,97,2026-12-13
+massey_4,GFI Academy,12,90,87,2026-12-13
+massey_4,Hoosier Premier,17,43,40,2026-12-13
+massey_4,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+massey_4,Houston Rangers,13,104,101,2026-12-13
+massey_4,Huntsville City FC,11,94,91,2026-12-13
+massey_4,IMG,10,124,121,2026-12-13
+massey_4,IdeaSport SA,12,59,56,2026-12-13
+massey_4,Indy Eleven,16,122,119,2026-12-13
+massey_4,Inter Atlanta FC,17,41,38,2026-12-13
+massey_4,Inter Miami CF,8,18,17,2026-12-13
+massey_4,Intercontinental Football Academy of New England,12,23,21,2026-12-13
+massey_4,Ironbound Soccer Club,14,110,107,2026-12-13
+massey_4,Jacksonville FC,8,118,115,2026-12-13
+massey_4,KSA,12,125,122,2026-12-13
+massey_4,Keystone FC,16,119,116,2026-12-13
+massey_4,LA Galaxy,18,15,14,2026-12-13
+massey_4,LA Surf Soccer Club,18,87,84,2026-12-13
+massey_4,Lamorinda Soccer Club,11,127,124,2026-12-13
+massey_4,Lanier Soccer Association,10,70,67,2026-12-13
+massey_4,Las Vegas Sports Academy,19,49,46,2026-12-13
+massey_4,Los Angeles Bulls Soccer Club,16,77,74,2026-12-13
+massey_4,Los Angeles Football Club,13,74,71,2026-12-13
+massey_4,Los Angeles Sports Club,17,33,30,2026-12-13
+massey_4,Lou Fusz Athletic,10,86,83,2026-12-13
+massey_4,Metropolitan Oval,12,72,69,2026-12-13
+massey_4,Miami Futbol Academy Rush,12,17,16,2026-12-13
+massey_4,Michigan Jaguars,16,76,73,2026-12-13
+massey_4,Michigan Wolves,13,117,114,2026-12-13
+massey_4,Midwest United FC,17,128,125,2026-12-13
+massey_4,Modesto Ajax United,12,108,105,2026-12-13
+massey_4,NEFC,15,47,44,2026-12-13
+massey_4,Nashville United Soccer Academy (NUSA Next),12,91,88,2026-12-13
+massey_4,New England Revolution,12,12,11,2026-12-13
+massey_4,New York City FC,13,1,1,2026-12-13
+massey_4,New York SC,15,48,45,2026-12-13
+massey_4,Northern Virginia Alliance,16,14,13,2026-12-13
+massey_4,One FC,13,42,39,2026-12-13
+massey_4,Orlando City SC,8,5,5,2026-12-13
+massey_4,Orlando City Soccer School South,9,105,102,2026-12-13
+massey_4,PA Classics,14,78,75,2026-12-13
+massey_4,Penn Rising XI,14,61,58,2026-12-13
+massey_4,Philadelphia Union,12,6,6,2026-12-13
+massey_4,Phoenix Rising FC,16,71,68,2026-12-13
+massey_4,Players Development Academy,12,73,70,2026-12-13
+massey_4,Queen City Mutiny FC,13,25,23,2026-12-13
+massey_4,RSL Arizona,18,9,8,2026-12-13
+massey_4,RSL Arizona Mesa,14,134,131,2026-12-13
+massey_4,Real Futbol Academy,11,63,60,2026-12-13
+massey_4,Real Salt Lake,15,13,12,2026-12-13
+massey_4,Red Bull New York,13,4,4,2026-12-13
+massey_4,SC Del Sol,13,83,80,2026-12-13
+massey_4,SC Wave,14,20,18,2026-12-13
+massey_4,SGA,13,65,62,2026-12-13
+massey_4,Sacramento Republic FC,7,19,,2026-12-13
+massey_4,Sacramento United,13,35,32,2026-12-13
+massey_4,San Diego FC,15,40,37,2026-12-13
+massey_4,San Francisco Glens SC,13,107,104,2026-12-13
+massey_4,San Jose Earthquakes,4,8,,2026-12-13
+massey_4,Santa Barbara Soccer Club,18,54,51,2026-12-13
+massey_4,Seacoast United,11,89,86,2026-12-13
+massey_4,Seminole United,8,114,111,2026-12-13
+massey_4,Silicon Valley Soccer Academy,13,11,10,2026-12-13
+massey_4,SoCal Reds FC,18,45,42,2026-12-13
+massey_4,Sockers FC Chicago,10,31,28,2026-12-13
+massey_4,Sol SC Florida,9,32,29,2026-12-13
+massey_4,South Florida Football Academy,13,56,53,2026-12-13
+massey_4,Southern Soccer Academy,16,10,9,2026-12-13
+massey_4,Sporting Athletic Club,16,30,27,2026-12-13
+massey_4,Sporting City,13,58,55,2026-12-13
+massey_4,Springfield SYC,14,24,22,2026-12-13
+massey_4,St. Louis Scott Gallagher,9,62,59,2026-12-13
+massey_4,Strikers FC,11,22,20,2026-12-13
+massey_4,TSF Academy,15,95,92,2026-12-13
+massey_4,Tampa Bay United,8,97,94,2026-12-13
+massey_4,The Football Academy,15,7,7,2026-12-13
+massey_4,The Island FC East,15,64,61,2026-12-13
+massey_4,The Island FC West,15,57,54,2026-12-13
+massey_4,The Town FC Academy,12,112,109,2026-12-13
+massey_4,Total Futbol Academy,16,3,3,2026-12-13
+massey_4,Triangle United Soccer Association,9,102,99,2026-12-13
+massey_4,Tulsa Greenwood SC,13,84,81,2026-12-13
+massey_4,Valeo Futbol Club,15,81,78,2026-12-13
+massey_4,Vardar Soccer Club,17,79,76,2026-12-13
+massey_4,Ventura County Fusion,14,129,126,2026-12-13
+massey_4,Wake FC,15,50,47,2026-12-13
+massey_4,West Florida Flames,12,106,103,2026-12-13
+massey_4,Weston FC,15,44,41,2026-12-13
+massey_4,Woodside Soccer Club Crush,12,103,100,2026-12-13
+bt_4,AC Grand Rapids,16,26,24,2026-12-13
+bt_4,AC River,14,114,111,2026-12-13
+bt_4,AFC Lightning,18,97,94,2026-12-13
+bt_4,ALBION SC Colorado,16,52,49,2026-12-13
+bt_4,ALBION SC Merced,12,82,79,2026-12-13
+bt_4,ALBION SC San Diego,17,116,113,2026-12-13
+bt_4,Achilles FC,12,121,118,2026-12-13
+bt_4,Albion SC Las Vegas,16,100,97,2026-12-13
+bt_4,Albion SC Los Angeles,13,75,72,2026-12-13
+bt_4,Alexandria SA,15,68,65,2026-12-13
+bt_4,Athletum FC Academy,13,56,53,2026-12-13
+bt_4,Atlanta United,13,2,2,2026-12-13
+bt_4,Atletico Santa Rosa,13,96,93,2026-12-13
+bt_4,Austin FC,6,27,,2026-12-13
+bt_4,Ballistic United,12,81,78,2026-12-13
+bt_4,Baltimore Armour,14,35,32,2026-12-13
+bt_4,Bavarian United SC,14,135,132,2026-12-13
+bt_4,Bayside FC,12,59,56,2026-12-13
+bt_4,Beachside of Connecticut,12,31,28,2026-12-13
+bt_4,Beadling SC,15,110,107,2026-12-13
+bt_4,Bethesda SC,11,85,82,2026-12-13
+bt_4,Blau Weiss Gottschee,16,67,64,2026-12-13
+bt_4,Capital City SC,13,133,130,2026-12-13
+bt_4,Carolina Core FC,10,38,35,2026-12-13
+bt_4,Cedar Stars Academy Bergen,12,65,62,2026-12-13
+bt_4,Cedar Stars Academy Monmouth,11,132,129,2026-12-13
+bt_4,Charlotte Independence Soccer Club,18,50,47,2026-12-13
+bt_4,Chattanooga FC,12,99,96,2026-12-13
+bt_4,Chicago FC United,15,88,85,2026-12-13
+bt_4,Chula Vista FC,15,39,36,2026-12-13
+bt_4,Cincinnati United Soccer Club,17,93,90,2026-12-13
+bt_4,City SC - San Diego,16,28,25,2026-12-13
+bt_4,City SC Southwest,14,118,115,2026-12-13
+bt_4,Club Ohio,18,18,17,2026-12-13
+bt_4,Connecticut United FC,13,130,127,2026-12-13
+bt_4,Coppermine SC,14,36,33,2026-12-13
+bt_4,Dallas Hornets,10,131,128,2026-12-13
+bt_4,De Anza Force,12,30,27,2026-12-13
+bt_4,Downtown United Soccer Club,16,101,98,2026-12-13
+bt_4,FA Euro New York,15,122,119,2026-12-13
+bt_4,FC Bay Area Surf,12,57,54,2026-12-13
+bt_4,FC Cincinnati,14,69,66,2026-12-13
+bt_4,FC DELCO,11,45,42,2026-12-13
+bt_4,FC Dallas,8,20,18,2026-12-13
+bt_4,FC Golden State Force,12,112,109,2026-12-13
+bt_4,FC Greater Boston Bolts,11,111,108,2026-12-13
+bt_4,FC Westchester,13,95,92,2026-12-13
+bt_4,GFI Academy,12,90,87,2026-12-13
+bt_4,Hoosier Premier,17,49,46,2026-12-13
+bt_4,Hoover-Vestavia Soccer,10,126,123,2026-12-13
+bt_4,Houston Rangers,13,103,100,2026-12-13
+bt_4,Huntsville City FC,11,94,91,2026-12-13
+bt_4,IMG,10,124,121,2026-12-13
+bt_4,IdeaSport SA,12,60,57,2026-12-13
+bt_4,Indy Eleven,16,123,120,2026-12-13
+bt_4,Inter Atlanta FC,17,40,37,2026-12-13
+bt_4,Inter Miami CF,8,17,16,2026-12-13
+bt_4,Intercontinental Football Academy of New England,12,22,20,2026-12-13
+bt_4,Ironbound Soccer Club,14,107,104,2026-12-13
+bt_4,Jacksonville FC,8,120,117,2026-12-13
+bt_4,KSA,12,125,122,2026-12-13
+bt_4,Keystone FC,16,117,114,2026-12-13
+bt_4,LA Galaxy,18,15,14,2026-12-13
+bt_4,LA Surf Soccer Club,18,89,86,2026-12-13
+bt_4,Lamorinda Soccer Club,11,127,124,2026-12-13
+bt_4,Lanier Soccer Association,10,70,67,2026-12-13
+bt_4,Las Vegas Sports Academy,19,51,48,2026-12-13
+bt_4,Los Angeles Bulls Soccer Club,16,76,73,2026-12-13
+bt_4,Los Angeles Football Club,13,74,71,2026-12-13
+bt_4,Los Angeles Sports Club,17,34,31,2026-12-13
+bt_4,Lou Fusz Athletic,10,86,83,2026-12-13
+bt_4,Metropolitan Oval,12,71,68,2026-12-13
+bt_4,Miami Futbol Academy Rush,12,16,15,2026-12-13
+bt_4,Michigan Jaguars,16,77,74,2026-12-13
+bt_4,Michigan Wolves,13,119,116,2026-12-13
+bt_4,Midwest United FC,17,129,126,2026-12-13
+bt_4,Modesto Ajax United,12,109,106,2026-12-13
+bt_4,NEFC,15,43,40,2026-12-13
+bt_4,Nashville United Soccer Academy (NUSA Next),12,91,88,2026-12-13
+bt_4,New England Revolution,12,11,10,2026-12-13
+bt_4,New York City FC,13,1,1,2026-12-13
+bt_4,New York SC,15,42,39,2026-12-13
+bt_4,Northern Virginia Alliance,16,14,13,2026-12-13
+bt_4,One FC,13,44,41,2026-12-13
+bt_4,Orlando City SC,8,6,5,2026-12-13
+bt_4,Orlando City Soccer School South,9,104,101,2026-12-13
+bt_4,PA Classics,14,78,75,2026-12-13
+bt_4,Penn Rising XI,14,61,58,2026-12-13
+bt_4,Philadelphia Union,12,7,6,2026-12-13
+bt_4,Phoenix Rising FC,16,72,69,2026-12-13
+bt_4,Players Development Academy,12,73,70,2026-12-13
+bt_4,Queen City Mutiny FC,13,24,22,2026-12-13
+bt_4,RSL Arizona,18,9,8,2026-12-13
+bt_4,RSL Arizona Mesa,14,134,131,2026-12-13
+bt_4,Real Futbol Academy,11,64,61,2026-12-13
+bt_4,Real Salt Lake,15,13,12,2026-12-13
+bt_4,Red Bull New York,13,3,3,2026-12-13
+bt_4,SC Del Sol,13,83,80,2026-12-13
+bt_4,SC Wave,14,21,19,2026-12-13
+bt_4,SGA,13,66,63,2026-12-13
+bt_4,Sacramento Republic FC,7,19,,2026-12-13
+bt_4,Sacramento United,13,37,34,2026-12-13
+bt_4,San Diego FC,15,41,38,2026-12-13
+bt_4,San Francisco Glens SC,13,108,105,2026-12-13
+bt_4,San Jose Earthquakes,4,4,,2026-12-13
+bt_4,Santa Barbara Soccer Club,18,53,50,2026-12-13
+bt_4,Seacoast United,11,87,84,2026-12-13
+bt_4,Seminole United,8,115,112,2026-12-13
+bt_4,Silicon Valley Soccer Academy,13,12,11,2026-12-13
+bt_4,SoCal Reds FC,18,46,43,2026-12-13
+bt_4,Sockers FC Chicago,10,32,29,2026-12-13
+bt_4,Sol SC Florida,9,33,30,2026-12-13
+bt_4,South Florida Football Academy,13,55,52,2026-12-13
+bt_4,Southern Soccer Academy,16,10,9,2026-12-13
+bt_4,Sporting Athletic Club,16,29,26,2026-12-13
+bt_4,Sporting City,13,58,55,2026-12-13
+bt_4,Springfield SYC,14,25,23,2026-12-13
+bt_4,St. Louis Scott Gallagher,9,62,59,2026-12-13
+bt_4,Strikers FC,11,23,21,2026-12-13
+bt_4,TSF Academy,15,92,89,2026-12-13
+bt_4,Tampa Bay United,8,98,95,2026-12-13
+bt_4,The Football Academy,15,8,7,2026-12-13
+bt_4,The Island FC East,15,63,60,2026-12-13
+bt_4,The Island FC West,15,48,45,2026-12-13
+bt_4,The Town FC Academy,12,113,110,2026-12-13
+bt_4,Total Futbol Academy,16,5,4,2026-12-13
+bt_4,Triangle United Soccer Association,9,102,99,2026-12-13
+bt_4,Tulsa Greenwood SC,13,84,81,2026-12-13
+bt_4,Valeo Futbol Club,15,80,77,2026-12-13
+bt_4,Vardar Soccer Club,17,79,76,2026-12-13
+bt_4,Ventura County Fusion,14,128,125,2026-12-13
+bt_4,Wake FC,15,54,51,2026-12-13
+bt_4,West Florida Flames,12,106,103,2026-12-13
+bt_4,Weston FC,15,47,44,2026-12-13
+bt_4,Woodside Soccer Club Crush,12,105,102,2026-12-13

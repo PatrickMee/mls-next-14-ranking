@@ -1,0 +1,18 @@
+{
+  "retrieved": "2026-12-14T00:53:55.196240+00:00",
+  "fest_timestamp": "2026-12-14T00:50:26.490315Z",
+  "games": 881,
+  "results_sha256": "0658a02bc9885951f5e955de3c0490384b3a4edba27738ca981c576c42b3c3cd",
+  "sources": [
+    "https://mlsnexttracker.com/api/fest?places=1&age=U13",
+    "https://leaguetables.soccer/mls-next-homegrown-division/u13/florida",
+    "https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier",
+    "https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america",
+    "https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic",
+    "https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast",
+    "https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest",
+    "https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast",
+    "https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest",
+    "https://mlsnexttracker.com/api/fest?age=U13"
+  ]
+}

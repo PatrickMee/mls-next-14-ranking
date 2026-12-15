@@ -1,0 +1,465 @@
+bracket,id,group,startTime,home,away,homeDiv,awayDiv,homeScore,awayScore
+adshowcase,6159128,19,2026-12-11T17:40:00Z,ALBION SC San Diego,Covered Bridge,hd,ad,1,0
+adshowcase,6159285,19,2026-12-11T17:40:00Z,Downtown United Soccer Club,Indy Eleven,hd,hd,1,1
+adshowcase,6163357,19,2026-12-12T01:40:00Z,Indy Eleven,ALBION SC San Diego,hd,hd,0,0
+adshowcase,6163539,19,2026-12-12T01:40:00Z,Covered Bridge,Downtown United Soccer Club,ad,hd,2,1
+adshowcase,6158218,19,2026-12-12T21:40:00Z,ALBION SC San Diego,Downtown United Soccer Club,hd,hd,2,2
+adshowcase,6158326,19,2026-12-12T21:40:00Z,Covered Bridge,Indy Eleven,ad,hd,4,0
+adshowcase,6163979,21,2026-12-11T15:00:00Z,Albion SC Los Angeles,Real Salt Lake B,hd,hd,3,1
+adshowcase,6164264,21,2026-12-11T15:00:00Z,Michigan Wolves,Washington East Surf SC,hd,ad,2,3
+adshowcase,6163982,21,2026-12-11T23:00:00Z,Albion SC Los Angeles,Michigan Wolves,hd,hd,0,0
+adshowcase,6164243,21,2026-12-11T23:00:00Z,Real Salt Lake B,Washington East Surf SC,hd,ad,2,1
+adshowcase,6158860,21,2026-12-12T21:40:00Z,Washington East Surf SC,Albion SC Los Angeles,ad,hd,1,0
+adshowcase,6159053,21,2026-12-12T21:40:00Z,Michigan Wolves,Real Salt Lake B,hd,hd,1,1
+adshowcase,6163530,22,2026-12-11T17:40:00Z,Albertson Soccer Club,Albion SC Las Vegas,ad,hd,1,2
+adshowcase,6163699,22,2026-12-11T17:40:00Z,Bavarian United SC,Dallas Surf,hd,ad,0,1
+adshowcase,6164096,22,2026-12-12T01:40:00Z,Albertson Soccer Club,Bavarian United SC,ad,hd,3,1
+adshowcase,6164234,22,2026-12-12T01:40:00Z,Albion SC Las Vegas,Dallas Surf,hd,ad,3,2
+adshowcase,6159098,22,2026-12-12T21:40:00Z,Dallas Surf,Albertson Soccer Club,ad,ad,1,1
+adshowcase,6159321,22,2026-12-12T21:40:00Z,Albion SC Las Vegas,Bavarian United SC,hd,hd,4,0
+adshowcase,6158088,23,2026-12-11T21:40:00Z,United Soccer Alliance,IFA West,ad,ad,3,1
+adshowcase,6158305,23,2026-12-11T21:40:00Z,Michigan Bucks Academy,SC Del Sol,ad,hd,2,1
+adshowcase,6157715,23,2026-12-12T17:40:00Z,IFA West,Michigan Bucks Academy,ad,ad,1,2
+adshowcase,6157826,23,2026-12-12T17:40:00Z,SC Del Sol,United Soccer Alliance,hd,ad,1,3
+adshowcase,6157433,23,2026-12-13T01:40:00Z,IFA West,SC Del Sol,ad,hd,2,1
+adshowcase,6157478,23,2026-12-13T01:40:00Z,Michigan Bucks Academy,United Soccer Alliance,ad,ad,1,4
+adshowcase,6158332,24,2026-12-11T21:40:00Z,Burlingame Soccer Club,FC Golden State Force,ad,hd,1,0
+adshowcase,6158519,24,2026-12-11T21:40:00Z,Key Biscayne SC,Tonka Fusion Elite,ad,ad,1,1
+adshowcase,6157995,24,2026-12-12T17:40:00Z,Tonka Fusion Elite,Burlingame Soccer Club,ad,ad,1,0
+adshowcase,6158185,24,2026-12-12T17:40:00Z,FC Golden State Force,Key Biscayne SC,hd,ad,2,1
+adshowcase,6157733,24,2026-12-13T01:40:00Z,Burlingame Soccer Club,Key Biscayne SC,ad,ad,2,0
+adshowcase,6157895,24,2026-12-13T01:40:00Z,FC Golden State Force,Tonka Fusion Elite,hd,ad,0,0
+adshowcase,6163816,25,2026-12-11T17:40:00Z,NONA Soccer Academy,City SC Southwest,ad,hd,2,1
+adshowcase,6157463,25,2026-12-11T19:00:00Z,Eastshore Alliance Fútbol Club,Evolution Soccer Club,ad,ad,0,2
+adshowcase,6157336,25,2026-12-12T15:00:00Z,City SC Southwest,Evolution Soccer Club,hd,ad,1,1
+adshowcase,6158543,25,2026-12-12T15:00:00Z,Eastshore Alliance Fútbol Club,NONA Soccer Academy,ad,ad,1,3
+adshowcase,6157332,25,2026-12-12T23:00:00Z,City SC Southwest,Eastshore Alliance Fútbol Club,hd,ad,0,3
+adshowcase,6157485,25,2026-12-12T23:00:00Z,Evolution Soccer Club,NONA Soccer Academy,ad,ad,1,0
+adshowcase,6157457,26,2026-12-11T20:20:00Z,McLean Youth Soccer,Roseville Soccer Club,ad,ad,0,1
+adshowcase,6158573,26,2026-12-11T20:20:00Z,RSL Arizona Mesa,Wasatch SC,hd,ad,1,3
+adshowcase,6157454,26,2026-12-12T16:20:00Z,McLean Youth Soccer,RSL Arizona Mesa,ad,hd,3,1
+adshowcase,6158540,26,2026-12-12T16:20:00Z,Roseville Soccer Club,Wasatch SC,ad,ad,1,0
+adshowcase,6157427,26,2026-12-13T00:20:00Z,Wasatch SC,McLean Youth Soccer,ad,ad,0,2
+adshowcase,6157482,26,2026-12-13T00:20:00Z,Roseville Soccer Club,RSL Arizona Mesa,ad,hd,0,0
+adshowcase,6164036,27,2026-12-11T17:40:00Z,Albion SC Boulder County,Chicago Fire Youth SC,ad,ad,0,1
+adshowcase,6158561,27,2026-12-11T19:00:00Z,Atlantic United,One FC,ad,ad,5,3
+adshowcase,6157504,27,2026-12-12T15:00:00Z,Albion SC Boulder County,Atlantic United,ad,ad,1,3
+adshowcase,6157513,27,2026-12-12T16:20:00Z,Chicago Fire Youth SC,One FC,ad,ad,1,1
+adshowcase,6157760,27,2026-12-12T23:00:00Z,One FC,Albion SC Boulder County,ad,ad,1,2
+adshowcase,6157805,27,2026-12-12T23:00:00Z,Atlantic United,Chicago Fire Youth SC,ad,ad,2,1
+adshowcase,6157492,28,2026-12-11T20:20:00Z,Central Illinois United,FC Bay Area Surf,ad,ad,2,3
+adshowcase,6157637,28,2026-12-11T20:20:00Z,Dallas Hornets East,Ginga FC,ad,ad,2,1
+adshowcase,6157742,28,2026-12-12T16:20:00Z,Central Illinois United,Dallas Hornets East,ad,ad,1,1
+adshowcase,6157883,28,2026-12-12T16:20:00Z,FC Bay Area Surf,Ginga FC,ad,ad,0,3
+adshowcase,6158049,28,2026-12-12T23:00:00Z,Ginga FC,Central Illinois United,ad,ad,2,1
+adshowcase,6157634,28,2026-12-13T00:20:00Z,Dallas Hornets East,FC Bay Area Surf,ad,ad,2,2
+adshowcase,6158713,29,2026-12-11T21:40:00Z,ALBION SC Denver,Capital City North,ad,ad,4,1
+adshowcase,6158848,29,2026-12-11T21:40:00Z,Minneapolis United SC,Oaks FC,ad,ad,0,3
+adshowcase,6158278,29,2026-12-12T17:40:00Z,ALBION SC Denver,Minneapolis United SC,ad,ad,0,1
+adshowcase,6158401,29,2026-12-12T17:40:00Z,Capital City North,Oaks FC,ad,ad,2,4
+adshowcase,6163612,29,2026-12-13T03:00:00Z,Oaks FC,ALBION SC Denver,ad,ad,2,0
+adshowcase,6163696,29,2026-12-13T03:00:00Z,Capital City North,Minneapolis United SC,ad,ad,0,2
+adshowcase,6157802,30,2026-12-11T20:20:00Z,Aspire FC,Michigan Stars Elite,ad,ad,5,0
+adshowcase,6158046,30,2026-12-11T20:20:00Z,Roswell Soccer Club,Total Futbol Academy,ad,ad,0,2
+adshowcase,6157941,30,2026-12-12T16:20:00Z,Total Futbol Academy,Aspire FC,ad,ad,0,1
+adshowcase,6158101,30,2026-12-12T16:20:00Z,Michigan Stars Elite,Roswell Soccer Club,ad,ad,1,0
+adshowcase,6157817,30,2026-12-13T00:20:00Z,Michigan Stars Elite,Total Futbol Academy,ad,ad,1,1
+adshowcase,6158004,30,2026-12-13T01:40:00Z,Aspire FC,Roswell Soccer Club,ad,ad,3,1
+adshowcase,6159008,31,2026-12-11T21:40:00Z,ALBION SC Atlanta,City SC - San Diego,ad,ad,0,1
+adshowcase,6159152,31,2026-12-11T21:40:00Z,Michigan Tigers FC,Sporting Oklahoma,ad,ad,4,2
+adshowcase,6158507,31,2026-12-12T17:40:00Z,ALBION SC Atlanta,Michigan Tigers FC,ad,ad,6,3
+adshowcase,6158758,31,2026-12-12T17:40:00Z,City SC - San Diego,Sporting Oklahoma,ad,ad,1,1
+adshowcase,6158061,31,2026-12-13T01:40:00Z,Sporting Oklahoma,ALBION SC Atlanta,ad,ad,0,5
+adshowcase,6158755,31,2026-12-13T01:40:00Z,City SC - San Diego,Michigan Tigers FC,ad,ad,1,2
+adshowcase,6158073,32,2026-12-11T20:20:00Z,Millennium Soccer Academy,New York Rush,ad,ad,6,3
+adshowcase,6158269,32,2026-12-11T20:20:00Z,Sacramento United,Springs Soccer Club,ad,ad,2,5
+adshowcase,6158296,32,2026-12-12T16:20:00Z,Millennium Soccer Academy,Sacramento United,ad,ad,3,0
+adshowcase,6158314,32,2026-12-12T16:20:00Z,New York Rush,Springs Soccer Club,ad,ad,3,6
+adshowcase,6158040,32,2026-12-13T00:20:00Z,Springs Soccer Club,Millennium Soccer Academy,ad,ad,1,3
+adshowcase,6158058,32,2026-12-13T00:20:00Z,New York Rush,Sacramento United,ad,ad,4,0
+adshowcase,6158317,33,2026-12-11T20:20:00Z,City SC Utah,Michigan Jaguars United FC,ad,ad,3,0
+adshowcase,6158510,33,2026-12-11T20:20:00Z,Sting Nebraska,Tampa Bay United,ad,ad,1,2
+adshowcase,6158525,33,2026-12-12T16:20:00Z,City SC Utah,Sting Nebraska,ad,ad,1,2
+adshowcase,6158779,33,2026-12-12T16:20:00Z,Michigan Jaguars United FC,Tampa Bay United,ad,ad,1,1
+adshowcase,6158649,33,2026-12-13T00:20:00Z,Tampa Bay United,City SC Utah,ad,ad,1,0
+adshowcase,6158788,33,2026-12-13T00:20:00Z,Michigan Jaguars United FC,Sting Nebraska,ad,ad,1,2
+adshowcase,6157534,34,2026-12-11T19:00:00Z,Forward Madison FC,South Florida Football Academy,ad,ad,7,2
+adshowcase,6157745,34,2026-12-11T19:00:00Z,Sporting Columbus United,The St. James,ad,ad,4,0
+adshowcase,6157709,34,2026-12-12T15:00:00Z,Forward Madison FC,Sporting Columbus United,ad,ad,1,1
+adshowcase,6157820,34,2026-12-12T15:00:00Z,South Florida Football Academy,The St. James,ad,ad,0,4
+adshowcase,6158055,34,2026-12-12T23:00:00Z,The St. James,Forward Madison FC,ad,ad,0,3
+adshowcase,6158655,34,2026-12-12T23:00:00Z,South Florida Football Academy,Sporting Columbus United,ad,ad,0,2
+adshowcase,6157823,35,2026-12-11T19:00:00Z,San Francisco Seals,Indy Premier,ad,ad,3,6
+adshowcase,6158034,35,2026-12-11T19:00:00Z,Jersey Football Club,SA United SC,ad,ad,2,2
+adshowcase,6158037,35,2026-12-12T15:00:00Z,Indy Premier,SA United SC,ad,ad,1,0
+adshowcase,6158079,35,2026-12-12T15:00:00Z,Jersey Football Club,San Francisco Seals,ad,ad,8,0
+adshowcase,6163412,35,2026-12-12T21:40:00Z,SA United SC,San Francisco Seals,ad,ad,8,0
+adshowcase,6158806,35,2026-12-12T23:00:00Z,Indy Premier,Jersey Football Club,ad,ad,1,2
+adshowcase,6158194,36,2026-12-11T19:00:00Z,Midwest United FC,Orlando City Soccer School South,ad,ad,0,1
+adshowcase,6158284,36,2026-12-11T19:00:00Z,Loudoun Soccer Club,Washington Rush,ad,ad,1,2
+adshowcase,6158290,36,2026-12-12T15:00:00Z,Washington Rush,Midwest United FC,ad,ad,2,0
+adshowcase,6158329,36,2026-12-12T15:00:00Z,Loudoun Soccer Club,Orlando City Soccer School South,ad,ad,3,1
+adshowcase,6163648,36,2026-12-12T21:40:00Z,Orlando City Soccer School South,Washington Rush,ad,ad,3,2
+adshowcase,6159056,36,2026-12-12T23:00:00Z,Midwest United FC,Loudoun Soccer Club,ad,ad,0,0
+adshowcase,6158764,37,2026-12-11T20:20:00Z,ALBION SC Merced,Kings Hammer Nashville,ad,ad,0,3
+adshowcase,6159360,37,2026-12-11T21:40:00Z,New England Force,Pearland Soccer,ad,ad,2,2
+adshowcase,6158815,37,2026-12-12T17:40:00Z,Pearland Soccer,ALBION SC Merced,ad,ad,3,0
+adshowcase,6159077,37,2026-12-12T17:40:00Z,Kings Hammer Nashville,New England Force,ad,ad,0,3
+adshowcase,6158827,37,2026-12-13T01:40:00Z,ALBION SC Merced,New England Force,ad,ad,0,2
+adshowcase,6159080,37,2026-12-13T01:40:00Z,Kings Hammer Nashville,Pearland Soccer,ad,ad,1,0
+adshowcase,6163472,38,2026-12-11T21:40:00Z,SC Wave,Atletico Azul,ad,ad,0,2
+adshowcase,6163515,38,2026-12-11T21:40:00Z,Cedar Stars Academy Newark,RSL Arizona,ad,ad,4,1
+adshowcase,6159107,38,2026-12-12T17:40:00Z,Atletico Azul,RSL Arizona,ad,ad,0,0
+adshowcase,6159294,38,2026-12-12T17:40:00Z,Cedar Stars Academy Newark,SC Wave,ad,ad,2,2
+adshowcase,6159101,38,2026-12-13T01:40:00Z,Atletico Azul,Cedar Stars Academy Newark,ad,ad,0,1
+adshowcase,6159228,38,2026-12-13T01:40:00Z,RSL Arizona,SC Wave,ad,ad,3,0
+adshowcase,6158320,39,2026-12-11T19:00:00Z,DME Academy Sarasota,Houston Rangers,ad,ad,5,4
+adshowcase,6158498,39,2026-12-11T19:00:00Z,Palo Alto Soccer Club,Wisconsin United FC,ad,ad,3,2
+adshowcase,6158513,39,2026-12-12T15:00:00Z,DME Academy Sarasota,Palo Alto Soccer Club,ad,ad,0,2
+adshowcase,6158740,39,2026-12-12T15:00:00Z,Houston Rangers,Wisconsin United FC,ad,ad,0,3
+adshowcase,6159146,39,2026-12-12T23:00:00Z,Wisconsin United FC,DME Academy Sarasota,ad,ad,1,1
+adshowcase,6159336,39,2026-12-12T23:00:00Z,Houston Rangers,Palo Alto Soccer Club,ad,ad,0,3
+adshowcase,6164255,40,2026-12-11T17:40:00Z,Los Angeles Sports Club,Skyline Soccer Association,ad,ad,10,0
+adshowcase,6158725,40,2026-12-11T19:00:00Z,Michigan Jaguars,The Player Progression Academy,ad,ad,0,0
+adshowcase,6158812,40,2026-12-12T15:00:00Z,The Player Progression Academy,Los Angeles Sports Club,ad,ad,0,0
+adshowcase,6159047,40,2026-12-12T15:00:00Z,Michigan Jaguars,Skyline Soccer Association,ad,ad,3,0
+adshowcase,6163372,40,2026-12-12T23:00:00Z,Los Angeles Sports Club,Michigan Jaguars,ad,ad,1,0
+adshowcase,6163509,40,2026-12-12T23:00:00Z,Skyline Soccer Association,The Player Progression Academy,ad,ad,0,10
+adshowcase,6158800,41,2026-12-11T20:20:00Z,Azzurri Storm Soccer Club,Michigan Wolves,ad,ad,1,1
+adshowcase,6159062,41,2026-12-11T20:20:00Z,Phoenix Rising FC,Tulsa Greenwood SC,ad,ad,3,2
+adshowcase,6158851,41,2026-12-12T16:20:00Z,Tulsa Greenwood SC,Azzurri Storm Soccer Club,ad,ad,1,5
+adshowcase,6159050,41,2026-12-12T16:20:00Z,Michigan Wolves,Phoenix Rising FC,ad,ad,4,0
+adshowcase,6159071,41,2026-12-13T00:20:00Z,Azzurri Storm Soccer Club,Phoenix Rising FC,ad,ad,2,0
+adshowcase,6163369,41,2026-12-13T01:40:00Z,Michigan Wolves,Tulsa Greenwood SC,ad,ad,0,0
+adshowcase,6158818,42,2026-12-11T19:00:00Z,210 FC,ALBION SC San Diego,ad,ad,0,1
+adshowcase,6159122,42,2026-12-11T20:20:00Z,Indy Eleven,Dynamos SC,ad,ad,2,0
+adshowcase,6159210,42,2026-12-12T16:20:00Z,Dynamos SC,210 FC,ad,ad,0,0
+adshowcase,6159312,42,2026-12-12T16:20:00Z,ALBION SC San Diego,Indy Eleven,ad,ad,0,0
+adshowcase,6159095,42,2026-12-13T00:20:00Z,210 FC,Indy Eleven,ad,ad,2,0
+adshowcase,6159318,42,2026-12-13T00:20:00Z,ALBION SC San Diego,Dynamos SC,ad,ad,2,0
+adshowcase,6158938,43,2026-12-11T19:00:00Z,Sporting Athletic Club,Athletum FC Academy,ad,ad,0,0
+adshowcase,6159143,43,2026-12-11T19:00:00Z,Chicago FC United,RSL Arizona Mesa,ad,ad,0,3
+adshowcase,6159125,43,2026-12-12T15:00:00Z,Athletum FC Academy,RSL Arizona Mesa,ad,ad,1,2
+adshowcase,6159297,43,2026-12-12T15:00:00Z,Chicago FC United,Sporting Athletic Club,ad,ad,0,2
+adshowcase,6163681,43,2026-12-12T21:40:00Z,Athletum FC Academy,Chicago FC United,ad,ad,1,0
+adshowcase,6163843,43,2026-12-12T21:40:00Z,RSL Arizona Mesa,Sporting Athletic Club,ad,ad,0,0
+adshowcase,6159288,44,2026-12-11T19:00:00Z,Broomfield Soccer Club,Los Angeles Bulls Soccer Club,ad,ad,2,5
+adshowcase,6163484,44,2026-12-11T19:00:00Z,The Island FC East,Vardar Soccer Club,ad,ad,4,2
+adshowcase,6163439,44,2026-12-12T15:00:00Z,Vardar Soccer Club,Broomfield Soccer Club,ad,ad,1,2
+adshowcase,6163651,44,2026-12-12T15:00:00Z,Los Angeles Bulls Soccer Club,The Island FC East,ad,ad,4,2
+adshowcase,6164033,44,2026-12-12T21:40:00Z,Broomfield Soccer Club,The Island FC East,ad,ad,5,2
+adshowcase,6164249,44,2026-12-12T21:40:00Z,Los Angeles Bulls Soccer Club,Vardar Soccer Club,ad,ad,2,1
+adshowcase,6163518,45,2026-12-11T19:00:00Z,Classic FC,NEFC South,ad,ad,6,0
+adshowcase,6163801,45,2026-12-11T19:00:00Z,OV Toros,The Island FC West,ad,ad,2,3
+adshowcase,6163804,45,2026-12-12T15:00:00Z,Classic FC,OV Toros,ad,ad,2,1
+adshowcase,6163825,45,2026-12-12T15:00:00Z,NEFC South,The Island FC West,ad,ad,0,5
+adshowcase,6163708,45,2026-12-12T23:00:00Z,The Island FC West,Classic FC,ad,ad,0,3
+adshowcase,6163828,45,2026-12-12T23:00:00Z,NEFC South,OV Toros,ad,ad,0,4
+adshowcase,6163934,46,2026-12-11T19:00:00Z,Force,PDA SC Vistula,ad,ad,0,4
+adshowcase,6159357,46,2026-12-11T20:20:00Z,Hoosier FC,Phoenix Premier FC,ad,ad,0,1
+adshowcase,6163393,46,2026-12-12T16:20:00Z,Force,Hoosier FC,ad,ad,0,4
+adshowcase,6163533,46,2026-12-12T16:20:00Z,PDA SC Vistula,Phoenix Premier FC,ad,ad,1,0
+adshowcase,6163496,46,2026-12-13T00:20:00Z,Phoenix Premier FC,Force,ad,ad,0,4
+adshowcase,6163527,46,2026-12-13T00:20:00Z,Hoosier FC,PDA SC Vistula,ad,ad,0,1
+adshowcase,6163499,47,2026-12-11T20:20:00Z,AC Grand Rapids,FA Euro New York,ad,ad,1,1
+adshowcase,6163542,47,2026-12-11T20:20:00Z,GFI Academy North,SoCal Reds FC,ad,ad,0,0
+adshowcase,6163503,47,2026-12-12T17:40:00Z,AC Grand Rapids,GFI Academy North,ad,ad,0,1
+adshowcase,6163627,47,2026-12-12T17:40:00Z,FA Euro New York,SoCal Reds FC,ad,ad,1,3
+adshowcase,6163557,47,2026-12-13T01:40:00Z,SoCal Reds FC,AC Grand Rapids,ad,ad,1,1
+adshowcase,6163687,47,2026-12-13T01:40:00Z,FA Euro New York,GFI Academy North,ad,ad,0,4
+adshowcase,6163717,48,2026-12-11T21:40:00Z,Sporting San Diego,Bavarian United SC,ad,ad,0,2
+adshowcase,6163898,48,2026-12-11T21:40:00Z,Capital City South,Plantation FC Rush,ad,ad,1,1
+adshowcase,6163702,48,2026-12-12T17:40:00Z,Bavarian United SC,Plantation FC Rush,ad,ad,1,2
+adshowcase,6163904,48,2026-12-12T17:40:00Z,Capital City South,Sporting San Diego,ad,ad,3,0
+adshowcase,6163892,48,2026-12-13T01:40:00Z,Plantation FC Rush,Sporting San Diego,ad,ad,2,0
+adshowcase,6163922,48,2026-12-13T03:00:00Z,Bavarian United SC,Capital City South,ad,ad,1,1
+adshowcase,6164105,49,2026-12-11T19:00:00Z,Downtown Las Vegas Soccer Club,GFI Academy South,ad,ad,2,0
+adshowcase,6164219,49,2026-12-11T19:00:00Z,Lakeville SC,S1 Alliance,ad,ad,2,5
+adshowcase,6164102,49,2026-12-12T15:00:00Z,Downtown Las Vegas Soccer Club,Lakeville SC,ad,ad,3,0
+adshowcase,6164198,49,2026-12-12T15:00:00Z,GFI Academy South,S1 Alliance,ad,ad,0,5
+adshowcase,6164081,49,2026-12-12T23:00:00Z,S1 Alliance,Downtown Las Vegas Soccer Club,ad,ad,1,1
+adshowcase,6164201,49,2026-12-12T23:00:00Z,GFI Academy South,Lakeville SC,ad,ad,0,0
+adshowcase,6163726,50,2026-12-11T20:20:00Z,Club Ohio,FC Golden State Force,ad,ad,3,1
+adshowcase,6163837,50,2026-12-11T20:20:00Z,Sporting Kaw Valley,Vale Rush United,ad,ad,0,0
+adshowcase,6163807,50,2026-12-12T16:20:00Z,Vale Rush United,Club Ohio,ad,ad,1,0
+adshowcase,6163955,50,2026-12-12T16:20:00Z,FC Golden State Force,Sporting Kaw Valley,ad,ad,4,0
+adshowcase,6163729,50,2026-12-13T00:20:00Z,Club Ohio,Sporting Kaw Valley,ad,ad,3,0
+adshowcase,6163958,50,2026-12-13T00:20:00Z,FC Golden State Force,Vale Rush United,ad,ad,1,3
+adshowcase,6164030,51,2026-12-11T21:40:00Z,Saint Paul Blackhawks,Chula Vista FC,ad,ad,2,1
+adshowcase,6164261,51,2026-12-11T21:40:00Z,City SC Southwest,Monarchs AZ,ad,ad,9,0
+adshowcase,6164012,51,2026-12-12T17:40:00Z,Chula Vista FC,City SC Southwest,ad,ad,1,1
+adshowcase,6164123,51,2026-12-12T17:40:00Z,Monarchs AZ,Saint Paul Blackhawks,ad,ad,0,1
+adshowcase,6164021,51,2026-12-13T01:40:00Z,Chula Vista FC,Monarchs AZ,ad,ad,1,1
+adshowcase,6164258,51,2026-12-13T01:40:00Z,City SC Southwest,Saint Paul Blackhawks,ad,ad,1,0
+adshowcase,6164006,52,2026-12-11T20:20:00Z,Albion SC Las Vegas,Players SC,ad,ad,0,5
+adshowcase,6164129,52,2026-12-11T20:20:00Z,Northern Virginia United,SC Del Sol,ad,ad,4,0
+adshowcase,6164087,52,2026-12-12T16:20:00Z,SC Del Sol,Albion SC Las Vegas,ad,ad,1,2
+adshowcase,6164132,52,2026-12-12T16:20:00Z,Northern Virginia United,Players SC,ad,ad,3,1
+adshowcase,6164003,52,2026-12-13T00:20:00Z,Albion SC Las Vegas,Northern Virginia United,ad,ad,0,1
+adshowcase,6164210,52,2026-12-13T00:20:00Z,Players SC,SC Del Sol,ad,ad,13,1
+adshowcase,6180342,Finals,2026-12-13T16:20:00Z,Washington East Surf SC,Albion SC Las Vegas,ad,hd,1,1
+adshowcase,6163594,Finals,2026-12-13T17:40:00Z,Jersey Football Club,Orlando City Soccer School South,ad,ad,2,1
+adshowcase,6157406,Finals,2026-12-13T19:00:00Z,Evolution Soccer Club,Roseville Soccer Club,ad,ad,0,0
+adshowcase,6157556,Finals,2026-12-13T19:00:00Z,Atlantic United,Ginga FC,ad,ad,5,0
+adshowcase,6158125,Finals,2026-12-13T19:00:00Z,Tampa Bay United,Forward Madison FC,ad,ad,,
+adshowcase,6158867,Finals,2026-12-13T19:00:00Z,Palo Alto Soccer Club,The Player Progression Academy,ad,ad,2,1
+adshowcase,6163436,Finals,2026-12-13T19:00:00Z,RSL Arizona Mesa,Los Angeles Bulls Soccer Club,ad,ad,,
+adshowcase,6164048,Finals,2026-12-13T19:00:00Z,Downtown Las Vegas Soccer Club,Vale Rush United,ad,ad,0,2
+adshowcase,6157550,Finals,2026-12-13T20:20:00Z,ALBION SC Atlanta,Millennium Soccer Academy,ad,ad,,
+adshowcase,6158119,Finals,2026-12-13T20:20:00Z,New England Force,Cedar Stars Academy Newark,ad,ad,,
+adshowcase,6158257,Finals,2026-12-13T20:20:00Z,Azzurri Storm Soccer Club,ALBION SC San Diego,ad,ad,,
+adshowcase,6158863,Finals,2026-12-13T20:20:00Z,Classic FC,PDA SC Vistula,ad,ad,,
+adshowcase,6163732,Finals,2026-12-13T20:20:00Z,City SC Southwest,Northern Virginia United,ad,ad,1,1
+adshowcase,6157412,Finals,2026-12-13T21:40:00Z,United Soccer Alliance,Burlingame Soccer Club,ad,ad,1,1
+adshowcase,6157832,Finals,2026-12-13T21:40:00Z,Oaks FC,Aspire FC,ad,ad,2,2
+adshowcase,6163597,Finals,2026-12-13T21:40:00Z,SoCal Reds FC,Capital City South,ad,ad,,
+adshowcase,6163738,Consolation,2026-12-13T17:40:00Z,Indy Premier,Washington Rush,ad,ad,3,2
+adshowcase,6163880,Consolation,2026-12-13T17:40:00Z,SA United SC,Loudoun Soccer Club,ad,ad,0,1
+adshowcase,6180254,Consolation,2026-12-13T17:40:00Z,Covered Bridge,Keystone FC,ad,hd,2,3
+adshowcase,6180305,Consolation,2026-12-13T17:40:00Z,Albion SC Los Angeles,Dallas Surf,hd,ad,2,0
+adshowcase,6180339,Consolation,2026-12-13T17:40:00Z,Real Salt Lake B,Albertson Soccer Club,hd,ad,2,6
+adshowcase,6157679,Consolation,2026-12-13T19:00:00Z,Chicago Fire Youth SC,FC Bay Area Surf,ad,ad,1,3
+adshowcase,6157841,Consolation,2026-12-13T19:00:00Z,Albion SC Boulder County,Dallas Hornets East,ad,ad,1,0
+adshowcase,6157965,Consolation,2026-12-13T19:00:00Z,One FC,Central Illinois United,ad,ad,1,3
+adshowcase,6158251,Consolation,2026-12-13T19:00:00Z,Sting Nebraska,Sporting Columbus United,ad,ad,1,0
+adshowcase,6158365,Consolation,2026-12-13T19:00:00Z,City SC Utah,The St. James,ad,ad,1,1
+adshowcase,6158477,Consolation,2026-12-13T19:00:00Z,Michigan Jaguars United FC,South Florida Football Academy,ad,ad,4,0
+adshowcase,6158582,Consolation,2026-12-13T19:00:00Z,NONA Soccer Academy,McLean Youth Soccer,ad,ad,0,0
+adshowcase,6158707,Consolation,2026-12-13T19:00:00Z,San Francisco Seals,Midwest United FC,ad,ad,0,0
+adshowcase,6158987,Consolation,2026-12-13T19:00:00Z,DME Academy Sarasota,Michigan Jaguars,ad,ad,2,3
+adshowcase,6159168,Consolation,2026-12-13T19:00:00Z,Wisconsin United FC,Los Angeles Sports Club,ad,ad,,
+adshowcase,6159276,Consolation,2026-12-13T19:00:00Z,Houston Rangers,Skyline Soccer Association,ad,ad,,
+adshowcase,6163591,Consolation,2026-12-13T19:00:00Z,Athletum FC Academy,Broomfield Soccer Club,ad,ad,1,1
+adshowcase,6163741,Consolation,2026-12-13T19:00:00Z,Sporting Athletic Club,The Island FC East,ad,ad,,
+adshowcase,6163877,Consolation,2026-12-13T19:00:00Z,Chicago FC United,Vardar Soccer Club,ad,ad,1,1
+adshowcase,6164186,Consolation,2026-12-13T19:00:00Z,S1 Alliance,Club Ohio,ad,ad,3,2
+adshowcase,6157409,Consolation,2026-12-13T20:20:00Z,Eastshore Alliance Fútbol Club,Wasatch SC,ad,ad,,
+adshowcase,6157685,Consolation,2026-12-13T20:20:00Z,Michigan Tigers FC,Springs Soccer Club,ad,ad,1,0
+adshowcase,6157835,Consolation,2026-12-13T20:20:00Z,City SC - San Diego,New York Rush,ad,ad,1,1
+adshowcase,6157971,Consolation,2026-12-13T20:20:00Z,Sporting Oklahoma,Sacramento United,ad,ad,2,2
+adshowcase,6158359,Consolation,2026-12-13T20:20:00Z,Michigan Wolves,210 FC,ad,ad,0,0
+adshowcase,6158483,Consolation,2026-12-13T20:20:00Z,Phoenix Rising FC,Indy Eleven,ad,ad,0,0
+adshowcase,6158710,Consolation,2026-12-13T20:20:00Z,Tulsa Greenwood SC,Dynamos SC,ad,ad,,
+adshowcase,6158990,Consolation,2026-12-13T20:20:00Z,The Island FC West,Hoosier FC,ad,ad,2,0
+adshowcase,6159164,Consolation,2026-12-13T20:20:00Z,OV Toros,Force,ad,ad,,
+adshowcase,6159279,Consolation,2026-12-13T20:20:00Z,NEFC South,Phoenix Premier FC,ad,ad,1,7
+adshowcase,6163427,Consolation,2026-12-13T20:20:00Z,GFI Academy South,FC Golden State Force,ad,ad,,
+adshowcase,6163600,Consolation,2026-12-13T20:20:00Z,Lakeville SC,Sporting Kaw Valley,ad,ad,1,1
+adshowcase,6163886,Consolation,2026-12-13T20:20:00Z,Saint Paul Blackhawks,Players SC,ad,ad,2,1
+adshowcase,6164042,Consolation,2026-12-13T20:20:00Z,Monarchs AZ,Albion SC Las Vegas,ad,ad,0,0
+adshowcase,6164189,Consolation,2026-12-13T20:20:00Z,Chula Vista FC,SC Del Sol,ad,ad,4,0
+adshowcase,6157547,Consolation,2026-12-13T21:40:00Z,IFA West,Tonka Fusion Elite,ad,ad,2,0
+adshowcase,6157688,Consolation,2026-12-13T21:40:00Z,SC Del Sol,Key Biscayne SC,hd,ad,1,2
+adshowcase,6157974,Consolation,2026-12-13T21:40:00Z,Minneapolis United SC,Total Futbol Academy,ad,ad,0,2
+adshowcase,6158116,Consolation,2026-12-13T21:40:00Z,ALBION SC Denver,Michigan Stars Elite,ad,ad,0,2
+adshowcase,6158260,Consolation,2026-12-13T21:40:00Z,Capital City North,Roswell Soccer Club,ad,ad,2,1
+adshowcase,6158356,Consolation,2026-12-13T21:40:00Z,Kings Hammer Nashville,Atletico Azul,ad,ad,,
+adshowcase,6158486,Consolation,2026-12-13T21:40:00Z,Pearland Soccer,RSL Arizona,ad,ad,4,1
+adshowcase,6158576,Consolation,2026-12-13T21:40:00Z,Michigan Bucks Academy,FC Golden State Force,ad,hd,1,1
+adshowcase,6163430,Consolation,2026-12-13T21:40:00Z,ALBION SC Merced,SC Wave,ad,ad,,
+adshowcase,6163735,Consolation,2026-12-13T21:40:00Z,GFI Academy North,Plantation FC Rush,ad,ad,0,1
+adshowcase,6163883,Consolation,2026-12-13T21:40:00Z,FA Euro New York,Bavarian United SC,ad,ad,,
+adshowcase,6164045,Consolation,2026-12-13T21:40:00Z,AC Grand Rapids,Sporting San Diego,ad,ad,1,0
+hdshowcase,6163506,1,2026-12-11T16:20:00Z,AC Grand Rapids,Real Salt Lake,hd,hd,1,3
+hdshowcase,6163615,1,2026-12-11T16:20:00Z,San Diego FC,The Island FC West,hd,hd,2,1
+hdshowcase,6158043,1,2026-12-12T00:20:00Z,AC Grand Rapids,San Diego FC,hd,hd,4,0
+hdshowcase,6163381,1,2026-12-12T00:20:00Z,Real Salt Lake,The Island FC West,hd,hd,1,1
+hdshowcase,6163406,1,2026-12-12T19:00:00Z,The Island FC West,AC Grand Rapids,hd,hd,0,1
+hdshowcase,6163630,1,2026-12-12T19:00:00Z,Real Salt Lake,San Diego FC,hd,hd,2,0
+hdshowcase,6163714,2,2026-12-11T16:20:00Z,Connecticut United FC,LA Galaxy,hd,hd,0,5
+hdshowcase,6163952,2,2026-12-11T16:20:00Z,San Jose Earthquakes,Sporting City,hd,hd,7,0
+hdshowcase,6158104,2,2026-12-12T00:20:00Z,Connecticut United FC,San Jose Earthquakes,hd,hd,0,8
+hdshowcase,6163636,2,2026-12-12T00:20:00Z,LA Galaxy,Sporting City,hd,hd,4,0
+hdshowcase,6163723,2,2026-12-12T19:00:00Z,Sporting City,Connecticut United FC,hd,hd,5,0
+hdshowcase,6163949,2,2026-12-12T19:00:00Z,LA Galaxy,San Jose Earthquakes,hd,hd,1,3
+hdshowcase,6157349,3,2026-12-11T15:00:00Z,De Anza Force,Southern Soccer Academy,hd,hd,1,1
+hdshowcase,6158528,3,2026-12-11T15:00:00Z,One FC,Sporting Athletic Club,hd,hd,2,2
+hdshowcase,6157983,3,2026-12-11T23:00:00Z,Sporting Athletic Club,De Anza Force,hd,hd,0,0
+hdshowcase,6158782,3,2026-12-12T00:20:00Z,One FC,Southern Soccer Academy,hd,hd,0,0
+hdshowcase,6157703,3,2026-12-12T20:20:00Z,Southern Soccer Academy,Sporting Athletic Club,hd,hd,2,0
+hdshowcase,6158615,3,2026-12-12T20:20:00Z,De Anza Force,One FC,hd,hd,1,1
+hdshowcase,6157516,4,2026-12-11T15:00:00Z,Club Ohio,New York SC,hd,hd,1,2
+hdshowcase,6157643,4,2026-12-11T15:00:00Z,Total Futbol Academy,Tulsa Greenwood SC,hd,hd,5,0
+hdshowcase,6157448,4,2026-12-11T21:40:00Z,Club Ohio,Total Futbol Academy,hd,hd,2,1
+hdshowcase,6158628,4,2026-12-11T21:40:00Z,New York SC,Tulsa Greenwood SC,hd,hd,2,2
+hdshowcase,6157424,4,2026-12-12T17:40:00Z,Tulsa Greenwood SC,Club Ohio,hd,hd,0,2
+hdshowcase,6158625,4,2026-12-12T17:40:00Z,New York SC,Total Futbol Academy,hd,hd,0,3
+hdshowcase,6157907,5,2026-12-11T15:00:00Z,NEFC,RSL Arizona,hd,hd,0,4
+hdshowcase,6158019,5,2026-12-11T15:00:00Z,SGA,Weston FC,hd,hd,0,1
+hdshowcase,6157604,5,2026-12-11T21:40:00Z,Weston FC,NEFC,hd,hd,1,2
+hdshowcase,6157697,5,2026-12-11T21:40:00Z,RSL Arizona,SGA,hd,hd,6,0
+hdshowcase,6157616,5,2026-12-12T17:40:00Z,NEFC,SGA,hd,hd,2,4
+hdshowcase,6158570,5,2026-12-12T19:00:00Z,RSL Arizona,Weston FC,hd,hd,1,0
+hdshowcase,6158173,6,2026-12-11T15:00:00Z,Inter Atlanta FC,Michigan Jaguars,hd,hd,0,1
+hdshowcase,6158266,6,2026-12-11T15:00:00Z,Sacramento United,The Football Academy,hd,hd,0,5
+hdshowcase,6157904,6,2026-12-11T21:40:00Z,Michigan Jaguars,The Football Academy,hd,hd,0,5
+hdshowcase,6158170,6,2026-12-11T23:00:00Z,Inter Atlanta FC,Sacramento United,hd,hd,0,0
+hdshowcase,6157727,6,2026-12-12T19:00:00Z,The Football Academy,Inter Atlanta FC,hd,hd,2,1
+hdshowcase,6157901,6,2026-12-12T19:00:00Z,Michigan Jaguars,Sacramento United,hd,hd,1,3
+hdshowcase,6158501,7,2026-12-11T17:40:00Z,Silicon Valley Soccer Academy,TSF Academy,hd,hd,2,1
+hdshowcase,6158534,7,2026-12-11T17:40:00Z,Charlotte Independence Soccer Club,SC Wave,hd,hd,1,1
+hdshowcase,6157469,7,2026-12-12T01:40:00Z,Charlotte Independence Soccer Club,Silicon Valley Soccer Academy,hd,hd,0,2
+hdshowcase,6158640,7,2026-12-12T01:40:00Z,SC Wave,TSF Academy,hd,hd,3,0
+hdshowcase,6157355,7,2026-12-12T21:40:00Z,TSF Academy,Charlotte Independence Soccer Club,hd,hd,2,3
+hdshowcase,6158567,7,2026-12-12T21:40:00Z,SC Wave,Silicon Valley Soccer Academy,hd,hd,0,1
+hdshowcase,6158395,8,2026-12-11T15:00:00Z,Athletum FC Academy,Los Angeles Sports Club,hd,hd,0,1
+hdshowcase,6158492,8,2026-12-11T15:00:00Z,GFI Academy,Springfield SYC,hd,hd,0,3
+hdshowcase,6158652,8,2026-12-11T23:00:00Z,Springfield SYC,Athletum FC Academy,hd,hd,0,0
+hdshowcase,6158927,8,2026-12-12T00:20:00Z,GFI Academy,Los Angeles Sports Club,hd,hd,1,1
+hdshowcase,6157932,8,2026-12-12T19:00:00Z,Athletum FC Academy,GFI Academy,hd,hd,4,0
+hdshowcase,6157622,8,2026-12-12T21:40:00Z,Los Angeles Sports Club,Springfield SYC,hd,hd,0,4
+hdshowcase,6158749,9,2026-12-11T17:40:00Z,Chula Vista FC,Valeo Futbol Club,hd,hd,1,0
+hdshowcase,6158921,9,2026-12-11T17:40:00Z,Vardar Soccer Club,Wake FC,hd,hd,1,3
+hdshowcase,6158833,9,2026-12-12T01:40:00Z,Chula Vista FC,Vardar Soccer Club,hd,hd,3,2
+hdshowcase,6158944,9,2026-12-12T01:40:00Z,Valeo Futbol Club,Wake FC,hd,hd,0,2
+hdshowcase,6157640,9,2026-12-12T21:40:00Z,Wake FC,Chula Vista FC,hd,hd,2,2
+hdshowcase,6157877,9,2026-12-12T21:40:00Z,Valeo Futbol Club,Vardar Soccer Club,hd,hd,1,0
+hdshowcase,6158549,10,2026-12-11T16:20:00Z,ALBION SC Colorado,FC Bay Area Surf,hd,hd,2,2
+hdshowcase,6159041,10,2026-12-11T17:40:00Z,Miami Futbol Academy Rush,PA Classics,hd,hd,1,0
+hdshowcase,6159161,10,2026-12-12T01:40:00Z,ALBION SC Colorado,Miami Futbol Academy Rush,hd,hd,0,1
+hdshowcase,6159306,10,2026-12-12T01:40:00Z,FC Bay Area Surf,PA Classics,hd,hd,1,1
+hdshowcase,6157913,10,2026-12-12T21:40:00Z,PA Classics,ALBION SC Colorado,hd,hd,0,2
+hdshowcase,6158164,10,2026-12-12T21:40:00Z,FC Bay Area Surf,Miami Futbol Academy Rush,hd,hd,1,2
+hdshowcase,6158447,11,2026-12-11T16:20:00Z,ALBION SC Merced,Blau Weiss Gottschee,hd,hd,2,3
+hdshowcase,6158752,11,2026-12-11T16:20:00Z,City SC - San Diego,Northern Virginia Alliance,hd,hd,2,1
+hdshowcase,6159014,11,2026-12-11T23:00:00Z,Blau Weiss Gottschee,Northern Virginia Alliance,hd,hd,2,3
+hdshowcase,6158830,11,2026-12-12T00:20:00Z,ALBION SC Merced,City SC - San Diego,hd,hd,0,2
+hdshowcase,6157935,11,2026-12-12T19:00:00Z,Blau Weiss Gottschee,City SC - San Diego,hd,hd,2,0
+hdshowcase,6157796,11,2026-12-12T20:20:00Z,Northern Virginia Alliance,ALBION SC Merced,hd,hd,4,0
+hdshowcase,6158845,12,2026-12-11T16:20:00Z,Coppermine SC,Houston Rangers,hd,hd,1,0
+hdshowcase,6158935,12,2026-12-11T16:20:00Z,SoCal Reds FC,South Florida Football Academy,hd,hd,1,0
+hdshowcase,6159149,12,2026-12-12T00:20:00Z,Coppermine SC,SoCal Reds FC,hd,hd,1,0
+hdshowcase,6159330,12,2026-12-12T00:20:00Z,Houston Rangers,South Florida Football Academy,hd,hd,1,1
+hdshowcase,6158110,12,2026-12-12T20:20:00Z,South Florida Football Academy,Coppermine SC,hd,hd,1,1
+hdshowcase,6158200,12,2026-12-12T20:20:00Z,Houston Rangers,SoCal Reds FC,hd,hd,1,2
+hdshowcase,6158770,13,2026-12-11T15:00:00Z,AFC Lightning,FA Euro New York,hd,hd,3,0
+hdshowcase,6158809,13,2026-12-11T15:00:00Z,Penn Rising XI,Phoenix Rising FC,hd,hd,4,0
+hdshowcase,6159026,13,2026-12-11T23:00:00Z,AFC Lightning,Penn Rising XI,hd,hd,2,1
+hdshowcase,6159134,13,2026-12-11T23:00:00Z,FA Euro New York,Phoenix Rising FC,hd,hd,0,2
+hdshowcase,6158413,13,2026-12-12T20:20:00Z,Phoenix Rising FC,AFC Lightning,hd,hd,2,0
+hdshowcase,6158441,13,2026-12-12T20:20:00Z,FA Euro New York,Penn Rising XI,hd,hd,0,3
+hdshowcase,6159020,14,2026-12-11T15:00:00Z,Dallas Hornets,Hoosier Premier,hd,hd,1,5
+hdshowcase,6159104,14,2026-12-11T15:00:00Z,The Island FC East,The Town FC Academy,hd,hd,5,1
+hdshowcase,6159309,14,2026-12-11T23:00:00Z,Dallas Hornets,The Island FC East,hd,hd,1,4
+hdshowcase,6163409,14,2026-12-11T23:00:00Z,Hoosier Premier,The Town FC Academy,hd,hd,2,0
+hdshowcase,6158167,14,2026-12-12T19:00:00Z,The Town FC Academy,Dallas Hornets,hd,hd,1,0
+hdshowcase,6158272,14,2026-12-12T19:00:00Z,Hoosier Premier,The Island FC East,hd,hd,1,2
+hdshowcase,6159324,15,2026-12-11T15:00:00Z,Ballistic United,Los Angeles Bulls Soccer Club,hd,hd,1,3
+hdshowcase,6159131,15,2026-12-11T16:20:00Z,Alexandria SA,Cincinnati United Soccer Club,hd,hd,1,1
+hdshowcase,6163669,15,2026-12-12T00:20:00Z,Los Angeles Bulls Soccer Club,Alexandria SA,hd,hd,1,1
+hdshowcase,6163940,15,2026-12-12T00:20:00Z,Ballistic United,Cincinnati United Soccer Club,hd,hd,3,2
+hdshowcase,6163375,15,2026-12-12T20:20:00Z,Alexandria SA,Ballistic United,hd,hd,3,2
+hdshowcase,6163624,15,2026-12-12T20:20:00Z,Cincinnati United Soccer Club,Los Angeles Bulls Soccer Club,hd,hd,0,1
+hdshowcase,6159282,16,2026-12-11T16:20:00Z,AC River,IdeaSport SA,hd,hd,0,2
+hdshowcase,6163976,16,2026-12-11T16:20:00Z,LA Surf Soccer Club,Woodside Soccer Club Crush,hd,hd,3,0
+hdshowcase,6164051,16,2026-12-12T00:20:00Z,AC River,LA Surf Soccer Club,hd,hd,0,3
+hdshowcase,6164252,16,2026-12-12T00:20:00Z,IdeaSport SA,Woodside Soccer Club Crush,hd,hd,1,0
+hdshowcase,6163774,16,2026-12-12T20:20:00Z,Woodside Soccer Club Crush,AC River,hd,hd,0,2
+hdshowcase,6163961,16,2026-12-12T20:20:00Z,IdeaSport SA,LA Surf Soccer Club,hd,hd,1,0
+hdshowcase,6163384,17,2026-12-11T15:00:00Z,Capital City SC,Chicago FC United,hd,hd,0,4
+hdshowcase,6163657,17,2026-12-11T15:00:00Z,Las Vegas Sports Academy,San Francisco Glens SC,hd,hd,5,2
+hdshowcase,6157938,17,2026-12-11T21:40:00Z,Chicago FC United,Las Vegas Sports Academy,hd,hd,2,2
+hdshowcase,6163554,17,2026-12-11T23:00:00Z,San Francisco Glens SC,Capital City SC,hd,hd,2,1
+hdshowcase,6158398,17,2026-12-12T19:00:00Z,Capital City SC,Las Vegas Sports Academy,hd,hd,0,3
+hdshowcase,6158435,17,2026-12-12T19:00:00Z,Chicago FC United,San Francisco Glens SC,hd,hd,1,1
+hdshowcase,6163675,18,2026-12-11T15:00:00Z,Achilles FC,Beadling SC,hd,hd,1,0
+hdshowcase,6163967,18,2026-12-11T15:00:00Z,Modesto Ajax United,Santa Barbara Soccer Club,hd,hd,0,2
+hdshowcase,6163786,18,2026-12-11T23:00:00Z,Santa Barbara Soccer Club,Achilles FC,hd,hd,2,0
+hdshowcase,6163925,18,2026-12-11T23:00:00Z,Beadling SC,Modesto Ajax United,hd,hd,0,3
+hdshowcase,6163985,18,2026-12-12T19:00:00Z,Achilles FC,Modesto Ajax United,hd,hd,3,0
+hdshowcase,6164027,18,2026-12-12T20:20:00Z,Beadling SC,Santa Barbara Soccer Club,hd,hd,1,3
+hdshowcase,6159128,19,2026-12-11T17:40:00Z,ALBION SC San Diego,Covered Bridge,hd,ad,1,0
+hdshowcase,6159285,19,2026-12-11T17:40:00Z,Downtown United Soccer Club,Indy Eleven,hd,hd,1,1
+hdshowcase,6163357,19,2026-12-12T01:40:00Z,Indy Eleven,ALBION SC San Diego,hd,hd,0,0
+hdshowcase,6163539,19,2026-12-12T01:40:00Z,Covered Bridge,Downtown United Soccer Club,ad,hd,2,1
+hdshowcase,6158218,19,2026-12-12T21:40:00Z,ALBION SC San Diego,Downtown United Soccer Club,hd,hd,2,2
+hdshowcase,6158326,19,2026-12-12T21:40:00Z,Covered Bridge,Indy Eleven,ad,hd,4,0
+hdshowcase,6164222,20,2026-12-11T16:20:00Z,Keystone FC,Midwest United FC,hd,hd,1,0
+hdshowcase,6163469,20,2026-12-11T17:40:00Z,Ventura County Fusion,Atletico Santa Rosa,hd,hd,0,1
+hdshowcase,6163684,20,2026-12-12T01:40:00Z,Atletico Santa Rosa,Keystone FC,hd,hd,1,0
+hdshowcase,6163964,20,2026-12-12T01:40:00Z,Midwest United FC,Ventura County Fusion,hd,hd,1,0
+hdshowcase,6158444,20,2026-12-12T21:40:00Z,Atletico Santa Rosa,Midwest United FC,hd,hd,3,0
+hdshowcase,6158716,20,2026-12-12T21:40:00Z,Keystone FC,Ventura County Fusion,hd,hd,2,0
+hdshowcase,6163979,21,2026-12-11T15:00:00Z,Albion SC Los Angeles,Real Salt Lake B,hd,hd,3,1
+hdshowcase,6164264,21,2026-12-11T15:00:00Z,Michigan Wolves,Washington East Surf SC,hd,ad,2,3
+hdshowcase,6163982,21,2026-12-11T23:00:00Z,Albion SC Los Angeles,Michigan Wolves,hd,hd,0,0
+hdshowcase,6164243,21,2026-12-11T23:00:00Z,Real Salt Lake B,Washington East Surf SC,hd,ad,2,1
+hdshowcase,6158860,21,2026-12-12T21:40:00Z,Washington East Surf SC,Albion SC Los Angeles,ad,hd,1,0
+hdshowcase,6159053,21,2026-12-12T21:40:00Z,Michigan Wolves,Real Salt Lake B,hd,hd,1,1
+hdshowcase,6163530,22,2026-12-11T17:40:00Z,Albertson Soccer Club,Albion SC Las Vegas,ad,hd,1,2
+hdshowcase,6163699,22,2026-12-11T17:40:00Z,Bavarian United SC,Dallas Surf,hd,ad,0,1
+hdshowcase,6164096,22,2026-12-12T01:40:00Z,Albertson Soccer Club,Bavarian United SC,ad,hd,3,1
+hdshowcase,6164234,22,2026-12-12T01:40:00Z,Albion SC Las Vegas,Dallas Surf,hd,ad,3,2
+hdshowcase,6159098,22,2026-12-12T21:40:00Z,Dallas Surf,Albertson Soccer Club,ad,ad,1,1
+hdshowcase,6159321,22,2026-12-12T21:40:00Z,Albion SC Las Vegas,Bavarian United SC,hd,hd,4,0
+hdshowcase,6158088,23,2026-12-11T21:40:00Z,United Soccer Alliance,IFA West,ad,ad,3,1
+hdshowcase,6158305,23,2026-12-11T21:40:00Z,Michigan Bucks Academy,SC Del Sol,ad,hd,2,1
+hdshowcase,6157715,23,2026-12-12T17:40:00Z,IFA West,Michigan Bucks Academy,ad,ad,1,2
+hdshowcase,6157826,23,2026-12-12T17:40:00Z,SC Del Sol,United Soccer Alliance,hd,ad,1,3
+hdshowcase,6157433,23,2026-12-13T01:40:00Z,IFA West,SC Del Sol,ad,hd,2,1
+hdshowcase,6157478,23,2026-12-13T01:40:00Z,Michigan Bucks Academy,United Soccer Alliance,ad,ad,1,4
+hdshowcase,6158332,24,2026-12-11T21:40:00Z,Burlingame Soccer Club,FC Golden State Force,ad,hd,1,0
+hdshowcase,6158519,24,2026-12-11T21:40:00Z,Key Biscayne SC,Tonka Fusion Elite,ad,ad,1,1
+hdshowcase,6157995,24,2026-12-12T17:40:00Z,Tonka Fusion Elite,Burlingame Soccer Club,ad,ad,1,0
+hdshowcase,6158185,24,2026-12-12T17:40:00Z,FC Golden State Force,Key Biscayne SC,hd,ad,2,1
+hdshowcase,6157733,24,2026-12-13T01:40:00Z,Burlingame Soccer Club,Key Biscayne SC,ad,ad,2,0
+hdshowcase,6157895,24,2026-12-13T01:40:00Z,FC Golden State Force,Tonka Fusion Elite,hd,ad,0,0
+hdshowcase,6163816,25,2026-12-11T17:40:00Z,NONA Soccer Academy,City SC Southwest,ad,hd,2,1
+hdshowcase,6157463,25,2026-12-11T19:00:00Z,Eastshore Alliance Fútbol Club,Evolution Soccer Club,ad,ad,0,2
+hdshowcase,6157336,25,2026-12-12T15:00:00Z,City SC Southwest,Evolution Soccer Club,hd,ad,1,1
+hdshowcase,6158543,25,2026-12-12T15:00:00Z,Eastshore Alliance Fútbol Club,NONA Soccer Academy,ad,ad,1,3
+hdshowcase,6157332,25,2026-12-12T23:00:00Z,City SC Southwest,Eastshore Alliance Fútbol Club,hd,ad,0,3
+hdshowcase,6157485,25,2026-12-12T23:00:00Z,Evolution Soccer Club,NONA Soccer Academy,ad,ad,1,0
+hdshowcase,6157457,26,2026-12-11T20:20:00Z,McLean Youth Soccer,Roseville Soccer Club,ad,ad,0,1
+hdshowcase,6158573,26,2026-12-11T20:20:00Z,RSL Arizona Mesa,Wasatch SC,hd,ad,1,3
+hdshowcase,6157454,26,2026-12-12T16:20:00Z,McLean Youth Soccer,RSL Arizona Mesa,ad,hd,3,1
+hdshowcase,6158540,26,2026-12-12T16:20:00Z,Roseville Soccer Club,Wasatch SC,ad,ad,1,0
+hdshowcase,6157427,26,2026-12-13T00:20:00Z,Wasatch SC,McLean Youth Soccer,ad,ad,0,2
+hdshowcase,6157482,26,2026-12-13T00:20:00Z,Roseville Soccer Club,RSL Arizona Mesa,ad,hd,0,0
+hdshowcase,6180160,Finals,2026-12-13T15:00:00Z,Southern Soccer Academy,Club Ohio,hd,hd,3,1
+hdshowcase,6180223,Finals,2026-12-13T15:00:00Z,RSL Arizona,The Football Academy,hd,hd,0,1
+hdshowcase,6180308,Finals,2026-12-13T15:00:00Z,Northern Virginia Alliance,Coppermine SC,hd,hd,2,1
+hdshowcase,6180348,Finals,2026-12-13T15:00:00Z,Silicon Valley Soccer Academy,Springfield SYC,hd,hd,1,0
+hdshowcase,6180384,Finals,2026-12-13T15:00:00Z,Penn Rising XI,The Island FC East,hd,hd,1,1
+hdshowcase,6180577,Finals,2026-12-13T15:00:00Z,Los Angeles Bulls Soccer Club,IdeaSport SA,hd,hd,0,0
+hdshowcase,6180257,Finals,2026-12-13T16:20:00Z,Wake FC,Miami Futbol Academy Rush,hd,hd,2,3
+hdshowcase,6180342,Finals,2026-12-13T16:20:00Z,Washington East Surf SC,Albion SC Las Vegas,ad,hd,1,1
+hdshowcase,6180556,Finals,2026-12-13T16:20:00Z,Real Salt Lake,San Jose Earthquakes,hd,hd,0,3
+hdshowcase,6180586,Finals,2026-12-13T16:20:00Z,Las Vegas Sports Academy,Santa Barbara Soccer Club,hd,hd,2,2
+hdshowcase,6180220,Finals,2026-12-13T17:40:00Z,ALBION SC San Diego,Atletico Santa Rosa,hd,hd,0,1
+hdshowcase,6180169,Consolation,2026-12-13T15:00:00Z,Sporting Athletic Club,New York SC,hd,hd,1,0
+hdshowcase,6180208,Consolation,2026-12-13T15:00:00Z,De Anza Force,Tulsa Greenwood SC,hd,hd,1,1
+hdshowcase,6180251,Consolation,2026-12-13T15:00:00Z,Weston FC,Sacramento United,hd,hd,2,0
+hdshowcase,6180267,Consolation,2026-12-13T15:00:00Z,NEFC,Michigan Jaguars,hd,hd,2,0
+hdshowcase,6180292,Consolation,2026-12-13T15:00:00Z,SGA,Inter Atlanta FC,hd,hd,4,1
+hdshowcase,6180336,Consolation,2026-12-13T15:00:00Z,City SC - San Diego,SoCal Reds FC,hd,hd,4,2
+hdshowcase,6180351,Consolation,2026-12-13T15:00:00Z,One FC,Total Futbol Academy,hd,hd,1,5
+hdshowcase,6180372,Consolation,2026-12-13T15:00:00Z,Blau Weiss Gottschee,South Florida Football Academy,hd,hd,0,2
+hdshowcase,6180375,Consolation,2026-12-13T15:00:00Z,ALBION SC Merced,Houston Rangers,hd,hd,4,0
+hdshowcase,6180387,Consolation,2026-12-13T15:00:00Z,AFC Lightning,Hoosier Premier,hd,hd,0,0
+hdshowcase,6180393,Consolation,2026-12-13T15:00:00Z,Phoenix Rising FC,The Town FC Academy,hd,hd,6,0
+hdshowcase,6180559,Consolation,2026-12-13T15:00:00Z,FA Euro New York,Dallas Hornets,hd,hd,5,0
+hdshowcase,6180601,Consolation,2026-12-13T15:00:00Z,Chicago FC United,Achilles FC,hd,hd,2,2
+hdshowcase,6180607,Consolation,2026-12-13T15:00:00Z,San Francisco Glens SC,Modesto Ajax United,hd,hd,0,1
+hdshowcase,6180610,Consolation,2026-12-13T15:00:00Z,Capital City SC,Beadling SC,hd,hd,,
+hdshowcase,6180163,Consolation,2026-12-13T16:20:00Z,Charlotte Independence Soccer Club,Athletum FC Academy,hd,hd,3,0
+hdshowcase,6180214,Consolation,2026-12-13T16:20:00Z,SC Wave,Los Angeles Sports Club,hd,hd,1,1
+hdshowcase,6180217,Consolation,2026-12-13T16:20:00Z,TSF Academy,GFI Academy,hd,hd,4,0
+hdshowcase,6180260,Consolation,2026-12-13T16:20:00Z,Alexandria SA,LA Surf Soccer Club,hd,hd,1,0
+hdshowcase,6180298,Consolation,2026-12-13T16:20:00Z,Ballistic United,AC River,hd,hd,3,2
+hdshowcase,6180301,Consolation,2026-12-13T16:20:00Z,Cincinnati United Soccer Club,Woodside Soccer Club Crush,hd,hd,2,2
+hdshowcase,6180580,Consolation,2026-12-13T16:20:00Z,AC Grand Rapids,LA Galaxy,hd,hd,2,2
+hdshowcase,6180583,Consolation,2026-12-13T16:20:00Z,San Diego FC,Sporting City,hd,hd,2,2
+hdshowcase,6180604,Consolation,2026-12-13T16:20:00Z,The Island FC West,Connecticut United FC,hd,hd,2,0
+hdshowcase,6180166,Consolation,2026-12-13T17:40:00Z,Valeo Futbol Club,ALBION SC Colorado,hd,hd,1,1
+hdshowcase,6180211,Consolation,2026-12-13T17:40:00Z,Vardar Soccer Club,PA Classics,hd,hd,,
+hdshowcase,6180254,Consolation,2026-12-13T17:40:00Z,Covered Bridge,Keystone FC,ad,hd,2,3
+hdshowcase,6180263,Consolation,2026-12-13T17:40:00Z,Indy Eleven,Midwest United FC,hd,hd,1,1
+hdshowcase,6180295,Consolation,2026-12-13T17:40:00Z,Downtown United Soccer Club,Ventura County Fusion,hd,hd,6,1
+hdshowcase,6180305,Consolation,2026-12-13T17:40:00Z,Albion SC Los Angeles,Dallas Surf,hd,ad,2,0
+hdshowcase,6180339,Consolation,2026-12-13T17:40:00Z,Real Salt Lake B,Albertson Soccer Club,hd,ad,2,6
+hdshowcase,6180345,Consolation,2026-12-13T17:40:00Z,Chula Vista FC,FC Bay Area Surf,hd,hd,2,2
+hdshowcase,6180562,Consolation,2026-12-13T17:40:00Z,Michigan Wolves,Bavarian United SC,hd,hd,3,1
+hdshowcase,6158579,Consolation,2026-12-13T20:20:00Z,City SC Southwest,RSL Arizona Mesa,hd,hd,2,1
+hdshowcase,6157688,Consolation,2026-12-13T21:40:00Z,SC Del Sol,Key Biscayne SC,hd,ad,1,2
+hdshowcase,6158576,Consolation,2026-12-13T21:40:00Z,Michigan Bucks Academy,FC Golden State Force,ad,hd,1,1

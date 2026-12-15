@@ -1,0 +1,254 @@
+organisation_id,squad_id,squad_name,name,division,conference
+1367,5945,U13,Athletum FC Academy,HD,Florida
+1409,5780,U13,IMG,HD,Florida
+1404,5951,U13,IdeaSport SA,HD,Florida
+915,1864,U13,Inter Miami CF,HD,Florida
+1355,5809,U13,Jacksonville FC,HD,Florida
+1458,5972,U13,Miami Futbol Academy Rush,HD,Florida
+1814,10480,U13,One FC,HD,Florida
+1438,6221,U13,Orlando City SC,HD,Florida
+1421,5981,U13,Orlando City Soccer School South,HD,Florida
+1428,5781,U13,Seminole United,HD,Florida
+1354,5733,U13,Sol SC Florida,HD,Florida
+1345,5747,U13,South Florida Football Academy,HD,Florida
+1414,6136,U13,Tampa Bay United,HD,Florida
+1389,5843,U13,West Florida Flames,HD,Florida
+1393,5710,U13,Weston FC,HD,Florida
+1620,7148,U13,AC River,HD,Frontier
+1773,9663,U13,ALBION SC Colorado,HD,Frontier
+1372,6194,U13,Austin FC,HD,Frontier
+1441,6318,U13,Capital City SC,HD,Frontier
+1325,6152,U13,Dallas Hornets,HD,Frontier
+1439,5805,U13,FC Dallas,HD,Frontier
+1324,6337,U13,GFI Academy,HD,Frontier
+1401,5923,U13,Houston Rangers,HD,Frontier
+1383,6513,U13,Real Salt Lake,HD,Frontier
+1858,10481,U13,SGA,HD,Frontier
+1720,8103,U13,Tulsa Greenwood SC,HD,Frontier
+1807,9657,U13,AC Grand Rapids,HD,Mid-America
+1384,5977,U13,Bavarian United SC,HD,Mid-America
+1445,6244,U13,Chicago FC United,HD,Mid-America
+1322,5959,U13,Cincinnati United Soccer Club,HD,Mid-America
+1768,10497,U13,Club Ohio,HD,Mid-America
+1471,5827,U13,FC Cincinnati,HD,Mid-America
+1617,7162,U13,Hoosier Premier,HD,Mid-America
+1406,6112,U13,Indy Eleven,HD,Mid-America
+1371,6224,U13,Lou Fusz Athletic,HD,Mid-America
+1459,5999,U13,Michigan Jaguars,HD,Mid-America
+1460,5692,U13,Michigan Wolves,HD,Mid-America
+1348,6256,U13,Midwest United FC,HD,Mid-America
+1416,6214,U13,SC Wave,HD,Mid-America
+1344,6037,U13,Sockers FC Chicago,HD,Mid-America
+1764,10473,U13,Sporting City,HD,Mid-America
+1410,5988,U13,St. Louis Scott Gallagher,HD,Mid-America
+1339,6000,U13,Vardar Soccer Club,HD,Mid-America
+1358,6268,U13,Achilles FC,HD,Mid-Atlantic
+1366,6079,U13,Alexandria SA,HD,Mid-Atlantic
+1379,6234,U13,Baltimore Armour,HD,Mid-Atlantic
+1369,6109,U13,Beadling SC,HD,Mid-Atlantic
+1370,6182,U13,Bethesda SC,HD,Mid-Atlantic
+1455,5876,U13,Cedar Stars Academy Monmouth,HD,Mid-Atlantic
+1751,10479,U13,Coppermine SC,HD,Mid-Atlantic
+1334,5676,U13,FC DELCO,HD,Mid-Atlantic
+1618,7168,U13,Keystone FC,HD,Mid-Atlantic
+1834,9669,U13,Northern Virginia Alliance,HD,Mid-Atlantic
+1429,5887,U13,PA Classics,HD,Mid-Atlantic
+1934,10461,U13,Penn Rising XI,HD,Mid-Atlantic
+1448,5882,U13,Philadelphia Union,HD,Mid-Atlantic
+1431,6142,U13,Players Development Academy,HD,Mid-Atlantic
+1388,5661,U13,Real Futbol Academy,HD,Mid-Atlantic
+1347,6086,U13,Sporting Athletic Club,HD,Mid-Atlantic
+1405,6158,U13,Springfield SYC,HD,Mid-Atlantic
+1772,9645,U13,The Football Academy,HD,Mid-Atlantic
+1356,5738,U13,Bayside FC,HD,Northeast
+1361,6184,U13,Beachside of Connecticut,HD,Northeast
+1374,5709,U13,Blau Weiss Gottschee,HD,Northeast
+1442,6066,U13,Cedar Stars Academy Bergen,HD,Northeast
+1615,10508,U13,Connecticut United FC,HD,Northeast
+1616,7160,U13,Downtown United Soccer Club,HD,Northeast
+1328,6289,U13,FA Euro New York,HD,Northeast
+1342,5760,U13,FC Greater Boston Bolts,HD,Northeast
+1343,5655,U13,FC Westchester,HD,Northeast
+1351,5909,U13,Intercontinental Football Academy of New England,HD,Northeast
+1353,6190,U13,Ironbound Soccer Club,HD,Northeast
+1457,5821,U13,Metropolitan Oval,HD,Northeast
+1337,6028,U13,NEFC,HD,Northeast
+1440,5912,U13,New England Revolution,HD,Northeast
+1446,5645,U13,New York City FC,HD,Northeast
+1394,5939,U13,New York SC,HD,Northeast
+1447,5729,U13,Red Bull New York,HD,Northeast
+1462,6018,U13,Seacoast United,HD,Northeast
+1336,6102,U13,TSF Academy,HD,Northeast
+1935,10467,U13,The Island FC East,HD,Northeast
+1619,7171,U13,The Island FC West,HD,Northeast
+1338,5935,U13,Valeo Futbol Club,HD,Northeast
+1364,6118,U13,ALBION SC Merced,HD,Northwest
+1368,5903,U13,Atletico Santa Rosa,HD,Northwest
+1376,5961,U13,Ballistic United,HD,Northwest
+1326,5929,U13,De Anza Force,HD,Northwest
+1331,5728,U13,FC Bay Area Surf,HD,Northwest
+1359,5834,U13,Lamorinda Soccer Club,HD,Northwest
+1349,6280,U13,Modesto Ajax United,HD,Northwest
+1422,5918,U13,Sacramento Republic FC,HD,Northwest
+1423,6310,U13,Sacramento United,HD,Northwest
+1425,5898,U13,San Francisco Glens SC,HD,Northwest
+1335,6207,U13,Silicon Valley Soccer Academy,HD,Northwest
+1327,5771,U13,The Town FC Academy,HD,Northwest
+1395,5907,U13,Woodside Soccer Club Crush,HD,Northwest
+780,6015,U14,San Jose Earthquakes,HD,Northwest
+1329,6098,U13,AFC Lightning,HD,Southeast
+1435,7279,U13,Atlanta United,HD,Southeast
+1613,7154,U13,Carolina Core FC,HD,Southeast
+1841,9651,U13,Charlotte Independence Soccer Club,HD,Southeast
+1673,8865,U13,Chattanooga FC,HD,Southeast
+1398,5870,U13,Hoover-Vestavia Soccer,HD,Southeast
+1850,9686,U13,Huntsville City FC,HD,Southeast
+1407,6012,U13,Inter Atlanta FC,HD,Southeast
+1378,5751,U13,KSA,HD,Southeast
+1373,6143,U13,Lanier Soccer Association,HD,Southeast
+1420,5835,U13,Nashville United Soccer Academy (NUSA Next),HD,Southeast
+1432,6060,U13,Queen City Mutiny FC,HD,Southeast
+1346,6319,U13,Southern Soccer Academy,HD,Southeast
+1333,6272,U13,Triangle United Soccer Association,HD,Southeast
+1387,6257,U13,Wake FC,HD,Southeast
+1363,5777,U13,Albion SC Las Vegas,HD,Southwest
+1365,6282,U13,ALBION SC San Diego,HD,Southwest
+1382,6038,U13,Albion SC Los Angeles,HD,Southwest
+1461,5667,U13,Chula Vista FC,HD,Southwest
+1323,6055,U13,City SC - San Diego,HD,Southwest
+1350,5852,U13,City SC Southwest,HD,Southwest
+1340,6165,U13,FC Golden State Force,HD,Southwest
+1450,5899,U13,LA Galaxy,HD,Southwest
+1377,5800,U13,Las Vegas Sports Academy,HD,Southwest
+1397,6120,U13,Los Angeles Bulls Soccer Club,HD,Southwest
+1452,6267,U13,Los Angeles Football Club,HD,Southwest
+1400,6344,U13,Los Angeles Sports Club,HD,Southwest
+1402,5953,U13,LA Surf Soccer Club,HD,Southwest
+1430,5859,U13,Phoenix Rising FC,HD,Southwest
+1453,6011,U13,RSL Arizona,HD,Southwest
+1454,6192,U13,RSL Arizona Mesa,HD,Southwest
+1415,6171,U13,SC Del Sol,HD,Southwest
+1676,9644,U13,San Diego FC,HD,Southwest
+1413,6294,U13,Santa Barbara Soccer Club,HD,Southwest
+1341,6092,U13,SoCal Reds FC,HD,Southwest
+1411,6045,U13,Strikers FC,HD,Southwest
+1332,5815,U13,Total Futbol Academy,HD,Southwest
+1386,6327,U13,Ventura County Fusion,HD,Southwest
+1363,9469,U13 AD,Albion SC Las Vegas,AD,Desert
+1798,8562,U13 AD,City SC Utah,AD,Desert
+1799,8568,U13 AD,Downtown Las Vegas Soccer Club,AD,Desert
+1801,8580,U13 AD,Monarchs AZ,AD,Desert
+1802,8586,U13 AD,Phoenix Premier FC,AD,Desert
+1430,9481,U13 AD,Phoenix Rising FC,AD,Desert
+1735,8187,U13 AD,Players SC,AD,Desert
+1453,9487,U13 AD,RSL Arizona,AD,Desert
+1454,9493,U13 AD,RSL Arizona Mesa,AD,Desert
+1415,9499,U13 AD,SC Del Sol,AD,Desert
+1741,8214,U13 AD,Wasatch SC,AD,Desert
+1828,8743,U13 AD,Cedar Stars Academy Newark,AD,Garden State
+1928,11079,U13 AD,Jersey Football Club,AD,Garden State
+2051,10889,U13 AD,PDA SC Vistula,AD,Garden State
+1724,8128,U13 AD,Michigan Stars Elite,AD,Great Lakes North
+1805,8604,U13 AD,Michigan Bucks Academy,AD,Great Lakes North
+1807,8618,U13 AD,AC Grand Rapids,AD,Great Lakes North
+1810,8635,U13 AD,Michigan Jaguars United FC,AD,Great Lakes North
+1459,9313,U13 AD,Michigan Jaguars,AD,Great Lakes North
+1728,8145,U13 AD,Michigan Tigers FC,AD,Great Lakes North
+1460,9319,U13 AD,Michigan Wolves,AD,Great Lakes North
+1348,9325,U13 AD,Midwest United FC,AD,Great Lakes North
+2042,10835,U13 AD,Millennium Soccer Academy,AD,Great Lakes North
+1339,9337,U13 AD,Vardar Soccer Club,AD,Great Lakes North
+2047,10865,U13 AD,Central Illinois United,AD,Great Lakes South
+1768,8382,U13 AD,Club Ohio,AD,Great Lakes South
+2044,10847,U13 AD,Hoosier FC,AD,Great Lakes South
+1406,9301,U13 AD,Indy Eleven,AD,Great Lakes South
+2045,10853,U13 AD,Indy Premier,AD,Great Lakes South
+2046,10859,U13 AD,Sporting Columbus United,AD,Great Lakes South
+1925,11063,U13 AD,Sporting Kaw Valley,AD,Heartland
+1778,8448,U13 AD,Sting Nebraska,AD,Heartland
+1932,10324,U13 AD,The Player Progression Academy,AD,Mid-Atlantic
+1347,9115,U13 AD,Sporting Athletic Club,AD,Mid-Atlantic
+1773,8414,U13 AD,Albion SC Boulder County,AD,Mountain
+1775,8427,U13 AD,ALBION SC Denver,AD,Mountain
+1776,8433,U13 AD,Broomfield Soccer Club,AD,Mountain
+1815,8665,U13 AD,Classic FC,AD,Mountain
+1819,8689,U13 AD,Skyline Soccer Association,AD,Mountain
+1821,8701,U13 AD,Ginga FC,AD,New England
+1753,8288,U13 AD,IFA West,AD,New England
+1822,8707,U13 AD,NEFC South,AD,New England
+1825,8725,U13 AD,New York Rush,AD,New England
+2054,10907,U13 AD,New England Force,AD,New England
+1820,8695,U13 AD,Vale Rush United,AD,New England
+1384,9343,U13 AD,Bavarian United SC,AD,North
+1445,9289,U13 AD,Chicago FC United,AD,North
+1767,8376,U13 AD,Chicago Fire Youth SC,AD,North
+2063,10961,U13 AD,Evolution Soccer Club,AD,North
+1731,8163,U13 AD,Forward Madison FC,AD,North
+1723,8122,U13 AD,Lakeville SC,AD,North
+1732,8169,U13 AD,Minneapolis United SC,AD,North
+1416,9349,U13 AD,SC Wave,AD,North
+1733,8175,U13 AD,Saint Paul Blackhawks,AD,North
+1734,8181,U13 AD,Tonka Fusion Elite,AD,North
+1743,8228,U13 AD,Wisconsin United FC,AD,North
+2048,10871,U13 AD,Albertson Soccer Club,AD,Northeast
+1750,8269,U13 AD,Atlantic United,AD,Northeast
+1328,9025,U13 AD,FA Euro New York,AD,Northeast
+1935,11095,U13 AD,The Island FC East,AD,Northeast
+1619,9043,U13 AD,The Island FC West,AD,Northeast
+1326,9403,U13 AD,Force,AD,Northern California Coast
+1331,9415,U13 AD,FC Bay Area Surf,AD,Northern California Coast
+1795,8544,U13 AD,Burlingame Soccer Club,AD,Northern California Coast
+1335,9457,U13 AD,Palo Alto Soccer Club,AD,Northern California Coast
+2067,10985,U13 AD,Eastshore Alliance Fútbol Club,AD,Northern California Redwood
+2064,10967,U13 AD,OV Toros,AD,Northern California Redwood
+2065,10973,U13 AD,Roseville Soccer Club,AD,Northern California Redwood
+1426,9451,U13 AD,San Francisco Seals,AD,Northern California Redwood
+1364,9379,U13 AD,ALBION SC Merced,AD,Northern California Redwood
+1423,9439,U13 AD,Sacramento United,AD,Northern California Redwood
+2080,11049,U13 AD,Atletico Azul,AD,Pacific Northwest
+1789,8514,U13 AD,Washington East Surf SC,AD,Pacific Northwest
+1790,8520,U13 AD,Washington Rush,AD,Pacific Northwest
+2070,11003,U13 AD,210 FC,AD,Pioneer
+1761,8340,U13 AD,Aspire FC,AD,Pioneer
+1441,9614,U13 AD,Capital City North,AD,Pioneer
+1756,8302,U13 AD,Capital City South,AD,Pioneer
+1325,9620,U13 AD,Dallas Hornets East,AD,Pioneer
+2069,10997,U13 AD,Dallas Surf,AD,Pioneer
+1759,8320,U13 AD,GFI Academy South,AD,Pioneer
+1324,9626,U13 AD,GFI Academy North,AD,Pioneer
+1401,9361,U13 AD,Houston Rangers,AD,Pioneer
+2072,11015,U13 AD,Pearland Soccer,AD,Pioneer
+1747,8246,U13 AD,SA United SC,AD,Pioneer
+1736,8191,U13 AD,Sporting Oklahoma,AD,Pioneer
+1720,8823,U13 AD,Tulsa Greenwood SC,AD,Pioneer
+1658,11084,U13 AD,ALBION SC Atlanta,AD,South
+2059,10937,U13 AD,Covered Bridge,AD,South
+1808,8616,U13 AD,Kings Hammer Nashville,AD,South
+1811,8641,U13 AD,Roswell Soccer Club,AD,South
+1365,9511,U13 AD,ALBION SC San Diego,AD,Southern California
+1461,9517,U13 AD,Chula Vista FC,AD,Southern California
+1323,9523,U13 AD,City SC - San Diego,AD,Southern California
+1350,9553,U13 AD,City SC Southwest,AD,Southern California
+1340,9529,U13 AD,FC Golden State Force,AD,Southern California
+1397,9541,U13 AD,Los Angeles Bulls Soccer Club,AD,Southern California
+1400,9547,U13 AD,Los Angeles Sports Club,AD,Southern California
+1749,8258,U13 AD,Oaks FC,AD,Southern California
+1341,9559,U13 AD,SoCal Reds FC,AD,Southern California
+1752,8282,U13 AD,Sporting San Diego,AD,Southern California
+1332,9571,U13 AD,Total Futbol Academy,AD,Southern California
+2037,10805,U13 AD,DME Academy Sarasota,AD,Sunshine North
+1813,8653,U13 AD,NONA Soccer Academy,AD,Sunshine North
+1421,9247,U13 AD,Orlando City Soccer School South,AD,Sunshine North
+1414,9265,U13 AD,Tampa Bay United,AD,Sunshine North
+1766,8370,U13 AD,United Soccer Alliance,AD,Sunshine North
+1367,9205,U13 AD,Athletum FC Academy,AD,Sunshine South
+2040,10823,U13 AD,Azzurri Storm Soccer Club,AD,Sunshine South
+2038,10811,U13 AD,Key Biscayne SC,AD,Sunshine South
+1814,8659,U13 AD,One FC,AD,Sunshine South
+1765,8364,U13 AD,Plantation FC Rush,AD,Sunshine South
+1345,9259,U13 AD,South Florida Football Academy,AD,Sunshine South
+2041,10829,U13 AD,Springs Soccer Club,AD,Sunshine South
+1834,8775,U13 AD,Loudoun Soccer Club,AD,Virginia
+2056,10919,U13 AD,Northern Virginia United,AD,Virginia
+1836,8787,U13 AD,The St. James,AD,Virginia
+1835,8781,U13 AD,,AD,

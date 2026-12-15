@@ -1,0 +1,136 @@
+team,team_id,status,rank,score,games,fest,elo,elo_points,points_rank,massey,bt,rank_among_original
+New York City FC,new-york-city-fc-2014-2026-27,league verified,1,2.4496,13,0,3,1732.13,2,1,1,1
+Atlanta United,atlanta-united-2014-2026-27,league verified,2,2.19816,13,0,4,1729.01,3,2,2,2
+San Jose Earthquakes,san-jose-earthquakes-2014-2026-27,provisional,3,1.96604,4,4,12,1659.34,1,4,11,
+Red Bull New York,red-bull-new-york-2014-2026-27,league verified,4,1.89656,13,0,8,1684.54,5,3,6,3
+Orlando City SC,orlando-city-sc-2014-2026-27,league verified,5,1.87073,8,0,10,1665.94,4,5,9,4
+Total Futbol Academy,total-futbol-academy-2014-2026-27,league verified,6,1.82935,16,4,2,1735.75,8,6,3,5
+Philadelphia Union,philadelphia-union-2014-2026-27,league verified,7,1.75583,12,0,6,1714.84,7,7,8,6
+The Football Academy,the-football-academy-2014-2026-27,league verified,8,1.72644,15,4,1,1745.32,6,9,4,7
+RSL Arizona,rsl-arizona-2014-2026-27,league verified,9,1.64781,18,4,5,1722.92,11,8,7,8
+Southern Soccer Academy,southern-soccer-academy-2014-2026-27,league verified,10,1.49021,16,4,7,1711.41,10,11,5,9
+New England Revolution,new-england-revolution-2014-2026-27,league verified,11,1.36266,12,0,17,1629.7,20,10,16,10
+Silicon Valley Soccer Academy,svsa-2014-2026-27,league verified,12,1.27367,13,4,9,1670.54,9,21,10,11
+Real Salt Lake,real-salt-lake-2014-2026-27,league verified,13,1.24579,15,4,11,1661.07,13,15,12,12
+Inter Miami CF,inter-miami-cf-2014-2026-27,league verified,14,1.16572,8,0,28,1585.49,15,14,17,13
+Miami Futbol Academy Rush,miami-futbol-academy-rush-2014-2026-27,league verified,15,1.14651,12,4,16,1638.27,12,23,13,14
+LA Galaxy,la-galaxy-2014-2026-27,league verified,16,1.10414,18,4,14,1645.09,26,13,20,15
+Sacramento Republic FC,sacramento-republic-fc-2014-2026-27,league verified,17,1.09502,7,0,26,1592.46,14,18,18,16
+Northern Virginia Alliance,northern-virginia-alliance-2014-2026-27,league verified,18,1.08098,15,3,15,1643.8,19,17,15,17
+Club Ohio,club-ohio-2014-2026-27,league verified,19,1.05818,18,4,13,1653.21,17,24,14,18
+FC Dallas,fc-dallas-2014-2026-27,league verified,20,1.02008,8,0,19,1620.52,21,16,25,19
+SC Wave,sc-wave-2014-2026-27,league verified,21,0.97911,14,4,18,1625.26,23,22,19,20
+Intercontinental Football Academy of New England,intercontinental-football-academy-of-new-england-2014-2026-27,league verified,22,0.97372,12,0,21,1619.6,31,12,44,21
+Strikers FC,strikers-fc-2014-2026-27,league verified,23,0.94316,11,0,27,1587.42,24,19,29,22
+Springfield SYC,springfield-syc-2014-2026-27,league verified,24,0.9409,14,4,20,1620.0,29,20,22,23
+Queen City Mutiny FC,queen-city-mutiny-fc-2014-2026-27,league verified,25,0.90966,13,0,22,1616.66,18,28,21,24
+AC Grand Rapids,ac-grand-rapids-2014-2026-27,league verified,26,0.87531,16,4,23,1615.45,30,25,23,25
+Austin FC,austin-fc-2014-2026-27,league verified,27,0.8264,6,0,39,1572.36,16,30,37,26
+Sporting Athletic Club,sporting-athletic-club-2014-2026-27,league verified,28,0.74462,16,4,30,1583.43,44,26,31,27
+Beachside of Connecticut,beachside-of-connecticut-2014-2026-27,league verified,29,0.72426,12,0,51,1544.5,33,29,35,28
+Sol SC Florida,sol-sc-florida-2014-2026-27,league verified,30,0.71676,9,0,46,1560.61,36,27,41,29
+De Anza Force,de-anza-force-2014-2026-27,league verified,31,0.70565,12,4,25,1601.54,28,37,27,30
+Coppermine SC,coppermine-sc-2014-2026-27,league verified,32,0.69477,13,3,41,1567.41,37,35,26,31
+Sockers FC Chicago,sockers-fc-chicago-2014-2026-27,league verified,33,0.69399,10,0,29,1584.28,22,44,30,32
+Baltimore Armour,baltimore-armour-2014-2026-27,league verified,34,0.68712,14,0,53,1541.43,38,34,33,33
+City SC - San Diego,city-sc-san-diego-2014-2026-27,league verified,35,0.67546,15,3,38,1572.47,25,45,24,34
+Los Angeles Sports Club,los-angeles-sports-club-2014-2026-27,league verified,36,0.67204,17,4,42,1565.62,35,36,32,35
+Carolina Core FC,carolina-core-fc-2014-2026-27,league verified,37,0.58172,10,0,49,1549.69,42,38,42,36
+Sacramento United,sacramento-united-2014-2026-27,league verified,38,0.55863,13,4,37,1573.17,27,57,28,37
+Chula Vista FC,chula-vista-fc-2014-2026-27,league verified,39,0.55093,15,4,31,1582.13,39,48,34,38
+San Diego FC,san-diego-fc-2014-2026-27,league verified,40,0.52799,15,4,56,1531.55,58,31,56,39
+Inter Atlanta FC,inter-atlanta-fc-2014-2026-27,league verified,41,0.52079,17,4,54,1539.45,46,42,43,40
+One FC,one-fc-2014-2026-27,league verified,42,0.51135,13,4,57,1531.48,65,33,49,41
+SoCal Reds FC,socal-reds-fc-2014-2026-27,league verified,43,0.50949,17,3,36,1573.84,40,52,38,42
+New York SC,new-york-sc-2014-2026-27,league verified,44,0.47836,15,4,58,1530.79,48,50,40,43
+FC DELCO,fc-delco-2014-2026-27,league verified,45,0.4659,11,0,67,1519.95,49,47,46,44
+The Island FC West,the-island-fc-west-2014-2026-27,league verified,46,0.42911,14,3,65,1522.5,59,40,55,45
+NEFC,nefc-2014-2026-27,league verified,47,0.4237,15,4,48,1550.63,34,60,45,46
+Wake FC,wake-fc-2014-2026-27,league verified,48,0.42324,15,4,52,1542.09,68,32,63,47
+Weston FC,weston-fc-2014-2026-27,league verified,49,0.42274,15,4,35,1574.95,50,53,47,48
+Charlotte Independence Soccer Club,charlotte-independence-soccer-club-2014-2026-27,league verified,50,0.40466,18,4,44,1562.08,53,51,48,49
+South Florida Football Academy,south-florida-football-academy-2014-2026-27,league verified,51,0.39643,13,4,45,1561.9,57,49,52,50
+Hoosier Premier,hoosier-premier-2014-2026-27,league verified,52,0.36659,17,4,33,1580.54,47,56,57,51
+FC Bay Area Surf,fc-bay-area-surf-2014-2026-27,league verified,53,0.36183,12,4,50,1547.71,69,39,61,52
+Santa Barbara Soccer Club,santa-barbara-soccer-club-2014-2026-27,league verified,54,0.36033,17,3,32,1581.57,32,69,36,53
+Las Vegas Sports Academy,las-vegas-sports-academy-2014-2026-27,league verified,55,0.35874,18,3,24,1604.89,41,68,39,54
+Athletum FC Academy,athletum-fc-academy-2014-2026-27,league verified,56,0.35619,13,4,55,1538.19,51,58,51,55
+ALBION SC Colorado,albion-sc-colorado-2014-2026-27,league verified,57,0.35384,16,4,34,1577.31,43,62,50,56
+Sporting City,sporting-city-2014-2026-27,league verified,58,0.33403,13,4,61,1529.06,52,59,53,57
+Bayside FC,bayside-fc-2014-2026-27,league verified,59,0.3321,12,0,59,1530.71,66,43,62,58
+IdeaSport SA,ideasport-sa-2014-2026-27,league verified,60,0.30141,12,4,40,1567.73,45,66,54,59
+Penn Rising XI,penn-rising-xi-2014-2026-27,league verified,61,0.28895,14,4,62,1528.47,61,54,58,60
+St. Louis Scott Gallagher,st-louis-scott-gallagher-2014-2026-27,league verified,62,0.21151,9,0,63,1527.22,72,41,76,61
+The Island FC East,the-island-fc-east-2014-2026-27,league verified,63,0.20835,15,4,47,1552.03,56,67,59,62
+Real Futbol Academy,real-futbol-academy-2014-2026-27,league verified,64,0.19209,11,0,76,1491.54,60,61,67,63
+Cedar Stars Academy Bergen,cedar-stars-academy-bergen-2014-2026-27,league verified,65,0.18405,12,0,68,1512.76,75,46,74,64
+SGA,sga-2014-2026-27,league verified,66,0.13484,13,4,43,1563.17,54,73,60,65
+Blau Weiss Gottschee,blau-weiss-gottschee-2014-2026-27,league verified,67,0.12987,16,4,74,1495.19,76,55,73,66
+Alexandria SA,alexandria-sa-2014-2026-27,league verified,68,0.1004,15,4,71,1499.37,70,65,64,67
+Lanier Soccer Association,lanier-soccer-association-2014-2026-27,league verified,69,0.06374,10,0,69,1504.23,64,71,65,68
+FC Cincinnati,fc-cincinnati-2014-2026-27,league verified,70,0.03095,14,0,66,1521.64,63,74,70,69
+Metropolitan Oval,metropolitan-oval-2014-2026-27,league verified,71,-0.03066,12,0,70,1502.71,55,82,66,70
+Phoenix Rising FC,phoenix-rising-fc-2014-2026-27,league verified,72,-0.0358,16,4,64,1522.87,62,77,68,71
+Los Angeles Football Club,los-angeles-football-club-2014-2026-27,league verified,73,-0.05987,13,0,99,1425.26,89,63,77,72
+Players Development Academy,players-development-academy-2014-2026-27,league verified,74,-0.06292,12,0,79,1477.56,71,76,71,73
+PA Classics,pa-classics-2014-2026-27,league verified,75,-0.1196,14,3,91,1439.74,80,70,75,74
+Albion SC Los Angeles,albion-sc-los-angeles-2014-2026-27,league verified,76,-0.13951,13,1,75,1495.01,79,72,78,75
+Michigan Jaguars,michigan-jaguars-2014-2026-27,league verified,77,-0.14304,16,4,88,1453.75,74,80,72,76
+Los Angeles Bulls Soccer Club,los-angeles-bulls-soccer-club-2014-2026-27,league verified,78,-0.17782,16,4,60,1530.47,67,93,69,77
+Valeo Futbol Club,valeo-futbol-club-2014-2026-27,league verified,79,-0.22225,15,4,84,1460.9,86,75,89,78
+Vardar Soccer Club,vardar-soccer-club-2014-2026-27,league verified,80,-0.22392,17,3,85,1460.21,73,81,83,79
+Ballistic United,ballistic-united-2014-2026-27,league verified,81,-0.26168,12,4,82,1470.85,77,87,79,80
+Bethesda SC,bethesda-sc-2014-2026-27,league verified,82,-0.27049,11,0,92,1435.51,102,64,93,81
+Tulsa Greenwood SC,tulsa-greenwood-sc-2014-2026-27,league verified,83,-0.29423,13,4,86,1457.57,78,86,80,82
+ALBION SC Merced,albion-sc-merced-2014-2026-27,league verified,84,-0.3046,12,4,83,1470.54,81,83,82,83
+SC Del Sol,sc-del-sol-2014-2026-27,league verified,85,-0.33442,13,0,73,1497.29,84,88,81,84
+LA Surf Soccer Club,la-surf-soccer-club-2014-2026-27,league verified,86,-0.34033,18,4,78,1478.07,90,79,91,85
+Lou Fusz Athletic,lou-fusz-athletic-2014-2026-27,league verified,87,-0.35806,10,0,81,1471.47,83,91,84,86
+Chicago FC United,chicago-fc-united-2014-2026-27,league verified,88,-0.37284,15,4,77,1488.73,87,90,85,87
+Seacoast United,seacoast-united-2014-2026-27,league verified,89,-0.37721,11,0,80,1476.14,85,89,90,88
+Nashville United Soccer Academy (NUSA Next),nashville-united-soccer-academy-nusa-next-2014-2026-27,league verified,90,-0.43198,12,0,100,1422.21,95,85,92,89
+GFI Academy,gfi-academy-2014-2026-27,league verified,91,-0.43915,12,4,105,1407.53,88,94,87,90
+TSF Academy,tsf-academy-2014-2026-27,league verified,92,-0.49311,15,4,103,1417.71,98,84,99,91
+Huntsville City FC,huntsville-city-fc-2014-2026-27,league verified,93,-0.53819,11,0,98,1426.97,91,101,86,92
+FC Westchester,fc-westchester-2014-2026-27,league verified,94,-0.5484,13,0,101,1420.69,107,78,104,93
+AFC Lightning,afc-lightning-2014-2026-27,league verified,95,-0.56279,18,4,90,1440.03,92,97,96,94
+Cincinnati United Soccer Club,cincinnati-united-soccer-club-2014-2026-27,league verified,96,-0.57103,17,4,95,1431.91,93,95,100,95
+Chattanooga FC,chattanooga-fc-2014-2026-27,league verified,97,-0.61314,12,0,96,1428.85,100,98,95,96
+Tampa Bay United,tampa-bay-united-2014-2026-27,league verified,98,-0.62361,8,0,89,1444.5,94,103,88,97
+Albion SC Las Vegas,albion-sc-las-vegas-2014-2026-27,league verified,99,-0.62636,16,1,94,1433.39,96,96,103,98
+Atletico Santa Rosa,atletico-santa-rosa-2014-2026-27,league verified,100,-0.65741,13,4,72,1499.16,82,104,98,99
+Downtown United Soccer Club,downtown-united-soccer-club-2014-2026-27,league verified,101,-0.6777,16,3,93,1434.06,108,92,110,100
+Triangle United Soccer Association,triangle-united-soccer-association-2014-2026-27,league verified,102,-0.74404,9,0,97,1428.69,110,99,105,101
+Houston Rangers,houston-rangers-2014-2026-27,league verified,103,-0.7932,13,4,113,1385.78,111,100,108,102
+Orlando City Soccer School South,orlando-city-soccer-school-south-2014-2026-27,league verified,104,-0.83447,9,0,102,1418.69,99,110,94,103
+Beadling SC,beadling-sc-2014-2026-27,league verified,105,-0.86146,14,2,120,1353.81,103,105,107,104
+West Florida Flames,west-florida-flames-2014-2026-27,league verified,106,-0.87487,12,0,106,1397.04,106,107,102,105
+Woodside Soccer Club Crush,woodside-soccer-club-crush-2014-2026-27,league verified,107,-0.88104,12,4,107,1392.87,101,109,101,106
+Ironbound Soccer Club,ironbound-soccer-club-2014-2026-27,league verified,108,-0.8923,14,0,108,1392.24,113,102,113,107
+San Francisco Glens SC,san-francisco-glens-sc-2014-2026-27,league verified,109,-0.92225,12,3,87,1455.89,97,115,97,108
+FC Greater Boston Bolts,fc-greater-boston-bolts-2014-2026-27,league verified,110,-1.0303,11,0,111,1389.25,114,108,114,109
+FC Golden State Force,fc-golden-state-force-2014-2026-27,league verified,111,-1.03294,12,0,116,1373.3,112,111,111,110
+The Town FC Academy,the-town-fc-academy-2014-2026-27,league verified,112,-1.07343,12,4,119,1361.02,105,116,109,111
+AC River,ac-river-2014-2026-27,league verified,113,-1.07709,14,4,115,1380.64,117,106,119,112
+Seminole United,seminole-united-2014-2026-27,league verified,114,-1.12018,8,0,104,1412.87,120,112,112,113
+Modesto Ajax United,modesto-ajax-united-2014-2026-27,league verified,115,-1.1326,11,3,114,1385.54,104,121,106,114
+ALBION SC San Diego,albion-sc-san-diego-2014-2026-27,league verified,116,-1.16688,17,3,123,1335.62,116,114,116,115
+Keystone FC,keystone-fc-2014-2026-27,league verified,117,-1.21198,16,3,110,1390.81,109,118,117,116
+Jacksonville FC,jacksonville-fc-2014-2026-27,league verified,118,-1.2641,8,0,117,1367.98,122,117,115,117
+City SC Southwest,city-sc-southwest-2014-2026-27,league verified,119,-1.29002,13,0,126,1320.19,123,113,125,118
+FA Euro New York,fa-euro-new-york-2014-2026-27,league verified,120,-1.29674,15,4,127,1310.51,115,120,120,119
+Indy Eleven,indy-eleven-2014-2026-27,league verified,121,-1.33947,15,2,118,1364.03,119,119,122,120
+Michigan Wolves,michigan-wolves-2014-2026-27,league verified,122,-1.38783,12,1,109,1391.11,118,124,124,121
+IMG,img-2014-2026-27,league verified,123,-1.39147,10,0,121,1348.75,126,123,118,122
+Achilles FC,achilles-fc-2014-2026-27,league verified,124,-1.4337,11,3,112,1386.59,124,125,123,123
+KSA,ksa-2014-2026-27,league verified,125,-1.44924,12,0,124,1324.55,125,122,127,124
+Hoover-Vestavia Soccer,hoover-vestavia-soccer-2014-2026-27,league verified,126,-1.51247,10,0,122,1345.65,129,127,121,125
+Lamorinda Soccer Club,lamorinda-soccer-club-2014-2026-27,league verified,127,-1.55517,11,0,125,1321.1,130,126,126,126
+Connecticut United FC,connecticut-united-fc-2014-2026-27,league verified,128,-1.58689,12,3,130,1286.51,128,128,128,127
+Ventura County Fusion,ventura-county-fusion-2014-2026-27,league verified,129,-1.59135,14,4,131,1282.77,127,129,129,128
+Midwest United FC,midwest-united-fc-2014-2026-27,league verified,130,-1.60743,16,3,128,1310.12,121,130,130,129
+Dallas Hornets,dallas-hornets-2014-2026-27,league verified,131,-1.78521,10,4,132,1282.33,132,131,132,130
+Cedar Stars Academy Monmouth,cedar-stars-academy-monmouth-2014-2026-27,league verified,132,-1.87868,11,0,129,1294.27,131,133,131,131
+Capital City SC,capital-city-sc-2014-2026-27,league verified,133,-1.96129,13,3,133,1265.1,133,132,135,132
+RSL Arizona Mesa,rsl-arizona-mesa-2014-2026-27,league verified,134,-2.04712,13,0,135,1245.9,134,134,134,133
+Bavarian United SC,bavarian-united-sc-2014-2026-27,league verified,135,-2.08191,13,1,134,1257.89,135,135,133,134

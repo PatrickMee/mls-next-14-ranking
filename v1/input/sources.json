@@ -1,0 +1,30 @@
+{
+  "sources": {
+    "league.json": {
+      "url": "https://mls-assist.theintelligenceplatform.com/data/standings/mls-next-league-26-27.json",
+      "sha256": "edbdd4309a4174735d0d338fc207633aa262696e66c6b9d04965eed7a2adef23",
+      "provider_sync": "2026-12-15T07:40:05.045339Z"
+    },
+    "academy.json": {
+      "url": "https://mls-assist.theintelligenceplatform.com/data/standings/mls-next-2-academy-division-26-27.json",
+      "sha256": "fec619d237695727a6bc0308c2ba5a5dbabd4548316b91d5ad540262474dc68a",
+      "provider_sync": "2026-12-15T06:00:50.447900Z"
+    },
+    "standings-mls-next-fest-allstate-homegrown-division.json": {
+      "url": "https://mls-assist.theintelligenceplatform.com/data/standings/mls-next-fest-allstate-homegrown-division.json",
+      "sha256": "28e940168cd3a7e5d374a450d9e391f4e2abe77c5b262030fc3da07c3bc7612e",
+      "provider_sync": "2026-12-15T07:40:08.722743Z"
+    },
+    "fest.json": {
+      "url": "https://mlsnexttracker.com/api/fest?age=U13",
+      "sha256": "2f86dcfa69348915daa1243ab4e303eced1a027acb509944e53368d8dd8aa987",
+      "provider_sync": "2026-12-15T07:40:08.722743Z"
+    },
+    "club": {
+      "url": "https://www.sjearthquakes.com/news/quakes-academy-to-send-all-five-teams-to-mls-next-fest",
+      "sha256": "d65412ba54861ec2b892c36ef0c9638f328cd727d67195f4eaff1467f2c6f953",
+      "date": "2026-11-27"
+    }
+  },
+  "extract_sha256": "10e179c35b5f781fae9d45e8737605ad8c996ec30784b03ac1c6f0c8fa342091"
+}
