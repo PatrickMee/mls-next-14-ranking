@@ -84,6 +84,9 @@ def build(spec=None):
         json.dumps(payload,separators=(',',':')).replace('<',r'\u003c')),encoding='utf-8')
     featured = build_composite(games,spec)
     cohort.publish(spec.base)
+    if spec.base == ROOT:
+        import preview_data
+        preview_data.build()
     selected = next(r for r in featured if r['team']==focus)
     print(spec.season,spec.age,focus,'· 25/50/25', selected['rank'], '· 45/30/25', selected['original'], '· Elo', selected['elo'])
     return True
