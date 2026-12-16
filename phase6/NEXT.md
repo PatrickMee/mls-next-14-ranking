@@ -13,12 +13,12 @@ The selective rule would have admitted 62 teams at six or seven games. Check eac
 
 ## Next steps
 
-1. Back up the research branch on GitHub. Add a separate follow-up step after a successful Thursday refresh. Run the command below on the approved season ledger and save dated outputs separately from the public dashboard. Preserve the launch records. The workflow currently refreshes rankings only.
+1. Check the [weekly results](followup/README.md) and [24 tracked teams](followup/tracked.csv) after each successful Thursday refresh. The GitHub workflow reads the audited release from main and saves results on research/eligibility-6bc. An unchanged ledger produces no duplicate snapshot. The history folder keeps one CSV per ledger date and digest.
 2. Review newly completed pairs as they arrive. Report both fixed-field movement and displayed movement. Check results again at season end and in a fresh cohort before changing the cutoff.
 3. Design a separate national ranking check. Freeze the composite and PPG standings before cross-region events. Examine how each ordering holds up against independent cross-region results and how much the order depends on a single event. Record opponent variety and Fest exposure at entry and during follow-up separately. Match game counts where possible and disclose sparse comparisons. Changes after informative games can improve the ranking.
 
 ```sh
-OPENBLAS_NUM_THREADS=1 python eligibility_study.py --followup family/results.csv
+OPENBLAS_NUM_THREADS=1 python eligibility_weekly.py family
 ```
 
-The output goes to phase6/followup/. Review late or revised baseline matches separately. No public policy change is automated.
+Use the latest approved family directory from main. The output goes to phase6/followup/. Review late or revised baseline matches separately. No public policy change is automated.
