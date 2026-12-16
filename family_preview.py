@@ -177,6 +177,8 @@ def standalone(data_js, release=False):
         html = html.replace(f'<script src="{filename}"></script>',
                             '<script>'+script.replace('</',r'<\/')+'</script>')
     if release:
+        html = html.replace('/preview/" target="_blank" rel="noopener">Previous preview',
+                            '/family/previous/" target="_blank" rel="noopener">Previous dashboard · Dec 13, 2026')
         html = html.replace('Independent preview for','Independent rankings for')
         html = html.replace('This preview uses results','This dashboard uses results')
         html = html.replace('This preview keeps the published snapshots separate.',

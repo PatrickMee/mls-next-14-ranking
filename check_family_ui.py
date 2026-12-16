@@ -7,6 +7,7 @@ from playwright.sync_api import sync_playwright
 # For a local export, fulfill just the HTML request and reject all dependencies.
 EXPORT = Path(sys.argv[1]) if '://' not in sys.argv[1] else None
 URL = 'http://localhost/standalone.html' if EXPORT else sys.argv[1]
+SAC = 'sacramento-republic-fc-2014-2026-27'
 SJ = 'san-jose-earthquakes-2014-2026-27'
 SVSA = 'svsa-2014-2026-27'
 LA = 'la-galaxy-2014-2026-27'
@@ -31,13 +32,43 @@ def run(browser, width):
                 route.abort()
         p.route('**/*', offline)
     p.goto(URL)
-    assert p.locator('.pos').all_inner_texts() == list(map(str,range(1,133)))
+    numbers = list(map(str,range(1,133)))
+    assert not p.is_checked('#hide')
+    assert p.locator('.pos').all_inner_texts() == ['P']*3 + numbers
+    assert p.locator('.provisionalRow a.name').all_inner_texts() == [
+        'Austin FC', 'Sacramento Republic FC', 'San Jose Earthquakes']
+    sac = p.locator(f'tr[data-team="{SAC}"]')
+    assert '7 of 8 games' in sac.inner_text()
+    assert sac.locator('.gameMeter .counted').count() == 7
+    assert sac.evaluate('row=>getComputedStyle(row).backgroundColor') == 'rgb(255, 249, 223)'
     check_width(p)
     if os.environ.get('CAPTURE_DIR'):
         p.screenshot(path=f"{os.environ['CAPTURE_DIR']}/rankings-{width}.png")
-    p.check('#show')
-    assert p.locator('.pos').all_inner_texts() == ['P']*3+list(map(str,range(1,133)))
-    p.uncheck('#show')
+    dialog = p.locator('#confidenceDialog')
+    button = sac.locator('.confidenceButton')
+    button.click()
+    assert dialog.is_visible() and p.url == URL
+    assert all(t in dialog.inner_text() for t in ['Sacramento Republic FC','1 more game','5 different opponents'])
+    assert dialog.evaluate('d=>d.scrollWidth <= d.clientWidth')
+    p.keyboard.press('Escape')
+    assert not dialog.is_visible() and button.evaluate('b=>document.activeElement===b')
+    p.locator('.rankedRow .confidenceButton').first.click()
+    assert 'Provisional' not in dialog.inner_text() and 'Rank stability' in dialog.inner_text()
+    p.click('.closeDialog')
+    p.check('#hide')
+    assert p.locator('.pos').all_inner_texts() == numbers
+    p.fill('#search','Sacramento Republic')
+    assert not p.locator('.pos').count() and '1 hidden' in p.inner_text('#reveal')
+    p.click('#reveal')
+    assert not p.is_checked('#hide') and sac.is_visible()
+    assert p.locator('.pos').all_inner_texts() == ['P']
+    sac.locator('a.name').click()
+    p.wait_for_selector('progress')
+    assert p.locator('progress').get_attribute('value')=='7'
+    p.click('.confidenceButton')
+    assert 'Sacramento Republic FC' in dialog.inner_text()
+    p.click('.closeDialog')
+    p.click('nav [href="#rankings"]')
     p.fill('#search','San Jose')
     assert p.locator('.pos').all_inner_texts()==['P']
     p.click('a.name')
@@ -50,6 +81,9 @@ def run(browser, width):
     p.click('.actions a')
     p.select_option('#b',LA)
     p.wait_for_url('**#compare/'+SJ+'/'+LA)
+    p.locator('.confidenceButton').first.click()
+    assert 'San Jose' in dialog.inner_text()
+    p.click('.closeDialog')
     p.click('summary')
     assert 'Provisional' in p.inner_text('details') and '3–1' in p.inner_text('#app')
     check_width(p)

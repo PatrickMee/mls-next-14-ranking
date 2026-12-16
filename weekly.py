@@ -4,6 +4,7 @@ import json
 import os
 import fcntl
 import shutil
+from contextlib import contextmanager
 from dataclasses import asdict
 from datetime import datetime, timezone
 from hashlib import sha256
@@ -134,13 +135,13 @@ def save_snapshot(stage, folder, data, rows, stamp):
     (stage/'index.html').write_text(ui.standalone(ui.bundle(data),release=True),encoding='utf-8')
 
 
-def install(stage, folder):
+def install(stage, folder, files=(*FILES,LOG)):
     """Install only after validation. Roll back an interrupted file replacement."""
     backup = stage/'backup'
     backup.mkdir()
     done = []
     try:
-        for f in (*FILES,LOG):
+        for f in files:
             if (folder/f).exists():
                 shutil.copy2(folder/f,backup/f)
             (stage/f).replace(folder/f)
@@ -154,15 +155,52 @@ def install(stage, folder):
         raise
 
 
-def refresh(receipt, now, folder=DEST):
+@contextmanager
+def directory_lock(folder):
     """Serialize writers, including the first snapshot, on the Linux refresh host."""
     folder.mkdir(parents=True,exist_ok=True)
     fd = os.open(folder,os.O_RDONLY)
     try:
         fcntl.flock(fd,fcntl.LOCK_EX|fcntl.LOCK_NB)
-        return stage_refresh(receipt,now,folder)
+        yield
     finally:
         os.close(fd)
+
+
+def refresh(receipt, now, folder=DEST):
+    with directory_lock(folder):
+        return stage_refresh(receipt,now,folder)
+
+
+def render_layout(folder=DEST):
+    """Publish UI changes using the audited HTML's data, without adding a standings snapshot."""
+    with directory_lock(folder):
+        audits,_,_=previous_state(folder)
+        require(audits,'A saved snapshot is required')
+        last=audits[-1]
+        html=(folder/'index.html').read_text(encoding='utf-8')
+        prefix='<script>const DATA = '
+        require(html.count(prefix)==1,'Missing or ambiguous embedded data')
+        raw=html.split(prefix,1)[1].split('</script>',1)[0].strip()
+        require(raw.endswith(';'),'Unexpected snapshot format')
+        data=json.loads(raw[:-1])
+        require(data['through']==last['through'] and data['minimum']==last['minimum'],
+                'Snapshot date or eligibility changed')
+        updated=ui.standalone(ui.bundle(data),release=True)
+        require(updated.count(prefix)==1 and updated.split(prefix,1)[1].split('</script>',1)[0].strip()==raw,
+                'Layout changed the embedded snapshot')
+        if updated==html:
+            return
+        with TemporaryDirectory(dir=folder.parent) as tmp:
+            stage=Path(tmp)
+            (stage/'index.html').write_text(updated,encoding='utf-8')
+            stamp=datetime.now(timezone.utc).isoformat()
+            require(stamp>last['saved'],'Stale layout update')
+            event=dict(last,kind='layout',saved=stamp,
+                       added=[],late=[],academy_revisions=[],
+                       files={**last['files'],'index.html':digest(stage/'index.html')})
+            (stage/LOG).write_bytes((folder/LOG).read_bytes()+(json.dumps(event,sort_keys=True)+'\n').encode())
+            install(stage,folder,('index.html',LOG))
 
 
 def stage_refresh(receipt, now, folder):
@@ -207,8 +245,12 @@ def stage_refresh(receipt, now, folder):
 
 if __name__=='__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--refresh',action='store_true',help='Check live sources and append a snapshot')
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument('--render',action='store_true',help='Apply current layout to existing audited data')
+    mode.add_argument('--refresh',action='store_true',help='Check live sources and append a snapshot')
     args = parser.parse_args()
+    if args.render:
+        render_layout()
     if args.refresh:
         now = datetime.now(timezone.utc)
         receipt = retrieve(now)

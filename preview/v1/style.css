@@ -199,3 +199,35 @@ details{margin-top:14px}summary{color:var(--green)}
   .standings:not(.extra) .badge{font-size:10px}
   .metrics strong{font-size:18px}.kicker{font-size:9px}
 }
+
+/* Provisional rows keep their color when starred. */
+.standings tr.provisionalRow{background:#fff9df}
+.standings tr.provisionalRow:hover{background:#fff3c3}
+.standings .provisionalRow td{border-bottom-color:#efe5bb}
+.standings .provisionalRow small{color:#765517}
+.standings .pmark{background:#ffecaa;color:#715007}
+.gameMeter{display:flex;gap:3px;margin:6px 0 2px;width:102px;max-width:100%}
+.gameMeter i{flex:1;height:4px;background:#e8dfbf;border-radius:8px}
+.gameMeter .counted{background:#aa7408}
+#reveal{color:var(--green);font-size:13px;padding:5px 10px;min-height:36px}
+.confidenceButton{display:inline-flex;min-height:44px;padding:0;border:none;background:transparent}
+.confidenceButton:hover{background:none}
+.confidenceButton:hover .badge{box-shadow:0 0 0 1px currentColor}
+.confidenceButton .badge:before{display:none}
+.confidenceButton .badge:after{content:'?';display:grid;place-items:center;width:14px;height:14px;border:1px solid currentColor;border-radius:50%;font-size:10px;line-height:1}
+#confidenceDialog{color:var(--ink);padding:25px;width:min(440px,94vw);max-width:94vw;max-height:90vh;max-height:90dvh;border:none;border-radius:18px;box-shadow:0 18px 70px #03231e40}
+#confidenceDialog::backdrop{background:#072e29a8}
+body:has(#confidenceDialog[open]){overflow:hidden}
+#confidenceDialog h2{padding-right:42px;line-height:1.24}
+.gradeTitle{display:flex;align-items:center;gap:9px;margin:13px 0 18px;font-weight:650;font-size:14px}
+.closeDialog{position:absolute;right:12px;top:12px;padding:0;width:44px;border:0;background:#f3f6f4;border-radius:50%}
+@media(max-width:680px){
+  .standings .provisionalRow td{padding-top:10px;padding-bottom:10px}
+  .gameMeter{width:92px;gap:2px}
+  #confidenceDialog{padding:20px}
+  #confidenceDialog h2{font-size:19px}
+  #confidenceDialog .hint,.gradeTitle{font-size:13px}
+  .closeDialog{right:9px;top:9px}
+  .confidenceButton .badge:after{width:12px;height:12px;font-size:9px}
+  .standings .confidenceButton{min-height:40px}
+}

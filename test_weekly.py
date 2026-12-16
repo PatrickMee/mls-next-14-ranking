@@ -4,6 +4,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest import TestCase
+from unittest.mock import patch
 import shutil
 
 import cohort
@@ -11,7 +12,7 @@ from common import read
 from elo import load
 from review_registry import REVIEW, SEASON, unique
 from weekly import (DEST, FILES, LOG, digest, eligibility, extend, install,
-                    previous_state, refresh, status)
+                    previous_state, refresh, render_layout, status)
 from weekly_feeds import valid_score
 
 
@@ -61,8 +62,16 @@ class WeeklyTests(TestCase):
         self.assertTrue(path.read_bytes().startswith((REVIEW/'candidate.csv').read_bytes()))
         self.assertEqual(len(load(path)),logs[-1]['games'])
         history=read(DEST/'history.csv')
-        self.assertEqual(len(history),sum(e['teams'] for e in logs))
-        for log in logs:
+        snapshots = [e for e in logs if e.get('kind')!='layout']
+        self.assertEqual(len(history),sum(e['teams'] for e in snapshots))
+        for before,after in zip(logs,logs[1:]):
+            if after.get('kind')=='layout':
+                self.assertGreater(after['saved'],before['saved'])
+                self.assertFalse(any(r['saved']==after['saved'] for r in history))
+                expected = dict(before,kind='layout',saved=after['saved'],added=[],late=[],academy_revisions=[],
+                                files={**before['files'],'index.html':after['files']['index.html']})
+                self.assertEqual(after,expected)
+        for log in snapshots:
             rows=[r for r in history if r['saved']==log['saved']]
             self.assertEqual(len(unique(rows,'team_id')),log['teams'])
             self.assertEqual(sum(int(r['counted']) for r in rows),2*log['games'])
@@ -74,6 +83,23 @@ class WeeklyTests(TestCase):
         self.assertEqual(initial['Silicon Valley Soccer Academy']['rank'],'11')
         self.assertEqual(initial['LA Galaxy']['counted'],'18')
         self.assertEqual(initial['San Jose Earthquakes']['rank'],'')
+
+    def test_layout_only_is_idempotent(self):
+        with TemporaryDirectory() as temp:
+            folder=Path(temp)/'family'
+            shutil.copytree(DEST,folder)
+            before=previous_state(folder)[0]
+            updated=(folder/'index.html').read_text()+'\n'
+            with patch('weekly.ui.standalone',return_value=updated):
+                render_layout(folder)
+                render_layout(folder)
+            after=previous_state(folder)[0]
+            self.assertEqual(after[:-1],before)
+            self.assertEqual(after[-1]['kind'],'layout')
+            self.assertEqual((folder/'index.html').read_text(),updated)
+            for f in FILES:
+                if f!='index.html':
+                    self.assertEqual(digest(folder/f),digest(DEST/f))
 
     def test_another_refresh_preserves_prior_bytes(self):
         with TemporaryDirectory() as temp:

@@ -19,6 +19,14 @@ The first command checks the saved hashes offline. The second retrieves current 
 - A missing or revised counted match, division change, duplicate, incomplete schedule or conflicting score blocks the update. Check the official event against the mirror and the prior snapshot. Preserve the old ledger and log. Reconcile verified corrections as a reviewed new baseline before resuming. Never fill missing scores. Six disputed future-dated league entries remain held until reconciled.
 - The supplementary league-only column reranks the currently eligible teams represented in league play. The Fest comparison holds the eligible field constant. Sensitivity ranges describe variation under different game weights. They do not establish true national strength.
 
+## Dashboard design updates
+
+Edit the shared HTML, CSS or JavaScript in `preview/v1/`. To rebuild the family dashboard offline from its last verified data, run the following from the repository root.
+
+    python weekly.py --render
+
+This checks the saved hashes and reuses the embedded snapshot. If the page changes, commit `family/index.html` and the appended `kind: layout` event in `family/updates.jsonl` with the source changes. Layout events have no corresponding rows in the standings history. The [previous dashboard](https://patrickmee.github.io/mls-next-14-ranking/family/previous/) is a frozen copy with results through December 13, 2026.
+
 ## Delivery and recovery
 
 [Refresh Homegrown rankings](https://github.com/PatrickMee/mls-next-14-ranking/actions/workflows/weekly.yml) runs on Thursdays at 4 p.m. Los Angeles time, with automatic daylight saving changes. GitHub may delay scheduled jobs. For an extra update, choose **Run workflow**, select **main** and confirm. Changes to the workflow file on main also trigger a run. A concurrency group prevents overlapping refreshes.

@@ -17,7 +17,9 @@ const rank = t => t.rank ? '#'+t.rank : 'Provisional'
 const outcome = g => g.gf > g.ga ? 'W' : g.gf < g.ga ? 'L' : 'D'
 const record = games => ['W','L','D'].map(r=>games.filter(g=>outcome(g)===r).length).join('–')
 const form = t => `<span class="form" title="Last five counted games, oldest first">${t.matches.slice(-5).map(g=>`<b class="${outcome(g)}">${outcome(g)}</b>`).join('')}</span>`
-const badge = t => `<span class="badge ${t.confidence}">${t.confidence}</span>`
+const grade = value => `<span class="badge ${value}">${value}</span>`
+const badge = t => `<button type="button" class="confidenceButton" data-confidence="${t.team_id}" aria-haspopup="dialog"
+ aria-label="${t.confidence} confidence for ${esc(t.team)}. Learn why">${grade(t.confidence)}</button>`
 const playing = t => t.playingUp ? `<span class="flag">Playing up · ${t.playingUp}</span>` : ''
 const card = s => `<section class="card">${s}</section>`
 const table = (cols,rows,style='') => `<div class="scroll"><table class="${style}"><thead><tr>${cols.map(c=>`<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`
@@ -43,7 +45,7 @@ const meta = `<div class="kicker">MLS NEXT <i></i> U13 Boys <i></i> ${DATA.seaso
 const asOf = `<span class="asof">${icon('M4 5h16v16H4zM4 10h16M8 3v4m8-4v4',15)} Results through ${through}</span>`
 const searchIcon = icon('M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM15 15l6 6',20)
 
-const filters = {query:'', show:false, more:false, region:'', near:false}
+const filters = {query:'', hide:false, more:false, region:'', near:false}
 function leaderboard(){
  const regions = [...new Set(teams.map(t=>t.conference).filter(Boolean))].sort()
  app.innerHTML = `<section class="hero boardHero">${meta}<h1>National rankings</h1>
@@ -52,7 +54,7 @@ function leaderboard(){
  <div class="tools">
  <label class="search">${searchIcon}<input id="search" type="search" aria-label="Search teams" placeholder="Search teams…" value="${esc(filters.query)}"></label>
  <select id="region" aria-label="Filter by conference"><option value="">All conferences</option>${regions.map(r=>`<option ${filters.region===r?'selected':''}>${esc(r)}</option>`).join('')}</select>
- <label class="toggle"><input type="checkbox" id="show" ${filters.show?'checked':''}>Show provisional teams</label>
+ <label class="toggle"><input type="checkbox" id="hide" ${filters.hide?'checked':''}>Hide provisional teams</label>
  <button id="options" aria-expanded="false">${icon('M3 7h5m4 0h9M3 17h9m4 0h5M8 5h4v4H8zM12 15h4v4h-4z')} Options</button></div>
  <div id="prefs" hidden><label><input type="checkbox" id="more" ${filters.more?'checked':''}> Advanced stats</label>
  ${last.rank?`<label><input type="checkbox" id="near" ${filters.near?'checked':''}> Within 10 places of ${esc(last.team)}</label>`:''}</div>
@@ -70,39 +72,49 @@ function leaderboard(){
      (!filters.near || (t.rank && Math.abs(t.rank-last.rank)<=10)) &&
      [t.team,t.club_id,t.team_id].some(v=>v.toLowerCase().includes(q))
    const listed = ranked.filter(match)
-   const guests = (filters.show || q) ? provisional.filter(match) : []
+   const unranked = provisional.filter(match)
+   const guests = filters.hide ? [] : unranked
+   const hiddenMatches = filters.hide && unranked.length && (q || filters.region)
    const n = listed.length+guests.length
    const active = q || filters.region || filters.near
    $('summary').innerHTML = `<span>${active?`${n} team${n===1?'':'s'} found <button id="clear">Clear filters</button>`:`Ranked after ${minimum} counted games`} · <a href="#method">How it works</a></span>
    <span>W–L–D = wins, losses, draws <span class="desktop"> · Change since ${date(prev(ranked[0])?.date || DATA.through)}</span></span>`
-   if ($('clear')) $('clear').onclick = () => { Object.assign(filters,{query:'',region:'',near:false}); leaderboard() }
+   if (hiddenMatches) {
+     const reveal = document.createElement('button')
+     reveal.id='reveal'
+     reveal.textContent=`Show ${unranked.length} hidden provisional team${unranked.length===1?'':'s'}`
+     reveal.onclick=()=>{ $('hide').click(); $('hide').focus() }
+     $('summary').append(reveal)
+   }
+   if ($('clear')) $('clear').onclick = () => { Object.assign(filters,{query:'',region:'',near:false,hide:false}); leaderboard() }
    const more = filters.more
    const head = ['Rank','Team','W–L–D','Counted','Last five','Change','<a href="#method/confidence">Confidence</a>',...(more?['Elo rank','Schedule','80% range','Pts/game']:[]),'']
    function row(t){
      const pts = t.matches.reduce((s,g)=>s+(g.gf>g.ga?3:g.gf===g.ga?1:0),0)
-     return `<tr data-team="${t.team_id}" class="${favorite===t.cohort_id?'chosen':''}">
+     return `<tr data-team="${t.team_id}" class="${t.rank?'rankedRow':'provisionalRow'} ${favorite===t.cohort_id?'chosen':''}">
        <td class="pos">${t.rank||'<span class="pmark" aria-label="Provisional">P</span>'}</td>
-       <td><div class="club">${favoriteButton(t)}<div>${name(t)}<small>${t.rank?esc(t.conference):`Provisional · ${t.games}/${minimum} games`} ${playing(t)}</small></div></div></td>
+       <td><div class="club">${favoriteButton(t)}<div>${name(t)}<small>${t.rank?esc(t.conference):`Provisional · ${t.games} of ${minimum} games`} ${playing(t)}</small>
+       ${t.rank?'':`<span class="gameMeter" aria-hidden="true">${Array.from({length:minimum},(_,i)=>`<i class="${i<t.games?'counted':''}"></i>`).join('')}</span>`}</div></div></td>
        <td class="record">${record(t.matches)}</td><td>${t.games}</td><td>${form(t)}</td><td>${movement(t)}</td><td>${badge(t)}</td>
        ${more?`<td>${t.rank?'#'+t.elo:'—'}</td><td>${t.rank?'#'+t.difficulty:'—'}</td><td>${t.band?.join('–')||'—'}</td><td>${(pts/t.games).toFixed(2)}</td>`:''}
        <td class="chev">${arrow}</td></tr>`
    }
    $('board').innerHTML = n ? table(head,[...guests,...listed].map(row).join(''),more?'standings extra':'standings') :
-      '<p class="empty">No matching teams. Try a shorter name or clear the filters.</p>'
+      (hiddenMatches?'<p class="empty">Only provisional teams match these filters.</p>':'<p class="empty">No matching teams. Try a shorter name or clear the filters.</p>')
    $('board').onclick = e => {
      const button = e.target.closest('[data-fav]')
      if (button) {
        setFavorite(get(button.dataset.fav))
        filter()
        document.querySelector(`[data-fav="${button.dataset.fav}"]`).focus({preventScroll:true})
-     } else if (!e.target.closest('a') && e.target.closest('[data-team]')) {
+     } else if (!e.target.closest('a,button') && e.target.closest('[data-team]')) {
        location.hash='team/'+e.target.closest('[data-team]').dataset.team
      }
    }
  }
  $('search').oninput = e => { filters.query=e.target.value; filter() }
  $('region').onchange = e => { filters.region=e.target.value; filter() }
- for (const id of ['show','near','more']) if ($(id)) $(id).onchange = e => {filters[id]=e.target.checked; filter()}
+ for (const id of ['hide','near','more']) if ($(id)) $(id).onchange = e => {filters[id]=e.target.checked; filter()}
  filter()
 }
 function chart(t){
@@ -164,21 +176,62 @@ function results(t){
    <select id="event" aria-label="Filter counted results"><option value="">All games</option><option value="league">League (${t.games-t.fest})</option><option>Fest</option></select></div>
    <div id="matches">${list(counted.slice(0,5))}${counted.length>5?`<details><summary>Show ${counted.length-5} earlier games</summary>${list(counted.slice(5))}</details>`:''}</div>`)
 }
-function evidence(t){
- const factors = [
-   ['Counted games',t.games_grade,t.games,'few qualifying games'],
-   ['Different opponents',t.opponents_grade,t.distinct_opponents,'limited opponent variety'],
-   ['Links to other regions',t.coverage_grade,null,'limited play across regions'],
-   ['Rank stability',t.stability_grade,null,'large shifts when we omit or reweight a result']
+function factors(t){
+ return [
+   ['Counted games',t.games_grade,t.games,`We have ${t.games} qualifying game${t.games===1?'':'s'} to go on.`],
+   ['Different opponents',t.opponents_grade,t.distinct_opponents,`The team has faced ${t.distinct_opponents} different opponent${Number(t.distinct_opponents)===1?'':'s'} so far.`],
+   ['Links to other regions',t.coverage_grade,null,Number(t.outside_conferences)===0?'The team has yet to face an opponent from another region in a counted game.':'The team has faced opponents from just one other region.'],
+   ['Rank stability',t.stability_grade,null,'Changing the weight of a few results can move this team in the table.']
  ]
- const reasons = factors.filter(([,v])=>v===t.confidence).map(r=>r[3])
+}
+function explanation(t){
+ if(t.confidence==='Higher') return 'The team has faced a wide range of opponents, and its position held up well when we changed how much individual games counted.'
+ const limits=factors(t).filter(([,v])=>v===t.confidence).map(r=>r[3])
+ return limits.join(' ')
+}
+function checks(t){
+ return factors(t).map(([label,value,n])=>`<div class="factor"><span>${label}${n===null?'':' · '+n}</span>${grade(value)}</div>`).join('')
+}
+function evidence(t){
  return card(`<div class="flex"><h2>Ranking confidence</h2>${badge(t)}</div>
- <p>${t.confidence==='Higher'?'This team has a varied schedule and its position held up well when we changed the weight of games.':`Use caution because of ${new Intl.ListFormat('en').format(reasons)}.`}</p>
+ <p>${explanation(t)}</p>
  <p class="hint">This measures how much evidence we have. A strong team can still have low confidence.</p>
- ${factors.map(([label,grade,value])=>`<div class="factor"><span>${label}${value===null?'':' · '+value}</span>${badge({confidence:grade})}</div>`).join('')}
+ ${checks(t)}
  ${t.rank?`<p>When we varied the weight of each game, the middle 80% of ranks fell between <b>#${t.band[0]} and #${t.band[1]}</b>. Future ranks may fall outside this range.</p>`:''}
  <a class="more" href="#method/confidence">How we assess confidence →</a>`)
 }
+function explainConfidence(t){
+ const meaning={
+   'Higher':'The results give us a strong basis for this ranking.',
+   'Moderate':'The rank is a useful guide, but the exact spot could change as we get more results.',
+   'Low':'Treat the exact position with caution. More results could change it considerably.',
+   'Very low':'There is very little evidence to judge where this team belongs.'
+ }
+ const dialog=$('confidenceDialog')
+ const intro=t.rank?meaning[t.confidence]:
+   `This team is provisional. Its results already count. It needs ${remaining(t)}.`
+ dialog.innerHTML=`<form method="dialog"><button class="closeDialog" aria-label="Close explanation" autofocus>${icon('M6 6l12 12M6 18L18 6',20)}</button></form>
+ <h2 id="confidenceTitle">${esc(t.team)}</h2>
+ <div class="gradeTitle">${grade(t.confidence)} Ranking confidence</div>
+ <p id="confidenceIntro">${intro} ${explanation(t)}</p>
+ <p class="hint">Confidence tells you how much evidence supports a team’s position. Even a strong team can have low confidence.</p>
+ ${checks(t)}
+ <p class="hint">The lowest of these four checks sets the label. It never changes the team’s score.</p>
+ <a class="more" href="#method/confidence">How the checks work →</a>`
+ dialog.showModal()
+}
+app.addEventListener('click',e=>{
+ const badgeButton=e.target.closest('[data-confidence]')
+ if(badgeButton) explainConfidence(get(badgeButton.dataset.confidence))
+})
+$('confidenceDialog').addEventListener('click',e=>{
+ const dialog=e.currentTarget
+ if(e.target.closest('a')) dialog.close()
+ else if(e.target===dialog){
+   const r=dialog.getBoundingClientRect()
+   if(e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom)dialog.close()
+ }
+})
 function reasons(t){
  const fest=t.matches.filter(g=>g.event==='Fest')
  const diff=t.withoutFest-t.rank
@@ -274,14 +327,14 @@ function historyPage(t){
 function method(){
  app.innerHTML=`<article class="card copy"><h1>How it works</h1>
  <p>Independent rankings for the 2014 cohort in MLS NEXT U13 Homegrown. This preview uses results through ${through}.</p>
- <h2>Why does a team have a P?</h2><p>Provisional teams have fewer than ${minimum} counted games this season. Their results count for both sides from day one. After ${minimum} games they get a number. Search for any team or switch on “Show provisional teams” to see them above the table.</p>
+ <h2>Why does a team have a P?</h2><p>Provisional teams have fewer than ${minimum} counted games this season. Their results count for both sides from day one. After ${minimum} games they get a number. Yellow rows marked P appear above the ranked teams, in alphabetical order. Use “Hide provisional teams” to see only numbered teams.</p>
  <h2>Which games count?</h2><p>Verified U13 Homegrown league and Fest results count equally, even within a conference. Fest is neutral and shootouts are ignored. A team playing up can count its U13 games here. Older age groups, Academy opponents and unverified entries are excluded. A missing score or disputed date stays outside played totals.</p>
  <p>Team profiles show the U13 games in our records. Select a score to open the source. A team may have played additional games outside these records.</p>
  <h2>Why can a team with fewer wins rank higher?</h2><p>Our model accounts for who each team played. We put three measures on the same scale and combine them before ranking eligible teams.</p>
  <p><b>50% · Scoring margins.</b> We adjust for opponent strength and home field. A six-goal win counts like a five-goal win.</p>
  <p><b>25% · Adjusted points per game.</b> Wins earn three points and draws earn one. We adjust the average using opponents’ records against other teams.</p>
  <p><b>25% · Wins, draws and losses.</b> We compare who beat whom, allowing for home field and ignoring goal margins.</p>
- <h2 id="confidence">How much can I trust a rank?</h2><p>We check the number of games, variety of opponents, links between regions and how much the order changes when we leave out or reweight results. The weakest check sets the confidence grade. It never changes the ranking.</p>
+ <h2 id="confidence">How much can I trust a rank?</h2><p>Tap a team’s confidence label to see how much evidence we have and what could make its rank change.</p><p>We check the number of games, variety of opponents, links between regions and how much the order changes when we leave out or reweight results. The weakest check sets the confidence grade. It never changes the ranking.</p>
  <p><b>Higher</b> means all four checks are strong. <b>Moderate</b> means there are gaps. <b>Low</b> or <b>Very low</b> means the evidence is thin or the position is sensitive to individual games. Close ranks can change quickly.</p>
  <p>Grades use the full group of teams we track. A team’s 80% range shows the middle 800 of 1,000 trials with different weights on recorded games, numbered among eligible teams. It measures sensitivity to the results available today.</p>
  <h2>What do the extra numbers mean?</h2><p>Change compares consecutive weekly rankings, including teams that just qualified. W–L–D lists wins, losses and draws. The last five counted games run oldest to newest.</p>
@@ -290,6 +343,7 @@ function method(){
  <p><a href="#rankings">← Back to rankings</a></p></article>`
 }
 function render(){
+ if($('confidenceDialog').open) $('confidenceDialog').close()
  const [view,id,other]=location.hash.slice(1).split('/')
  const page=['team','compare','history','method'].includes(view)?view:'rankings'
  const t=get(id)||(page==='team'?home():last)

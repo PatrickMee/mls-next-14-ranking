@@ -2,7 +2,7 @@
 
 **[Open the family dashboard](https://patrickmee.github.io/mls-next-14-ranking/family/)** · [SVSA](https://patrickmee.github.io/mls-next-14-ranking/family/#team/svsa-2014-2026-27) · [Standings CSV](family/standings.csv) · [Refresh guide](docs/WEEKLY.md)
 
-The family rankings count verified Homegrown results from the first game and assign a number after eight games each season. Search includes provisional teams. Open a team to check counted and excluded games, confidence, saved updates and weekly rank trends. GitHub Actions refreshes this version every Thursday at 4 p.m. Pacific. [Run a refresh or inspect its status](https://github.com/PatrickMee/mls-next-14-ranking/actions/workflows/weekly.yml).
+The family rankings count verified Homegrown results from the first game and assign a number after eight games each season. Yellow rows marked **P** show how close each provisional team is to eight games. Use **Hide provisional teams** to see just the numbered teams. Tap a confidence label for a team-specific explanation. [Compare the previous dashboard](https://patrickmee.github.io/mls-next-14-ranking/family/previous/). Open a team to check counted and excluded games, confidence, saved updates and weekly rank trends. GitHub Actions refreshes this version every Thursday at 4 p.m. Pacific. [Run a refresh or inspect its status](https://github.com/PatrickMee/mls-next-14-ranking/actions/workflows/weekly.yml).
 
 ## Original dashboard and comparison studies
 
