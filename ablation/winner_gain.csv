@@ -1,0 +1,774 @@
+id,winner,margin,competition,source_url,full,drop_points,drop_massey,drop_bt,adjusted,massey,bt,simple_blend,half_points,half_bt,no_schedule,no_size,bt_only_switch,size_only_switch,schedule_only_switch,all_off,points_unadjusted,massey_unadjusted,bt_unadjusted,no_size_scaled,neutral_size,neutral_sign,tracker,raw_points,raw_gd
+homegrown__26029,Athletum FC Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,6,8,9,8,8,3,7,3,8,7,6,11,8,4,12,9,5,12,8,9,5,8,8,8,2
+homegrown__30048,Real Salt Lake,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,0,2,1,2,1,2,1,2,2,0,1,1,0,0,0,0,0,2,1,1,2,2,2,2,0
+homegrown__26175,City SC - San Diego,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,1,1,1,1,1,0,4,0,1,4,0,1,3,2,3,-1,2,0,2,2,4
+homegrown__26187,RSL Arizona,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,0,1,0,0,0,1,2,1,0,1,0,0,0,0,1,0,0,1,1,0
+homegrown__26001,Miami Futbol Academy Rush,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,1,2,0,1,1,1,0,4,1,2,3,0,0,6,0,0,3,1,3,0,3,0,3,3,9
+homegrown__26074,Queen City Mutiny FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,0,3,2,2,0,2,2,0,0,3,3,5,2,2,5,2,3,1,2,1,1,2,2,1
+homegrown__32555,Chicago FC United,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,7,7,5,6,6,6,8,5,4,8,4,4,8,3,3,4,8,6,4,8,3,8,8,10
+homegrown__26035,Hoosier Premier,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,7,5,2,4,4,2,1,4,5,1,6,0,6,5,3,5,7,5,9,1,4,0,5,5,4
+homegrown__26043,SC Wave,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,1,3,0,1,0,3,1,2,2,2,1,3,0,2,1,2,2,2,0,2,1,2,2,0
+homegrown__26075,Beadling SC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,4,7,5,8,3,6,7,5,7,6,6,7,5,5,6,4,3,5,7,1,6,8,8,5
+homegrown__26093,New York City FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,1,-1,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0
+homegrown__26359,Santa Barbara Soccer Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,7,4,7,3,6,6,6,5,9,6,7,7,5,7,9,6,6,9,7,8,10,7,5,5,3
+homegrown__36156,Triangle United Soccer Association,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,5,2,13,3,12,0,6,11,6,4,7,11,11,9,9,12,5,4,4,12,6,13,16,18,7
+homegrown__26269,Beachside of Connecticut,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,5,3,10,1,9,0,6,11,3,6,5,4,4,7,6,4,1,8,1,8,4,6,9,9,5
+homegrown__26091,New England Revolution,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,0,5,2,4,1,8,3,4,2,6,5,4,4,5,4,3,6,3,3,1,2,3,3,2
+homegrown__26041,Club Ohio,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,-1,1,0,0,0,0,0,0,0,2,0,1,0,-1,1,0,1,0,0,0,0,2,2,0
+homegrown__26023,One FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,9,4,11,7,9,1,8,6,15,7,3,8,13,5,9,11,14,5,10,6,9,9,6,8,1
+homegrown__26143,Silicon Valley Soccer Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,0,0,0,0,1,-1,0,0,0,1,0,0,1,2,0,0,1,0,0,0,1,0,0,0,0
+homegrown__26120,Sacramento United,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,0,-1,1,0,1,-1,3,3,1,0,4,5,5,5,3,5,1,1,1,2,0,1,4,4,1
+homegrown__26283,Intercontinental Football Academy of New England,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,4,6,10,4,7,1,13,6,5,3,3,9,8,7,8,7,5,3,4,8,4,9,7,6,3
+homegrown__26244,Inter Atlanta FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,1,5,2,4,0,4,3,3,1,3,4,2,3,2,2,1,2,1,3,2,2,6,6,0
+homegrown__26277,FA Euro New York,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,2,5,5,6,3,3,4,3,3,4,5,5,2,5,4,2,5,2,6,4,6,10,10,3
+homegrown__26240,Atlanta United,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,1,0,3,0,0,1,0,0,1,1,0,0,0,0,0,0,1,0,1,0,0,0
+homegrown__26248,Penn Rising XI,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,-2,4,0,6,-2,3,4,2,0,5,2,4,3,1,2,0,1,1,1,1,3,5,5,0
+homegrown__26250,The Football Academy,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,1,0,2,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+homegrown__26293,New York SC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,7,9,9,6,3,8,4,8,6,6,8,5,6,7,5,10,5,13,8,9,7,6,7,4
+homegrown__26202,Inter Miami CF,10,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,2,1,0,2,0,0,3,11,0,1,4,0,5,4,0,6,4,4,4,0,0,0,5,4,8
+homegrown__26208,Lou Fusz Athletic,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,-1,6,0,8,-5,5,8,1,-1,8,6,12,8,6,13,0,4,2,4,1,1,9,11,5
+homegrown__26210,FC Cincinnati,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,5,5,3,8,2,3,3,3,7,5,8,4,3,10,6,3,4,5,2,1,4,6,6,0
+homegrown__26246,Nashville United Soccer Academy (NUSA Next),2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,10,8,11,8,11,8,11,8,10,8,9,7,4,8,7,6,10,12,10,6,8,9,11,10,6
+homegrown__26271,The Island FC West,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,3,4,8,5,2,4,5,6,6,6,6,6,6,4,5,9,4,9,3,7,2,5,6,3
+homegrown__32128,Vardar Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,2,3,0,4,0,3,5,3,4,4,4,10,6,6,10,1,4,3,4,2,1,4,4,7
+homegrown__26289,Connecticut United FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,3,2,4,2,4,2,4,3,3,3,4,1,2,5,2,1,2,1,4,3,4,3,2,3
+homegrown__26212,SC Wave,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,2,4,2,2,3,4,1,3,5,2,3,3,0,3,1,4,2,3,5,4,6,2,2,0
+homegrown__26245,Alexandria SA,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,3,2,3,6,3,4,8,2,2,10,1,9,9,2,9,4,6,3,2,4,3,7,7,14
+homegrown__26247,PA Classics,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,7,7,11,4,13,5,10,5,5,5,2,4,4,2,4,4,5,5,7,5,6,8,7,7,4
+homegrown__26353,Strikers FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,5,10,5,5,7,14,3,5,10,2,17,8,4,17,8,4,3,4,15,7,14,4,4,0
+homegrown__26291,New York City FC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,0,0,1,0,0,0,0,0,0,0,-1,-1,0,0,0,0,0,0,0,0,0
+homegrown__32763,Sockers FC Chicago,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,0,5,1,3,0,6,1,3,1,1,0,2,1,3,2,2,4,3,5,2,4,4,4,1
+homegrown__26351,City SC - San Diego,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,-1,2,0,2,-1,2,0,1,0,0,0,1,0,0,1,1,0,1,0,1,1,2,2,0
+homegrown__26361,Total Futbol Academy,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,1,3,0,0,0,1,0,1,0,0,2,0,0,1,0,0,0,0,4,0,2,0,0,0
+homegrown__26391,Sol SC Florida,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,4,3,6,2,6,2,5,5,4,4,7,11,14,5,10,16,5,4,2,5,2,1,8,7,7
+homegrown__26430,Austin FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,0,2,5,1,3,0,4,0,1,2,1,4,4,0,1,4,0,4,1,4,1,5,1,1,0
+homegrown__26461,Michigan Jaguars,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,0,3,1,3,0,1,7,4,0,7,2,6,7,1,8,1,4,3,1,3,0,6,6,5
+homegrown__33198,Indy Eleven,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,3,3,2,8,5,0,5,3,0,3,4,8,2,3,7,1,7,4,3,2,2,8,8,4
+homegrown__26447,SGA,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,-1,0,1,0,5,-4,1,6,0,0,2,0,4,3,-1,5,0,3,0,1,0,3,6,8,3
+homegrown__26073,Philadelphia Union,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,0,-1,-1,-1,0,0,-1,-2,1,0,0,2,-1,0,0,0,0,-1,0,-1,0,0,0
+homegrown__26406,South Florida Football Academy,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,10,9,5,10,5,8,3,14,10,10,11,7,9,14,6,9,9,7,6,6,9,2,7,7,15
+homegrown__26453,Cincinnati United Soccer Club,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,6,6,7,7,5,7,8,8,8,4,8,6,4,9,8,5,8,5,9,8,6,4,4,5,4
+homegrown__26559,Baltimore Armour,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,1,3,9,2,6,0,6,6,1,5,5,4,5,2,3,3,3,8,3,9,2,8,6,6,2
+homegrown__29871,Chattanooga FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,4,6,5,3,8,2,4,9,3,3,8,4,10,8,5,8,4,7,3,3,4,5,9,11,6
+homegrown__26492,Red Bull New York,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,3,2,0,1,1,2,0,0,3,1,1,1,0,1,1,2,0,2,2,1,3,2,2,0
+homegrown__26424,Weston FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,1,0,5,2,3,-1,4,8,2,2,6,0,3,4,2,3,4,3,4,3,2,4,7,6,4
+homegrown__26436,GFI Academy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,3,0,4,4,5,5,2,8,7,2,8,3,8,9,7,8,4,5,6,4,2,6,8,7,10
+homegrown__26558,Atlanta United,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,-1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0
+homegrown__26560,Charlotte Independence Soccer Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,2,3,1,4,0,3,5,2,2,7,2,4,5,0,4,5,4,6,1,3,2,6,6,3
+homegrown__26561,FC DELCO,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,16,11,10,14,9,9,11,8,17,14,9,7,3,10,6,3,18,8,15,11,12,12,11,10,9
+homegrown__26534,Sacramento United,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,2,2,1,1,4,0,6,2,1,1,2,5,2,1,3,0,1,1,2,6,2,9,3,4,0
+homegrown__26400,One FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,2,1,3,4,4,0,5,7,7,4,6,0,10,7,0,8,10,5,10,2,3,4,6,8,7
+homegrown__26455,AC Grand Rapids,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,2,3,1,7,2,6,2,3,2,2,9,5,2,7,5,4,3,5,11,2,11,4,4,1
+homegrown__26522,De Anza Force,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,2,1,0,2,3,0,3,3,1,2,0,1,1,1,1,1,1,0,4,3,2,4,4,3,1
+homegrown__26571,Total Futbol Academy,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,1,1,0,0,0,1,0,0,0,1,0,2,1,1,0,0,2,0,0,0,0,0,0,0
+homegrown__26490,New York City FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,1,-1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+homegrown__26789,San Diego FC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,3,3,4,4,3,0,12,7,3,11,2,7,12,4,8,8,10,15,3,5,2,5,5,7
+homegrown__26577,SoCal Reds FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,0,3,4,5,2,3,4,6,2,10,5,5,10,4,5,6,5,10,2,4,2,7,5,4
+homegrown__26516,Silicon Valley Soccer Academy,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,1,0,0,0,2,0,0,0,0,1,2,0,2,3,2,3,1,1,0,0,1,0,0,0,2
+homegrown__26510,ALBION SC Merced,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,2,1,7,1,8,-2,6,6,6,1,5,5,6,5,4,6,7,7,4,5,2,5,8,7,4
+homegrown__26493,The Island FC East,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,5,1,3,1,3,1,4,4,3,6,3,4,6,4,3,5,2,2,2,7,3,7,6,6,3
+homegrown__26692,Charlotte Independence Soccer Club,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,9,8,4,6,5,6,6,7,8,8,8,2,4,9,2,4,9,6,8,5,9,6,6,6,11
+homegrown__26710,Metropolitan Oval,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,2,7,4,4,3,5,2,1,2,4,2,7,6,2,6,1,2,4,3,1,4,8,9,2
+homegrown__26716,NEFC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,11,8,5,8,5,2,8,2,8,8,2,6,5,4,6,6,9,8,10,4,8,4,2,2,6
+homegrown__26242,Northern Virginia Alliance,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,0,3,2,3,0,1,0,1,3,0,0,1,1,2,1,3,1,4,2,0,1,2,2,-2
+homegrown__26600,Orlando City SC,9,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,0,2,1,1,0,0,2,1,0,3,2,2,2,1,0,2,1,0,1,0,0,0,1,1,0
+homegrown__26613,Real Salt Lake,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,0,2,1,2,0,3,0,2,1,0,2,0,0,3,-2,0,0,2,1,0,1,0,2,2,0
+homegrown__26622,AC Grand Rapids,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,0,2,0,3,-2,4,2,0,1,1,9,10,2,8,11,0,2,0,8,0,8,4,4,0
+homegrown__26688,Alexandria SA,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,0,2,2,6,1,4,5,1,1,5,1,8,3,0,7,3,1,3,3,4,4,7,7,3
+homegrown__26696,Sporting Athletic Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,2,8,5,8,3,8,3,2,7,0,7,6,3,6,5,4,0,3,8,6,6,4,5,1
+homegrown__26620,Vardar Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,4,3,0,4,2,5,5,3,4,4,4,10,6,6,10,1,4,3,4,2,3,4,4,7
+homegrown__26690,Carolina Core FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,8,7,13,8,17,2,15,6,8,9,7,15,6,2,11,9,7,11,9,15,14,16,8,9,1
+homegrown__26693,Southern Soccer Academy,11,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,0,0,1,1,0,0,2,1,3,1,0,3,0,0,0,-1,0,-1,0,0,5
+homegrown__26691,PA Classics,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,0,5,0,10,0,4,5,2,1,5,2,7,4,2,8,2,5,2,0,2,2,7,7,4
+homegrown__26783,City SC - San Diego,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,7,7,3,7,2,10,3,1,5,6,4,0,1,4,0,1,6,2,5,1,7,2,2,2,4
+homegrown__26695,Philadelphia Union,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,1,-1,1,-1,0,-1,-1,-1,0,0,0,0,0,0,0,-2,0,3,0,2,0,0,-1
+homegrown__26720,Red Bull New York,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,1,0,0,0,0,1,0,0,0,1,1,0,1,0,-1,1,0,0,1,0,0,0,2,2,0
+homegrown__26624,SC Wave,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,1,1,1,1,0,1,1,2,2,5,1,4,4,2,2,2,2,2,0,2,0,2,2,3
+homegrown__26689,Atlanta United,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,1,0,0,0
+homegrown__26694,Wake FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,15,10,5,13,6,4,8,10,12,14,8,8,5,8,7,6,9,8,6,7,15,8,8,5,9
+homegrown__26708,New York SC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,4,4,4,2,1,4,4,5,1,6,5,8,5,7,9,7,5,8,4,1,2,6,7,4
+homegrown__26672,The Football Academy,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,1,0,0,0,0,2,0,1,1,0,0,3,0,1,0,0,0,0,0,0,0,0,2
+homegrown__26791,LA Galaxy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,3,6,5,5,0,3,2,3,3,4,5,4,4,7,4,3,3,3,2,3,1,2,3,0
+homegrown__26802,Strikers FC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,2,4,5,3,6,8,5,5,3,3,6,3,4,5,4,3,3,3,8,7,10,3,3,2
+homegrown__26781,Phoenix Rising FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,1,3,3,5,1,5,8,1,3,6,3,7,2,3,7,1,1,0,4,3,3,6,5,2
+homegrown__26796,Los Angeles Sports Club,15,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,3,0,2,1,2,10,0,0,4,-3,6,7,-4,5,0,2,0,-1,0,0,6,4,19
+homegrown__26718,New England Revolution,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,4,3,0,0,5,0,3,4,0,4,0,2,0,0,0,0,2,2,2
+homegrown__26962,Red Bull New York,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,0,0,0,0,0,0,0,0,1,0,1,0,-1,1,0,0,0,-1,0,0,2,2,0
+homegrown__26926,Chattanooga FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,4,5,5,3,8,1,5,8,2,3,8,6,11,8,5,11,4,7,3,3,2,5,9,11,4
+homegrown__26922,Carolina Core FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,5,4,7,3,11,1,10,10,5,5,12,9,11,6,9,13,3,11,5,7,4,7,8,9,6
+homegrown__26932,FA Euro New York,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,2,5,3,5,3,3,4,3,2,5,4,5,4,5,4,2,5,2,6,4,6,10,10,4
+homegrown__26956,New York SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,5,9,8,6,1,10,3,8,6,4,10,4,3,9,4,9,5,11,9,7,8,6,7,3
+homegrown__26598,Inter Miami CF,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,6,8,7,8,6,1,12,1,5,6,2,9,5,2,9,6,7,4,7,6,5,5,4,4,-1
+homegrown__26826,South Florida Football Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,10,5,6,5,8,2,7,10,8,10,5,9,9,5,10,9,8,3,5,8,7,6,5,7,1
+homegrown__26868,FC Dallas,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,6,5,8,4,5,8,16,0,7,6,0,16,2,2,19,4,7,5,7,19,6,16,3,3,0
+homegrown__26876,Houston Rangers,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,1,0,5,0,7,-1,3,6,2,1,6,3,9,2,4,8,2,3,2,4,1,3,11,11,2
+homegrown__26884,Cincinnati United Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,1,6,2,5,1,3,8,5,0,6,5,4,6,4,4,5,3,2,4,2,2,4,5,1
+homegrown__26927,Southern Soccer Academy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,1,0,0,1,2,1,1,0,0,1,0,0,1,-1,0,0,0,0,0,0,0,0,0,2
+homegrown__36912,Inter Atlanta FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,1,4,2,4,0,3,3,2,0,3,2,2,3,2,2,1,2,1,3,2,2,6,6,0
+homegrown__26602,Austin FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,7,7,10,1,7,3,19,0,3,9,0,14,4,0,13,4,1,4,2,19,2,17,1,1,-2
+homegrown__26882,Chicago FC United,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,0,5,1,4,-1,4,7,0,0,5,2,5,6,3,6,1,5,3,2,2,1,8,8,6
+homegrown__26989,Modesto Ajax United,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,6,4,8,5,8,6,6,9,5,4,5,6,7,5,7,6,5,3,4,7,5,6,8,8,3
+homegrown__27035,Total Futbol Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,2,0,0,0,1,0,0,0,0,2,2,0,1,0,0,0,0,2,0,0,0,0,0
+homegrown__27049,ALBION SC San Diego,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,4,8,6,5,3,9,6,5,4,6,5,11,6,7,11,7,4,6,6,5,7,7,7,3
+homegrown__27055,RSL Arizona,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,0,1,0,0,0,1,1,0,1,1,0,0,1,0,1,0,1,1,1,0
+homegrown__27057,San Diego FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,11,5,6,6,7,5,5,11,12,9,8,4,3,8,6,4,15,11,17,6,12,8,5,5,3
+homegrown__26924,Atlanta United,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,1,0,2,0,0,1,0,0,1,1,0,2,2,0,0,0,1,0,1,0,0,0
+homegrown__26850,Sol SC Florida,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,4,0,8,2,7,0,6,5,3,3,3,4,11,2,2,10,4,4,1,6,3,6,8,7,3
+homegrown__26832,Orlando City Soccer School South,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,9,8,9,8,12,6,9,11,9,6,12,11,14,12,10,16,10,11,9,7,9,8,14,14,8
+homegrown__26862,GFI Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,2,0,4,2,6,2,3,4,4,2,5,6,8,5,8,8,2,2,4,6,1,7,7,7,3
+homegrown__26923,Cedar Stars Academy Monmouth,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,2,1,2,4,1,1,5,3,1,4,2,3,4,3,4,2,2,2,1,3,1,5,5,2
+homegrown__26844,IMG,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,6,3,6,5,5,3,8,3,5,5,4,7,6,4,6,5,6,4,6,7,5,6,6,6,6
+homegrown__26915,Springfield SYC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,3,3,3,1,5,1,6,1,4,5,1,7,6,0,9,2,5,1,1,3,2,5,5,5
+homegrown__26977,De Anza Force,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,4,6,2,6,5,6,8,3,3,5,1,9,2,1,11,2,4,2,6,9,4,7,4,3,1
+homegrown__27043,Phoenix Rising FC,9,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,5,3,2,7,3,11,5,15,2,5,8,3,7,9,3,7,4,4,3,2,7,3,6,5,20
+homegrown__26997,Silicon Valley Soccer Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,2,3,1,4,3,1,1,0,3,2,1,0,2,2,2,1,2,2,1,2,4,2,1,1,0
+homegrown__27003,Woodside Soccer Club Crush,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,3,1,7,3,11,1,6,6,6,1,7,8,10,6,11,12,4,6,5,8,4,8,10,9,5
+homegrown__26983,FC Bay Area Surf,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,7,4,5,7,5,1,0,14,4,3,13,1,3,13,0,2,4,9,3,3,6,2,8,8,11
+homegrown__26971,ALBION SC Merced,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,7,10,9,9,10,10,8,9,9,7,7,8,6,9,7,6,9,9,8,10,9,11,9,8,13
+homegrown__27097,Cincinnati United Soccer Club,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,4,5,6,4,5,3,9,6,2,8,5,4,9,4,4,8,5,6,4,4,2,4,5,5
+homegrown__27156,Bayside FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,13,9,12,8,9,10,7,7,10,8,8,5,8,9,3,5,7,5,10,8,9,7,7,8
+homegrown__27166,Metropolitan Oval,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,0,3,1,4,-3,5,2,0,0,6,5,10,6,3,10,0,2,2,3,0,2,8,9,2
+homegrown__27172,Valeo Futbol Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,4,1,6,3,6,0,2,5,3,4,4,6,6,7,8,6,3,6,6,7,4,7,6,10,7
+homegrown__30708,Queen City Mutiny FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,2,1,5,2,3,1,4,2,1,1,2,3,0,2,1,1,2,3,2,3,2,3,2,2,1
+homegrown__27105,Michigan Jaguars,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,6,7,5,6,3,11,5,7,7,7,7,4,5,7,4,6,5,8,7,5,8,5,6,6,5
+homegrown__27178,NEFC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,5,4,4,6,5,1,8,1,3,5,1,9,11,2,10,11,7,2,6,4,4,4,2,2,1
+homegrown__27194,Baltimore Armour,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,5,8,13,5,12,3,10,6,4,9,5,14,8,2,13,8,6,11,6,13,3,10,6,6,0
+homegrown__27199,Sporting Athletic Club,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,1,0,2,0,5,0,0,5,0,0,4,-1,6,5,-1,5,2,1,1,1,2,1,4,5,7
+homegrown__36793,AFC Lightning,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,6,5,5,6,5,3,5,5,6,3,5,3,6,6,3,6,8,9,7,3,4,4,5,5,4
+homegrown__27088,ALBION SC Colorado,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,3,1,5,1,9,0,6,2,4,2,3,3,4,0,3,3,8,4,6,3,4,3,2,4,0
+homegrown__27101,Sockers FC Chicago,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,8,5,4,3,8,9,2,6,7,4,11,3,4,15,4,5,5,4,9,3,4,4,4,2
+homegrown__27197,Real Futbol Academy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,5,2,7,2,6,6,6,12,5,3,11,3,6,10,4,7,3,6,4,3,5,5,9,10,12
+homegrown__27086,Orlando City SC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,1,3,2,1,0,0,3,0,1,4,0,2,1,0,0,0,2,0,2,5,1,3,1,1,0
+homegrown__27095,St. Louis Scott Gallagher,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,6,2,9,5,6,4,21,3,4,19,5,14,17,7,13,4,11,4,5,2,2,10,10,10
+homegrown__27099,FC Cincinnati,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,4,3,3,7,2,0,7,3,3,9,1,4,9,2,6,2,7,5,1,1,1,6,6,8
+homegrown__27152,Alexandria SA,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,3,2,3,6,3,4,6,2,1,8,1,9,6,2,9,4,4,3,2,4,3,7,7,7
+homegrown__27155,Carolina Core FC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,6,5,4,7,9,9,4,17,6,5,18,8,11,16,4,13,6,16,10,3,5,4,9,9,14
+homegrown__27236,LA Surf Soccer Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,5,7,4,7,5,7,3,3,7,5,3,4,6,3,3,7,5,3,3,4,5,7,4,5,5
+homegrown__27242,City SC - San Diego,13,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,2,1,3,1,3,2,6,2,0,4,0,3,5,0,2,3,2,3,-1,2,0,2,2,18
+homegrown__27246,SoCal Reds FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,1,4,4,6,2,7,1,7,6,6,5,2,2,3,3,11,4,10,6,7,7,7,5,2
+homegrown__27184,Red Bull New York,11,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,0,0,0,1,0,0,0,1,1,0,1,0,-1,1,0,0,1,-1,0,0,2,2,1
+homegrown__27103,AC Grand Rapids,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,0,2,0,2,0,0,3,0,0,4,-1,5,5,-1,5,0,3,0,1,0,2,4,4,4
+homegrown__27154,Coppermine SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,4,2,9,2,6,0,7,9,4,1,4,7,3,3,9,3,4,6,3,8,5,8,7,5,1
+homegrown__27193,Lanier Soccer Association,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,0,6,1,5,0,7,10,3,1,9,2,11,11,3,10,3,7,1,3,0,5,9,8,9
+homegrown__27198,Southern Soccer Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+homegrown__27222,Strikers FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,4,-1,1,-3,5,1,0,0,2,4,8,3,5,8,0,1,1,4,0,2,3,3,0
+homegrown__27196,Philadelphia Union,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,1,2,1,1,1,0,2,0,1,1,2,3,0,2,1,0,1,1,0,3,1,2,0,0,0
+homegrown__28107,Penn Rising XI,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,11,11,7,9,9,13,4,6,6,5,12,4,3,13,5,5,5,5,11,9,11,5,5,0
+homegrown__27228,ALBION SC San Diego,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,4,7,3,5,3,7,6,5,4,6,5,11,7,7,12,7,4,6,4,5,4,7,7,4
+homegrown__27234,Las Vegas Sports Academy,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,4,4,3,7,1,3,4,5,7,3,4,1,3,5,2,6,4,11,4,5,5,3,4,2
+homegrown__27216,Chula Vista FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,5,5,9,4,10,3,7,5,6,4,6,6,5,6,7,4,7,13,7,7,7,9,6,6,5
+homegrown__27162,New York City FC,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+homegrown__26528,Sacramento Republic FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,1,4,3,2,3,0,8,1,2,3,1,3,5,0,3,4,1,1,1,3,2,3,5,5,-1
+homegrown__27282,Miami Futbol Academy Rush,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,4,6,0,3,2,1,2,3,3,4,2,3,2,3,3,2,4,1,4,0,3,0,3,3,3
+homegrown__27455,Carolina Core FC,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,5,4,4,3,9,2,3,19,4,4,15,2,6,14,0,9,3,16,5,1,4,4,9,9,24
+homegrown__27547,The Football Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,2,0,2,-1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,-1
+homegrown__27312,Real Salt Lake,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,-1,0,0,-1,0,-1,0,2,0,-1,1,0,0,0,-2,0,-1,1,0,0,-1,0,2,2,0
+homegrown__27326,Sporting City,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,7,9,8,8,9,5,7,6,8,7,8,9,10,9,10,9,6,8,7,9,5,10,7,7,4
+homegrown__27545,Sporting Athletic Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,0,7,0,8,0,8,2,3,2,0,5,7,2,6,6,4,0,2,7,6,6,5,6,0
+homegrown__34517,Orlando City SC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,4,5,4,3,1,2,4,0,3,4,1,5,1,0,2,0,3,1,3,6,4,6,1,1,0
+homegrown__27270,Athletum FC Academy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,6,10,6,10,7,8,5,11,9,7,13,7,7,15,8,8,5,14,9,6,6,4,8,7,12
+homegrown__27288,Jacksonville FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,9,8,9,8,8,8,10,5,7,9,4,11,5,5,7,7,8,6,7,11,6,11,5,8,9
+homegrown__27328,St. Louis Scott Gallagher,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,8,11,8,13,7,19,12,19,10,9,18,8,8,15,9,9,10,12,10,14,8,14,10,10,8
+homegrown__27456,City SC - San Diego,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,0,3,0,2,0,3,0,1,0,0,2,3,1,1,2,2,1,3,1,1,1,2,2,0
+homegrown__27478,Los Angeles Sports Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,5,8,13,4,7,6,11,2,4,8,2,16,10,3,14,10,5,3,4,10,5,10,5,4,-1
+homegrown__27484,SoCal Reds FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,0,3,4,6,1,3,3,4,2,7,3,2,6,1,3,4,5,5,2,4,4,7,5,3
+homegrown__27262,Tampa Bay United,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,3,3,9,2,10,1,5,9,3,6,11,14,17,11,15,16,3,10,3,9,5,7,13,13,7
+homegrown__27294,Sol SC Florida,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,11,14,15,10,14,9,16,5,9,13,7,19,14,3,20,16,10,5,7,16,9,14,8,7,3
+homegrown__27300,Houston Rangers,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,4,1,7,1,8,1,6,6,5,3,6,7,11,4,7,11,5,4,5,8,4,4,11,11,2
+homegrown__27306,SGA,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,3,3,5,3,6,2,3,6,4,3,4,6,7,5,5,6,5,6,6,8,2,6,6,8,5
+homegrown__27542,Charlotte Independence Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,9,4,7,2,7,1,8,5,8,7,5,6,7,4,7,6,9,4,8,7,6,8,7,7,1
+homegrown__27544,Queen City Mutiny FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,1,5,2,3,0,5,1,1,1,1,3,0,0,2,1,2,3,1,3,2,3,2,2,-1
+homegrown__27317,Michigan Jaguars,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,2,4,3,3,7,1,7,6,4,7,3,6,7,4,8,4,8,5,1,5,2,6,6,5
+homegrown__27474,LA Galaxy,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,3,2,5,1,0,2,3,3,2,4,2,3,4,1,3,3,3,2,1,2,1,1,2,1
+homegrown__27546,Springfield SYC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,2,4,3,7,2,5,3,1,4,4,5,7,2,5,9,2,4,1,4,3,4,5,6,0
+homegrown__27323,Club Ohio,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,3,2,2,2,1,0,0,1,1,1,2,2,0,1,3,0,1,2,2,0,1,2,2,-1
+homegrown__27453,Alexandria SA,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,6,5,6,7,5,7,5,3,6,5,4,8,3,3,7,5,3,4,7,8,8,7,7,3
+homegrown__27490,Strikers FC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,2,0,0,-1,1,5,1,0,3,-3,3,4,-3,4,0,2,1,-3,2,0,3,3,2
+homegrown__27541,Players Development Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,1,0,4,2,6,0,4,5,1,1,6,5,8,4,5,10,2,6,4,4,1,4,8,9,2
+homegrown__27548,Southern Soccer Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,1,1,0,1,0,3,0,0,0,0,1,3,-1,1,3,0,0,0,0,0,1,0,0,0
+homegrown__27389,FC Bay Area Surf,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,8,6,7,9,8,2,2,9,4,7,12,7,6,9,8,8,4,9,4,6,7,4,8,8,1
+homegrown__27412,Sacramento United,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,1,2,1,1,3,0,4,3,1,1,4,7,5,5,5,5,1,1,3,5,0,6,4,4,1
+homegrown__27383,Silicon Valley Soccer Academy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,1,2,0,4,1,4,0,2,2,1,3,0,2,5,2,3,1,2,0,0,2,0,0,0,3
+homegrown__27395,De Anza Force,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,2,1,0,2,2,0,3,3,1,3,1,6,2,1,5,2,2,0,4,3,1,2,4,3,1
+homegrown__27576,Cedar Stars Academy Bergen,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,5,3,6,2,6,0,11,5,5,7,2,12,8,2,8,3,6,4,2,5,2,10,10,9
+homegrown__27584,Blau Weiss Gottschee,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,5,2,4,1,1,3,4,4,4,4,3,5,7,4,2,7,5,9,2,4,4,2,7,7,3
+homegrown__27790,Inter Atlanta FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,10,11,9,14,6,10,11,4,12,9,9,12,4,6,11,5,12,13,12,7,11,6,6,6,8
+homegrown__27505,Orlando City SC,15,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,0,0,0,0,0,-2,1,3,0,0,1,0,1,0,0,0,0,0,0,0,0,-1,1,1,2
+homegrown__27789,Northern Virginia Alliance,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,0,2,2,2,2,1,1,0,2,3,0,1,2,2,1,3,4,5,0,0,0,2,2,2
+homegrown__27507,Real Salt Lake,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,4,5,1,6,3,5,1,2,4,3,1,1,1,0,0,1,2,2,2,2,6,3,2,2,0
+homegrown__27514,Lou Fusz Athletic,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,7,5,10,7,12,4,8,9,9,6,8,7,6,8,7,7,3,6,6,9,9,6,10,11,7
+homegrown__27794,Queen City Mutiny FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,2,0,2,-1,2,2,0,0,2,0,0,2,0,1,1,3,0,0,1,0,2,2,1
+homegrown__27512,Club Ohio,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,3,2,2,2,2,0,0,1,1,1,1,1,0,1,1,0,1,2,2,1,2,2,2,-1
+homegrown__27646,City SC - San Diego,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,4,5,4,2,3,5,0,4,5,1,5,4,1,6,3,5,2,3,2,5,2,2,2,0
+homegrown__27666,LA Galaxy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,1,6,3,5,0,3,0,3,2,2,11,6,3,10,7,2,3,2,4,2,1,2,3,-2
+homegrown__27793,Nashville United Soccer Academy (NUSA Next),3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,2,3,7,3,6,1,3,9,4,1,9,1,4,8,2,6,4,10,7,3,3,5,11,10,8
+homegrown__34159,Sporting Athletic Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,2,6,5,8,3,6,3,2,3,3,7,10,3,8,8,4,1,3,7,5,5,4,5,2
+homegrown__27522,Sockers FC Chicago,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,0,0,1,1,2,1,4,2,0,4,-6,2,8,-4,2,2,5,2,0,1,0,4,4,6
+homegrown__27795,Triangle United Soccer Association,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,5,2,9,3,10,3,4,15,7,5,12,7,11,12,7,12,5,6,6,7,7,9,16,18,13
+homegrown__27648,Los Angeles Bulls Soccer Club,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,5,2,4,3,1,1,9,2,2,7,0,4,6,0,4,4,4,5,0,1,2,5,5,12
+homegrown__27503,Inter Miami CF,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,5,5,5,5,5,0,8,1,3,4,3,9,15,2,9,17,5,4,7,4,2,3,4,4,-1
+homegrown__27660,Los Angeles Sports Club,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,8,10,5,6,10,7,4,4,7,5,8,10,8,7,10,5,6,5,7,3,7,6,4,4
+homegrown__27634,Albion SC Las Vegas,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,2,4,4,6,3,5,4,3,3,5,5,5,1,7,4,3,3,3,6,4,5,9,9,3
+homegrown__27668,SoCal Reds FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,0,4,4,6,1,7,1,6,4,6,5,2,2,5,3,6,5,8,6,5,7,7,5,2
+homegrown__27676,Total Futbol Academy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,1,1,0,0,0,1,0,0,0,0,0,0,1,-1,0,0,2,0,0,0,0,0,0,0
+homegrown__33814,AC River,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,2,2,4,4,4,3,5,7,3,3,5,3,7,7,4,7,4,9,7,4,2,4,6,6,2
+homegrown__27594,NEFC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,12,9,5,9,5,3,10,1,9,8,2,10,11,3,10,11,12,8,11,8,7,5,2,2,4
+homegrown__27654,LA Surf Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,1,2,2,3,0,1,3,5,3,3,2,6,2,1,7,3,3,1,1,0,5,4,5,2
+homegrown__30785,Michigan Jaguars,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,0,3,1,3,-1,1,7,4,0,7,2,6,7,2,8,1,3,3,1,3,1,6,6,1
+homegrown__28097,PA Classics,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,4,4,9,4,10,3,6,5,3,3,5,3,7,4,4,8,4,5,3,3,3,3,7,7,4
+homegrown__27748,SC Wave,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,2,3,4,1,3,3,1,3,5,5,4,4,4,6,2,4,4,4,1,4,1,2,2,1
+homegrown__28009,Players Development Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,1,0,3,2,6,0,3,6,1,0,6,2,3,4,3,5,2,6,4,2,1,3,8,9,6
+homegrown__27724,Austin FC,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,0,4,1,1,1,3,1,4,1,2,6,-5,4,3,-8,4,1,6,1,-1,1,-3,1,1,7
+homegrown__27906,Atlanta United,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,1,0,3,0,0,1,0,0,1,1,0,1,0,0,0,0,1,0,1,0,0,1
+homegrown__27801,Beachside of Connecticut,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,1,8,1,6,-1,3,11,1,3,7,6,6,7,8,6,1,8,1,6,1,3,9,9,5
+homegrown__27718,ALBION SC Colorado,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,3,0,3,1,8,0,6,2,2,2,3,1,4,0,2,3,3,2,3,3,2,1,2,4,0
+homegrown__27750,Club Ohio,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,3,2,2,1,2,0,0,1,1,2,1,2,0,1,3,0,1,2,2,0,1,2,2,0
+homegrown__28458,San Diego FC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,12,9,5,8,7,7,5,12,15,12,9,4,3,12,6,4,15,11,18,6,15,8,5,5,10
+homegrown__27824,Red Bull New York,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,3,1,0,0,1,2,0,0,1,1,0,1,0,1,1,1,0,2,2,1,1,2,2,0
+homegrown__28012,Coppermine SC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,7,7,8,8,5,9,6,10,7,7,10,9,8,11,12,8,8,8,10,6,7,5,7,5,8
+homegrown__31907,Baltimore Armour,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,1,4,5,2,5,1,2,8,2,5,9,0,5,9,0,3,3,11,4,3,2,4,6,6,11
+homegrown__28007,FC DELCO,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,7,7,9,4,3,8,7,9,7,7,4,3,8,4,3,13,3,14,5,6,4,10,9,9
+homegrown__27819,New York City FC,9,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,0,0,-1,0,1,0,0,0,0,-1,0,0,-2,-1,0,0,0,-1,0,-1,0,0,1
+homegrown__27847,De Anza Force,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,2,1,0,2,5,-1,3,2,2,2,0,4,1,0,3,1,1,0,4,4,2,4,3,3,0
+homegrown__27913,RSL Arizona,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,0,0,0,0,1,1,0,0,1,0,1,2,0,0,0,1,0,0,0,0,1,1,2
+homegrown__27696,Weston FC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,10,7,5,11,2,7,6,12,11,9,13,3,7,12,5,8,13,9,12,6,10,5,7,6,10
+homegrown__27813,The Island FC East,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,1,2,1,3,1,4,5,2,4,4,4,8,7,4,8,1,4,2,3,1,2,6,6,6
+homegrown__27841,Sacramento Republic FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,5,6,3,7,4,7,7,5,6,7,8,4,9,9,3,7,7,8,6,3,4,2,5,5,1
+homegrown__27873,Sacramento United,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,6,7,1,10,3,6,5,4,4,4,6,7,5,6,5,5,4,2,5,5,6,7,4,4,4
+homegrown__27917,Phoenix Rising FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,0,3,3,5,0,3,8,0,2,5,3,4,2,2,4,0,0,0,2,3,3,6,5,2
+homegrown__27702,One FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,2,1,3,4,4,0,4,7,7,3,6,0,10,7,0,8,10,5,10,1,3,4,6,8,7
+homegrown__27864,The Town FC Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,3,3,7,4,12,1,8,5,4,2,6,8,8,6,8,11,3,8,4,9,3,8,12,12,3
+homegrown__27807,Intercontinental Football Academy of New England,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,5,0,5,-1,5,3,0,0,3,1,7,5,0,6,2,2,1,2,1,3,6,5,0
+homegrown__27853,ALBION SC Merced,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,4,4,7,2,8,0,7,6,6,1,5,8,9,6,9,9,7,7,5,7,2,5,8,7,4
+homegrown__27915,Los Angeles Sports Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,3,11,2,7,2,8,2,1,2,2,5,7,4,5,6,2,1,2,7,2,8,5,4,0
+homegrown__28068,NEFC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,0,2,-1,5,-3,4,1,1,0,1,3,5,2,2,6,0,1,1,1,1,1,2,2,1
+homegrown__28103,Queen City Mutiny FC,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,2,1,3,2,2,5,2,3,1,1,5,0,0,3,0,1,2,4,2,0,2,1,2,2,10
+homegrown__28104,Real Futbol Academy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,5,2,7,2,6,6,6,12,4,3,11,3,6,10,4,7,3,6,4,3,6,5,9,10,12
+homegrown__28096,Baltimore Armour,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,3,6,12,5,12,1,9,6,4,6,4,11,5,2,10,3,4,10,4,12,3,10,6,6,0
+homegrown__28105,Southern Soccer Academy,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,0,0,1,1,0,0,1,-1,0,1,-2,0,0,0,0,-1,0,-1,0,0,3
+homegrown__27825,TSF Academy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,4,1,4,2,4,4,3,7,6,3,7,1,8,6,2,8,7,5,7,1,3,2,7,7,7
+homegrown__27977,Michigan Wolves,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,3,6,4,7,2,4,5,4,3,4,2,10,4,2,10,4,8,5,2,2,5,10,12,2
+homegrown__28070,New England Revolution,13,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,4,9,0,0,5,0,3,4,-1,4,0,2,0,0,0,0,2,2,8
+homegrown__28072,New York City FC,9,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,0,0,-1,0,0,0,0,0,0,-1,0,0,-2,-1,0,0,0,-1,0,-1,0,0,1
+homegrown__28150,Albion SC Las Vegas,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,0,2,2,3,-1,3,4,1,1,6,5,8,3,5,7,2,3,3,3,0,2,9,9,4
+homegrown__28074,Red Bull New York,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,3,2,0,0,1,2,0,0,1,1,0,1,0,1,1,1,0,1,2,1,2,2,2,0
+homegrown__28142,RSL Arizona,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,2,2,1,0,0,1,4,1,2,2,0,0,1,0,2,0,1,1,1,1
+homegrown__27950,GFI Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,9,7,7,7,9,7,7,5,11,7,7,9,8,7,12,8,10,5,11,10,6,12,7,7,7
+homegrown__28095,Atlanta United,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,-1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+homegrown__28101,Keystone FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,5,5,6,4,7,6,5,9,6,4,8,0,6,8,3,5,6,5,5,4,6,3,6,8,5
+homegrown__28279,FC Dallas,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,4,4,2,3,1,6,3,3,3,4,2,0,0,3,0,2,5,4,5,4,5,6,3,3,1
+homegrown__28050,Seacoast United,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,4,8,8,11,7,6,7,10,7,6,12,12,6,16,13,9,4,9,11,6,10,10,10,4
+homegrown__28062,The Island FC West,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,0,3,5,5,2,4,5,5,6,6,2,5,5,1,4,8,4,9,3,7,3,5,6,3
+homegrown__27979,Sockers FC Chicago,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,3,5,3,4,3,7,1,5,5,1,3,2,0,5,2,2,3,3,6,3,6,4,4,0
+homegrown__28102,Philadelphia Union,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,0,-1,0,-1,0,-1,-1,-1,0,0,0,0,-1,0,0,-1,0,1,0,1,0,0,-1
+homegrown__27195,The Football Academy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,1,2,1,2,1,2,1,0,2,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+homegrown__28056,Ironbound Soccer Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,7,11,6,8,2,12,6,10,8,8,10,7,9,9,7,8,7,7,9,7,9,10,10,5
+homegrown__27975,Club Ohio,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,4,2,3,0,3,0,0,3,1,4,1,2,1,1,3,3,2,3,1,2,0,2,2,2
+homegrown__28044,New York SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,7,7,9,4,4,10,3,8,7,5,12,8,5,12,9,12,5,13,8,5,5,6,7,3
+homegrown__28042,Bayside FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,1,8,2,5,-2,8,5,3,4,4,4,5,4,3,3,1,3,0,7,4,6,7,7,2
+homegrown__28255,Orlando City SC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,0,1,1,0,0,-1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,1,0
+homegrown__29098,Red Bull New York,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,1,1,2,0,0,1,2,0,0,1,0,0,1,0,1,1,1,0,1,2,1,2,2,2,0
+homegrown__26045,Vardar Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,4,4,0,4,0,5,4,4,4,2,4,5,5,6,5,1,1,3,5,2,5,4,4,6
+homegrown__28208,Los Angeles Football Club,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,11,10,10,11,7,12,13,9,15,9,11,11,5,10,10,6,14,6,12,15,13,14,9,10,11
+homegrown__28334,Bayside FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,1,7,4,4,1,4,6,4,4,7,4,5,7,3,3,1,3,1,6,4,4,7,7,4
+homegrown__27462,Chula Vista FC,11,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,0,3,4,3,4,1,19,4,3,11,-1,5,11,-1,4,4,14,3,0,5,1,8,6,27
+homegrown__28230,LA Galaxy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,2,3,3,2,0,2,2,3,1,3,2,3,3,2,3,2,3,2,1,2,1,1,2,0
+homegrown__29583,Sol SC Florida,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,1,-1,5,0,6,-1,4,5,1,1,3,1,11,2,0,10,2,4,1,3,2,2,8,7,3
+homegrown__28612,Red Bull New York,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,0,0,0,-1,0,0,0,0,0,0,1,0,-1,1,0,0,0,0,0,1,2,2,0
+homegrown__28348,Metropolitan Oval,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,2,7,4,4,2,5,2,1,2,6,5,10,6,6,10,1,3,4,3,0,4,8,9,2
+homegrown__28545,Beadling SC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,4,6,6,9,5,5,7,5,8,6,2,6,5,1,5,5,4,5,6,4,7,8,8,6
+homegrown__31422,Inter Miami CF,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,5,5,2,5,3,1,6,1,2,3,1,3,5,1,4,6,5,2,6,3,4,3,4,4,-1
+homegrown__28340,Beachside of Connecticut,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,5,4,12,2,11,0,7,11,4,6,6,7,4,7,9,4,2,12,1,10,5,11,9,9,5
+homegrown__28548,PA Classics,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,3,4,5,4,10,5,4,7,3,3,8,1,4,7,1,4,3,7,3,0,3,2,7,7,14
+homegrown__28645,Sporting Athletic Club,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,3,0,2,1,6,2,3,4,2,1,4,1,6,5,0,5,3,1,2,1,4,2,4,5,3
+homegrown__28288,Real Salt Lake,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,0,0,1,0,0,0,1,2,0,0,1,1,1,0,0,3,0,1,1,0,0,0,2,2,0
+homegrown__28291,Sockers FC Chicago,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,3,1,1,1,4,1,5,3,2,8,0,3,8,2,4,2,5,3,0,1,0,4,4,8
+homegrown__28675,Phoenix Rising FC,11,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,3,1,3,3,7,3,17,1,3,8,2,7,9,2,7,1,3,0,0,3,2,6,5,25
+homegrown__28282,Tulsa Greenwood SC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,8,10,10,7,11,8,10,6,9,8,9,13,9,7,13,8,4,4,5,12,9,12,10,10,3
+homegrown__28297,AC Grand Rapids,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,1,2,0,4,0,2,3,0,1,4,3,5,3,4,5,1,3,2,7,0,8,4,4,3
+homegrown__28273,SGA,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,0,0,2,0,5,-3,1,6,0,0,4,2,7,5,3,6,0,3,0,3,0,3,6,8,3
+homegrown__28442,LA Galaxy,10,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,1,2,2,1,0,1,4,2,0,4,0,3,4,0,3,2,3,1,1,2,0,1,2,3
+homegrown__28460,Santa Barbara Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,7,4,8,3,8,4,8,5,8,6,4,8,5,5,9,6,5,9,6,9,9,8,5,5,1
+homegrown__28267,IdeaSport SA,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,1,2,6,3,7,2,2,2,3,0,4,5,11,5,6,9,3,10,3,3,3,5,7,7,5
+homegrown__28544,Wake FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,12,7,5,8,6,3,5,9,10,9,7,5,5,7,7,6,8,5,3,6,10,6,8,5,9
+homegrown__29206,Austin FC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,1,7,1,1,1,6,1,2,2,3,9,5,9,8,3,10,1,8,2,0,1,-3,1,1,4
+homegrown__28466,Strikers FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,0,4,0,2,-3,5,1,1,1,2,1,3,2,2,4,0,1,1,4,3,7,3,3,0
+homegrown__28241,Weston FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,1,0,5,3,3,-1,5,8,2,3,8,3,7,7,5,8,4,7,7,3,1,3,7,6,4
+homegrown__28299,Cincinnati United Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,1,6,2,5,0,5,7,5,0,6,6,4,5,6,5,5,3,2,6,2,2,4,5,1
+homegrown__28407,Woodside Soccer Club Crush,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,4,1,7,3,13,1,5,6,7,1,6,6,9,5,9,8,4,5,6,8,3,9,10,9,5
+homegrown__28444,Los Angeles Football Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,2,10,5,7,1,13,5,7,6,8,11,5,6,11,6,6,2,4,15,6,13,9,10,3
+homegrown__28446,Los Angeles Sports Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,2,7,0,3,2,5,2,0,2,2,3,6,4,2,5,1,1,1,3,1,3,5,4,2
+homegrown__28452,RSL Arizona,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,0,1,0,0,0,1,1,1,0,1,0,0,0,0,1,0,0,1,1,0
+homegrown__28472,Total Futbol Academy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,2,3,1,0,1,2,0,1,2,0,2,0,1,1,0,1,2,1,4,0,3,0,0,0
+homegrown__28547,Charlotte Independence Soccer Club,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,9,9,5,6,5,6,8,6,8,9,9,6,7,9,6,6,9,6,8,5,8,6,6,6,5
+homegrown__28247,Sol SC Florida,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,17,19,17,16,15,16,18,5,14,19,7,22,14,5,24,16,12,7,10,20,14,18,8,7,8
+homegrown__28644,Southern Soccer Academy,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,0,0,1,1,0,0,1,0,0,1,-1,0,0,0,0,-1,0,-1,0,0,3
+homegrown__28305,Sporting City,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,5,6,6,8,2,3,5,6,5,5,2,8,7,1,6,3,3,6,4,4,7,8,8,1
+homegrown__28359,Intercontinental Football Academy of New England,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,4,6,7,5,5,2,11,5,4,4,4,9,15,8,10,14,5,3,5,7,4,5,6,5,3
+homegrown__28550,Real Futbol Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,3,10,2,9,2,9,8,5,5,5,7,6,3,7,7,5,4,2,8,7,9,8,10,3
+homegrown__28308,Hoosier Premier,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,7,5,6,3,7,0,4,0,6,2,2,4,6,3,6,5,8,3,9,7,4,6,4,5,-1
+homegrown__28398,Sacramento Republic FC,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,1,5,1,4,1,4,5,9,2,3,8,0,5,10,0,4,4,6,3,0,2,0,5,5,6
+homegrown__28386,Lamorinda Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,3,3,4,1,3,2,5,4,1,3,5,2,3,4,1,2,2,5,1,3,4,3,4,5,2
+homegrown__28392,De Anza Force,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,3,4,0,3,3,3,6,3,3,5,2,8,2,2,8,2,3,3,5,6,3,4,4,3,3
+homegrown__28489,Inter Miami CF,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,9,10,4,11,3,11,6,5,7,8,4,4,5,4,4,6,10,5,10,3,5,3,4,4,3
+homegrown__28520,Vardar Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,1,3,0,4,0,3,5,3,4,3,2,5,6,1,5,1,2,3,3,2,3,4,4,7
+homegrown__28549,Penn Rising XI,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,4,8,8,7,7,6,5,5,5,1,5,6,4,4,6,2,4,5,4,8,4,8,5,5,3
+homegrown__28582,Intercontinental Football Academy of New England,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,2,4,1,2,1,5,6,1,2,4,6,15,8,6,14,3,3,3,3,1,3,6,5,3
+homegrown__28588,The Island FC East,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,5,2,2,3,3,4,4,6,2,6,7,3,8,9,3,8,2,5,3,2,2,2,6,6,9
+homegrown__28590,FC Greater Boston Bolts,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,7,9,8,8,4,11,9,7,5,6,7,5,7,3,5,10,6,10,9,8,9,6,6,6
+homegrown__28604,Metropolitan Oval,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,7,10,8,10,9,8,2,3,5,6,10,10,6,10,10,2,6,4,8,5,7,8,9,2
+homegrown__28501,Tulsa Greenwood SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,6,6,8,4,11,2,8,5,7,5,9,11,9,7,12,8,4,1,3,8,6,7,10,10,1
+homegrown__28507,Michigan Jaguars,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,-1,2,0,3,-2,0,7,4,0,7,1,6,7,0,8,1,3,2,0,1,0,6,6,5
+homegrown__28517,Club Ohio,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,-1,1,0,0,0,0,0,0,0,4,0,2,1,0,3,0,1,0,0,0,0,2,2,0
+homegrown__28635,Northern Virginia Alliance,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,0,3,0,2,-1,1,0,0,2,0,0,1,1,2,1,2,1,2,1,0,1,2,2,-2
+homegrown__28638,Inter Atlanta FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,3,6,5,4,4,5,7,4,4,3,6,10,4,4,8,5,5,8,5,6,3,3,6,6,6
+homegrown__32276,Springfield SYC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,3,0,1,-2,1,3,0,0,5,2,12,3,1,14,1,4,0,1,0,2,5,5,0
+homegrown__28515,FC Cincinnati,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,5,4,4,7,2,1,8,3,5,10,2,6,10,8,10,3,7,5,1,1,1,6,6,11
+homegrown__28640,Atlanta United,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,-1,0,0,0,0,0,0,1,1,0,0,2,0,0,0,0,0,0,0,0,0
+homegrown__28643,Real Futbol Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,4,1,8,2,6,0,8,8,3,3,5,6,6,3,5,7,2,2,1,4,2,5,8,10,3
+homegrown__34424,Queen City Mutiny FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,2,0,2,-1,1,2,0,0,2,0,0,2,0,1,0,2,0,0,1,0,2,2,1
+homegrown__35269,Southern Soccer Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,1,0,1,0,1,0,0,0,0,1,0,-1,0,0,0,0,0,0,0,1,0,0,0
+homegrown__28636,Carolina Core FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,7,4,7,7,11,5,10,12,7,6,14,12,11,10,9,13,6,15,9,7,5,7,9,9,9
+homegrown__28641,Philadelphia Union,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,2,2,1,1,1,2,0,1,1,1,2,0,2,0,0,1,1,1,4,2,3,0,0,0
+homegrown__28677,Santa Barbara Soccer Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,7,3,6,3,4,3,2,5,7,5,7,5,5,7,5,6,5,9,6,5,7,5,5,5,3
+homegrown__28683,RSL Arizona,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,2,1,1,0,0,1,3,1,1,1,0,0,1,0,2,0,1,2,2,1
+homegrown__33180,ALBION SC Colorado,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,5,4,3,7,7,6,4,5,9,3,6,1,4,5,1,3,12,9,15,2,7,1,2,4,5
+homegrown__28596,Cedar Stars Academy Bergen,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,3,3,4,2,1,2,8,2,3,6,3,13,7,3,13,1,5,3,3,5,2,10,10,3
+homegrown__28639,Lanier Soccer Association,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,2,1,6,2,5,4,7,10,4,3,10,4,13,11,4,14,3,8,1,4,0,5,9,8,9
+homegrown__28642,The Football Academy,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,1,2,1,2,1,1,2,0,2,1,0,0,3,0,1,0,1,0,0,0,0,0,0,2
+homegrown__28659,Las Vegas Sports Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,1,2,2,3,0,2,4,4,4,3,4,4,3,7,4,4,3,8,1,3,1,3,4,0
+homegrown__28495,FC Dallas,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,7,6,8,7,4,9,12,2,7,6,2,9,0,3,10,2,8,6,8,15,7,16,3,3,0
+homegrown__28661,Los Angeles Bulls Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,3,2,2,4,0,3,3,1,2,4,2,5,2,2,5,3,3,3,2,0,2,5,5,2
+homegrown__28663,Los Angeles Sports Club,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,5,5,3,3,5,4,5,3,2,4,3,6,7,0,5,4,4,3,3,2,3,6,4,6
+homegrown__28689,Total Futbol Academy,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,0,0,0,0,0,0,0,0,1,-1,0,0,2,0,0,0,0,0,0,0
+homegrown__28657,Albion SC Los Angeles,12,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,5,6,5,12,3,3,15,4,2,10,5,7,10,3,7,6,11,5,5,4,5,9,9,29
+homegrown__28669,Chula Vista FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,5,7,4,4,4,4,5,5,4,8,5,7,7,7,6,5,12,6,4,6,5,6,6,5
+homegrown__28844,Intercontinental Football Academy of New England,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,4,5,9,3,7,1,13,1,4,3,3,8,7,4,8,6,5,3,3,8,4,9,6,5,0
+homegrown__28846,Metropolitan Oval,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,8,10,7,11,7,12,7,7,6,6,11,5,7,13,2,6,6,7,7,5,8,5,8,9,11
+homegrown__28865,Valeo Futbol Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,2,8,5,8,0,4,4,5,8,4,10,6,5,11,6,9,6,7,10,4,10,5,10,4
+homegrown__28939,Nashville United Soccer Academy (NUSA Next),1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,6,4,8,4,8,2,7,7,7,5,9,5,10,8,7,12,6,10,9,6,5,8,11,10,6
+homegrown__28948,Northern Virginia Alliance,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,0,3,2,2,0,1,1,0,3,2,0,0,1,2,0,3,3,2,1,0,1,2,2,1
+homegrown__29250,The Football Academy,9,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,1,1,0,2,1,0,2,0,1,1,0,0,1,0,1,0,0,0,0,0,0,0,0,4
+homegrown__28753,ALBION SC Colorado,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,3,0,2,1,2,1,4,4,3,2,6,1,8,2,2,12,8,4,6,1,0,0,2,4,2
+homegrown__28861,Red Bull New York,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,-1,0,-1,2,0,0,0,0,0,1,0,1,1,0,0,0,2,0,1,2,2,-1
+homegrown__28745,Orlando City SC,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,1,2,1,1,0,0,2,1,1,3,2,3,2,1,2,2,1,0,1,0,1,0,1,1,0
+homegrown__28775,Tulsa Greenwood SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,3,2,7,1,11,0,4,5,6,2,9,8,5,5,6,3,2,1,2,6,3,4,10,10,1
+homegrown__28795,Chicago FC United,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,6,6,4,6,3,5,8,3,3,9,4,7,9,3,6,3,9,5,4,6,2,8,8,10
+homegrown__28942,Coppermine SC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,3,4,5,3,3,3,4,9,3,2,7,6,8,7,9,8,5,6,4,4,1,3,7,5,2
+homegrown__29090,NEFC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,8,1,7,4,3,3,2,6,5,4,0,5,7,0,6,7,12,10,0,7,0,2,2,12
+homegrown__28723,Athletum FC Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,6,10,9,8,9,6,7,5,9,7,9,11,7,5,12,8,5,12,9,9,6,8,7,7,4
+homegrown__28793,Hoosier Premier,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,7,1,3,3,5,0,1,3,5,1,4,0,3,4,2,2,6,4,8,2,4,0,5,5,2
+homegrown__28941,Baltimore Armour,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,5,10,2,11,0,8,6,3,6,4,9,5,2,8,3,3,6,4,12,3,10,6,6,0
+homegrown__28956,Las Vegas Sports Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,1,2,2,6,0,1,4,4,2,3,2,1,1,1,2,3,3,5,1,3,2,3,4,0
+homegrown__29145,City SC - San Diego,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,5,5,5,2,5,5,0,5,6,0,5,3,1,6,2,5,2,4,2,5,2,2,2,0
+homegrown__28733,Miami Futbol Academy Rush,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,1,3,0,1,0,1,0,4,0,2,5,1,2,7,0,2,3,1,3,0,1,0,3,3,9
+homegrown__27944,Inter Miami CF,10,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,4,3,0,5,0,1,4,11,2,2,4,0,5,4,0,6,5,5,6,1,2,1,5,4,8
+homegrown__28747,Weston FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,1,0,6,6,3,-1,6,8,4,4,6,1,3,4,3,3,4,6,7,7,5,7,7,6,4
+homegrown__28940,Atlanta United,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,1,0,2,0,0,1,0,0,1,1,0,2,0,0,0,0,1,0,1,0,0,0
+homegrown__28946,Charlotte Independence Soccer Club,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,9,4,4,5,5,5,6,6,8,5,7,2,4,6,3,4,9,5,8,5,8,5,6,6,5
+homegrown__28949,Huntsville City FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,9,9,9,6,9,3,8,8,6,9,7,13,11,6,13,11,7,9,7,13,8,12,9,11,2
+homegrown__28886,De Anza Force,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,3,4,0,5,3,4,3,3,3,4,2,2,1,2,2,1,3,3,5,3,3,4,4,3,5
+homegrown__29038,SC Wave,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,2,1,1,1,1,0,1,1,2,2,5,0,3,4,-1,1,1,2,2,0,2,0,2,2,1
+homegrown__28838,The Island FC West,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,12,6,5,9,5,4,4,6,11,8,7,5,5,5,3,4,11,5,10,6,11,4,5,6,4
+homegrown__28947,Queen City Mutiny FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,1,0,2,1,1,1,3,0,0,5,1,5,3,0,5,2,3,1,0,1,0,2,2,4
+homegrown__28971,SoCal Reds FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,0,4,4,6,-2,6,1,4,2,6,5,2,1,3,3,4,0,5,6,5,7,7,5,0
+homegrown__28762,FC Dallas,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,-1,-4,0,-5,0,-2,1,0,-2,-2,0,-3,0,0,-2,2,-2,1,-2,0,-1,-1,3,3,0
+homegrown__28964,LA Galaxy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,5,8,5,4,1,5,2,5,3,4,10,6,4,11,7,5,3,4,6,3,1,1,2,0
+homegrown__28739,South Florida Football Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,2,-1,4,0,4,-2,3,10,5,1,6,3,7,6,2,7,6,1,4,4,1,1,5,7,3
+homegrown__28966,SC Del Sol,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,7,9,7,9,7,5,11,6,6,11,3,11,11,3,7,8,10,8,6,6,8,8,8,11
+homegrown__30112,New York City FC,11,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,0,0,-1,0,0,0,0,0,0,-1,0,0,-2,-1,0,0,0,-1,0,-1,0,0,1
+homegrown__28892,FC Bay Area Surf,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,7,3,5,6,5,1,2,10,3,4,13,3,5,13,4,7,4,9,3,3,5,2,8,8,3
+homegrown__28912,Ballistic United,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,5,6,6,4,2,4,7,9,4,6,8,10,9,8,11,9,8,9,7,8,5,6,9,11,8
+homegrown__28852,NEFC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,9,8,2,9,5,3,4,4,8,8,4,0,5,7,0,6,9,12,10,0,8,1,2,2,14
+homegrown__29026,Hoosier Premier,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,7,5,4,3,5,0,4,2,6,2,2,3,3,3,5,2,7,3,9,6,7,6,5,5,0
+homegrown__29084,Metropolitan Oval,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,4,2,7,5,6,4,7,2,2,4,4,5,7,6,2,6,1,3,4,5,5,5,8,9,2
+homegrown__29247,Inter Atlanta FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,1,5,1,4,-1,4,3,1,0,2,5,2,1,2,2,1,2,0,3,2,2,6,6,0
+homegrown__29248,Northern Virginia Alliance,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,3,0,2,-1,1,0,0,2,0,0,0,-2,2,0,1,1,0,1,0,1,2,2,-2
+homegrown__26072,Coppermine SC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,5,10,6,6,4,8,9,6,6,7,12,8,7,13,8,5,7,8,9,7,6,7,5,2
+homegrown__29008,ALBION SC Colorado,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,5,1,7,3,9,1,6,2,7,3,3,4,8,0,6,12,8,4,7,4,4,3,2,4,0
+homegrown__29044,AC Grand Rapids,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,0,2,0,4,0,3,3,0,1,2,9,10,3,8,11,0,2,0,8,0,8,4,4,0
+homegrown__29070,Cedar Stars Academy Bergen,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,5,6,5,2,1,6,5,4,5,5,3,12,4,3,8,3,5,4,3,5,5,10,10,0
+homegrown__29135,Players Development Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,5,6,6,6,6,2,5,5,7,6,6,7,8,4,6,10,7,8,7,7,5,6,8,9,2
+homegrown__29076,Seacoast United,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,4,4,6,8,9,5,2,7,7,5,7,11,12,8,14,13,7,4,9,8,5,8,10,10,6
+homegrown__27108,Vardar Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,7,7,2,4,4,8,4,5,8,2,7,5,5,8,5,2,4,4,8,6,9,4,4,5
+homegrown__28770,Real Salt Lake,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,0,1,1,1,1,0,1,2,1,0,1,1,0,0,0,0,0,1,1,1,1,2,2,2,0
+homegrown__29032,Midwest United FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,0,3,3,6,1,2,6,4,0,3,0,4,4,0,4,3,2,5,1,2,1,4,5,2
+homegrown__29251,Wake FC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,12,7,5,8,6,4,1,9,10,9,7,3,1,8,3,2,8,5,3,5,12,5,8,5,13
+homegrown__28863,Beachside of Connecticut,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,9,9,6,6,7,4,13,4,7,11,6,6,14,8,6,5,14,5,6,5,4,9,9,11
+homegrown__29143,Phoenix Rising FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,3,2,3,3,6,3,13,1,4,7,2,4,7,2,4,1,3,0,2,3,3,6,5,10
+homegrown__29245,Philadelphia Union,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,1,0,0,0,1,0,0,0,0,0,2,0,0,2,0,0,0,1,0,1,0,0,0,0,0
+homegrown__29096,New York City FC,13,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,1
+homegrown__29136,Atlanta United,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,1
+homegrown__29246,FC DELCO,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,3,6,5,4,1,5,10,7,5,11,1,3,12,0,3,9,7,14,2,4,3,10,9,12
+homegrown__29014,Cincinnati United Soccer Club,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,2,4,4,3,4,2,10,5,1,8,1,4,9,1,4,6,5,4,4,2,1,4,5,12
+homegrown__29020,Club Ohio,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,1,2,2,0,2,0,0,1,0,2,0,1,0,0,1,0,1,1,1,0,1,2,2,0
+homegrown__29082,FC Westchester,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,2,7,3,10,3,2,6,5,4,7,7,10,6,4,10,5,4,5,4,4,6,10,12,2
+homegrown__29134,Queen City Mutiny FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,1,3,2,2,3,2,2,1,0,5,2,5,3,2,5,2,3,2,1,2,0,2,2,3
+homegrown__29147,Total Futbol Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,1,4,1,0,0,3,0,1,1,0,2,2,0,2,0,1,1,1,4,0,3,0,0,0
+homegrown__29137,FC Golden State Force,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,8,11,7,9,3,8,5,8,7,8,10,6,8,9,8,10,8,9,8,7,8,9,8,6
+homegrown__29249,Real Futbol Academy,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,1,0,6,0,6,-4,6,9,2,0,8,2,6,8,2,7,1,2,1,1,1,2,8,10,8
+homegrown__29284,Metropolitan Oval,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,8,9,10,9,8,11,8,4,5,9,7,9,11,6,10,11,5,6,5,7,6,7,8,9,3
+homegrown__29437,Northern Virginia Alliance,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,1,0,2,0,1,2,0,2,4,0,1,5,1,1,1,4,1,0,0,0,2,2,3
+homegrown__29439,Inter Atlanta FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,3,3,8,4,6,2,9,3,5,2,2,9,2,2,7,2,4,2,2,6,4,6,6,6,0
+homegrown__29226,AC Grand Rapids,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,0,2,0,5,-1,3,2,0,1,1,6,6,1,5,6,0,2,0,8,0,8,4,4,0
+homegrown__29438,Hoover-Vestavia Soccer,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,6,5,6,5,5,4,7,3,5,6,5,11,4,6,10,5,6,5,4,8,4,6,7,7,1
+homegrown__29441,Southern Soccer Academy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,1,0,1,1,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0,2
+homegrown__29282,New York City FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,1,-1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+homegrown__29197,Athletum FC Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,6,8,9,8,9,3,8,2,9,7,5,11,7,4,12,8,5,11,8,9,6,8,7,7,3
+homegrown__29214,SGA,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,2,2,4,3,6,2,3,6,4,2,4,4,4,5,3,5,5,6,5,6,2,6,6,8,5
+homegrown__29286,New England Revolution,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,4,3,0,0,5,0,3,4,0,4,0,2,0,0,0,0,2,2,2
+homegrown__29323,Sacramento Republic FC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,3,6,2,5,1,7,6,8,4,6,9,3,9,10,3,7,5,9,5,0,2,0,5,5,3
+homegrown__29371,Santa Barbara Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,2,6,1,4,0,4,4,7,5,4,7,10,5,8,10,5,4,6,5,5,5,5,5,0
+homegrown__29375,City SC Southwest,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,0,3,1,4,0,2,5,3,2,2,6,4,2,6,4,5,4,3,5,3,2,4,4,3
+homegrown__29440,Philadelphia Union,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,2,3,2,1,3,3,0,2,2,1,3,1,2,3,1,2,2,1,4,2,4,1,1,0
+homegrown__29191,South Florida Football Academy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,10,8,4,7,5,6,3,11,8,8,10,7,9,12,5,9,9,6,5,6,7,2,6,7,9
+homegrown__29274,Blau Weiss Gottschee,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,2,2,0,1,3,2,4,4,2,3,2,7,4,1,6,4,5,2,3,3,1,7,7,5
+homegrown__29276,TSF Academy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,1,4,4,5,8,6,7,6,6,8,6,11,7,5,12,9,5,7,4,4,2,7,8,7
+homegrown__29179,Sol SC Florida,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,5,6,6,7,6,6,4,7,5,4,7,4,11,5,2,10,5,5,3,4,5,3,9,7,8
+homegrown__29317,De Anza Force,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,3,4,4,3,5,2,8,2,3,5,0,8,1,0,7,1,3,0,5,9,4,8,3,3,0
+homegrown__29167,IdeaSport SA,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,5,4,5,5,7,6,1,8,6,5,11,5,11,10,5,9,5,16,5,1,6,4,7,7,15
+homegrown__29173,Miami Futbol Academy Rush,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,3,6,0,1,2,1,0,3,1,3,1,1,0,1,0,0,4,1,4,0,3,0,3,3,2
+homegrown__29373,RSL Arizona,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,1,1,0,0,0,1,1,0,1,1,0,0,0,0,1,0,0,1,1,0
+homegrown__29363,Las Vegas Sports Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,4,7,4,8,1,6,4,5,7,3,9,2,1,8,3,6,5,11,9,6,9,4,5,0
+homegrown__29369,Los Angeles Football Club,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,10,10,10,11,8,12,13,9,15,9,11,11,5,10,10,6,14,6,11,15,12,14,9,10,11
+homegrown__29337,Silicon Valley Soccer Academy,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,0,0,0,0,0,0,0,5,0,1,3,-2,1,6,-1,0,1,1,0,0,0,0,0,0,9
+homegrown__29377,SC Del Sol,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,2,7,5,9,2,3,10,3,3,8,1,11,5,2,7,6,6,6,4,4,8,8,8,8
+homegrown__29329,San Francisco Glens SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,5,3,6,6,11,2,3,5,6,6,7,6,5,5,6,3,4,3,3,7,3,8,9,7,2
+homegrown__29449,NEFC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,13,11,6,10,5,4,11,1,11,9,2,11,11,3,12,11,14,9,15,8,12,8,2,2,5
+homegrown__29457,Intercontinental Football Academy of New England,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,4,5,3,5,1,6,6,3,3,3,1,7,7,0,6,4,3,3,4,3,5,6,5,3
+homegrown__29506,Inter Atlanta FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,4,7,7,6,7,5,9,4,6,5,3,10,3,3,7,3,7,6,6,7,7,7,7,7,0
+homegrown__29463,Beachside of Connecticut,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,10,13,13,10,11,10,11,13,8,14,11,14,6,14,16,6,8,16,8,13,8,11,9,9,11
+homegrown__29505,Bethesda SC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,9,4,8,9,12,6,8,8,9,10,9,6,15,12,7,14,8,12,10,5,8,6,10,10,7
+homegrown__29512,Northern Virginia Alliance,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,3,4,3,3,3,5,1,1,3,4,3,0,1,2,2,1,5,5,5,1,1,1,2,2,2
+homegrown__29397,Real Salt Lake,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,4,4,2,7,3,7,1,2,5,3,1,1,2,1,0,4,3,3,2,2,6,3,2,2,0
+homegrown__29451,Cedar Stars Academy Bergen,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,3,3,4,2,1,0,9,1,3,7,2,13,8,2,13,1,5,1,2,4,1,10,10,7
+homegrown__29504,Baltimore Armour,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,6,9,4,6,2,6,6,4,6,6,11,8,5,10,8,4,11,4,10,3,9,6,6,3
+homegrown__29507,KSA,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,5,3,5,6,6,1,4,5,6,5,3,5,1,4,6,2,5,3,4,4,5,6,2,4,4
+homegrown__29511,FC DELCO,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,7,7,9,5,8,0,10,5,9,7,7,11,6,5,12,7,13,4,14,10,4,11,10,9,6
+homegrown__31078,West Florida Flames,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,3,2,7,2,11,-1,4,4,4,2,4,3,11,4,4,11,3,4,4,4,3,6,12,11,3
+homegrown__29509,Chattanooga FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,5,6,7,4,9,2,10,6,3,6,8,7,11,7,8,11,4,7,3,8,4,6,9,11,3
+homegrown__30092,Huntsville City FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,6,5,4,3,7,1,4,10,4,3,9,6,8,7,7,9,6,9,5,8,4,9,9,11,4
+homegrown__29401,SC Wave,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,-2,0,-2,0,-3,1,1,-1,0,4,-2,3,1,-3,1,-1,2,0,-1,-1,0,2,2,1
+homegrown__29510,Philadelphia Union,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,1,0,1,0,2,-1,0,0,0,3,0,0,1,0,0,0,0,3,0,2,0,0,-1
+homegrown__29529,San Diego FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,0,3,0,1,-1,0,11,2,1,9,0,7,12,3,8,2,10,5,1,1,0,5,5,3
+homegrown__29647,Coppermine SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,6,5,10,6,6,3,8,9,6,6,6,12,8,4,15,8,5,6,7,10,6,8,7,5,1
+homegrown__29508,Lanier Soccer Association,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,3,1,7,2,8,3,9,10,4,3,6,4,11,9,4,10,3,7,1,5,0,8,9,8,5
+homegrown__29646,Southern Soccer Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,1,2,0,1,0,3,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0
+homegrown__30373,New York City FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,0,0,1,-1,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0
+homegrown__29469,Seacoast United,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,3,5,6,8,4,1,8,5,2,7,6,10,7,7,10,7,4,7,5,4,6,10,10,8
+homegrown__29475,Valeo Futbol Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,1,6,3,6,0,2,4,1,2,3,5,3,5,6,3,2,6,3,7,4,8,5,10,4
+homegrown__29503,Sporting Athletic Club,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,5,0,4,1,6,3,3,4,2,1,4,5,10,7,4,8,3,1,3,2,4,2,4,5,3
+homegrown__29531,SC Del Sol,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,0,8,3,9,-2,4,8,3,0,4,2,11,3,2,7,6,5,5,6,3,8,8,8,1
+homegrown__29519,Albion SC Las Vegas,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,4,6,6,6,4,6,4,3,5,6,7,5,3,8,4,3,7,4,8,5,9,9,9,4
+homegrown__29521,Albion SC Los Angeles,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,5,10,5,12,3,6,5,4,3,7,10,9,7,10,9,6,8,5,7,4,5,9,9,6
+homegrown__29539,Total Futbol Academy,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,1,2,1,0,0,1,0,1,0,0,0,0,1,0,0,0,2,1,2,0,1,0,0,0
+homegrown__31271,FC Dallas,11,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,1,2,0,0,0,2,2,5,1,1,2,0,2,3,0,4,2,4,3,0,2,-1,3,3,6
+homegrown__29403,Vardar Soccer Club,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,6,3,2,4,7,3,7,5,7,6,3,5,9,2,5,2,7,4,4,6,3,4,4,11
+homegrown__29533,SoCal Reds FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,11,5,8,8,7,4,12,1,12,8,6,9,2,2,7,3,12,5,13,7,10,8,7,5,2
+homegrown__29888,Downtown United Soccer Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,3,6,5,9,2,7,5,3,4,7,5,4,6,5,5,2,9,2,8,6,6,8,8,4
+homegrown__29673,NEFC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,5,4,3,6,5,0,6,1,2,5,2,6,11,3,7,11,5,6,6,3,3,1,2,2,4
+homegrown__29681,Valeo Futbol Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,9,8,8,8,8,2,5,4,9,9,4,10,6,5,11,6,9,6,9,10,7,11,5,10,4
+homegrown__29870,The Football Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,1,0,0,-1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,-1
+homegrown__29679,FC Westchester,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,6,9,7,11,10,5,6,5,6,7,8,9,6,7,9,6,5,6,8,5,9,10,12,2
+homegrown__29686,Red Bull New York,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,1,0,2,0,3,0,2,0,0,1,0,1,1,-1,1,1,0,0,1,3,1,4,2,2,-1
+homegrown__34164,Northern Virginia Alliance,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,0,2,2,2,2,1,2,0,3,4,0,1,5,2,1,3,5,5,0,0,0,2,2,2
+homegrown__29565,Tampa Bay United,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,10,8,13,11,17,9,12,9,13,12,11,21,17,11,23,16,10,11,9,17,12,14,13,13,7
+homegrown__29632,Sporting City,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,4,3,5,6,2,2,6,4,3,10,2,10,10,3,9,2,5,5,2,2,3,7,7,9
+homegrown__29571,IdeaSport SA,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,5,4,8,5,9,3,6,1,6,5,1,7,9,2,7,6,4,11,4,5,7,9,7,7,1
+homegrown__29601,ALBION SC Colorado,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,3,1,1,4,2,5,3,5,7,2,6,-1,4,5,0,3,8,5,7,0,5,0,2,4,5
+homegrown__29628,FC Cincinnati,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,0,3,0,5,0,0,5,2,1,8,0,4,4,1,6,1,4,4,0,1,1,6,6,5
+homegrown__29630,Hoosier Premier,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,9,6,5,7,6,4,4,3,8,2,2,3,3,4,6,2,10,5,14,7,9,6,5,5,2
+homegrown__29777,SoCal Reds FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,11,5,10,8,8,5,12,2,11,10,7,10,5,1,9,5,12,5,13,9,9,8,7,5,0
+homegrown__29779,Las Vegas Sports Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,5,7,4,8,1,8,4,6,8,4,11,5,4,11,5,6,9,11,9,6,9,3,4,0
+homegrown__29791,Ventura County Fusion,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,1,2,0,3,0,3,2,1,1,3,2,3,3,2,3,1,0,3,2,0,2,6,7,1
+homegrown__29875,Players Development Academy,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,4,3,2,5,6,1,2,9,6,3,7,1,3,9,1,5,5,10,6,2,5,1,8,9,11
+homegrown__29664,Bayside FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,1,6,6,3,4,1,7,4,4,10,4,5,13,3,6,1,7,2,4,3,3,7,7,9
+homegrown__29868,Atlanta United,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,0,0,0,0,0,0,0,1,1,-1,2,0,0,0,0,1,0,1,0,0,0
+homegrown__29872,Southern Soccer Academy,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,1,1,0,1,1,2,1,0,0,0,1,3,0,1,3,0,0,0,0,0,1,0,0,0
+homegrown__29622,Vardar Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,6,4,2,4,5,7,5,5,7,4,6,10,6,7,10,2,4,4,7,3,5,4,4,7
+homegrown__29733,Sacramento United,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,6,7,1,9,3,5,4,5,4,3,6,3,2,6,1,0,4,2,5,5,6,8,4,4,6
+homegrown__29765,RSL Arizona,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,0,0,0,0,1,1,0,0,1,1,1,2,1,0,0,1,0,0,0,0,1,1,1
+homegrown__29767,LA Galaxy,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,1,1,2,1,0,1,3,2,0,4,0,3,4,0,3,2,3,1,0,2,0,1,2,2
+homegrown__29874,Philadelphia Union,13,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,0,0,0,0,0,1,0,0,1,-2,0,2,-1,0,0,1,0,-1,0,0,0,0,1
+homegrown__29704,Ballistic United,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,8,6,6,7,2,6,6,10,7,7,8,9,6,8,7,7,8,9,7,8,5,7,9,11,9
+homegrown__29775,FC Golden State Force,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,8,11,7,9,3,12,5,8,9,8,12,6,7,11,8,11,8,9,8,9,8,9,8,5
+homegrown__29785,Total Futbol Academy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,1,2,0,0,0,1,0,1,0,0,0,0,0,1,0,0,2,0,3,0,2,0,0,0
+homegrown__29947,Strikers FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,3,4,5,2,6,9,4,5,4,3,11,8,4,13,8,4,2,4,8,7,10,3,3,0
+homegrown__32134,SC Wave,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,2,8,2,3,3,5,1,3,6,2,7,3,1,8,1,4,2,3,9,5,11,2,2,0
+homegrown__29769,Los Angeles Bulls Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,3,2,3,5,0,2,3,2,2,4,1,4,2,2,4,3,2,4,2,1,3,5,5,2
+homegrown__29718,Atletico Santa Rosa,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,2,1,3,3,9,0,5,5,6,2,8,4,9,7,4,11,4,8,8,5,3,4,7,7,3
+homegrown__29945,Bethesda SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,9,4,9,7,13,3,12,8,8,9,7,7,13,6,8,11,7,10,6,10,8,10,10,10,3
+homegrown__29827,Sporting City,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,6,9,7,8,8,5,7,6,7,6,8,8,10,9,9,9,5,5,7,9,5,9,7,7,4
+homegrown__29837,Sockers FC Chicago,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,3,5,4,4,6,9,1,6,6,1,8,3,1,13,4,3,4,4,9,3,6,4,4,0
+homegrown__29869,Baltimore Armour,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,-1,5,0,5,-1,3,6,1,1,5,0,5,2,0,3,0,6,2,3,1,5,6,6,2
+homegrown__29880,New England Revolution,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,0,6,1,3,0,10,0,1,2,4,13,9,1,14,12,2,3,2,6,0,3,2,2,0
+homegrown__29944,AFC Lightning,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,4,3,3,3,4,2,3,4,4,1,5,2,6,6,0,6,6,8,6,2,3,2,5,5,4
+homegrown__30094,Sporting Athletic Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,4,0,6,1,8,1,5,3,2,1,0,5,6,3,2,5,3,0,2,5,4,5,4,5,1
+homegrown__30095,Springfield SYC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,3,0,3,-2,1,1,0,1,1,2,7,0,1,9,1,1,0,3,1,3,5,5,-1
+homegrown__29513,Queen City Mutiny FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,1,3,2,2,1,3,1,1,0,1,2,0,0,0,1,2,2,1,2,2,3,2,2,-1
+homegrown__29829,AC Grand Rapids,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,0,2,0,2,0,0,3,0,1,4,3,10,4,4,11,0,3,0,3,0,3,4,4,3
+homegrown__32329,Club Ohio,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,-3,0,0,0,-3,0,0,-2,-1,2,0,2,0,-1,3,0,0,0,0,0,0,2,2,0
+homegrown__26349,Chula Vista FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,12,10,12,12,11,10,10,5,13,11,6,9,5,6,10,4,14,14,14,11,15,11,6,6,5
+homegrown__29687,New York City FC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0
+homegrown__29825,FC Cincinnati,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,5,4,3,9,2,2,6,4,5,9,3,4,5,7,6,2,5,6,2,1,3,6,6,6
+homegrown__29897,New York SC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,7,6,8,3,3,5,4,8,3,6,9,8,5,9,9,9,5,13,5,4,4,6,7,4
+homegrown__29963,Santa Barbara Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,-2,-4,1,-3,3,-1,0,5,0,-3,4,-2,5,5,-2,6,-2,4,-1,0,0,0,5,5,1
+homegrown__30093,Real Futbol Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,0,8,0,6,-4,7,8,2,1,6,6,11,6,6,14,2,2,1,3,0,5,8,10,3
+homegrown__29896,Red Bull New York,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,0,-1,0,-1,0,0,-1,0,1,-1,1,0,-1,1,-1,0,0,-2,0,0,2,2,0
+homegrown__30089,Atlanta United,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,-1,0,0,0,0,0,0,1,1,0,1,2,0,0,0,0,0,0,0,0,1
+homegrown__30091,FC DELCO,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,-1,6,0,4,-7,5,7,1,0,7,1,3,8,1,3,1,3,2,2,0,3,10,9,9
+homegrown__29969,Total Futbol Academy,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,-1,0,0,0,0,0,0,0,0,1,-1,0,0,1,0,0,0,0,0,0,0
+homegrown__29890,Ironbound Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,7,11,6,7,2,12,5,10,8,7,10,7,8,9,7,8,7,7,9,7,9,10,10,4
+homegrown__29949,City SC - San Diego,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,5,4,5,4,2,4,4,0,5,6,0,3,1,1,2,1,5,2,4,2,5,2,2,2,0
+homegrown__27370,Intercontinental Football Academy of New England,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,5,5,3,5,1,8,5,4,3,4,8,15,8,8,14,5,3,4,4,3,4,6,5,3
+homegrown__29811,ALBION SC Colorado,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,-3,-3,1,-2,2,-1,2,4,0,-1,3,-1,4,0,-1,3,0,3,0,0,0,0,2,4,1
+homegrown__29882,The Island FC West,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,12,5,5,8,5,2,5,5,9,8,6,6,6,4,8,5,11,4,9,6,8,4,5,6,2
+homegrown__29712,FC Bay Area Surf,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,8,6,7,12,7,8,2,10,5,9,12,4,3,9,4,2,7,9,6,6,9,6,8,9,3
+homegrown__29961,Los Angeles Sports Club,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,3,6,3,3,4,5,2,2,2,3,3,6,5,0,5,3,2,2,3,2,3,5,4,2
+homegrown__30004,Weston FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,12,11,11,14,8,7,11,5,12,14,6,8,7,3,11,8,13,8,12,11,13,12,7,6,0
+homegrown__30339,Southern Soccer Academy,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+homegrown__30053,Club Ohio,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,5,3,5,4,4,0,1,6,4,5,1,2,2,1,2,5,4,5,2,6,2,2,2,2
+homegrown__30365,Beachside of Connecticut,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,1,0,6,0,6,-2,3,11,0,0,5,3,4,7,2,4,0,8,0,5,1,3,9,9,5
+homegrown__30034,Austin FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,8,12,6,4,4,10,13,0,3,10,3,12,4,2,8,4,5,7,5,11,6,13,1,1,3
+homegrown__30235,RSL Arizona,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,2,1,1,0,0,1,1,0,2,1,0,0,1,0,1,0,0,1,1,1
+homegrown__28134,Santa Barbara Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,2,6,1,4,1,4,4,7,5,4,7,10,5,9,10,5,4,6,6,6,5,5,5,0
+homegrown__30067,St. Louis Scott Gallagher,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,4,2,6,5,2,3,22,3,2,17,0,8,15,2,9,3,11,3,4,2,2,10,10,13
+homegrown__30225,Chula Vista FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,-1,4,0,4,0,2,4,1,0,5,2,5,6,1,4,2,9,1,2,2,2,6,6,2
+homegrown__30237,San Diego FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,10,5,6,6,7,5,5,11,11,9,8,4,3,6,6,4,14,10,17,6,11,8,5,5,1
+homegrown__30239,SoCal Reds FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,0,4,4,6,1,3,3,4,2,7,5,2,6,3,3,5,5,5,2,4,5,7,5,3
+homegrown__30338,Players Development Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,5,6,5,6,6,2,6,6,6,5,6,5,3,4,4,5,6,8,6,7,5,6,8,9,6
+homegrown__30117,Red Bull New York,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,0,-1,0,-1,0,0,-1,0,0,-1,1,0,-1,1,0,0,0,-2,0,0,2,2,0
+homegrown__30028,West Florida Flames,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,7,6,8,6,12,5,7,6,7,4,6,9,11,7,10,11,7,6,8,9,7,9,13,11,5
+homegrown__30061,SC Wave,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,1,4,0,1,0,4,0,2,3,2,6,4,0,8,2,2,2,2,5,2,2,2,2,0
+homegrown__30073,Vardar Soccer Club,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,5,2,1,4,4,3,5,4,4,6,1,5,8,0,5,2,4,3,2,2,1,4,4,10
+homegrown__30219,Wake FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,10,2,5,4,6,1,3,8,10,5,5,4,1,7,3,2,7,4,2,5,9,6,8,5,5
+homegrown__30341,Charlotte Independence Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,3,4,1,5,0,7,5,3,3,5,5,7,4,6,6,5,3,8,5,3,5,6,6,1
+homegrown__30059,FC Cincinnati,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,0,0,4,0,8,0,2,3,2,2,5,2,4,3,6,7,2,4,5,2,1,3,6,6,0
+homegrown__30142,Atletico Santa Rosa,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,2,1,4,3,11,0,7,5,6,2,5,3,8,5,5,8,4,8,8,5,4,5,7,7,3
+homegrown__30119,Seacoast United,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,3,7,6,9,4,3,7,5,4,4,9,10,5,13,10,7,4,7,9,5,10,10,10,4
+homegrown__30010,Athletum FC Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,3,-1,5,0,6,-2,5,2,4,1,5,5,7,3,5,8,1,7,7,4,0,3,7,7,2
+homegrown__30340,The Football Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,2,0,2,0,2,0,0,1,0,0,0,0,0,1,0,0,0,0,0,2,0,0,-1
+homegrown__30336,AFC Lightning,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,4,3,6,4,6,2,4,4,5,2,5,2,6,6,2,6,6,6,6,4,4,4,6,6,3
+homegrown__32092,Orlando City Soccer School South,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,6,3,9,6,12,2,7,8,10,4,10,6,9,9,6,12,7,7,6,7,5,8,14,14,7
+homegrown__30245,Strikers FC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,3,4,5,1,6,6,4,4,3,3,3,3,4,4,4,4,2,4,7,7,9,3,3,1
+homegrown__30414,Penn Rising XI,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,4,10,8,7,7,8,6,5,5,3,6,10,4,7,9,5,4,5,4,8,3,8,5,5,3
+homegrown__30173,Silicon Valley Soccer Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,0,-2,0,-2,0,-5,0,0,0,0,0,-1,1,2,0,0,0,0,-1,0,0,0,0,0,0
+homegrown__30016,One FC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,17,11,10,18,9,8,7,9,19,12,8,6,10,9,6,8,15,10,14,6,18,9,6,8,15
+homegrown__30121,TSF Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,5,2,5,4,6,5,6,7,7,5,3,5,8,5,4,8,9,4,7,4,4,5,7,7,2
+homegrown__30160,San Francisco Glens SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,8,5,8,7,13,9,7,5,8,8,7,10,5,5,11,3,6,4,6,11,8,12,9,7,2
+homegrown__30148,Sacramento Republic FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,0,0,2,1,4,-2,6,3,1,0,3,1,5,1,0,4,1,2,1,1,1,2,5,5,0
+homegrown__30154,Sacramento United,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,0,0,1,0,1,0,2,4,1,0,4,-2,2,5,-3,0,1,1,1,1,0,1,4,4,3
+homegrown__30314,Keystone FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,5,5,6,4,7,7,6,9,6,4,9,1,7,8,3,8,6,6,6,4,6,3,6,8,5
+homegrown__30375,New York SC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,4,4,8,2,3,3,4,6,3,8,0,4,7,0,4,9,6,12,3,5,2,6,7,6
+homegrown__30410,Inter Atlanta FC,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,2,1,3,4,4,3,2,4,3,1,9,2,2,6,0,2,3,9,2,1,2,0,6,6,9
+homegrown__30411,Atlanta United,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,0,0,0,0,0,0,0,1,1,0,2,2,0,0,0,1,0,1,0,0,0
+homegrown__30413,Queen City Mutiny FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,0,0,1,-2,1,2,0,0,3,0,0,2,-1,1,0,3,0,0,0,0,2,2,3
+homegrown__32701,Beadling SC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,7,5,10,7,9,5,12,6,6,9,5,8,6,4,8,5,7,3,6,10,6,12,8,8,5
+homegrown__30409,FC DELCO,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,15,10,11,11,9,5,11,7,16,13,7,9,3,8,8,3,17,7,14,11,12,12,10,9,9
+homegrown__26249,Springfield SYC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,1,1,3,1,1,2,0,6,1,1,5,0,7,6,0,9,1,5,1,1,2,1,5,5,5
+homegrown__28354,New England Revolution,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,3,0,2,0,6,0,0,0,3,2,3,1,3,4,0,1,0,1,0,1,2,2,0
+homegrown__30288,St. Louis Scott Gallagher,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,8,9,10,8,6,12,13,7,5,13,8,8,8,9,9,6,11,4,14,8,12,11,11,4
+homegrown__30407,Huntsville City FC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,8,7,6,4,7,1,7,8,4,5,7,11,11,6,10,11,7,9,5,11,5,11,9,11,2
+homegrown__30283,Hoosier Premier,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,7,1,4,3,5,0,4,2,5,1,2,1,3,3,4,2,6,2,8,6,4,4,5,5,0
+homegrown__30412,Northern Virginia Alliance,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,2,0,2,-1,1,0,0,0,0,0,0,-2,0,0,0,0,0,0,0,0,2,2,-2
+homegrown__30426,Los Angeles Sports Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,5,0,3,0,3,2,0,0,2,3,10,4,2,10,0,1,0,1,0,2,5,4,0
+homegrown__30443,Santa Barbara Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,0,3,-1,4,0,2,4,1,0,3,0,5,1,1,6,1,4,3,3,2,3,5,5,0
+homegrown__30445,Los Angeles Bulls Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,2,0,4,0,1,3,0,0,4,1,5,2,2,5,2,2,3,2,0,2,5,5,2
+homegrown__30482,Orlando City SC,7,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,0,2,1,0,0,0,1,1,0,1,1,0,1,0,0,0,1,0,0,0,1,0,1,1,0
+homegrown__29595,Weston FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,2,2,4,7,3,0,4,10,5,4,10,0,3,11,1,3,9,8,10,3,6,3,7,6,8
+homegrown__32049,Charlotte Independence Soccer Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,7,4,4,2,5,2,6,5,8,4,7,2,4,5,2,4,9,4,8,5,7,6,6,6,3
+homegrown__30275,Club Ohio,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,1,4,2,3,0,2,0,0,2,1,4,0,1,1,0,1,3,1,2,1,4,1,2,2,5
+homegrown__29998,South Florida Football Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,10,9,6,9,8,6,8,10,10,11,6,9,9,7,9,9,9,6,6,8,9,6,5,7,3
+homegrown__30281,Sockers FC Chicago,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,5,8,5,4,4,7,10,1,6,7,2,13,3,2,16,4,5,5,4,11,4,9,4,4,1
+homegrown__29577,Seminole United,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,9,8,11,9,9,5,14,8,9,7,12,15,13,12,16,13,9,12,9,11,10,12,8,8,4
+homegrown__30435,Las Vegas Sports Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,2,5,2,7,0,4,2,4,6,3,9,4,1,9,4,6,3,10,4,4,5,3,4,0
+homegrown__34015,Tulsa Greenwood SC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,3,2,4,1,10,0,3,6,5,2,9,8,9,7,6,8,2,1,2,4,3,3,10,10,3
+homegrown__30381,The Island FC East,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,5,1,2,1,3,1,4,5,2,6,4,5,8,7,4,8,1,4,3,6,1,5,6,6,6
+homegrown__30432,LA Surf Soccer Club,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,5,3,4,4,4,2,2,5,5,3,3,6,2,3,7,4,3,2,4,3,6,3,5,1
+homegrown__27368,The Island FC West,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,0,3,3,5,0,4,6,5,5,7,3,6,7,3,5,7,4,9,3,5,2,5,6,5
+homegrown__30420,Albion SC Los Angeles,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,1,7,1,12,0,4,4,3,1,6,6,7,4,7,7,5,6,3,5,2,5,9,9,4
+homegrown__30367,Blau Weiss Gottschee,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,2,2,0,1,2,2,4,3,2,3,2,7,4,0,6,4,5,2,3,3,1,7,7,5
+homegrown__30359,Intercontinental Football Academy of New England,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,4,6,10,3,7,1,13,1,4,4,3,13,15,4,14,14,5,3,4,11,4,9,6,5,0
+homegrown__28235,Athletum FC Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,4,3,5,2,6,0,5,5,5,3,9,5,7,5,5,8,4,7,7,4,2,3,7,7,4
+homegrown__30456,San Diego FC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,2,3,2,4,3,0,11,4,3,9,2,7,12,5,8,5,10,10,3,4,2,5,5,3
+homegrown__26071,Atlanta United,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,0,0,-1,0,-2,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+homegrown__30593,FC Greater Boston Bolts,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,6,10,6,9,2,11,9,7,5,6,9,5,6,6,5,8,5,9,11,7,11,6,6,3
+homegrown__30601,Bayside FC,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,8,15,9,14,8,17,11,11,8,11,11,11,5,14,10,6,6,10,6,9,11,8,7,7,17
+homegrown__30543,Michigan Wolves,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,4,7,6,7,2,4,6,4,5,7,3,13,6,6,12,5,8,5,4,3,5,10,12,3
+homegrown__30514,Real Salt Lake,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,0,2,0,1,0,0,0,4,1,0,2,0,1,6,0,3,0,2,1,0,1,0,2,2,5
+homegrown__30529,Lou Fusz Athletic,6,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,5,6,5,8,3,4,12,4,4,9,2,6,11,3,7,2,6,4,3,5,1,10,11,19
+homegrown__30541,Sporting City,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,3,7,6,6,7,3,6,6,7,4,8,7,10,9,7,9,3,5,6,6,4,9,7,7,4
+homegrown__30611,Cedar Stars Academy Bergen,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,8,11,7,10,4,17,9,12,7,10,11,6,13,10,5,13,7,11,7,4,9,5,10,10,11
+homegrown__30703,Baltimore Armour,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,7,11,10,8,10,9,9,8,7,12,9,11,8,9,10,8,7,12,11,12,7,10,6,6,10
+homegrown__30502,SGA,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,2,2,3,3,6,2,3,6,1,2,4,4,7,5,4,6,4,6,5,5,2,3,6,8,5
+homegrown__30607,New England Revolution,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,0,4,1,3,0,8,3,1,2,5,5,3,4,8,4,2,5,2,3,0,3,2,2,2
+homegrown__30735,LA Galaxy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,3,5,5,2,1,3,2,3,3,4,9,5,5,8,6,3,3,4,2,3,1,1,2,0
+homegrown__30737,RSL Arizona,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,0,1,0,0,0,1,1,0,1,1,0,0,0,0,1,0,0,1,1,0
+homegrown__30743,SoCal Reds FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,0,2,0,5,-2,2,3,3,0,10,5,5,6,3,5,2,5,4,1,0,1,7,5,3
+homegrown__30535,Club Ohio,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,4,5,2,4,2,2,0,0,3,4,2,2,2,0,3,3,3,1,3,2,5,2,2,2,0
+homegrown__30713,Albion SC Las Vegas,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,2,3,4,4,3,3,4,3,3,6,5,5,3,5,4,2,4,3,5,3,3,9,9,5
+homegrown__30707,Philadelphia Union,14,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,0,0,0,0,0,0,2,0,0,1,-2,0,2,-1,0,0,1,0,-1,0,0,0,0,1
+homegrown__30508,ALBION SC Colorado,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,3,1,1,2,2,2,3,4,4,2,6,1,8,4,2,12,8,5,7,0,2,0,2,4,4
+homegrown__30517,GFI Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,1,0,4,2,6,1,3,4,4,2,4,5,5,2,7,5,2,2,4,6,3,8,7,7,3
+homegrown__30587,Ironbound Soccer Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,3,7,4,6,1,5,6,5,2,8,9,8,9,8,8,3,6,5,6,2,3,10,10,5
+homegrown__30704,Lanier Soccer Association,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,5,4,8,2,8,4,10,10,4,6,9,6,13,9,6,14,4,8,4,7,0,8,9,8,4
+homegrown__30745,Strikers FC,9,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,3,1,4,2,1,3,4,5,3,2,3,1,3,4,1,4,3,2,3,3,5,4,3,3,6
+homegrown__30524,FC Dallas,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,6,5,8,4,3,9,11,0,6,5,2,13,2,3,13,4,6,5,7,14,6,11,3,3,0
+homegrown__30595,The Island FC West,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,14,5,6,10,7,5,6,5,11,12,5,6,5,1,4,4,11,4,9,7,13,6,5,6,2
+homegrown__30527,Hoosier Premier,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,7,2,3,3,5,1,1,3,5,1,4,0,3,4,2,2,7,5,9,2,4,1,5,5,2
+homegrown__30490,Miami Futbol Academy Rush,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,4,5,0,2,2,2,2,4,3,3,2,3,2,1,2,2,4,2,4,0,3,0,3,3,0
+homegrown__30609,New York City FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,1,-1,0,0,0,0,0,0,0,-1,0,0,0,0,0,0,0,0,0
+homegrown__30620,Blau Weiss Gottschee,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,2,4,0,1,2,2,3,4,2,3,4,7,3,2,7,4,6,2,4,3,2,7,7,2
+homegrown__30651,Ballistic United,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,4,2,3,3,0,3,3,10,2,3,8,6,6,8,4,7,6,7,6,5,5,3,9,11,9
+homegrown__30719,SC Del Sol,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,4,9,5,9,3,5,9,5,3,8,7,12,5,7,12,6,6,7,6,3,8,8,8,2
+homegrown__30725,Las Vegas Sports Academy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,4,6,4,4,7,5,3,6,8,8,4,3,1,5,3,2,7,9,11,4,7,5,3,4,7
+homegrown__30733,Los Angeles Sports Club,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,5,7,3,3,4,7,2,3,3,3,6,10,5,6,10,4,2,3,4,2,3,5,4,2
+homegrown__30875,The Football Academy,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,0,1,1,1,2,1,0,2,0,2,1,0,0,3,0,1,0,1,0,0,0,0,0,0,1
+homegrown__30731,Santa Barbara Soccer Club,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,7,3,7,3,5,2,6,5,7,6,7,8,10,5,9,10,5,9,6,6,7,5,5,5,1
+homegrown__30669,Sacramento United,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,12,12,7,12,6,7,13,3,9,11,2,13,2,4,10,0,9,2,7,14,12,17,4,4,1
+homegrown__30645,The Town FC Academy,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northwest,6,5,9,4,12,3,9,5,6,5,9,9,11,8,9,13,8,9,8,10,6,10,12,12,3
+homegrown__30832,Beadling SC,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,4,3,4,5,7,3,5,7,3,5,6,2,6,5,1,5,2,3,3,4,1,6,8,8,6
+homegrown__30835,Downtown United Soccer Club,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,2,4,6,5,9,6,5,8,3,4,9,5,7,9,5,8,2,10,2,6,5,6,9,9,6
+homegrown__30847,The Island FC East,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,3,1,2,1,3,1,4,5,2,4,3,2,6,5,2,5,1,2,2,3,1,4,6,6,6
+homegrown__30876,Carolina Core FC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,13,13,12,10,12,10,15,10,13,13,12,16,11,7,15,13,14,15,16,11,14,14,8,9,6
+homegrown__30770,ALBION SC Colorado,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,5,3,9,6,11,2,8,2,9,4,3,8,8,0,6,12,12,4,12,6,6,6,2,4,0
+homegrown__30779,Hoosier Premier,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-america,9,6,4,7,7,3,4,3,11,2,2,3,3,4,5,2,10,5,14,6,9,6,5,5,2
+homegrown__34815,Philadelphia Union,9,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,2,2,1,1,2,2,1,1,1,2,3,0,2,2,0,1,1,1,4,1,2,0,0,0
+homegrown__26856,IdeaSport SA,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/florida,5,4,7,5,9,6,3,5,6,5,7,8,11,9,8,9,6,16,6,4,6,6,7,7,10
+homegrown__30871,AFC Lightning,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,4,3,4,2,4,2,4,4,4,1,5,3,6,6,3,7,6,8,6,3,2,2,5,5,4
+homegrown__30915,RSL Arizona,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,0,1,0,0,1,1,1,0,0,1,1,0,1,1,0,0,1,0,1,0,0,1,1,0
+homegrown__30921,LA Galaxy,8,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,1,1,1,0,0,0,0,3,1,0,4,0,5,5,0,6,0,3,1,0,0,-1,1,2,2
+homegrown__30843,New York City FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,0,0,1,-1,0,0,0,0,0,0,-1,-1,0,0,0,0,0,0,0,0,0
+homegrown__30873,Lanier Soccer Association,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,4,3,7,2,7,4,10,8,4,4,6,6,13,8,5,14,4,7,1,7,0,8,9,8,3
+homegrown__30853,New York SC,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,7,9,6,9,4,3,7,4,8,6,6,10,8,5,9,9,14,5,15,5,5,4,6,7,4
+homegrown__30776,Real Salt Lake,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/frontier,0,2,1,1,1,0,1,2,1,0,1,1,1,0,0,3,0,1,1,1,1,2,2,2,0
+homegrown__28637,Springfield SYC,1,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/mid-atlantic,2,2,4,2,7,1,6,1,1,4,4,7,13,1,8,15,2,4,1,4,2,4,5,6,-1
+homegrown__30872,Inter Atlanta FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southeast,1,1,3,2,3,1,2,4,1,0,6,5,4,4,3,5,1,3,2,2,1,0,6,6,6
+homegrown__30841,New England Revolution,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,0,0,1,0,1,0,5,0,0,0,3,1,3,1,2,4,0,0,0,1,0,1,2,2,0
+homegrown__30913,Chula Vista FC,3,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,5,6,8,8,9,7,5,6,8,5,10,8,8,9,8,7,8,14,9,7,6,7,7,7,7
+homegrown__30897,LA Surf Soccer Club,4,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,5,7,3,9,4,12,2,3,8,5,6,5,7,3,5,9,6,4,5,3,5,6,4,5,6
+homegrown__30905,Las Vegas Sports Academy,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,2,1,2,1,6,0,0,4,4,2,3,2,1,1,1,2,2,3,3,1,3,1,3,4,0
+homegrown__30911,Albion SC Los Angeles,2,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,6,5,11,5,12,4,10,4,5,4,7,13,9,4,14,9,7,8,6,12,4,12,9,9,4
+homegrown__30923,Total Futbol Academy,10,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/southwest,0,-1,0,0,-1,0,0,0,0,0,0,0,0,1,-1,0,0,1,0,0,0,0,0,0,1
+homegrown__27570,Beachside of Connecticut,5,league,https://leaguetables.soccer/mls-next-homegrown-division/u13/northeast,6,9,8,6,6,7,3,14,4,7,11,3,4,14,2,4,5,14,5,6,6,4,9,9,15
+fest__6157516,New York SC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,14,9,11,10,7,6,15,3,14,11,5,14,5,4,13,5,16,6,16,13,10,12,6,7,3
+fest__6157643,Total Futbol Academy,5,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,1,2,1,0,1,1,0,1,0,1,1,1,1,1,0,1,2,1,2,0,0,0,0,0
+fest__6157907,RSL Arizona,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,0,1,0,0,2,1,1,0,0,1,1,1,1,1,0,0,1,0,1,0,0,1,1,0
+fest__6158019,Weston FC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,8,2,9,7,7,0,10,5,7,8,5,9,5,2,8,5,10,8,12,11,7,10,8,7,0
+fest__6158173,Michigan Jaguars,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,4,5,3,3,6,5,7,6,3,7,5,5,7,8,6,3,5,5,5,6,4,6,6,1
+fest__6158266,The Football Academy,5,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,1,2,1,2,1,2,2,1,2,1,0,0,1,0,1,1,1,0,0,1,2,0,0,1
+fest__6158395,Los Angeles Sports Club,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,2,11,0,8,1,7,2,0,2,3,8,8,3,7,7,1,2,1,9,1,9,6,5,-1
+fest__6158492,Springfield SYC,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,2,3,2,3,1,1,3,1,2,5,3,10,5,3,11,1,4,1,3,2,2,5,5,1
+fest__6158770,AFC Lightning,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,4,5,4,5,2,4,4,4,3,6,3,6,7,2,7,7,9,6,3,3,3,5,5,4
+fest__6158809,Penn Rising XI,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,6,9,8,7,7,10,6,8,7,5,7,8,4,9,9,3,6,5,6,8,6,9,6,5,9
+fest__6159020,Hoosier Premier,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,7,2,2,3,4,1,1,3,5,1,5,0,3,4,3,4,6,5,8,2,4,0,5,5,2
+fest__6159104,The Island FC East,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,1,2,1,3,2,4,6,2,6,6,2,8,8,3,7,2,4,3,3,2,3,6,6,8
+fest__6159324,Los Angeles Bulls Soccer Club,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,8,5,5,8,2,4,7,2,6,4,4,5,5,3,4,5,4,7,4,3,5,5,5,3
+fest__6163384,Chicago FC United,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,5,5,4,4,3,3,8,2,3,8,2,4,8,1,4,2,7,5,2,5,1,8,8,10
+fest__6163657,Las Vegas Sports Academy,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,2,4,2,7,0,2,4,4,5,3,3,3,3,6,4,6,4,10,2,4,2,3,4,2
+fest__6163675,Achilles FC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,4,8,4,6,4,8,4,3,5,7,5,9,5,4,9,4,6,3,7,4,10,8,9,4
+fest__6163967,Santa Barbara Soccer Club,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,0,4,1,4,0,2,5,5,2,6,4,7,5,5,8,3,4,6,4,2,4,5,5,1
+fest__6158447,Blau Weiss Gottschee,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,1,5,0,2,0,3,3,3,2,3,3,7,3,1,7,4,6,2,4,3,2,7,7,2
+fest__6158752,City SC - San Diego,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,7,7,7,5,3,7,6,0,6,7,0,7,1,1,6,1,5,2,4,6,7,7,2,2,0
+fest__6158845,Coppermine SC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,-1,5,-1,3,-1,3,9,0,0,6,5,5,4,6,6,2,4,0,3,0,1,7,5,1
+fest__6158935,SoCal Reds FC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,9,4,9,6,8,3,11,2,9,8,7,10,5,2,8,4,11,5,12,7,9,8,7,5,0
+fest__6159282,IdeaSport SA,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,2,5,3,7,2,1,2,2,0,2,4,9,5,4,6,2,10,3,1,3,5,7,7,5
+fest__6163506,Real Salt Lake,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,4,1,4,1,3,1,2,2,2,1,1,1,0,0,3,1,2,1,3,3,3,2,2,0
+fest__6163615,San Diego FC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,2,5,2,7,2,5,10,8,5,5,6,6,3,7,6,7,5,10,8,6,8,5,5,0
+fest__6163714,LA Galaxy,5,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,1,1,2,1,0,1,2,1,0,4,0,4,5,0,4,2,3,1,0,2,0,1,2,0
+fest__6163952,San Jose Earthquakes,7,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,3,1,2,0,4,2,2,0,4,0,1,1,2,1,0,4,2,4,1,3,1,1,0,2
+fest__6163976,LA Surf Soccer Club,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,5,2,6,4,6,1,3,5,5,4,4,6,3,3,7,4,3,2,3,3,6,4,5,5
+fest__6164222,Keystone FC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,3,7,0,7,1,7,5,4,4,7,1,7,6,3,7,6,4,5,5,4,5,6,8,3
+fest__6158501,Silicon Valley Soccer Academy,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,-1,0,-2,0,-3,0,0,0,0,0,0,2,2,0,1,0,0,0,0,0,0,0,0,-2
+fest__6158749,Chula Vista FC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,0,7,2,4,1,4,4,3,3,6,3,5,6,7,4,2,9,3,5,5,6,6,6,2
+fest__6158921,Wake FC,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,11,2,5,4,6,1,8,5,10,6,5,5,2,6,7,3,7,4,2,7,9,8,8,5,3
+fest__6159041,Miami Futbol Academy Rush,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,0,0,0,1,-1,0,3,0,1,1,1,1,1,0,0,1,0,3,0,0,0,3,3,0
+fest__6163469,Atletico Santa Rosa,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,0,3,0,9,-1,4,3,3,0,4,2,8,3,4,9,3,6,4,4,2,4,7,7,2
+fest__6157448,Club Ohio,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,4,3,3,3,3,1,0,5,5,1,3,1,0,3,2,4,1,4,5,5,4,2,2,-1
+fest__6157604,NEFC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,12,9,8,8,9,1,11,1,9,9,1,11,9,2,11,10,12,8,10,9,11,9,2,2,1
+fest__6157697,RSL Arizona,6,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,0,1,0,0,2,1,1,0,0,1,1,1,2,1,0,0,1,0,1,0,0,1,1,1
+fest__6157904,The Football Academy,5,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,1,1,1,2,1,0,2,0,2,1,0,0,1,0,1,0,0,0,0,0,0,0,0,1
+fest__6159014,Northern Virginia Alliance,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,0,3,0,2,-1,1,0,0,2,0,0,1,0,2,1,1,1,0,1,0,1,2,2,-2
+fest__6159026,AFC Lightning,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,6,5,7,5,6,3,9,4,6,4,5,5,6,5,4,7,7,8,6,4,5,5,5,5,3
+fest__6159134,Phoenix Rising FC,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,0,2,1,3,0,3,11,0,2,6,3,5,3,2,5,0,1,0,2,3,3,6,5,6
+fest__6159309,The Island FC East,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,0,0,1,2,0,2,5,0,1,4,0,8,7,0,7,1,4,2,0,0,1,6,6,7
+fest__6163409,Hoosier Premier,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,1,3,2,5,-3,4,2,3,1,2,3,3,3,6,4,6,2,5,6,3,4,5,5,0
+fest__6163554,San Francisco Glens SC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,0,3,2,7,0,2,5,4,4,7,2,7,6,2,5,1,2,2,5,2,6,9,7,2
+fest__6163786,Santa Barbara Soccer Club,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,0,3,0,4,0,2,5,2,2,6,1,7,5,5,8,2,4,6,3,2,3,5,5,1
+fest__6163925,Modesto Ajax United,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,8,6,7,9,7,7,6,9,8,6,9,9,7,8,11,9,7,4,7,8,7,6,9,9,3
+fest__6158043,AC Grand Rapids,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,3,2,4,4,5,4,3,4,3,4,9,8,4,8,9,4,3,5,11,3,10,4,4,3
+fest__6158104,San Jose Earthquakes,8,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,-3,0,-1,0,-1,0,3,-1,-1,0,-2,1,2,-1,0,0,2,0,0,-1,0,1,0,3
+fest__6158830,City SC - San Diego,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,3,4,4,2,3,4,0,3,1,4,2,1,1,1,1,3,2,3,2,4,2,2,2,0
+fest__6159149,Coppermine SC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,3,10,2,6,0,9,9,4,4,6,13,5,4,13,6,6,6,5,10,3,9,7,5,1
+fest__6163636,LA Galaxy,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,3,6,5,2,0,3,2,3,3,3,8,5,3,9,5,3,3,3,2,3,1,1,2,0
+fest__6163940,Ballistic United,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,7,6,7,5,2,4,7,7,5,6,8,10,8,6,10,9,8,8,7,8,5,7,10,12,6
+fest__6164051,LA Surf Soccer Club,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,5,2,6,4,7,1,3,5,5,3,2,6,3,3,7,4,3,2,3,3,5,4,5,5
+fest__6164252,IdeaSport SA,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,0,6,0,8,-2,2,1,2,0,1,5,9,2,5,6,2,10,3,3,2,6,7,7,1
+fest__6157469,Silicon Valley Soccer Academy,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,2,0,1,2,1,1,0,2,1,1,0,2,2,2,1,1,1,0,1,2,1,0,0,0
+fest__6158640,SC Wave,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,1,2,1,1,0,3,1,2,3,3,2,3,0,2,1,2,2,2,0,2,1,2,2,0
+fest__6158833,Chula Vista FC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,0,8,2,6,0,4,4,3,3,6,2,5,6,5,4,2,9,3,4,5,6,6,6,2
+fest__6158944,Wake FC,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,11,3,5,5,6,1,8,5,10,6,5,6,3,5,7,4,7,4,2,7,9,7,8,6,3
+fest__6159161,Miami Futbol Academy Rush,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,2,0,1,2,-1,2,3,1,2,1,2,1,2,0,0,3,1,3,0,3,0,3,3,0
+fest__6163684,Atletico Santa Rosa,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,0,3,1,10,0,5,3,4,1,4,4,8,3,4,9,4,7,5,5,3,5,7,7,2
+fest__6163964,Midwest United FC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,0,3,3,6,0,2,6,4,0,3,0,4,4,0,4,3,2,4,1,2,1,4,5,2
+fest__6157424,Club Ohio,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,0,2,1,0,0,0,0,1,0,2,1,1,0,1,2,0,1,1,2,0,1,2,2,0
+fest__6157616,SGA,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,7,10,5,9,3,11,6,5,5,4,9,4,5,9,6,6,7,6,9,6,10,6,8,5
+fest__6158625,Total Futbol Academy,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,1,3,1,0,0,2,0,1,0,0,2,1,0,2,0,0,2,1,4,0,2,0,0,0
+fest__6157727,The Football Academy,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,0,2,0,2,-1,2,0,0,1,0,0,0,0,0,1,0,0,0,0,0,2,0,0,-1
+fest__6157901,Sacramento United,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,7,1,3,3,4,8,3,4,3,2,7,4,5,7,3,4,1,5,9,6,9,4,4,1
+fest__6157932,Athletum FC Academy,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,6,10,8,10,7,8,5,10,9,7,10,7,6,10,8,5,5,13,9,7,6,6,7,7,10
+fest__6157935,Blau Weiss Gottschee,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,3,6,2,2,7,7,4,5,5,3,6,7,4,4,7,5,9,2,5,3,4,7,7,3
+fest__6158167,The Town FC Academy,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,1,5,2,9,0,4,5,2,1,8,8,9,7,7,12,3,6,4,6,1,5,12,12,3
+fest__6158272,The Island FC East,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,1,6,1,6,1,6,4,2,6,3,5,8,4,5,7,2,4,3,7,6,8,6,6,3
+fest__6158398,Las Vegas Sports Academy,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,1,2,1,1,0,0,4,3,1,3,0,3,3,0,4,2,3,3,0,2,1,3,4,2
+fest__6158570,RSL Arizona,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,0,1,0,0,0,1,0,0,0,0,1,1,0,1,0,0,0,0,1,0,0,1,1,0
+fest__6163406,AC Grand Rapids,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,0,2,0,4,0,4,2,0,1,1,9,8,2,9,9,0,2,0,11,0,11,4,4,0
+fest__6163630,Real Salt Lake,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,4,1,3,1,2,1,2,2,0,1,1,1,0,0,3,0,1,1,2,1,3,2,2,0
+fest__6163723,Sporting City,5,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,6,2,6,5,4,2,9,5,4,11,1,8,15,1,9,2,8,6,1,4,3,7,7,12
+fest__6163949,San Jose Earthquakes,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,3,4,0,2,2,4,-2,0,3,0,1,1,-2,1,0,3,1,3,2,2,4,-1,0,-2
+fest__6163985,Achilles FC,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,6,5,9,4,6,4,8,6,4,7,7,8,9,5,5,9,5,6,3,9,4,10,8,9,5
+fest__6157703,Southern Soccer Academy,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,1,2,0,1,1,3,0,0,0,0,1,2,0,1,1,0,0,0,1,0,1,0,0,0
+fest__6157796,Northern Virginia Alliance,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,3,3,2,2,4,1,1,2,4,3,0,1,2,2,1,5,4,5,0,1,1,2,2,2
+fest__6158200,SoCal Reds FC,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,0,4,3,6,-2,6,1,3,2,6,5,4,1,4,3,4,0,4,5,2,6,7,5,0
+fest__6158413,Phoenix Rising FC,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,3,3,3,5,4,5,11,1,4,6,3,5,3,3,5,1,3,0,4,4,4,6,5,6
+fest__6158441,Penn Rising XI,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,2,4,4,5,2,3,8,3,0,6,3,4,8,3,3,3,5,3,1,2,2,6,5,8
+fest__6163375,Alexandria SA,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,0,5,1,7,0,6,6,2,1,6,2,9,5,3,8,3,3,3,5,4,6,7,7,3
+fest__6163624,Los Angeles Bulls Soccer Club,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,5,3,4,6,0,3,3,2,2,4,3,5,2,2,4,3,3,5,3,1,3,5,5,2
+fest__6163774,AC River,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,5,5,5,5,3,6,4,4,5,5,4,6,5,7,7,6,9,7,7,5,7,6,6,1
+fest__6163961,IdeaSport SA,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,3,7,3,9,2,3,1,3,0,1,6,9,2,6,6,3,10,3,4,4,6,7,7,1
+fest__6164027,Santa Barbara Soccer Club,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,0,3,1,4,0,2,5,6,2,6,1,7,5,5,8,4,4,6,4,3,4,5,5,1
+fest__6157355,Charlotte Independence Soccer Club,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,4,4,1,5,0,8,5,3,3,5,5,5,4,5,6,5,3,8,5,3,6,6,6,1
+fest__6157622,Springfield SYC,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,4,4,4,6,5,6,3,4,6,6,7,10,7,7,11,4,7,5,4,3,4,5,5,3
+fest__6157877,Valeo Futbol Club,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,2,6,3,7,0,3,4,3,5,3,9,6,5,8,4,3,6,6,9,4,9,5,10,4
+fest__6157913,ALBION SC Colorado,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,4,7,7,9,5,6,4,9,3,3,5,6,0,6,8,12,4,13,4,7,4,2,4,1
+fest__6158164,Miami Futbol Academy Rush,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,3,0,1,2,1,0,3,1,3,1,1,1,1,0,0,3,0,3,0,3,0,3,3,0
+fest__6158444,Atletico Santa Rosa,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,1,3,3,10,0,4,5,6,2,6,2,8,7,4,9,4,8,8,2,3,4,7,7,3
+fest__6158567,Silicon Valley Soccer Academy,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,2,0,2,2,1,2,1,2,1,1,1,2,2,3,1,1,2,0,1,2,1,0,0,-2
+fest__6158716,Keystone FC,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,5,7,4,7,5,7,7,5,4,8,1,7,7,3,7,6,5,5,5,6,5,6,8,3
+fest__6159321,Albion SC Las Vegas,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,2,2,4,3,3,2,6,3,2,6,4,7,6,5,5,2,4,3,2,3,2,9,9,7
+fest__6180160,Southern Soccer Academy,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,1,2,0,1,1,3,0,1,0,0,1,2,0,1,1,0,0,0,1,1,2,0,0,0
+fest__6180169,Sporting Athletic Club,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,1,8,1,8,0,9,2,2,2,0,9,9,3,9,9,3,0,2,10,4,8,5,5,0
+fest__6180223,The Football Academy,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,1,4,1,3,1,3,0,1,2,1,1,1,1,1,2,1,1,1,2,1,4,0,0,-1
+fest__6180251,Weston FC,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,12,8,8,12,8,5,10,8,12,13,8,8,4,6,10,4,13,8,12,11,12,12,7,6,4
+fest__6180267,NEFC,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,12,8,6,7,5,1,11,1,8,8,1,10,8,3,10,9,12,8,10,8,9,8,2,2,4
+fest__6180292,SGA,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,6,8,10,8,9,8,11,6,6,8,6,10,4,7,9,6,7,7,6,9,6,10,6,8,8
+fest__6180308,Northern Virginia Alliance,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,0,3,2,3,0,1,0,0,3,0,0,1,0,2,1,3,1,2,2,0,1,2,2,-2
+fest__6180336,City SC - San Diego,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,6,5,5,4,2,5,5,0,5,6,4,4,1,1,5,1,5,2,4,2,5,2,2,2,0
+fest__6180348,Silicon Valley Soccer Academy,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,2,0,2,2,1,2,0,2,1,0,1,2,2,3,1,1,1,0,1,2,1,0,0,-2
+fest__6180351,Total Futbol Academy,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,2,3,1,0,1,2,0,1,1,0,2,1,0,2,0,1,2,1,4,0,2,0,0,0
+fest__6180372,South Florida Football Academy,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,10,10,6,9,6,6,5,10,10,10,6,8,9,7,9,9,9,3,6,8,9,5,5,7,3
+fest__6180375,ALBION SC Merced,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,7,11,8,9,10,12,8,6,9,7,6,8,9,6,11,7,9,9,8,11,9,11,8,7,9
+fest__6180393,Phoenix Rising FC,6,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,3,2,7,4,10,4,13,2,4,8,3,5,8,3,5,2,4,2,2,7,3,6,5,14
+fest__6180559,FA Euro New York,5,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,4,4,5,4,6,3,6,4,3,5,4,6,4,5,6,2,5,2,6,4,3,11,10,7
+fest__6180607,Modesto Ajax United,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,6,3,7,5,7,4,6,9,5,4,5,7,7,6,8,9,5,3,4,7,5,6,8,8,3
+fest__6180163,Charlotte Independence Soccer Club,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,11,13,8,10,7,9,8,5,9,13,7,7,5,6,9,6,10,6,9,8,10,7,6,6,3
+fest__6180217,TSF Academy,4,Fest,https://mlsnexttracker.com/api/fest?age=U13,8,6,6,7,6,10,7,7,8,7,7,9,10,6,8,10,9,5,8,6,6,6,7,7,7
+fest__6180257,Miami Futbol Academy Rush,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,3,0,1,2,1,0,3,1,3,1,1,1,1,0,0,4,0,3,0,3,0,3,3,0
+fest__6180260,Alexandria SA,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,0,3,2,6,1,6,5,2,1,5,1,9,4,1,8,3,2,3,3,4,5,7,7,3
+fest__6180298,Ballistic United,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,4,2,4,3,2,0,5,7,2,3,8,9,8,6,8,9,5,7,5,8,1,4,9,11,6
+fest__6180556,San Jose Earthquakes,3,Fest,https://mlsnexttracker.com/api/fest?age=U13,5,3,6,2,2,4,4,0,0,4,0,4,2,0,2,0,4,2,4,7,3,7,0,0,-1
+fest__6180604,The Island FC West,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,0,-4,2,-1,4,-5,4,5,0,0,6,2,6,6,1,5,2,3,1,2,0,2,5,6,3
+fest__6180220,Atletico Santa Rosa,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,1,0,3,1,10,0,6,3,4,2,4,5,8,3,5,9,4,7,5,5,3,5,7,7,2
+fest__6180295,Downtown United Soccer Club,5,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,3,4,5,8,4,4,8,3,4,9,1,6,9,4,6,2,9,2,5,4,4,8,8,6
+fest__6180562,Michigan Wolves,2,Fest,https://mlsnexttracker.com/api/fest?age=U13,2,3,6,4,5,2,4,5,4,3,5,2,11,5,2,11,4,7,4,2,2,3,10,12,2
+fest__6158579,City SC Southwest,1,Fest,https://mlsnexttracker.com/api/fest?age=U13,3,0,3,1,4,0,2,5,3,2,2,6,4,2,6,4,5,4,3,5,3,2,4,4,3

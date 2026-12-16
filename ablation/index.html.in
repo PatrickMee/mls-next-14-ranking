@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What makes the U13 ranking work?</title>
+<style>
+*{box-sizing:border-box}
+:root{--night:#122f38;--muted:#4a6469;--jade:#04685a;--plum:#644699;--line:#dae4e3;--pale:#ecf4f0}
+body{margin:0;font:16px/1.52 system-ui,sans-serif;color:var(--night);background:#f3f6f3;font-variant-numeric:tabular-nums}
+main,header div{margin:auto;width:min(100% - 30px,990px)}
+header{background:var(--night);color:white;padding:38px 0;border-bottom:5px solid #b3e7ab}
+header span,.label{font-size:12px;letter-spacing:1.7px;text-transform:uppercase;font-weight:750;color:#b3e7ab}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(37px,5.1vw,56px)/1.12 Georgia,serif;letter-spacing:-.035em;margin:10px 0 15px}
+p{max-width:815px}
+header p{color:#daefeb;font-size:17px}
+section{border-radius:14px;padding:clamp(17px,3vw,32px);border:1px solid var(--line);margin:18px 0;background:white}
+h2{font-size:clamp(21px,3vw,26px);letter-spacing:-.7px;line-height:1.24;margin-bottom:9px}
+h3{font-size:17px;margin:19px 0 5px}
+.label{color:var(--jade);display:block;margin-bottom:6px}
+.note,footer{font-size:14px;color:var(--muted);margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.card{background:#f1f5f4;padding:16px;border-radius:9px;border-top:4px solid var(--jade);font-size:14px}
+.card strong{font-weight:720;font-size:29px;letter-spacing:-1px;display:block;margin:5px 0;line-height:1.15}
+.card:last-child{border-top-color:var(--plum)}
+label{display:block;margin:17px 0 5px;font-weight:680;font-size:14px}
+select{font:inherit;font-size:15px;font-weight:600;max-width:100%;background:white;color:var(--night);border:1px solid #a6bbb8;padding:10px 12px;border-radius:7px}
+select:focus-visible{outline:3px solid #b08c36;outline-offset:2px}
+table{border-collapse:collapse;width:100%;margin-top:15px;font-size:15px}
+td,th{text-align:right;border-bottom:1px solid var(--line);padding:10px 9px;overflow-wrap:anywhere}
+td:first-child,th:first-child{text-align:left}
+th{background:#f1f5f4;font-weight:650;font-size:13px}
+.c{color:var(--jade);font-weight:bold}.p{color:var(--plum);font-weight:bold}
+td strong{font-weight:720}
+#explain{padding:12px 14px;border-radius:6px;background:#f3effa;margin-top:12px;color:#423266}
+#explain,.callout{font-size:15px}
+.callout{background:var(--pale);padding:14px 16px;border-left:4px solid var(--jade);margin-top:14px}
+details{margin-top:15px}
+summary{color:var(--jade);font-weight:650;cursor:pointer}
+#pairs td:nth-child(2),#pairs th:nth-child(2),#pairs td:nth-child(3),#pairs th:nth-child(3){text-align:left;width:34%}
+#pairs td:nth-child(4),#pairs th:nth-child(4){text-align:center}
+#pairs td:first-child{width:10%}
+#breakdown th:first-child{width:42%}
+#breakdown td:nth-child(2),#clubTable td:nth-child(2){color:var(--jade);font-weight:700}
+#breakdown td:nth-child(3),#clubTable td:nth-child(3){color:var(--plum);font-weight:700}
+#shift{display:flex;height:11px;border-radius:4px;overflow:hidden;background:#ecf0ef;margin-top:12px}
+#same{background:#cddcd9}#currentWins{background:var(--jade)}#otherWins{background:var(--plum)}
+a{color:var(--jade);text-underline-offset:3px}
+footer{margin:14px 0 40px}
+@media(max-width:620px){header{padding:26px 0}.grid{grid-template-columns:1fr;gap:8px}
+.card{padding:12px;border-top:0;border-left:4px solid var(--jade)}.card:last-child{border-left-color:var(--plum)}
+.card strong{font-size:23px;float:right;margin:0 0 6px 5px}.card b{display:block;margin-bottom:4px}td,th{font-size:12px;padding:8px 4px}p,header p,body{font-size:15px}#pairs td:first-child{width:13%}#pairs td:nth-child(2),#pairs th:nth-child(2),#pairs td:nth-child(3),#pairs th:nth-child(3){width:31%}}
+</style>
+<header><div><span>U13 Homegrown &nbsp; / &nbsp; December 2026</span>
+<h1>What makes the ranking work?</h1>
+<p>Knowing whom a team played made the clearest difference at Fest. The size of each win helped less consistently. Keeping the current blend gave us a better balance between ranking teams and giving them credit for wins.</p>
+</div></header>
+<main>
+<section>
+<span class="label">01 &nbsp; The main test</span>
+<h2>How often did the higher-ranked team finish ahead?</h2>
+<p>We froze each ranking before Fest using the same 736 league games. The current formula matched the group order on <b>74 of 93</b> cross-region pairs. Ordinary points per game (PPG) with a goal difference tiebreak matched <b>69</b>.</p>
+<div class="grid">
+<div class="card"><strong>67 / 93</strong><b>Ignore opponent strength</b>Treat all opponents as equally strong across the formula. Seven fewer pairs matched the standings.</div>
+<div class="card"><strong>73 / 93</strong><b>Ignore victory size</b>Give every win the same margin while keeping opponent adjustments. One fewer pair matched.</div>
+<div class="card"><strong>76 / 93</strong><b>Drop Bradley–Terry</b>Let the other two components share its weight. Two more pairs matched, but adding a win could hurt a winner more often.</div>
+</div>
+<p class="note">These are rankings of pairs within 19 complete groups. We set aside 14 pairs tied on group points. Every team compared had at least eight qualifying games before Fest. The same group can contribute several pairs.</p>
+</section>
+<section>
+<span class="label">02 &nbsp; Compare formulas</span>
+<h2>Change one part and see what happens</h2>
+<p>The <b class="c">current ranking</b> uses 25% schedule-adjusted points, 50% Massey (goal margins adjusted for the opposition) and 25% Bradley–Terry (wins, draws and losses adjusted for the opposition).</p>
+<label for="variant">Choose a comparison</label>
+<select id="variant"></select>
+<div aria-live="polite">
+<p id="explain"></p>
+<table id="breakdown"><thead><tr><th>Check</th><th class="c">Current</th><th class="p">Alternative</th><th>Change</th></tr></thead><tbody></tbody></table>
+<p class="note">Higher counts are better here. The first four checks use overlapping results from one event. The older season has only league games within regions. Half credit indicates a tie in a ranking.</p>
+<details><summary>What did each check measure?</summary>
+<p class="note"><b>Group order</b> uses regulation group points. <b>Shared opponents</b> ignores each pair’s direct match and compares only their results against the other two teams. <b>Head to head</b> uses decisive Fest games between eligible teams in different regions, including finals and consolations. <b>Group leader</b> asks which team ranked highest in advance in groups with four eligible teams and a sole points leader. <b>Older season</b> compares the ranking frozen at the end of December 2025 with winners of later league matches.</p></details>
+<h3>Which decisions changed?</h3>
+<div id="shift" aria-hidden="true"><div id="currentWins"></div><div id="same"></div><div id="otherWins"></div></div>
+<p id="flips" class="note"></p>
+<p id="range" class="note"></p>
+<details id="changes"><summary>Inspect the changed group comparisons</summary>
+<table id="pairs"><thead><tr><th>Group</th><th>More points</th><th>Fewer points</th><th>Better order</th></tr></thead><tbody></tbody></table>
+</details>
+<h3>Does a win ever lower the winner’s rank?</h3>
+<p id="wins" class="callout"></p>
+<p class="note">We removed each of the 773 decisive games and recalculated all 135 team positions. Then we restored that win, keeping every other result fixed. Some models can mark a team down for a narrow win against a much weaker opponent. This is a separate check of ranking behavior.</p>
+</div>
+</section>
+<section>
+<span class="label">03 &nbsp; Team lookup</span>
+<h2>How would my team move?</h2>
+<p id="context"></p>
+<label for="team">Team</label><select id="team"></select>
+<table id="clubTable"><thead><tr><th>Snapshot</th><th class="c">Current</th><th class="p">Alternative</th></tr></thead><tbody></tbody></table>
+<p id="moves" class="note"></p>
+<p class="note">Read across each row. We number only teams with eight games. Before Fest there were 131 eligible teams, and after Fest there were 132. All alternatives use the same results as the current formula at each date.</p>
+</section>
+<section>
+<span class="label">04 &nbsp; Decision</span>
+<h2>Keep the current weights for now</h2>
+<p>Removing Bradley–Terry helped on just two group comparisons, both involving Northwest teams. Dropping that component raised Massey’s weight to two thirds. Replacing Bradley–Terry entirely with adjusted points while keeping Massey at 50% tied the current model on group order, but raised the number of wins that lowered the winner’s rank from five to nine.</p>
+<p class="note">We saw these seasons during earlier model development. The two extra 50/50 comparisons came after the initial replay. A new cross-region event with rankings saved in advance would give a better test of whether the simpler model holds up.</p>
+</section>
+<footer>Research through December 13, 2026 &nbsp;·&nbsp; <a href="https://github.com/PatrickMee/mls-next-14-ranking/blob/16cd88b/v1/candidate.csv">Results ledger</a> &nbsp;·&nbsp; <a href="https://github.com/PatrickMee/mls-next-14-ranking/blob/16cd88b/v1/fest.csv">Fest groups</a> &nbsp;·&nbsp; <a href="https://github.com/PatrickMee/mls-next-14-ranking/blob/16cd88b/national_check/README.md">Original comparison</a></footer>
+</main>
+<script type="application/json" id="data"><!--RESULTS--></script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent)
+const choices={
+ no_schedule:['Ignore all opponent strength','All three components treat every opponent as average. Venue, margin cap and the existing penalties for small samples stay in place.'],
+ no_size:['Ignore the size of the win','Use +1 for any win, zero for a draw and −1 for any loss in the margin model. Keep its home adjustment.'],
+ drop_bt:['Remove Bradley–Terry','Use one third adjusted PPG and two thirds Massey.'],
+ drop_points:['Remove adjusted PPG','Use two thirds Massey and one third Bradley–Terry.'],
+ drop_massey:['Remove Massey','Use equal parts adjusted PPG and Bradley–Terry. No goal margin component remains.'],
+ massey_unadjusted:['Ignore opponent strength in Massey only','The margin model treats opponents as average. The other two components still use opponent strength.'],
+ points_unadjusted:['Use ordinary PPG in the points component','Keep the 25/50/25 weights. Remove only the explicit points adjustment for the opponents’ records.'],
+ bt_unadjusted:['Ignore opponent strength in Bradley–Terry only','Fit results against an average opponent. Keep the full points and margin models.'],
+ tracker:['PPG with goal difference tiebreak','Use league points per game, then goal difference per game. The December team lookup also includes Fest results for both models.'],
+ simple_blend:['Simple points and goal difference blend','Equal weights on standardized ordinary PPG and raw goal difference per game, without opponent adjustments or home credit.'],
+ adjusted:['Adjusted PPG alone','Use actual points plus an allowance for opponents’ records in other games.'],
+ massey:['Massey alone','Fit opponent-adjusted goal margins capped at five, including the home adjustment.'],
+ bt:['Bradley–Terry alone','Use only wins, draws and losses with opponent and venue adjustments.'],
+ half_points:['Extra check · 50% points, 50% Massey','Exploratory. Transfer the full Bradley–Terry weight to adjusted PPG. Keep Massey at 50%.'],
+ half_bt:['Extra check · 50% Bradley–Terry, 50% Massey','Exploratory. Transfer the full adjusted PPG weight to Bradley–Terry. Keep Massey at 50%.']
+}
+for(const [id,[label]] of Object.entries(choices))$('variant').add(new Option(label,id))
+for(const r of data.ranks)$('team').add(new Option(r.team,r.team))
+$('team').value='Silicon Valley Soccer Academy'
+function body(id){const b=$(id).tBodies[0];b.replaceChildren();return b}
+function add(b,values){
+ const tr=b.insertRow()
+ for(const text of values)tr.insertCell().textContent=text
+ return tr
+}
+function signed(n){return n>0?'+'+n:String(n).replace('-','−')}
+function club(){
+ const key=$('variant').value, b=body('clubTable')
+ $('context').textContent='Comparing the current formula with “'+choices[key][0]+'”.'
+ for(const [id,label] of [['before','Before Fest'],['ranks','December 13']]){
+  const team=data[id].find(r=>r.team===$('team').value)
+  const rank=k=>team&&team[k]?'#'+team[k]:'Unranked'
+  add(b,[label,rank('full'),rank(key)])
+ }
+}
+function change(){
+ const key=$('variant').value
+ $('explain').textContent=choices[key][1]
+ const b=body('breakdown')
+ for(const [id,label] of [['group_points','Group order'],['two_shared_opponents','Shared opponents'],['fest','Head to head'],['leader','Group leader'],['archive','Older season']]){
+  const score=k=>data.summary.find(r=>r.test===id&&r.method===k)
+  const cur=score('full'), alt=score(key)
+  add(b,[label,(+cur.credit)+' / '+cur.n,(+alt.credit)+' / '+cur.n,signed(alt.credit-cur.credit)])
+ }
+ const changed=data.pairs.filter(r=>+r.full!==+r[key])
+ const up=changed.filter(r=>+r.full>+r[key]).length,down=changed.length-up
+ $('currentWins').style.width=100*up/93+'%'
+ $('otherWins').style.width=100*down/93+'%'
+ $('same').style.width=100*(93-changed.length)/93+'%'
+ $('flips').textContent='Current formula better on '+up+' pairs. Equal on '+(93-changed.length)+'. Alternative better on '+down+'.'
+ const ci=data.ranges.find(r=>r.contrast==='full_minus_'+key)
+ $('range').textContent='Current formula’s lead over this alternative on group order is '+signed(+(+ci.pp).toFixed(1))+' percentage points. Resampling 19 whole groups gives a descriptive 95% range of '+signed(+(+ci.low_pp).toFixed(1))+' to '+signed(+(+ci.high_pp).toFixed(1))+' points.'
+ const pairs=body('pairs')
+ for(const r of changed){
+  const a=r.a_higher==='True', c=+r.full>+r[key]
+  add(pairs,[r.stage,a?r.a:r.b,a?r.b:r.a,c?'Current':'Alternative']).cells[3].className=c?'c':'p'
+ }
+ const impact=data.impact.find(r=>r.method===key)
+ $('wins').textContent='Current formula · 5 of 773 wins lowered the winner’s rank. Alternative · '+impact.lower+' of 773.'
+ $('moves').textContent='On December 13, this alternative would change '+impact.changed+' of 132 positions. The median absolute change is '+impact.median+' places. '+impact.shared_top20+' of the top 20 stay in the top 20.'
+ club()
+}
+$('variant').onchange=change
+$('team').onchange=club
+change()
+</script></html>
