@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>U13 Homegrown · The Fest comparison</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102e38;--sub:#435d65;--green:#076957;--blue:#4258ad;--paper:#f3f5f0;--line:#d9e1de}
+body{font:16px/1.52 system-ui,sans-serif;color:var(--ink);margin:0;background:var(--paper);font-variant-numeric:tabular-nums}
+main,header div{margin:auto;width:min(100% - 36px,980px)}
+header{background:#102f39;color:white;padding:38px 0 50px;border-bottom:5px solid #b7e3a1}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(35px,5.5vw,58px)/1.09 Georgia,serif;max-width:850px;letter-spacing:-.028em;margin:14px 0}
+header p{max-width:760px;color:#dfefee;font-size:17px}
+small,.meta{font-size:12px;font-weight:750;text-transform:uppercase;letter-spacing:1.5px}
+.meta{color:#b7e3a1}
+section{background:white;border:1px solid var(--line);padding:clamp(16px,4vw,32px);margin:18px 0;border-radius:15px}
+main{padding-bottom:30px}
+h2{font-size:clamp(22px,3vw,26px);line-height:1.25;letter-spacing:-.65px;margin-bottom:9px}
+h3{font-size:16px;margin:18px 0 8px}
+p{max-width:800px}
+.sub,footer{font-size:14px;color:var(--sub);margin-top:10px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:19px}
+button,select{font:inherit;font-size:14px;color:var(--ink);font-weight:650;background:white;padding:10px 13px;border:1px solid #b5c7c9;border-radius:8px;cursor:pointer}
+button[aria-pressed=true],button:hover{color:white;background:var(--ink);border-color:var(--ink)}
+select{max-width:100%;margin:8px 0}
+label{display:block;font-weight:650;font-size:14px;margin-top:15px}
+button:focus-visible,select:focus-visible{outline:3px solid #d28625;outline-offset:2px}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:6px}
+.track{background:#edf0ee;border-radius:4px;overflow:hidden;height:18px;margin-bottom:14px}
+.track div{height:100%;background:var(--green)}
+#pbar{background:var(--blue)}
+.row strong{font-size:24px;letter-spacing:-1px}
+.c{color:var(--green)}.p{color:var(--blue)}
+#bars{margin:12px 0}
+#detail{background:#eef4f0;border-left:4px solid #447b65;font-size:15px;padding:13px 16px}
+table{border-collapse:collapse;font-size:14px;width:100%;margin-top:8px}
+td,th{border-bottom:1px solid var(--line);padding:10px 8px;text-align:right;overflow-wrap:anywhere}
+th{font-weight:650;color:var(--sub);font-size:13px;background:var(--paper)}
+td:first-child,th:first-child{text-align:left}
+#pairs td:nth-child(2),#pairs td:nth-child(3),#pairs th:nth-child(2),#pairs th:nth-child(3){text-align:left;width:33%}
+#pairs tr td:first-child{width:10%}
+a{color:var(--green);text-underline-offset:3px}
+td button{padding:2px 9px}
+.favored{background:#e5f5ee;color:var(--green);font-weight:650}
+.favoredP{background:#eef0fc;color:var(--blue);font-weight:650}
+summary{cursor:pointer;color:var(--green);font-weight:650;margin-top:15px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.cards div{padding:14px;background:var(--paper);border-radius:7px;font-size:14px}
+.cards strong{display:block;font-size:28px;line-height:1.35}
+.score{font-weight:750;white-space:nowrap}
+#games td{width:39%;padding:8px 3px}
+#games td:first-child{text-align:right}
+#games td:last-child{text-align:left}
+#games td.score{width:22%;text-align:center}
+footer{padding:8px 3px}
+@media(max-width:570px){td,th{font-size:12px;padding:8px 4px}button{font-size:13px;padding:9px}header{padding:24px 0}header p,body{font-size:15px}#pairs td:nth-child(2),#pairs td:nth-child(3),#pairs th:nth-child(2),#pairs th:nth-child(3){width:32%}.cards div{padding:10px;font-size:12px}.cards strong{font-size:23px}.cards{gap:5px}#detail{font-size:14px}.row strong{font-size:21px}#groupTable{table-layout:fixed}#groupTable th:first-child{width:40%}#groupTable th{font-size:11px}}
+</style>
+<header><div><span class="meta">U13 Homegrown &nbsp; / &nbsp; December 2026</span>
+<h1>Did our ranking hold up better at Fest?</h1>
+<p>Our composite got five more team pairs in the right order than points per game (PPG). One tournament gives us a promising result, with room for either method to come out ahead next time.</p>
+</div></header>
+<main>
+<section>
+<div class="tabs" id="tabs"></div>
+<div aria-live="polite">
+<h2 id="question"></h2><p id="how"></p>
+<div id="bars">
+<div class="row c"><b>Our composite</b><strong id="cs"></strong></div>
+<div class="track"><div id="cbar"></div></div>
+<div class="row p"><b>Points per game</b><strong id="ps"></strong></div>
+<div class="track"><div id="pbar"></div></div>
+</div>
+<div id="detail"></div>
+<p class="sub" id="scope"></p>
+</div>
+</section>
+<section>
+<h2>Where did they disagree?</h2>
+<p>In 15 of the 93 comparisons, the two rankings favored different teams. The highlighted team finished with more group points. Select a group number to see all four teams and the six results.</p>
+<label for="winner">Filter the 15 comparisons</label>
+<select id="winner"><option value="all">All disagreements</option><option value="c">Composite matched the order</option><option value="p">PPG matched the order</option></select>
+<table id="pairs"><thead><tr><th>Group</th><th class="c">Higher in composite</th><th class="p">Higher in PPG</th><th>Group points</th></tr></thead><tbody></tbody></table>
+<p class="sub">Points follow the two team columns. Multiple comparisons can involve the same club.</p>
+</section>
+<section id="group">
+<h2>Inside a four-team group</h2>
+<label for="pick">Choose a group</label><select id="pick"></select>
+<p id="groupNote" class="sub"></p>
+<table id="groupTable"><thead><tr><th>Team</th><th>Prior rank</th><th>Prior PPG rank</th><th>Group points</th><th>Goal diff.</th></tr></thead><tbody></tbody></table>
+<p class="sub">Pre-Fest ranks use the 131 teams with eight league games. A dash means provisional or no prior U13 league record. Points exclude finals and shootouts. Teams level on points are tied for this test.</p>
+<details id="scores"><summary>All six results and match IDs</summary><table id="games"><tbody></tbody></table></details>
+</section>
+<section>
+<h2>What did Fest change for my team?</h2>
+<label for="team">Choose a team from the pre-Fest league</label><select id="team"></select>
+<div id="teamNote" aria-live="polite"></div>
+<p class="sub">All three positions use the same 131 teams. An opponent’s results can move a team even if it stays home. The public table included 132 eligible teams after Fest.</p>
+</section>
+<section>
+<h2>How much should we trust this?</h2>
+<p>We froze both tables using the same 736 league results. The composite blends adjusted PPG, capped goal margins and wins and draws adjusted for opposition. The PPG table breaks ties with goal difference per game. We reproduced every position in the saved 134-team Tracker table before filtering eligibility.</p>
+<p class="sub">The group comparison uses 19 complete groups. Resampling whole groups gave a 95% range from −1.2 to +12.8 percentage points for the composite’s lead. The range includes zero. The checks overlap and only some teams attended. The team ratings were rebuilt without Fest, but earlier work used this season to choose the weights. A new event is needed for independent confirmation.</p>
+</section>
+<footer>Research snapshot through Dec 13, 2026 &nbsp;·&nbsp; <a href="https://github.com/PatrickMee/mls-next-14-ranking/blob/main/v1/candidate.csv">Source ledger</a> &nbsp;·&nbsp; <a href="https://github.com/PatrickMee/mls-next-14-ranking/blob/main/v1/fest.csv">Group records</a> &nbsp;·&nbsp; <a href="https://github.com/PatrickMee/mls-next-14-ranking/blob/main/benchmark/observations.csv">Saved ranking observations</a></footer>
+</main>
+<script type="application/json" id="data"><!--DATA--></script>
+<script>
+const $=x=>document.getElementById(x),data=JSON.parse($('data').textContent)
+const metrics=[
+ ['group_points','Group order','Which team earned more group points?','We compared two teams from different regions in the same group. Both had at least eight league games. Each team played the other three once.','19 groups · 107 eligible pairs · 14 pairs tied on points and were set aside.'],
+ ['two_shared_opponents','Shared opponents','Who did better against the same two opponents?','For each pair, leave out the game between them. Compare the points each earned against the other two teams in their group.','19 groups · 107 eligible pairs · 23 pairs tied against their shared opponents.'],
+ ['fest','Head to head','Was the winning team higher in the ranking?','Compare the two pre-Fest orders with the winners of eligible cross-region games, including finals and consolation games.','141 games · 35 draws set aside. These games overlap with the group checks.'],
+ ['archive','Older season','Did the result hold up within regions?','We froze standings at the end of December 2025 and checked which teams won subsequent league games. This older archive has no cross-region fixtures.','827 games · 95 draws set aside. This provides a separate check within regions only.']
+]
+function metric(i){
+ const [key,title,question,how,scope]=metrics[i], r=data.summary.find(x=>x.test===key)
+ ;[...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ $('question').textContent=question
+ $('how').textContent=how
+ $('scope').textContent=scope
+ for(const [id,k] of [['c','composite'],['p','ppg']]){
+  $(id+'s').textContent=r[k+'_credit'].split('.')[0]+' / '+r.compared+'  ·  '+(+r[k+'_pct']).toFixed(1)+'%'
+  $(id+'bar').style.width=r[k+'_pct']+'%'
+ }
+ $('detail').textContent='Both rankings matched the order '+r.same_right+' times. Only the composite matched it '+r.composite_only+' times, only PPG '+r.ppg_only+' times, and both missed it '+r.same_wrong+' times.'
+}
+function button(container,label,handler){
+ const button=document.createElement('button')
+ button.textContent=label
+ button.onclick=handler
+ container.appendChild(button)
+ return button
+}
+metrics.forEach((m,i)=>button($('tabs'),m[1],()=>metric(i)))
+metric(0)
+function body(id){const el=$(id).tBodies[0];el.replaceChildren();return el}
+function add(el,values){
+ const tr=el.insertRow()
+ for(const v of values)tr.insertCell().textContent=v||'—'
+ return tr
+}
+function drawPairs(){
+ const out=body('pairs')
+ for(const r of data.disagreements){
+  const c=r.more_group_points===r.composite_higher
+  if($('winner').value!=='all' && $('winner').value!==(c?'c':'p'))continue
+  const row=add(out,[' ',r.composite_higher,r.ppg_higher,r.points_a+' – '+r.points_b])
+  row.cells[c?1:2].className=c?'favored':'favoredP'
+  button(row.cells[0],r.stage,()=>{group(r.stage);$('group').scrollIntoView();$('pick').focus({preventScroll:true})}).setAttribute('aria-label','Open group '+r.stage)
+ }
+}
+$('winner').onchange=drawPairs
+drawPairs()
+for(const r of data.by_group){
+ const names=data.group_standings.filter(x=>x.stage===r.test).map(x=>x.team).join(' · ')
+ $('pick').add(new Option('Group '+r.test+'  /  '+names,r.test))
+}
+function group(k){
+ $('pick').value=k
+ const teams=data.group_standings.filter(x=>x.stage===k).sort((a,b)=>b.points-a.points)
+ const r=data.by_group.find(x=>x.test===k)
+ $('groupNote').textContent='Composite matched '+(+r.composite_credit)+' of '+r.compared+' comparable pairs. PPG matched '+(+r.ppg_credit)+' of '+r.compared+'.'
+ const out=body('groupTable')
+ for(const t of teams)add(out,[t.team,t.composite_rank,t.ppg_rank,t.points,t.gd])
+ const scores=body('games')
+ for(const g of teams[0].ids.split(' ').map(id=>data.games[id]).sort((a,b)=>a.kickoff.localeCompare(b.kickoff))){
+  const tr=add(scores,[g.home,g.home_goals+' – '+g.away_goals,g.away])
+  const cell=tr.cells[1]
+  cell.className='score'
+  const link=document.createElement('a')
+  link.href=g.source_url
+  link.textContent=g.match_id.split('__')[1]
+  cell.append(document.createElement('br'),link)
+ }
+}
+$('pick').onchange=e=>group(e.target.value)
+group('7')
+for(const r of data.teams)$('team').add(new Option(r.team,r.team))
+function team(name){
+ $('team').value=name
+ const r=data.teams.find(x=>x.team===name)
+ const el=$('teamNote')
+ el.replaceChildren()
+ const cards=document.createElement('div')
+ cards.className='cards'
+ for(const [k,label] of [['ppg','PPG before'],['composite','Composite before'],['after_same_field','Composite after']]){
+  const box=document.createElement('div'),n=document.createElement('strong')
+  n.textContent=r[k]?'#'+r[k]:'—'
+  box.append(n,label)
+  cards.append(box)
+ }
+ el.append(cards)
+ const text=document.createElement('p')
+ text.textContent=r.league+' league games against '+r.opponents+' different opponents. '+r.fest+' counted Fest games. '
+ if(!r.composite)text.textContent+='Fewer than eight games before Fest, outside this fixed comparison.'
+ else if(+r.fest)text.textContent+='Keeping the rest of Fest and removing only this team’s games puts it at #'+r.without_own_fest+'.'
+ else text.textContent+='Any movement came from other teams’ results.'
+ el.append(text)
+}
+$('team').onchange=e=>team(e.target.value)
+team('Silicon Valley Soccer Academy')
+</script>
+</html>

@@ -1,0 +1,828 @@
+stage,a,b,region_a,region_b,games_a,games_b,outcome,composite_order,ppg_order,composite,ppg,ids,date,goals_a,goals_b,source_url
+league,SC Del Sol,ALBION SC Las Vegas,Southwest,Southwest,12,13,-1,-1,-1,1.0,1.0,2526-southwest-001,2026-01-10,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Phoenix Rising FC,City SC San Diego,Southwest,Southwest,14,12,1,-1,-1,0.0,0.0,2526-southwest-002,2026-01-10,5,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SC Del Sol,City SC San Diego,Southwest,Southwest,12,12,1,-1,-1,0.0,0.0,2526-southwest-003,2026-01-11,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona,ALBION SC Las Vegas,Southwest,Southwest,11,13,1,1,1,1.0,1.0,2526-southwest-004,2026-01-11,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Athletum FC Academy,IMG,Florida,Florida,10,10,-1,-1,-1,1.0,1.0,2526-florida-001,2026-01-17,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Hoover-Vestavia Soccer,Atlanta United,Southeast,Southeast,12,13,-1,-1,-1,1.0,1.0,2526-southeast-001,2026-01-17,0,9,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Santa Barbara Soccer Club,Strikers FC,Southwest,Southwest,10,15,-1,-1,-1,1.0,1.0,2526-southwest-005,2026-01-17,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,Santa Barbara Soccer Club,Southwest,Southwest,12,10,0,-1,-1,,,2526-southwest-006,2026-01-18,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Strikers FC,Ventura County Fusion,Southwest,Southwest,15,13,1,1,1,1.0,1.0,2526-southwest-007,2026-01-18,12,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Inter Miami CF,IMG,Florida,Florida,10,10,1,1,1,1.0,1.0,2526-florida-002,2026-01-24,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City Soccer School South,West Florida Flames,Florida,Florida,11,12,1,1,1,1.0,1.0,2526-florida-003,2026-01-24,4,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Miami Futbol Academy Rush,Orlando City SC,Florida,Florida,12,10,-1,-1,-1,1.0,1.0,2526-florida-004,2026-01-24,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Chargers Soccer Club,Weston FC,Florida,Florida,10,12,-1,-1,-1,1.0,1.0,2526-florida-005,2026-01-24,0,10,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,South Florida Football Academy,Athletum FC Academy,Florida,Florida,13,10,0,1,1,,,2526-florida-006,2026-01-24,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Tampa Bay United,IdeaSport SA,Florida,Florida,13,11,0,1,1,,,2526-florida-007,2026-01-24,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Ballistic United,Modesto Ajax United,Northwest,Northwest,9,9,-1,-1,-1,1.0,1.0,2526-northwest-002,2026-01-24,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Napa United,Atletico Santa Rosa,Northwest,Northwest,9,12,1,1,-1,1.0,0.0,2526-northwest-003,2026-01-24,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,ALBION SC Merced,Sacramento United,Northwest,Northwest,9,9,-1,1,1,0.0,0.0,2526-northwest-004,2026-01-24,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,ALBION SC Los Angeles,Los Angeles Soccer Club,Southwest,Southwest,15,14,-1,-1,-1,1.0,1.0,2526-southwest-008,2026-01-24,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Total Futbol Academy,Santa Barbara Soccer Club,Southwest,Southwest,13,10,-1,1,1,0.0,0.0,2526-southwest-009,2026-01-24,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Las Vegas,San Diego FC,Southwest,Southwest,13,13,1,-1,-1,0.0,0.0,2526-southwest-010,2026-01-24,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Las Vegas Sports Academy,RSL Arizona Mesa,Southwest,Southwest,16,14,1,1,1,1.0,1.0,2526-southwest-011,2026-01-24,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,Strikers FC,Southwest,Southwest,12,15,-1,-1,-1,1.0,1.0,2526-southwest-012,2026-01-24,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Surf,FC Golden State,Southwest,Southwest,12,16,-1,1,-1,0.0,1.0,2526-southwest-013,2026-01-24,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC San Diego,Los Angeles Football Club,Southwest,Southwest,12,17,-1,-1,-1,1.0,1.0,2526-southwest-014,2026-01-24,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chula Vista FC,SC Del Sol,Southwest,Southwest,16,12,1,1,1,1.0,1.0,2526-southwest-015,2026-01-24,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,Phoenix Rising FC,Southwest,Southwest,13,14,1,1,1,1.0,1.0,2526-southwest-016,2026-01-24,8,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Ventura County Fusion,ALBION SC San Diego,Southwest,Southwest,13,14,-1,-1,-1,1.0,1.0,2526-southwest-017,2026-01-24,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City Soccer School South,Jacksonville FC,Florida,Florida,11,12,0,1,1,,,2526-florida-008,2026-01-25,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Tampa Bay United,Weston FC,Florida,Florida,13,12,-1,-1,-1,1.0,1.0,2526-florida-009,2026-01-25,3,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Woodside Soccer Club Crush,Silicon Valley Soccer Academy,Northwest,Northwest,8,9,-1,-1,-1,1.0,1.0,2526-northwest-005,2026-01-25,1,7,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,City SC San Diego,SC Del Sol,Southwest,Southwest,12,12,1,1,1,1.0,1.0,2526-southwest-018,2026-01-25,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Surf,Phoenix Rising FC,Southwest,Southwest,12,14,1,1,1,1.0,1.0,2526-southwest-019,2026-01-25,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Ventura County Fusion,LA Galaxy,Southwest,Southwest,13,13,-1,-1,-1,1.0,1.0,2526-southwest-020,2026-01-25,2,11,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,Total Futbol Academy,Southwest,Southwest,12,13,-1,-1,-1,1.0,1.0,2526-southwest-021,2026-01-25,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Santa Barbara Soccer Club,City SC Southwest,Southwest,Southwest,10,17,-1,1,1,0.0,0.0,2526-southwest-022,2026-01-25,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Las Vegas,RSL Arizona Mesa,Southwest,Southwest,13,14,1,1,1,1.0,1.0,2526-southwest-023,2026-01-25,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Las Vegas Sports Academy,San Diego FC,Southwest,Southwest,16,13,-1,-1,-1,1.0,1.0,2526-southwest-024,2026-01-25,3,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,IMG,Jacksonville FC,Florida,Florida,10,12,-1,-1,1,1.0,0.0,2526-florida-010,2026-01-31,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Tampa Bay United,West Florida Flames,Florida,Florida,13,12,1,1,1,1.0,1.0,2526-florida-011,2026-01-31,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Weston FC,Athletum FC Academy,Florida,Florida,12,10,1,1,1,1.0,1.0,2526-florida-012,2026-01-31,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Sol SC Florida,Orlando City Youth SC,Florida,Florida,14,12,0,1,1,,,2526-florida-013,2026-01-31,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,FC Dallas,Capital City SC,Frontier,Frontier,8,9,1,1,1,1.0,1.0,2526-frontier-001,2026-01-31,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Phoenix Rising FC,San Diego FC,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-025,2026-01-31,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Santa Barbara Soccer Club,Los Angeles Football Club,Southwest,Southwest,10,17,-1,-1,-1,1.0,1.0,2526-southwest-026,2026-01-31,1,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SoCal Reds FC,ALBION SC Los Angeles,Southwest,Southwest,14,15,-1,-1,-1,1.0,1.0,2526-southwest-027,2026-01-31,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC San Diego,ALBION SC Las Vegas,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-028,2026-01-31,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,RSL Arizona,Southwest,Southwest,12,11,-1,-1,-1,1.0,1.0,2526-southwest-029,2026-01-31,2,7,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,IMG,Miami Futbol Academy Rush,Florida,Florida,10,12,1,1,1,1.0,1.0,2526-florida-014,2026-02-01,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Los Angeles Surf,LA Bulls,Southwest,Southwest,12,12,1,1,1,1.0,1.0,2526-southwest-030,2026-02-01,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,Ventura County Fusion,Southwest,Southwest,14,13,1,1,1,1.0,1.0,2526-southwest-031,2026-02-01,11,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Phoenix Rising FC,SC Del Sol,Southwest,Southwest,14,12,1,1,1,1.0,1.0,2526-southwest-032,2026-02-01,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona Mesa,San Diego FC,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-033,2026-02-01,4,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC San Diego,ALBION SC Las Vegas,Southwest,Southwest,12,13,-1,1,-1,0.0,1.0,2526-southwest-034,2026-02-01,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SoCal Reds FC,Santa Barbara Soccer Club,Southwest,Southwest,14,10,0,-1,-1,,,2526-southwest-035,2026-02-01,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City Soccer School South,IdeaSport SA,Florida,Florida,11,11,1,-1,-1,0.0,0.0,2526-florida-015,2026-02-05,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,South Florida Football Academy,Sol SC Florida,Florida,Florida,13,14,1,1,1,1.0,1.0,2526-florida-016,2026-02-07,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Chargers Soccer Club,Jacksonville FC,Florida,Florida,10,12,-1,-1,-1,1.0,1.0,2526-florida-017,2026-02-07,2,7,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Inter Miami CF,Orlando City Youth SC,Florida,Florida,10,12,1,1,1,1.0,1.0,2526-florida-018,2026-02-07,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Miami Futbol Academy Rush,Tampa Bay United,Florida,Florida,12,13,1,-1,-1,0.0,0.0,2526-florida-019,2026-02-07,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Athletum FC Academy,West Florida Flames,Florida,Florida,10,12,0,-1,-1,,,2526-florida-020,2026-02-07,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City SC,Weston FC,Florida,Florida,10,12,1,1,1,1.0,1.0,2526-florida-021,2026-02-07,4,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,FC Dallas,Global Football Innovation Academy,Frontier,Frontier,8,10,1,1,1,1.0,1.0,2526-frontier-002,2026-02-07,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Napa United,ALBION SC Merced,Northwest,Northwest,9,9,0,-1,-1,,,2526-northwest-007,2026-02-07,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Modesto Ajax United,The Town FC Academy,Northwest,Northwest,9,10,1,1,1,1.0,1.0,2526-northwest-009,2026-02-07,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,FC Bay Area Surf,San Francisco Glens SC,Northwest,Northwest,9,8,1,1,1,1.0,1.0,2526-northwest-010,2026-02-07,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Lamorinda Soccer Club,Sacramento United,Northwest,Northwest,10,9,-1,-1,-1,1.0,1.0,2526-northwest-011,2026-02-07,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Nashville United Soccer Academy,Queen City Mutiny FC,Southeast,Southeast,16,12,-1,-1,-1,1.0,1.0,2526-southeast-002,2026-02-07,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Total Futbol Academy,ALBION SC Los Angeles,Southwest,Southwest,13,15,0,1,1,,,2526-southwest-036,2026-02-07,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Las Vegas Sports Academy,City SC San Diego,Southwest,Southwest,16,12,-1,-1,-1,1.0,1.0,2526-southwest-037,2026-02-07,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Strikers FC,ALBION SC San Diego,Southwest,Southwest,15,14,1,1,1,1.0,1.0,2526-southwest-038,2026-02-07,5,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,Los Angeles Soccer Club,Southwest,Southwest,12,14,-1,-1,-1,1.0,1.0,2526-southwest-039,2026-02-07,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Phoenix Rising FC,LA Galaxy,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-040,2026-02-07,2,8,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona,City SC Southwest,Southwest,Southwest,11,17,1,1,1,1.0,1.0,2526-southwest-041,2026-02-07,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Santa Barbara Soccer Club,Ventura County Fusion,Southwest,Southwest,10,13,1,1,1,1.0,1.0,2526-southwest-042,2026-02-07,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SoCal Reds FC,RSL Arizona Mesa,Southwest,Southwest,14,14,1,-1,-1,0.0,0.0,2526-southwest-043,2026-02-07,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,South Florida Football Academy,Tampa Bay United,Florida,Florida,13,13,1,1,1,1.0,1.0,2526-florida-022,2026-02-08,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Inter Miami CF,Orlando City Youth SC,Florida,Florida,10,12,1,1,1,1.0,1.0,2526-florida-023,2026-02-08,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Chattanooga FC,Queen City Mutiny FC,Southeast,Southeast,13,12,-1,-1,-1,1.0,1.0,2526-southeast-003,2026-02-08,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Inter Atlanta FC,Hoover-Vestavia Soccer,Southeast,Southeast,15,12,1,1,1,1.0,1.0,2526-southeast-004,2026-02-08,10,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Phoenix Rising FC,City SC Southwest,Southwest,Southwest,14,17,-1,1,1,0.0,0.0,2526-southwest-044,2026-02-08,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Total Futbol Academy,FC Golden State,Southwest,Southwest,13,16,1,1,1,1.0,1.0,2526-southwest-045,2026-02-08,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Las Vegas,City SC San Diego,Southwest,Southwest,13,12,1,-1,1,0.0,1.0,2526-southwest-046,2026-02-08,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Strikers FC,RSL Arizona Mesa,Southwest,Southwest,15,14,1,1,1,1.0,1.0,2526-southwest-047,2026-02-08,15,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona,LA Galaxy,Southwest,Southwest,11,13,-1,-1,-1,1.0,1.0,2526-southwest-048,2026-02-08,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SoCal Reds FC,Los Angeles Surf,Southwest,Southwest,14,12,-1,-1,-1,1.0,1.0,2526-southwest-049,2026-02-08,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,San Diego FC,Chula Vista FC,Southwest,Southwest,13,16,1,-1,-1,0.0,0.0,2526-southwest-050,2026-02-12,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City SC,IMG,Florida,Florida,10,10,1,1,1,1.0,1.0,2526-florida-024,2026-02-14,7,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Global Football Innovation Academy,Austin FC,Frontier,Frontier,10,8,-1,-1,-1,1.0,1.0,2526-frontier-004,2026-02-14,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,FC Bay Area Surf,Silicon Valley Soccer Academy,Northwest,Northwest,9,9,1,-1,-1,0.0,0.0,2526-northwest-012,2026-02-14,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Wake FC,Charlotte Independence,Southeast,Southeast,15,13,1,1,-1,1.0,0.0,2526-southeast-005,2026-02-14,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Huntsville City FC,Atlanta United,Southeast,Southeast,14,13,-1,-1,-1,1.0,1.0,2526-southeast-006,2026-02-14,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,AFC Lightning,Hoover-Vestavia Soccer,Southeast,Southeast,13,12,1,1,1,1.0,1.0,2526-southeast-007,2026-02-14,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,SoCal Reds FC,Ventura County Fusion,Southwest,Southwest,14,13,1,1,1,1.0,1.0,2526-southwest-051,2026-02-14,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,Los Angeles Football Club,Southwest,Southwest,13,17,1,1,1,1.0,1.0,2526-southwest-052,2026-02-14,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chargers Soccer Club,Orlando City SC,Florida,Florida,10,10,-1,-1,-1,1.0,1.0,2526-florida-025,2026-02-15,0,10,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Charlotte Independence,Carolina Core FC,Southeast,Southeast,13,14,0,-1,-1,,,2526-southeast-008,2026-02-15,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Total Futbol Academy,SoCal Reds FC,Southwest,Southwest,13,14,1,1,1,1.0,1.0,2526-southwest-053,2026-02-15,9,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,Los Angeles Football Club,Southwest,Southwest,12,17,0,-1,-1,,,2526-southwest-054,2026-02-15,4,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,IdeaSport SA,Jacksonville FC,Florida,Florida,11,12,1,1,1,1.0,1.0,2526-florida-026,2026-02-21,4,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,South Florida Football Academy,Inter Miami CF,Florida,Florida,13,10,0,-1,-1,,,2526-florida-027,2026-02-21,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Weston FC,Miami Futbol Academy Rush,Florida,Florida,12,12,1,1,1,1.0,1.0,2526-florida-028,2026-02-21,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Chargers Soccer Club,Sol SC Florida,Florida,Florida,10,14,-1,-1,-1,1.0,1.0,2526-florida-029,2026-02-21,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,West Virginia Soccer,FC DELCO,Mid-Atlantic,Mid-Atlantic,10,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-001,2026-02-21,0,10,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Springfield SYC,Bethesda SC,Mid-Atlantic,Mid-Atlantic,13,10,1,1,-1,1.0,0.0,2526-mid-atlantic-002,2026-02-21,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,PA Classics,Alexandria SA,Mid-Atlantic,Mid-Atlantic,11,14,-1,-1,-1,1.0,1.0,2526-mid-atlantic-003,2026-02-21,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Philadelphia Union,The Football Academy,Mid-Atlantic,Mid-Atlantic,12,11,0,1,1,,,2526-mid-atlantic-004,2026-02-21,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Northern Virginia Alliance,Beadling SC,Mid-Atlantic,Mid-Atlantic,12,10,1,1,1,1.0,1.0,2526-mid-atlantic-005,2026-02-21,8,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,The Town FC Academy,Lamorinda Soccer Club,Northwest,Northwest,10,10,1,1,1,1.0,1.0,2526-northwest-013,2026-02-21,8,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Napa United,Sacramento United,Northwest,Northwest,9,9,1,1,-1,1.0,0.0,2526-northwest-014,2026-02-21,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,San Francisco Glens SC,Silicon Valley Soccer Academy,Northwest,Northwest,8,9,-1,-1,-1,1.0,1.0,2526-northwest-015,2026-02-21,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Sacramento Republic FC,Modesto Ajax United,Northwest,Northwest,11,9,1,1,1,1.0,1.0,2526-northwest-016,2026-02-21,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,FC Bay Area Surf,ALBION SC Merced,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-017,2026-02-21,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Lanier Soccer Association,Triangle United Soccer Association,Southeast,Southeast,12,15,0,1,1,,,2526-southeast-009,2026-02-21,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Atlanta United,Southern Soccer Academy,Southeast,Southeast,13,12,1,1,1,1.0,1.0,2526-southeast-010,2026-02-21,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Charlotte Independence,Queen City Mutiny FC,Southeast,Southeast,13,12,0,-1,-1,,,2526-southeast-011,2026-02-21,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Chattanooga FC,Nashville United Soccer Academy,Southeast,Southeast,13,16,-1,-1,-1,1.0,1.0,2526-southeast-012,2026-02-21,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Wake FC,Hoover-Vestavia Soccer,Southeast,Southeast,15,12,1,1,1,1.0,1.0,2526-southeast-013,2026-02-21,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Carolina Core FC,AFC Lightning,Southeast,Southeast,14,13,1,1,1,1.0,1.0,2526-southeast-014,2026-02-21,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Phoenix Rising FC,RSL Arizona,Southwest,Southwest,14,11,-1,-1,-1,1.0,1.0,2526-southwest-055,2026-02-21,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Total Futbol Academy,Chula Vista FC,Southwest,Southwest,13,16,1,1,1,1.0,1.0,2526-southwest-056,2026-02-21,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Football Club,Ventura County Fusion,Southwest,Southwest,17,13,1,1,1,1.0,1.0,2526-southwest-057,2026-02-21,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,ALBION SC San Diego,Southwest,Southwest,12,14,0,-1,-1,,,2526-southwest-058,2026-02-21,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Santa Barbara Soccer Club,FC Golden State,Southwest,Southwest,10,16,-1,-1,-1,1.0,1.0,2526-southwest-059,2026-02-21,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC Southwest,SoCal Reds FC,Southwest,Southwest,17,14,0,1,1,,,2526-southwest-060,2026-02-21,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,San Diego FC,ALBION SC Las Vegas,Southwest,Southwest,13,13,1,1,1,1.0,1.0,2526-southwest-061,2026-02-21,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,SC Del Sol,Southwest,Southwest,13,12,1,1,1,1.0,1.0,2526-southwest-062,2026-02-21,17,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona Mesa,City SC San Diego,Southwest,Southwest,14,12,-1,-1,-1,1.0,1.0,2526-southwest-063,2026-02-21,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Strikers FC,Los Angeles Surf,Southwest,Southwest,15,12,1,1,1,1.0,1.0,2526-southwest-064,2026-02-21,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City SC,Jacksonville FC,Florida,Florida,10,12,1,1,1,1.0,1.0,2526-florida-030,2026-02-22,7,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Athletum FC Academy,South Florida Football Academy,Florida,Florida,10,13,-1,-1,-1,1.0,1.0,2526-florida-031,2026-02-22,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Austin FC,AC River,Frontier,Frontier,8,8,-1,1,1,0.0,0.0,2526-frontier-007,2026-02-22,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Sporting Athletic Club,Alexandria SA,Mid-Atlantic,Mid-Atlantic,11,14,-1,-1,-1,1.0,1.0,2526-mid-atlantic-006,2026-02-22,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Woodside Soccer Club Crush,San Francisco Seals,Northwest,Northwest,8,9,1,1,1,1.0,1.0,2526-northwest-018,2026-02-22,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Queen City Mutiny FC,Hoover-Vestavia Soccer,Southeast,Southeast,12,12,1,1,1,1.0,1.0,2526-southeast-015,2026-02-22,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Atlanta United,Triangle United Soccer Association,Southeast,Southeast,13,15,1,1,1,1.0,1.0,2526-southeast-016,2026-02-22,16,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Chattanooga FC,Inter Atlanta FC,Southeast,Southeast,13,15,-1,-1,-1,1.0,1.0,2526-southeast-017,2026-02-22,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Southern Soccer Academy,KSA,Southeast,Southeast,12,15,1,1,1,1.0,1.0,2526-southeast-018,2026-02-22,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Wake FC,Carolina Core FC,Southeast,Southeast,15,14,0,-1,-1,,,2526-southeast-019,2026-02-22,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,SoCal Reds FC,Total Futbol Academy,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-065,2026-02-22,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Surf,ALBION SC Los Angeles,Southwest,Southwest,12,15,1,-1,-1,0.0,0.0,2526-southwest-066,2026-02-22,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,FC Golden State,Southwest,Southwest,14,16,1,1,1,1.0,1.0,2526-southwest-067,2026-02-22,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona,City SC San Diego,Southwest,Southwest,11,12,1,1,1,1.0,1.0,2526-southwest-068,2026-02-22,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Santa Barbara Soccer Club,Chula Vista FC,Southwest,Southwest,10,16,-1,-1,-1,1.0,1.0,2526-southwest-069,2026-02-22,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,San Diego FC,SC Del Sol,Southwest,Southwest,13,12,1,1,1,1.0,1.0,2526-southwest-070,2026-02-22,8,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Football Club,ALBION SC Las Vegas,Southwest,Southwest,17,13,1,1,1,1.0,1.0,2526-southwest-071,2026-02-22,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Athletum FC Academy,Inter Miami CF,Florida,Florida,10,10,-1,-1,-1,1.0,1.0,2526-florida-032,2026-02-26,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,West Florida Flames,Jacksonville FC,Florida,Florida,12,12,-1,-1,1,1.0,0.0,2526-florida-033,2026-02-28,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Athletum FC Academy,Orlando City SC,Florida,Florida,10,10,-1,-1,-1,1.0,1.0,2526-florida-034,2026-02-28,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,South Florida Football Academy,Orlando City Youth SC,Florida,Florida,13,12,1,1,1,1.0,1.0,2526-florida-035,2026-02-28,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IMG,Tampa Bay United,Florida,Florida,10,13,0,-1,-1,,,2526-florida-036,2026-02-28,3,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Sol SC Florida,Orlando City Soccer School South,Florida,Florida,14,11,1,-1,-1,0.0,0.0,2526-florida-037,2026-02-28,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Austin FC,Capital City SC,Frontier,Frontier,8,9,1,1,1,1.0,1.0,2526-frontier-008,2026-02-28,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Michigan Futbol Academy,Bavarian United SC,Mid-America,Mid-America,12,8,1,1,1,1.0,1.0,2526-mid-america-001,2026-02-28,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Cincinnati United Soccer Club,Hoosier Premier,Mid-America,Mid-America,13,10,1,1,1,1.0,1.0,2526-mid-america-002,2026-02-28,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,St. Louis Scott Gallagher,SC Wave,Mid-America,Mid-America,8,8,1,1,1,1.0,1.0,2526-mid-america-003,2026-02-28,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Sporting Athletic Club,Beadling SC,Mid-Atlantic,Mid-Atlantic,11,10,1,1,1,1.0,1.0,2526-mid-atlantic-007,2026-02-28,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Philadelphia Union,Springfield SYC,Mid-Atlantic,Mid-Atlantic,12,13,0,1,1,,,2526-mid-atlantic-008,2026-02-28,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Players Development Academy,PA Classics,Mid-Atlantic,Mid-Atlantic,10,11,-1,-1,1,1.0,0.0,2526-mid-atlantic-009,2026-02-28,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Baltimore Armour,Northern Virginia Alliance,Mid-Atlantic,Mid-Atlantic,13,12,-1,1,1,0.0,0.0,2526-mid-atlantic-010,2026-02-28,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,New York Red Bulls,Rochester NY FC,Northeast,Northeast,11,11,1,1,1,1.0,1.0,2526-northeast-001,2026-02-28,12,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Bayside FC,NEFC,Northeast,Northeast,8,10,-1,-1,-1,1.0,1.0,2526-northeast-002,2026-02-28,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York City FC,Oakwood Soccer Club,Northeast,Northeast,11,10,1,1,1,1.0,1.0,2526-northeast-003,2026-02-28,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New England Revolution,Seacoast United,Northeast,Northeast,11,10,0,1,1,,,2526-northeast-004,2026-02-28,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,The Town FC Academy,Silicon Valley Soccer Academy,Northwest,Northwest,10,9,0,-1,-1,,,2526-northwest-020,2026-02-28,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Modesto Ajax United,ALBION SC Merced,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-021,2026-02-28,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Sacramento Republic FC,Napa United,Northwest,Northwest,11,9,1,1,1,1.0,1.0,2526-northwest-022,2026-02-28,10,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Woodside Soccer Club Crush,San Francisco Glens SC,Northwest,Northwest,8,8,-1,-1,-1,1.0,1.0,2526-northwest-023,2026-02-28,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Lamorinda Soccer Club,San Francisco Seals,Northwest,Northwest,10,9,-1,-1,-1,1.0,1.0,2526-northwest-024,2026-02-28,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Sacramento United,Atletico Santa Rosa,Northwest,Northwest,9,12,-1,1,1,0.0,0.0,2526-northwest-025,2026-02-28,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Southern Soccer Academy,Hoover-Vestavia Soccer,Southeast,Southeast,12,12,1,1,1,1.0,1.0,2526-southeast-020,2026-02-28,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Inter Atlanta FC,Lanier Soccer Association,Southeast,Southeast,15,12,1,1,-1,1.0,0.0,2526-southeast-021,2026-02-28,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Nashville United Soccer Academy,Huntsville City FC,Southeast,Southeast,16,14,1,1,1,1.0,1.0,2526-southeast-022,2026-02-28,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Carolina Core FC,Charlotte Independence,Southeast,Southeast,14,13,1,1,1,1.0,1.0,2526-southeast-023,2026-02-28,5,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Atlanta United,AFC Lightning,Southeast,Southeast,13,13,1,1,1,1.0,1.0,2526-southeast-024,2026-02-28,11,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,SC Del Sol,LA Bulls,Southwest,Southwest,12,12,-1,-1,-1,1.0,1.0,2526-southwest-072,2026-02-28,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,Los Angeles Football Club,Southwest,Southwest,14,17,1,1,1,1.0,1.0,2526-southwest-073,2026-02-28,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,FC Golden State,Total Futbol Academy,Southwest,Southwest,16,13,-1,-1,-1,1.0,1.0,2526-southwest-074,2026-02-28,1,7,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Los Angeles,Santa Barbara Soccer Club,Southwest,Southwest,15,10,1,1,1,1.0,1.0,2526-southwest-075,2026-02-28,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC Southwest,City SC San Diego,Southwest,Southwest,17,12,0,-1,-1,,,2526-southwest-076,2026-02-28,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Ventura County Fusion,SoCal Reds FC,Southwest,Southwest,13,14,-1,-1,-1,1.0,1.0,2526-southwest-077,2026-02-28,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,San Diego FC,Los Angeles Surf,Southwest,Southwest,13,12,1,1,1,1.0,1.0,2526-southwest-078,2026-02-28,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC San Diego,LA Galaxy,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-079,2026-02-28,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona Mesa,Chula Vista FC,Southwest,Southwest,14,16,-1,-1,-1,1.0,1.0,2526-southwest-080,2026-02-28,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Strikers FC,Phoenix Rising FC,Southwest,Southwest,15,14,1,1,1,1.0,1.0,2526-southwest-081,2026-02-28,7,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Weston FC,Orlando City Soccer School South,Florida,Florida,12,11,1,1,1,1.0,1.0,2526-florida-038,2026-03-01,6,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,South Florida Football Academy,Chargers Soccer Club,Florida,Florida,13,10,1,1,1,1.0,1.0,2526-florida-039,2026-03-01,7,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Tampa Bay United,Jacksonville FC,Florida,Florida,13,12,-1,1,1,0.0,0.0,2526-florida-040,2026-03-01,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,West Florida Flames,IMG,Florida,Florida,12,10,0,1,-1,,,2526-florida-041,2026-03-01,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Sol SC Florida,Inter Miami CF,Florida,Florida,14,10,-1,-1,-1,1.0,1.0,2526-florida-042,2026-03-01,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Global Football Innovation Academy,AC River,Frontier,Frontier,10,8,-1,-1,-1,1.0,1.0,2526-frontier-011,2026-03-01,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Michigan Jaguars,Bavarian United SC,Mid-America,Mid-America,11,8,1,1,1,1.0,1.0,2526-mid-america-004,2026-03-01,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,St. Louis Scott Gallagher,Chicago FC United,Mid-America,Mid-America,8,8,1,1,1,1.0,1.0,2526-mid-america-005,2026-03-01,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Bethesda SC,Alexandria SA,Mid-Atlantic,Mid-Atlantic,10,14,-1,-1,-1,1.0,1.0,2526-mid-atlantic-011,2026-03-01,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,FC DELCO,Beadling SC,Mid-Atlantic,Mid-Atlantic,11,10,1,1,1,1.0,1.0,2526-mid-atlantic-012,2026-03-01,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,West Virginia Soccer,Sporting Athletic Club,Mid-Atlantic,Mid-Atlantic,10,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-013,2026-03-01,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Chattanooga FC,Wake FC,Southeast,Southeast,13,15,0,-1,-1,,,2526-southeast-025,2026-03-01,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Hoover-Vestavia Soccer,Huntsville City FC,Southeast,Southeast,12,14,0,-1,-1,,,2526-southeast-026,2026-03-01,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Southern Soccer Academy,AFC Lightning,Southeast,Southeast,12,13,1,1,1,1.0,1.0,2526-southeast-027,2026-03-01,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,KSA,Lanier Soccer Association,Southeast,Southeast,15,12,-1,-1,-1,1.0,1.0,2526-southeast-028,2026-03-01,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,RSL Arizona,Chula Vista FC,Southwest,Southwest,11,16,1,-1,-1,0.0,0.0,2526-southwest-082,2026-03-01,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SoCal Reds FC,Phoenix Rising FC,Southwest,Southwest,14,14,0,-1,-1,,,2526-southwest-083,2026-03-01,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,San Diego FC,LA Galaxy,Southwest,Southwest,13,13,-1,-1,-1,1.0,1.0,2526-southwest-084,2026-03-01,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona Mesa,LA Bulls,Southwest,Southwest,14,12,-1,-1,1,1.0,0.0,2526-southwest-085,2026-03-01,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Strikers FC,ALBION SC Las Vegas,Southwest,Southwest,15,13,1,1,1,1.0,1.0,2526-southwest-086,2026-03-01,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City Youth SC,Orlando City SC,Florida,Florida,12,10,-1,-1,-1,1.0,1.0,2526-florida-043,2026-03-04,1,8,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IdeaSport SA,Tampa Bay United,Florida,Florida,11,13,-1,-1,-1,1.0,1.0,2526-florida-044,2026-03-07,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City SC,West Florida Flames,Florida,Florida,10,12,1,1,1,1.0,1.0,2526-florida-045,2026-03-07,7,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City Youth SC,IMG,Florida,Florida,12,10,-1,-1,-1,1.0,1.0,2526-florida-046,2026-03-07,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Jacksonville FC,Sol SC Florida,Florida,Florida,12,14,-1,1,1,0.0,0.0,2526-florida-047,2026-03-07,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Miami Futbol Academy Rush,Athletum FC Academy,Florida,Florida,12,10,1,1,1,1.0,1.0,2526-florida-048,2026-03-07,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Houston Rangers,Austin FC,Frontier,Frontier,8,8,-1,-1,-1,1.0,1.0,2526-frontier-013,2026-03-07,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Midwest United FC,Indy Eleven,Mid-America,Mid-America,10,13,0,-1,-1,,,2526-mid-america-006,2026-03-07,3,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Michigan Jaguars,Michigan Futbol Academy,Mid-America,Mid-America,11,12,1,1,1,1.0,1.0,2526-mid-america-007,2026-03-07,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Chicago FC United,Lou Fusz Athletic,Mid-America,Mid-America,8,8,-1,-1,-1,1.0,1.0,2526-mid-america-008,2026-03-07,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Hoosier Premier,FC Cincinnati,Mid-America,Mid-America,10,12,0,-1,-1,,,2526-mid-america-009,2026-03-07,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Michigan Wolves,Cincinnati United Soccer Club,Mid-America,Mid-America,13,13,-1,1,1,0.0,0.0,2526-mid-america-010,2026-03-07,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Philadelphia Union,Keystone FC,Mid-Atlantic,Mid-Atlantic,12,12,1,1,1,1.0,1.0,2526-mid-atlantic-014,2026-03-07,14,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,The Football Academy,Bethesda SC,Mid-Atlantic,Mid-Atlantic,11,10,1,1,-1,1.0,0.0,2526-mid-atlantic-015,2026-03-07,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Achilles FC,Sporting Athletic Club,Mid-Atlantic,Mid-Atlantic,14,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-016,2026-03-07,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Baltimore Armour,Players Development Academy,Mid-Atlantic,Mid-Atlantic,13,10,1,1,1,1.0,1.0,2526-mid-atlantic-017,2026-03-07,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Beadling SC,West Virginia Soccer,Mid-Atlantic,Mid-Atlantic,10,10,1,1,1,1.0,1.0,2526-mid-atlantic-018,2026-03-07,9,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Cedar Stars Academy Monmouth,Real Futbol Academy,Mid-Atlantic,Mid-Atlantic,11,11,1,-1,-1,0.0,0.0,2526-mid-atlantic-019,2026-03-07,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,TSF Academy,FA Euro New York,Northeast,Northeast,11,10,1,1,1,1.0,1.0,2526-northeast-005,2026-03-07,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,NEFC,New England Revolution,Northeast,Northeast,10,11,1,1,1,1.0,1.0,2526-northeast-006,2026-03-07,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Bayside FC,Seacoast United,Northeast,Northeast,8,10,1,-1,-1,0.0,0.0,2526-northeast-007,2026-03-07,4,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York SC,Blau Weiss Gottschee,Northeast,Northeast,9,13,-1,1,1,0.0,0.0,2526-northeast-008,2026-03-07,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Rochester NY FC,FC Greater Boston Bolts,Northeast,Northeast,11,10,-1,-1,-1,1.0,1.0,2526-northeast-009,2026-03-07,1,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Napa United,Modesto Ajax United,Northwest,Northwest,9,9,-1,-1,-1,1.0,1.0,2526-northwest-026,2026-03-07,1,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,ALBION SC Merced,Sacramento Republic FC,Northwest,Northwest,9,11,-1,-1,-1,1.0,1.0,2526-northwest-027,2026-03-07,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Sacramento United,Woodside Soccer Club Crush,Northwest,Northwest,9,8,1,1,1,1.0,1.0,2526-northwest-029,2026-03-07,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Silicon Valley Soccer Academy,FC Bay Area Surf,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-030,2026-03-07,4,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,San Francisco Seals,Ballistic United,Northwest,Northwest,9,9,-1,-1,-1,1.0,1.0,2526-northwest-031,2026-03-07,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Queen City Mutiny FC,KSA,Southeast,Southeast,12,15,1,1,1,1.0,1.0,2526-southeast-029,2026-03-07,5,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,AFC Lightning,Chattanooga FC,Southeast,Southeast,13,13,-1,1,1,0.0,0.0,2526-southeast-030,2026-03-07,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Triangle United Soccer Association,Carolina Core FC,Southeast,Southeast,15,14,-1,-1,-1,1.0,1.0,2526-southeast-031,2026-03-07,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Lanier Soccer Association,Atlanta United,Southeast,Southeast,12,13,-1,-1,-1,1.0,1.0,2526-southeast-032,2026-03-07,0,10,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Charlotte Independence,Wake FC,Southeast,Southeast,13,15,1,-1,1,0.0,1.0,2526-southeast-033,2026-03-07,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Hoover-Vestavia Soccer,Inter Atlanta FC,Southeast,Southeast,12,15,-1,-1,-1,1.0,1.0,2526-southeast-034,2026-03-07,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Huntsville City FC,Southern Soccer Academy,Southeast,Southeast,14,12,-1,-1,-1,1.0,1.0,2526-southeast-035,2026-03-07,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,City SC San Diego,FC Golden State,Southwest,Southwest,12,16,-1,1,-1,0.0,1.0,2526-southwest-087,2026-03-07,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Las Vegas,RSL Arizona,Southwest,Southwest,13,11,-1,-1,-1,1.0,1.0,2526-southwest-088,2026-03-07,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Santa Barbara Soccer Club,ALBION SC San Diego,Southwest,Southwest,10,14,0,1,1,,,2526-southwest-089,2026-03-07,3,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Surf,SC Del Sol,Southwest,Southwest,12,12,1,1,1,1.0,1.0,2526-southwest-090,2026-03-07,8,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC Southwest,ALBION SC Los Angeles,Southwest,Southwest,17,15,1,-1,-1,0.0,0.0,2526-southwest-091,2026-03-07,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chula Vista FC,Ventura County Fusion,Southwest,Southwest,16,13,1,1,1,1.0,1.0,2526-southwest-092,2026-03-07,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,RSL Arizona Mesa,Southwest,Southwest,13,14,1,1,1,1.0,1.0,2526-southwest-093,2026-03-07,11,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Strikers FC,LA Bulls,Southwest,Southwest,15,12,1,1,1,1.0,1.0,2526-southwest-094,2026-03-07,7,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Sol SC Florida,Chargers Soccer Club,Florida,Florida,14,10,1,1,1,1.0,1.0,2526-florida-049,2026-03-08,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,West Florida Flames,Inter Miami CF,Florida,Florida,12,10,-1,-1,-1,1.0,1.0,2526-florida-050,2026-03-08,4,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IdeaSport SA,IMG,Florida,Florida,11,10,1,1,1,1.0,1.0,2526-florida-051,2026-03-08,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Michigan Jaguars,FC Cincinnati,Mid-America,Mid-America,11,12,0,1,1,,,2526-mid-america-011,2026-03-08,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Midwest United FC,Michigan Futbol Academy,Mid-America,Mid-America,10,12,-1,-1,-1,1.0,1.0,2526-mid-america-012,2026-03-08,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,SC Wave,Bavarian United SC,Mid-America,Mid-America,8,8,1,1,1,1.0,1.0,2526-mid-america-013,2026-03-08,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Alexandria SA,Springfield SYC,Mid-Atlantic,Mid-Atlantic,14,13,-1,1,1,0.0,0.0,2526-mid-atlantic-020,2026-03-08,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Real Futbol Academy,Keystone FC,Mid-Atlantic,Mid-Atlantic,11,12,1,1,1,1.0,1.0,2526-mid-atlantic-021,2026-03-08,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Cedar Stars Academy Bergen,Metropolitan Oval,Northeast,Northeast,9,10,1,1,1,1.0,1.0,2526-northeast-010,2026-03-08,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Intercontinental Football Academy of New England,Oakwood Soccer Club,Northeast,Northeast,11,10,-1,-1,-1,1.0,1.0,2526-northeast-011,2026-03-08,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Charlotte Independence,Atlanta United,Southeast,Southeast,13,13,-1,-1,-1,1.0,1.0,2526-southeast-036,2026-03-08,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,AFC Lightning,Inter Atlanta FC,Southeast,Southeast,13,15,-1,1,1,0.0,0.0,2526-southeast-037,2026-03-08,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Las Vegas Sports Academy,RSL Arizona,Southwest,Southwest,16,11,-1,-1,-1,1.0,1.0,2526-southwest-095,2026-03-08,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,SC Del Sol,Southwest,Southwest,14,12,1,1,1,1.0,1.0,2526-southwest-096,2026-03-08,8,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Los Angeles,SoCal Reds FC,Southwest,Southwest,15,14,1,1,1,1.0,1.0,2526-southwest-097,2026-03-08,8,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Surf,LA Galaxy,Southwest,Southwest,12,13,-1,-1,-1,1.0,1.0,2526-southwest-098,2026-03-08,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Football Club,RSL Arizona Mesa,Southwest,Southwest,17,14,1,1,1,1.0,1.0,2526-southwest-099,2026-03-08,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City Youth SC,Orlando City Soccer School South,Florida,Florida,12,11,-1,-1,-1,1.0,1.0,2526-florida-052,2026-03-11,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Indy Eleven,Hoosier Premier,Mid-America,Mid-America,13,10,1,1,1,1.0,1.0,2526-mid-america-014,2026-03-13,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Weston FC,IdeaSport SA,Florida,Florida,12,11,1,1,1,1.0,1.0,2526-florida-053,2026-03-14,8,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Athletum FC Academy,Orlando City Youth SC,Florida,Florida,10,12,1,1,-1,1.0,0.0,2526-florida-054,2026-03-14,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Jacksonville FC,South Florida Football Academy,Florida,Florida,12,13,0,-1,-1,,,2526-florida-055,2026-03-14,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IMG,Inter Miami CF,Florida,Florida,10,10,0,-1,-1,,,2526-florida-056,2026-03-14,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Chargers Soccer Club,Tampa Bay United,Florida,Florida,10,13,-1,-1,-1,1.0,1.0,2526-florida-057,2026-03-14,0,12,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City Soccer School South,Miami Futbol Academy Rush,Florida,Florida,11,12,-1,1,1,0.0,0.0,2526-florida-058,2026-03-14,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Sol SC Florida,West Florida Flames,Florida,Florida,14,12,1,-1,-1,0.0,0.0,2526-florida-059,2026-03-14,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Capital City SC,Houston Rangers,Frontier,Frontier,9,8,-1,-1,-1,1.0,1.0,2526-frontier-015,2026-03-14,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Sockers FC Chicago,Lou Fusz Athletic,Mid-America,Mid-America,10,8,-1,-1,-1,1.0,1.0,2526-mid-america-015,2026-03-14,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Michigan Jaguars,Cincinnati United Soccer Club,Mid-America,Mid-America,11,13,-1,1,1,0.0,0.0,2526-mid-america-016,2026-03-14,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Bavarian United SC,St. Louis Scott Gallagher,Mid-America,Mid-America,8,8,-1,-1,-1,1.0,1.0,2526-mid-america-017,2026-03-14,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,FC Cincinnati,Vardar Soccer Club,Mid-America,Mid-America,12,14,1,1,1,1.0,1.0,2526-mid-america-018,2026-03-14,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Springfield SYC,Baltimore Armour,Mid-Atlantic,Mid-Atlantic,13,13,-1,-1,-1,1.0,1.0,2526-mid-atlantic-022,2026-03-14,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,West Virginia Soccer,The Football Academy,Mid-Atlantic,Mid-Atlantic,10,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-023,2026-03-14,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Beadling SC,Cedar Stars Academy Monmouth,Mid-Atlantic,Mid-Atlantic,10,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-024,2026-03-14,2,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Real Futbol Academy,Players Development Academy,Mid-Atlantic,Mid-Atlantic,11,10,1,1,1,1.0,1.0,2526-mid-atlantic-025,2026-03-14,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Bethesda SC,Northern Virginia Alliance,Mid-Atlantic,Mid-Atlantic,10,12,1,-1,-1,0.0,0.0,2526-mid-atlantic-026,2026-03-14,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,FC DELCO,Philadelphia Union,Mid-Atlantic,Mid-Atlantic,11,12,-1,-1,-1,1.0,1.0,2526-mid-atlantic-027,2026-03-14,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,PA Classics,Keystone FC,Mid-Atlantic,Mid-Atlantic,11,12,-1,-1,-1,1.0,1.0,2526-mid-atlantic-028,2026-03-14,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Valeo Futbol Club,Bayside FC,Northeast,Northeast,8,8,-1,1,1,0.0,0.0,2526-northeast-012,2026-03-14,0,8,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York City FC,NEFC,Northeast,Northeast,11,10,1,1,1,1.0,1.0,2526-northeast-013,2026-03-14,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Downtown United Soccer Club,Ironbound Soccer Club,Northeast,Northeast,10,9,1,1,1,1.0,1.0,2526-northeast-014,2026-03-14,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Blau Weiss Gottschee,Cedar Stars Academy Bergen,Northeast,Northeast,13,9,-1,-1,-1,1.0,1.0,2526-northeast-015,2026-03-14,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Rochester NY FC,Intercontinental Football Academy of New England,Northeast,Northeast,11,11,0,1,1,,,2526-northeast-016,2026-03-14,4,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Metropolitan Oval,New England Revolution,Northeast,Northeast,10,11,1,-1,-1,0.0,0.0,2526-northeast-017,2026-03-14,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Oakwood Soccer Club,Beachside of Connecticut,Northeast,Northeast,10,11,-1,-1,-1,1.0,1.0,2526-northeast-018,2026-03-14,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Sacramento Republic FC,San Francisco Glens SC,Northwest,Northwest,11,8,0,1,1,,,2526-northwest-033,2026-03-14,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Atletico Santa Rosa,The Town FC Academy,Northwest,Northwest,12,10,-1,-1,-1,1.0,1.0,2526-northwest-034,2026-03-14,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Lamorinda Soccer Club,Napa United,Northwest,Northwest,10,9,1,-1,-1,0.0,0.0,2526-northwest-035,2026-03-14,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,FC Bay Area Surf,Sacramento United,Northwest,Northwest,9,9,0,1,1,,,2526-northwest-036,2026-03-14,3,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Queen City Mutiny FC,Inter Atlanta FC,Southeast,Southeast,12,15,1,1,1,1.0,1.0,2526-southeast-038,2026-03-14,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Atlanta United,Charlotte Independence,Southeast,Southeast,13,13,1,1,1,1.0,1.0,2526-southeast-039,2026-03-14,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Carolina Core FC,Hoover-Vestavia Soccer,Southeast,Southeast,14,12,1,1,1,1.0,1.0,2526-southeast-040,2026-03-14,14,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Chattanooga FC,Lanier Soccer Association,Southeast,Southeast,13,12,-1,-1,-1,1.0,1.0,2526-southeast-041,2026-03-14,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Southern Soccer Academy,Nashville United Soccer Academy,Southeast,Southeast,12,16,1,1,1,1.0,1.0,2526-southeast-042,2026-03-14,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,KSA,Huntsville City FC,Southeast,Southeast,15,14,-1,-1,-1,1.0,1.0,2526-southeast-043,2026-03-14,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Phoenix Rising FC,Los Angeles Soccer Club,Southwest,Southwest,14,14,-1,-1,-1,1.0,1.0,2526-southwest-100,2026-03-14,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Los Angeles,Ventura County Fusion,Southwest,Southwest,15,13,1,1,1,1.0,1.0,2526-southwest-101,2026-03-14,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,Los Angeles Surf,Southwest,Southwest,12,12,0,-1,-1,,,2526-southwest-102,2026-03-14,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,FC Golden State,Strikers FC,Southwest,Southwest,16,15,-1,-1,-1,1.0,1.0,2526-southwest-103,2026-03-14,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,San Diego FC,City SC San Diego,Southwest,Southwest,13,12,-1,1,1,0.0,0.0,2526-southwest-104,2026-03-14,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona,SC Del Sol,Southwest,Southwest,11,12,1,1,1,1.0,1.0,2526-southwest-105,2026-03-14,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chula Vista FC,LA Galaxy,Southwest,Southwest,16,13,-1,-1,-1,1.0,1.0,2526-southwest-106,2026-03-14,0,7,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Total Futbol Academy,Los Angeles Football Club,Southwest,Southwest,13,17,1,1,1,1.0,1.0,2526-southwest-107,2026-03-14,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona Mesa,ALBION SC San Diego,Southwest,Southwest,14,14,-1,-1,1,1.0,0.0,2526-southwest-108,2026-03-14,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Athletum FC Academy,IdeaSport SA,Florida,Florida,10,11,0,-1,-1,,,2526-florida-060,2026-03-15,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City SC,Inter Miami CF,Florida,Florida,10,10,1,-1,-1,0.0,0.0,2526-florida-061,2026-03-15,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Tampa Bay United,Orlando City Soccer School South,Florida,Florida,13,11,1,1,1,1.0,1.0,2526-florida-062,2026-03-15,5,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Sockers FC Chicago,Midwest United FC,Mid-America,Mid-America,10,10,1,-1,-1,0.0,0.0,2526-mid-america-019,2026-03-15,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Chicago FC United,Michigan Jaguars,Mid-America,Mid-America,8,11,-1,-1,-1,1.0,1.0,2526-mid-america-020,2026-03-15,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Keystone FC,FC DELCO,Mid-Atlantic,Mid-Atlantic,12,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-029,2026-03-15,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Real Futbol Academy,The Football Academy,Mid-Atlantic,Mid-Atlantic,11,11,1,1,1,1.0,1.0,2526-mid-atlantic-030,2026-03-15,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Alexandria SA,Sporting Athletic Club,Mid-Atlantic,Mid-Atlantic,14,11,1,1,1,1.0,1.0,2526-mid-atlantic-031,2026-03-15,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Bethesda SC,PA Classics,Mid-Atlantic,Mid-Atlantic,10,11,0,1,1,,,2526-mid-atlantic-032,2026-03-15,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Achilles FC,Baltimore Armour,Mid-Atlantic,Mid-Atlantic,14,13,-1,-1,-1,1.0,1.0,2526-mid-atlantic-033,2026-03-15,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,FA Euro New York,New York SC,Northeast,Northeast,10,9,-1,-1,-1,1.0,1.0,2526-northeast-019,2026-03-15,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Long Island Soccer Club,Ironbound Soccer Club,Northeast,Northeast,10,9,1,1,1,1.0,1.0,2526-northeast-020,2026-03-15,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Beachside of Connecticut,TSF Academy,Northeast,Northeast,11,11,1,1,1,1.0,1.0,2526-northeast-021,2026-03-15,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Atlanta United,Lanier Soccer Association,Southeast,Southeast,13,12,1,1,1,1.0,1.0,2526-southeast-044,2026-03-15,10,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Inter Atlanta FC,Huntsville City FC,Southeast,Southeast,15,14,1,1,1,1.0,1.0,2526-southeast-045,2026-03-15,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Triangle United Soccer Association,Hoover-Vestavia Soccer,Southeast,Southeast,15,12,1,1,1,1.0,1.0,2526-southeast-046,2026-03-15,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,AFC Lightning,Charlotte Independence,Southeast,Southeast,13,13,-1,1,1,0.0,0.0,2526-southeast-047,2026-03-15,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Carolina Core FC,Southern Soccer Academy,Southeast,Southeast,14,12,1,1,1,1.0,1.0,2526-southeast-048,2026-03-15,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Wake FC,Queen City Mutiny FC,Southeast,Southeast,15,12,1,-1,-1,0.0,0.0,2526-southeast-049,2026-03-15,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,SC Del Sol,ALBION SC San Diego,Southwest,Southwest,12,14,-1,-1,-1,1.0,1.0,2526-southwest-109,2026-03-15,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chula Vista FC,Los Angeles Surf,Southwest,Southwest,16,12,-1,1,1,0.0,0.0,2526-southwest-110,2026-03-15,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Los Angeles,LA Galaxy,Southwest,Southwest,15,13,-1,-1,-1,1.0,1.0,2526-southwest-111,2026-03-15,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona,Los Angeles Soccer Club,Southwest,Southwest,11,14,-1,-1,-1,1.0,1.0,2526-southwest-112,2026-03-15,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Total Futbol Academy,Strikers FC,Southwest,Southwest,13,15,-1,1,1,0.0,0.0,2526-southwest-113,2026-03-15,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Southern Soccer Academy,Atlanta United,Southeast,Southeast,12,13,-1,-1,-1,1.0,1.0,2526-southeast-050,2026-03-19,0,10,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,South Florida Football Academy,IdeaSport SA,Florida,Florida,13,11,1,1,1,1.0,1.0,2526-florida-063,2026-03-21,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City Youth SC,Weston FC,Florida,Florida,12,12,-1,-1,-1,1.0,1.0,2526-florida-064,2026-03-21,3,8,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Dallas Hornets,FC Dallas,Frontier,Frontier,10,8,-1,-1,-1,1.0,1.0,2526-frontier-019,2026-03-21,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Global Football Innovation Academy,Capital City SC,Frontier,Frontier,10,9,0,1,1,,,2526-frontier-020,2026-03-21,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Vardar Soccer Club,Indy Eleven,Mid-America,Mid-America,14,13,-1,-1,-1,1.0,1.0,2526-mid-america-021,2026-03-21,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,SC Wave,Chicago FC United,Mid-America,Mid-America,8,8,1,-1,-1,0.0,0.0,2526-mid-america-022,2026-03-21,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,St. Louis Scott Gallagher,Sockers FC Chicago,Mid-America,Mid-America,8,10,1,1,1,1.0,1.0,2526-mid-america-023,2026-03-21,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Lou Fusz Athletic,Michigan Wolves,Mid-America,Mid-America,8,13,1,1,1,1.0,1.0,2526-mid-america-024,2026-03-21,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Bavarian United SC,Midwest United FC,Mid-America,Mid-America,8,10,1,-1,-1,0.0,0.0,2526-mid-america-025,2026-03-21,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Hoosier Premier,Michigan Jaguars,Mid-America,Mid-America,10,11,-1,-1,-1,1.0,1.0,2526-mid-america-026,2026-03-21,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Michigan Futbol Academy,FC Cincinnati,Mid-America,Mid-America,12,12,-1,1,-1,0.0,1.0,2526-mid-america-027,2026-03-21,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,West Virginia Soccer,Cedar Stars Academy Monmouth,Mid-Atlantic,Mid-Atlantic,10,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-034,2026-03-21,0,15,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Keystone FC,The Football Academy,Mid-Atlantic,Mid-Atlantic,12,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-035,2026-03-21,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Players Development Academy,Achilles FC,Mid-Atlantic,Mid-Atlantic,10,14,1,1,1,1.0,1.0,2526-mid-atlantic-036,2026-03-21,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Real Futbol Academy,Beadling SC,Mid-Atlantic,Mid-Atlantic,11,10,1,1,1,1.0,1.0,2526-mid-atlantic-037,2026-03-21,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Northern Virginia Alliance,Sporting Athletic Club,Mid-Atlantic,Mid-Atlantic,12,11,1,1,1,1.0,1.0,2526-mid-atlantic-038,2026-03-21,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Philadelphia Union,Bethesda SC,Mid-Atlantic,Mid-Atlantic,12,10,1,1,1,1.0,1.0,2526-mid-atlantic-039,2026-03-21,8,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,New York Red Bulls,Oakwood Soccer Club,Northeast,Northeast,11,10,1,1,1,1.0,1.0,2526-northeast-022,2026-03-21,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Valeo Futbol Club,Cedar Stars Academy Bergen,Northeast,Northeast,8,9,-1,-1,-1,1.0,1.0,2526-northeast-023,2026-03-21,3,8,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Downtown United Soccer Club,FC Greater Boston Bolts,Northeast,Northeast,10,10,-1,1,1,0.0,0.0,2526-northeast-024,2026-03-21,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Rochester NY FC,TSF Academy,Northeast,Northeast,11,11,-1,-1,-1,1.0,1.0,2526-northeast-025,2026-03-21,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FA Euro New York,New York City FC,Northeast,Northeast,10,11,-1,-1,-1,1.0,1.0,2526-northeast-026,2026-03-21,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Intercontinental Football Academy of New England,Long Island Soccer Club,Northeast,Northeast,11,10,-1,-1,-1,1.0,1.0,2526-northeast-027,2026-03-21,4,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Westchester,Bayside FC,Northeast,Northeast,11,8,1,1,1,1.0,1.0,2526-northeast-028,2026-03-21,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New England Revolution,New York SC,Northeast,Northeast,11,9,-1,-1,-1,1.0,1.0,2526-northeast-029,2026-03-21,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Napa United,The Town FC Academy,Northwest,Northwest,9,10,-1,-1,-1,1.0,1.0,2526-northwest-038,2026-03-21,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Woodside Soccer Club Crush,ALBION SC Merced,Northwest,Northwest,8,9,-1,-1,-1,1.0,1.0,2526-northwest-039,2026-03-21,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,FC Bay Area Surf,Lamorinda Soccer Club,Northwest,Northwest,9,10,1,1,1,1.0,1.0,2526-northwest-040,2026-03-21,8,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Modesto Ajax United,Silicon Valley Soccer Academy,Northwest,Northwest,9,9,-1,-1,-1,1.0,1.0,2526-northwest-041,2026-03-21,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,San Francisco Seals,San Francisco Glens SC,Northwest,Northwest,9,8,-1,-1,-1,1.0,1.0,2526-northwest-042,2026-03-21,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Wake FC,AFC Lightning,Southeast,Southeast,15,13,1,1,-1,1.0,0.0,2526-southeast-051,2026-03-21,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Charlotte Independence,Southern Soccer Academy,Southeast,Southeast,13,12,1,-1,-1,0.0,0.0,2526-southeast-052,2026-03-21,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Nashville United Soccer Academy,Triangle United Soccer Association,Southeast,Southeast,16,15,1,1,1,1.0,1.0,2526-southeast-053,2026-03-21,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Carolina Core FC,Lanier Soccer Association,Southeast,Southeast,14,12,1,1,1,1.0,1.0,2526-southeast-054,2026-03-21,9,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Huntsville City FC,Chattanooga FC,Southeast,Southeast,14,13,-1,-1,-1,1.0,1.0,2526-southeast-055,2026-03-21,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Inter Atlanta FC,KSA,Southeast,Southeast,15,15,1,1,1,1.0,1.0,2526-southeast-056,2026-03-21,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,LA Bulls,SoCal Reds FC,Southwest,Southwest,12,14,-1,1,1,0.0,0.0,2526-southwest-114,2026-03-21,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC San Diego,RSL Arizona Mesa,Southwest,Southwest,12,14,1,1,1,1.0,1.0,2526-southwest-115,2026-03-21,10,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,ALBION SC Los Angeles,Southwest,Southwest,14,15,1,1,1,1.0,1.0,2526-southwest-116,2026-03-21,5,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Ventura County Fusion,FC Golden State,Southwest,Southwest,13,16,-1,-1,-1,1.0,1.0,2526-southwest-117,2026-03-21,1,10,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,San Diego FC,RSL Arizona,Southwest,Southwest,13,11,0,-1,-1,,,2526-southwest-118,2026-03-21,3,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Surf,Los Angeles Football Club,Southwest,Southwest,12,17,-1,-1,-1,1.0,1.0,2526-southwest-119,2026-03-21,0,11,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC San Diego,Total Futbol Academy,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-120,2026-03-21,1,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SC Del Sol,Santa Barbara Soccer Club,Southwest,Southwest,12,10,-1,-1,-1,1.0,1.0,2526-southwest-121,2026-03-21,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chula Vista FC,City SC Southwest,Southwest,Southwest,16,17,1,1,1,1.0,1.0,2526-southwest-122,2026-03-21,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,South Florida Football Academy,Orlando City SC,Florida,Florida,13,10,-1,-1,-1,1.0,1.0,2526-florida-065,2026-03-22,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City Soccer School South,Chargers Soccer Club,Florida,Florida,11,10,1,1,1,1.0,1.0,2526-florida-066,2026-03-22,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Colorado Rapids,AC River,Frontier,Frontier,10,8,0,-1,1,,,2526-frontier-023,2026-03-22,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Michigan Futbol Academy,Indy Eleven,Mid-America,Mid-America,12,13,-1,-1,-1,1.0,1.0,2526-mid-america-028,2026-03-22,0,7,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,SC Wave,Midwest United FC,Mid-America,Mid-America,8,10,1,1,1,1.0,1.0,2526-mid-america-029,2026-03-22,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Hoosier Premier,Cincinnati United Soccer Club,Mid-America,Mid-America,10,13,-1,-1,-1,1.0,1.0,2526-mid-america-030,2026-03-22,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,St. Louis Scott Gallagher,Michigan Wolves,Mid-America,Mid-America,8,13,1,1,1,1.0,1.0,2526-mid-america-031,2026-03-22,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Cedar Stars Academy Monmouth,Achilles FC,Mid-Atlantic,Mid-Atlantic,11,14,1,1,1,1.0,1.0,2526-mid-atlantic-040,2026-03-22,10,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Baltimore Armour,FC DELCO,Mid-Atlantic,Mid-Atlantic,13,11,1,1,1,1.0,1.0,2526-mid-atlantic-041,2026-03-22,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,The Football Academy,Beadling SC,Mid-Atlantic,Mid-Atlantic,11,10,1,1,1,1.0,1.0,2526-mid-atlantic-042,2026-03-22,7,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Real Futbol Academy,Bethesda SC,Mid-Atlantic,Mid-Atlantic,11,10,1,1,1,1.0,1.0,2526-mid-atlantic-043,2026-03-22,9,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Ironbound Soccer Club,Beachside of Connecticut,Northeast,Northeast,9,11,-1,-1,-1,1.0,1.0,2526-northeast-030,2026-03-22,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Metropolitan Oval,Bayside FC,Northeast,Northeast,10,8,0,1,1,,,2526-northeast-031,2026-03-22,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,NEFC,Cedar Stars Academy Bergen,Northeast,Northeast,10,9,1,-1,1,0.0,1.0,2526-northeast-032,2026-03-22,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Seacoast United,Long Island Soccer Club,Northeast,Northeast,10,10,-1,-1,-1,1.0,1.0,2526-northeast-033,2026-03-22,1,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Lamorinda Soccer Club,San Francisco Glens SC,Northwest,Northwest,10,8,-1,-1,-1,1.0,1.0,2526-northwest-043,2026-03-22,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Wake FC,Lanier Soccer Association,Southeast,Southeast,15,12,1,1,1,1.0,1.0,2526-southeast-057,2026-03-22,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Chattanooga FC,Triangle United Soccer Association,Southeast,Southeast,13,15,1,1,1,1.0,1.0,2526-southeast-058,2026-03-22,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Las Vegas Sports Academy,Strikers FC,Southwest,Southwest,16,15,-1,-1,-1,1.0,1.0,2526-southwest-123,2026-03-22,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chula Vista FC,San Diego FC,Southwest,Southwest,16,13,-1,1,1,0.0,0.0,2526-southwest-124,2026-03-22,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC San Diego,Total Futbol Academy,Southwest,Southwest,12,13,-1,-1,-1,1.0,1.0,2526-southwest-125,2026-03-22,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Los Angeles,Los Angeles Football Club,Southwest,Southwest,15,17,-1,1,1,0.0,0.0,2526-southwest-126,2026-03-22,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,RSL Arizona,Southwest,Southwest,13,11,1,1,1,1.0,1.0,2526-southwest-127,2026-03-22,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC Southwest,RSL Arizona Mesa,Southwest,Southwest,17,14,1,1,-1,1.0,0.0,2526-southwest-128,2026-03-22,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Phoenix Rising FC,Santa Barbara Soccer Club,Southwest,Southwest,14,10,1,1,1,1.0,1.0,2526-southwest-129,2026-03-22,6,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,San Diego FC,Southwest,Southwest,14,13,1,1,1,1.0,1.0,2526-southwest-130,2026-03-25,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Inter Miami CF,Sol SC Florida,Florida,Florida,10,14,1,1,1,1.0,1.0,2526-florida-067,2026-03-28,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Miami Futbol Academy Rush,Jacksonville FC,Florida,Florida,12,12,1,-1,-1,0.0,0.0,2526-florida-068,2026-03-28,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City Youth SC,Tampa Bay United,Florida,Florida,12,13,-1,-1,-1,1.0,1.0,2526-florida-069,2026-03-28,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IMG,South Florida Football Academy,Florida,Florida,10,13,-1,-1,-1,1.0,1.0,2526-florida-070,2026-03-28,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,West Florida Flames,Weston FC,Florida,Florida,12,12,-1,-1,-1,1.0,1.0,2526-florida-071,2026-03-28,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IdeaSport SA,Chargers Soccer Club,Florida,Florida,11,10,1,1,1,1.0,1.0,2526-florida-072,2026-03-28,7,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Houston Rangers,Dallas Hornets,Frontier,Frontier,8,10,1,1,1,1.0,1.0,2526-frontier-024,2026-03-28,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Midwest United FC,FC Cincinnati,Mid-America,Mid-America,10,12,-1,-1,-1,1.0,1.0,2526-mid-america-032,2026-03-28,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Michigan Wolves,SC Wave,Mid-America,Mid-America,13,8,1,1,1,1.0,1.0,2526-mid-america-033,2026-03-28,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Lou Fusz Athletic,Bavarian United SC,Mid-America,Mid-America,8,8,0,1,1,,,2526-mid-america-034,2026-03-28,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Players Development Academy,Philadelphia Union,Mid-Atlantic,Mid-Atlantic,10,12,-1,-1,-1,1.0,1.0,2526-mid-atlantic-044,2026-03-28,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,The Football Academy,Real Futbol Academy,Mid-Atlantic,Mid-Atlantic,11,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-045,2026-03-28,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Beadling SC,Keystone FC,Mid-Atlantic,Mid-Atlantic,10,12,1,-1,-1,0.0,0.0,2526-mid-atlantic-046,2026-03-28,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Sporting Athletic Club,PA Classics,Mid-Atlantic,Mid-Atlantic,11,11,-1,1,1,0.0,0.0,2526-mid-atlantic-047,2026-03-28,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Northern Virginia Alliance,West Virginia Soccer,Mid-Atlantic,Mid-Atlantic,12,10,1,1,1,1.0,1.0,2526-mid-atlantic-048,2026-03-28,15,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,FC DELCO,Springfield SYC,Mid-Atlantic,Mid-Atlantic,11,13,1,1,1,1.0,1.0,2526-mid-atlantic-049,2026-03-28,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Blau Weiss Gottschee,Seacoast United,Northeast,Northeast,13,10,1,-1,-1,0.0,0.0,2526-northeast-034,2026-03-28,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Beachside of Connecticut,Long Island Soccer Club,Northeast,Northeast,11,10,1,1,1,1.0,1.0,2526-northeast-035,2026-03-28,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Westchester,NEFC,Northeast,Northeast,11,10,0,-1,-1,,,2526-northeast-036,2026-03-28,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Greater Boston Bolts,FA Euro New York,Northeast,Northeast,10,10,1,1,1,1.0,1.0,2526-northeast-037,2026-03-28,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York Red Bulls,Metropolitan Oval,Northeast,Northeast,11,10,0,1,1,,,2526-northeast-038,2026-03-28,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Ballistic United,San Francisco Seals,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-044,2026-03-28,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,San Francisco Glens SC,FC Bay Area Surf,Northwest,Northwest,8,9,-1,-1,-1,1.0,1.0,2526-northwest-045,2026-03-28,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Modesto Ajax United,Sacramento United,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-046,2026-03-28,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Atletico Santa Rosa,Napa United,Northwest,Northwest,12,9,-1,-1,1,1.0,0.0,2526-northwest-047,2026-03-28,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Silicon Valley Soccer Academy,ALBION SC Merced,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-049,2026-03-28,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,The Town FC Academy,Sacramento Republic FC,Northwest,Northwest,10,11,-1,-1,-1,1.0,1.0,2526-northwest-050,2026-03-28,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Queen City Mutiny FC,Nashville United Soccer Academy,Southeast,Southeast,12,16,-1,1,1,0.0,0.0,2526-southeast-059,2026-03-28,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,KSA,Chattanooga FC,Southeast,Southeast,15,13,-1,-1,-1,1.0,1.0,2526-southeast-060,2026-03-28,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Lanier Soccer Association,Inter Atlanta FC,Southeast,Southeast,12,15,-1,-1,1,1.0,0.0,2526-southeast-061,2026-03-28,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Carolina Core FC,Wake FC,Southeast,Southeast,14,15,1,1,1,1.0,1.0,2526-southeast-062,2026-03-28,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Triangle United Soccer Association,Charlotte Independence,Southeast,Southeast,15,13,-1,-1,-1,1.0,1.0,2526-southeast-063,2026-03-28,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Southern Soccer Academy,Huntsville City FC,Southeast,Southeast,12,14,1,1,1,1.0,1.0,2526-southeast-064,2026-03-28,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Las Vegas Sports Academy,SC Del Sol,Southwest,Southwest,16,12,1,1,1,1.0,1.0,2526-southwest-131,2026-03-28,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Santa Barbara Soccer Club,ALBION SC Los Angeles,Southwest,Southwest,10,15,0,-1,-1,,,2526-southwest-132,2026-03-28,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC Southwest,RSL Arizona,Southwest,Southwest,17,11,0,-1,-1,,,2526-southwest-133,2026-03-28,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC San Diego,Los Angeles Surf,Southwest,Southwest,14,12,-1,-1,-1,1.0,1.0,2526-southwest-134,2026-03-28,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,City SC San Diego,Southwest,Southwest,13,12,1,1,1,1.0,1.0,2526-southwest-135,2026-03-28,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Football Club,FC Golden State,Southwest,Southwest,17,16,1,1,1,1.0,1.0,2526-southwest-136,2026-03-28,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Las Vegas,LA Bulls,Southwest,Southwest,13,12,1,1,1,1.0,1.0,2526-southwest-137,2026-03-28,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona Mesa,Phoenix Rising FC,Southwest,Southwest,14,14,-1,-1,-1,1.0,1.0,2526-southwest-138,2026-03-28,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,IMG,Weston FC,Florida,Florida,10,12,-1,-1,-1,1.0,1.0,2526-florida-073,2026-03-29,0,8,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Miami Futbol Academy Rush,Sol SC Florida,Florida,Florida,12,14,1,-1,1,0.0,1.0,2526-florida-074,2026-03-29,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Inter Miami CF,Jacksonville FC,Florida,Florida,10,12,1,1,1,1.0,1.0,2526-florida-075,2026-03-29,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Michigan Futbol Academy,SC Wave,Mid-America,Mid-America,12,8,0,1,1,,,2526-mid-america-035,2026-03-29,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,St. Louis Scott Gallagher,Bavarian United SC,Mid-America,Mid-America,8,8,1,1,1,1.0,1.0,2526-mid-america-036,2026-03-29,8,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,FC DELCO,Players Development Academy,Mid-Atlantic,Mid-Atlantic,11,10,1,1,1,1.0,1.0,2526-mid-atlantic-050,2026-03-29,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Bethesda SC,Cedar Stars Academy Monmouth,Mid-Atlantic,Mid-Atlantic,10,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-051,2026-03-29,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Ironbound Soccer Club,NEFC,Northeast,Northeast,9,10,1,-1,-1,0.0,0.0,2526-northeast-039,2026-03-29,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Westchester,Seacoast United,Northeast,Northeast,11,10,1,1,1,1.0,1.0,2526-northeast-040,2026-03-29,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,TSF Academy,Valeo Futbol Club,Northeast,Northeast,11,8,1,1,1,1.0,1.0,2526-northeast-041,2026-03-29,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Bayside FC,FA Euro New York,Northeast,Northeast,8,10,-1,-1,-1,1.0,1.0,2526-northeast-042,2026-03-29,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Cedar Stars Academy Bergen,Rochester NY FC,Northeast,Northeast,9,11,1,1,1,1.0,1.0,2526-northeast-043,2026-03-29,9,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Inter Atlanta FC,Chattanooga FC,Southeast,Southeast,15,13,1,1,1,1.0,1.0,2526-southeast-065,2026-03-29,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Triangle United Soccer Association,Atlanta United,Southeast,Southeast,15,13,-1,-1,-1,1.0,1.0,2526-southeast-066,2026-03-29,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,ALBION SC San Diego,RSL Arizona,Southwest,Southwest,14,11,-1,-1,-1,1.0,1.0,2526-southwest-139,2026-03-29,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Las Vegas Sports Academy,LA Bulls,Southwest,Southwest,16,12,1,1,1,1.0,1.0,2526-southwest-140,2026-03-29,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Ventura County Fusion,City SC Southwest,Southwest,Southwest,13,17,-1,-1,-1,1.0,1.0,2526-southwest-141,2026-03-29,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Las Vegas,SC Del Sol,Southwest,Southwest,13,12,0,1,1,,,2526-southwest-142,2026-03-29,3,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,IdeaSport SA,Orlando City Youth SC,Florida,Florida,11,12,0,1,1,,,2526-florida-076,2026-04-01,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,RSL Arizona,RSL Arizona Mesa,Southwest,Southwest,11,14,1,1,1,1.0,1.0,2526-southwest-143,2026-04-01,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Miami Futbol Academy Rush,IMG,Florida,Florida,12,10,1,-1,-1,0.0,0.0,2526-florida-077,2026-04-04,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Jacksonville FC,West Florida Flames,Florida,Florida,12,12,1,1,-1,1.0,0.0,2526-florida-078,2026-04-04,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Sol SC Florida,IdeaSport SA,Florida,Florida,14,11,1,-1,-1,0.0,0.0,2526-florida-079,2026-04-04,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Sockers FC Chicago,SC Wave,Mid-America,Mid-America,10,8,0,-1,-1,,,2526-mid-america-037,2026-04-04,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Vardar Soccer Club,Hoosier Premier,Mid-America,Mid-America,14,10,0,-1,-1,,,2526-mid-america-038,2026-04-04,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Players Development Academy,The Football Academy,Mid-Atlantic,Mid-Atlantic,10,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-052,2026-04-04,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,New York City FC,Valeo Futbol Club,Northeast,Northeast,11,8,1,1,1,1.0,1.0,2526-northeast-044,2026-04-04,12,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Downtown United Soccer Club,Beachside of Connecticut,Northeast,Northeast,10,11,0,-1,-1,,,2526-northeast-045,2026-04-04,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Blau Weiss Gottschee,New England Revolution,Northeast,Northeast,13,11,-1,-1,-1,1.0,1.0,2526-northeast-046,2026-04-04,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York Red Bulls,Ironbound Soccer Club,Northeast,Northeast,11,9,1,1,1,1.0,1.0,2526-northeast-047,2026-04-04,7,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Modesto Ajax United,Woodside Soccer Club Crush,Northwest,Northwest,9,8,0,1,1,,,2526-northwest-051,2026-04-04,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,San Francisco Glens SC,Ballistic United,Northwest,Northwest,8,9,-1,-1,1,1.0,0.0,2526-northwest-053,2026-04-04,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Sacramento Republic FC,Atletico Santa Rosa,Northwest,Northwest,11,12,1,1,1,1.0,1.0,2526-northwest-054,2026-04-04,8,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,ALBION SC Merced,Lamorinda Soccer Club,Northwest,Northwest,9,10,-1,1,1,0.0,0.0,2526-northwest-055,2026-04-04,3,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,San Francisco Seals,The Town FC Academy,Northwest,Northwest,9,10,-1,-1,-1,1.0,1.0,2526-northwest-056,2026-04-04,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Inter Atlanta FC,Nashville United Soccer Academy,Southeast,Southeast,15,16,0,-1,-1,,,2526-southeast-067,2026-04-04,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Queen City Mutiny FC,Carolina Core FC,Southeast,Southeast,12,14,-1,-1,1,1.0,0.0,2526-southeast-068,2026-04-04,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Huntsville City FC,Hoover-Vestavia Soccer,Southeast,Southeast,14,12,1,1,1,1.0,1.0,2526-southeast-069,2026-04-04,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Los Angeles Soccer Club,City SC Southwest,Southwest,Southwest,14,17,1,1,1,1.0,1.0,2526-southwest-144,2026-04-04,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,FC Golden State,Chula Vista FC,Southwest,Southwest,16,16,1,-1,-1,0.0,0.0,2526-southwest-145,2026-04-04,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Ventura County Fusion,Total Futbol Academy,Southwest,Southwest,13,13,-1,-1,-1,1.0,1.0,2526-southwest-146,2026-04-05,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City SC,Orlando City Youth SC,Florida,Florida,10,12,1,1,1,1.0,1.0,2526-florida-080,2026-04-08,9,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Athletum FC Academy,Jacksonville FC,Florida,Florida,10,12,-1,-1,-1,1.0,1.0,2526-florida-081,2026-04-11,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IMG,IdeaSport SA,Florida,Florida,10,11,0,-1,-1,,,2526-florida-082,2026-04-11,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Miami Futbol Academy Rush,South Florida Football Academy,Florida,Florida,12,13,-1,-1,-1,1.0,1.0,2526-florida-083,2026-04-11,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Weston FC,Orlando City SC,Florida,Florida,12,10,1,-1,-1,0.0,0.0,2526-florida-084,2026-04-11,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,West Florida Flames,Tampa Bay United,Florida,Florida,12,13,0,-1,-1,,,2526-florida-085,2026-04-11,4,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City Soccer School South,Sol SC Florida,Florida,Florida,11,14,1,1,1,1.0,1.0,2526-florida-086,2026-04-11,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Chicago FC United,Hoosier Premier,Mid-America,Mid-America,8,10,1,1,1,1.0,1.0,2526-mid-america-039,2026-04-11,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Michigan Jaguars,Lou Fusz Athletic,Mid-America,Mid-America,11,8,1,1,1,1.0,1.0,2526-mid-america-040,2026-04-11,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Sockers FC Chicago,Michigan Futbol Academy,Mid-America,Mid-America,10,12,1,-1,-1,0.0,0.0,2526-mid-america-041,2026-04-11,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Indy Eleven,Cincinnati United Soccer Club,Mid-America,Mid-America,13,13,1,1,1,1.0,1.0,2526-mid-america-042,2026-04-11,7,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Northern Virginia Alliance,Achilles FC,Mid-Atlantic,Mid-Atlantic,12,14,1,1,1,1.0,1.0,2526-mid-atlantic-053,2026-04-11,8,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Keystone FC,Springfield SYC,Mid-Atlantic,Mid-Atlantic,12,13,-1,-1,-1,1.0,1.0,2526-mid-atlantic-054,2026-04-11,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,West Virginia Soccer,Beadling SC,Mid-Atlantic,Mid-Atlantic,10,10,-1,-1,-1,1.0,1.0,2526-mid-atlantic-055,2026-04-11,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,PA Classics,Players Development Academy,Mid-Atlantic,Mid-Atlantic,11,10,1,1,-1,1.0,0.0,2526-mid-atlantic-056,2026-04-11,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Sporting Athletic Club,Bethesda SC,Mid-Atlantic,Mid-Atlantic,11,10,-1,-1,-1,1.0,1.0,2526-mid-atlantic-057,2026-04-11,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Cedar Stars Academy Monmouth,FC DELCO,Mid-Atlantic,Mid-Atlantic,11,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-058,2026-04-11,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Real Futbol Academy,Philadelphia Union,Mid-Atlantic,Mid-Atlantic,11,12,-1,-1,-1,1.0,1.0,2526-mid-atlantic-059,2026-04-11,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Baltimore Armour,Alexandria SA,Mid-Atlantic,Mid-Atlantic,13,14,0,1,1,,,2526-mid-atlantic-060,2026-04-11,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Oakwood Soccer Club,TSF Academy,Northeast,Northeast,10,11,1,-1,-1,0.0,0.0,2526-northeast-048,2026-04-11,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Greater Boston Bolts,Ironbound Soccer Club,Northeast,Northeast,10,9,1,1,1,1.0,1.0,2526-northeast-049,2026-04-11,5,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York SC,Valeo Futbol Club,Northeast,Northeast,9,8,1,1,1,1.0,1.0,2526-northeast-050,2026-04-11,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Long Island Soccer Club,NEFC,Northeast,Northeast,10,10,-1,-1,-1,1.0,1.0,2526-northeast-051,2026-04-11,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Metropolitan Oval,Intercontinental Football Academy of New England,Northeast,Northeast,10,11,0,-1,-1,,,2526-northeast-052,2026-04-11,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Rochester NY FC,FC Westchester,Northeast,Northeast,11,11,-1,-1,-1,1.0,1.0,2526-northeast-053,2026-04-11,1,8,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Seacoast United,Downtown United Soccer Club,Northeast,Northeast,10,10,-1,-1,-1,1.0,1.0,2526-northeast-054,2026-04-11,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Beachside of Connecticut,Blau Weiss Gottschee,Northeast,Northeast,11,13,1,1,1,1.0,1.0,2526-northeast-055,2026-04-11,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York City FC,Cedar Stars Academy Bergen,Northeast,Northeast,11,9,1,1,1,1.0,1.0,2526-northeast-056,2026-04-11,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New England Revolution,Bayside FC,Northeast,Northeast,11,8,1,1,1,1.0,1.0,2526-northeast-057,2026-04-11,5,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Napa United,Lamorinda Soccer Club,Northwest,Northwest,9,10,0,1,1,,,2526-northwest-057,2026-04-11,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Atletico Santa Rosa,Woodside Soccer Club Crush,Northwest,Northwest,12,8,1,1,1,1.0,1.0,2526-northwest-058,2026-04-11,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Nashville United Soccer Academy,Lanier Soccer Association,Southeast,Southeast,16,12,1,1,1,1.0,1.0,2526-southeast-070,2026-04-11,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Triangle United Soccer Association,Queen City Mutiny FC,Southeast,Southeast,15,12,-1,-1,-1,1.0,1.0,2526-southeast-071,2026-04-11,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Hoover-Vestavia Soccer,KSA,Southeast,Southeast,12,15,0,1,1,,,2526-southeast-072,2026-04-11,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Total Futbol Academy,Los Angeles Surf,Southwest,Southwest,13,12,0,1,1,,,2526-southwest-147,2026-04-11,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Las Vegas Sports Academy,Phoenix Rising FC,Southwest,Southwest,16,14,1,1,1,1.0,1.0,2526-southwest-148,2026-04-11,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,ALBION SC Los Angeles,Southwest,Southwest,12,15,1,-1,-1,0.0,0.0,2526-southwest-149,2026-04-11,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,SoCal Reds FC,Southwest,Southwest,14,14,1,1,1,1.0,1.0,2526-southwest-150,2026-04-11,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SC Del Sol,LA Galaxy,Southwest,Southwest,12,13,-1,-1,-1,1.0,1.0,2526-southwest-151,2026-04-11,0,8,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC San Diego,RSL Arizona,Southwest,Southwest,12,11,-1,-1,-1,1.0,1.0,2526-southwest-152,2026-04-11,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Ventura County Fusion,Los Angeles Football Club,Southwest,Southwest,13,17,-1,-1,-1,1.0,1.0,2526-southwest-153,2026-04-11,0,17,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Las Vegas,ALBION SC San Diego,Southwest,Southwest,13,14,1,1,1,1.0,1.0,2526-southwest-154,2026-04-11,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chula Vista FC,Strikers FC,Southwest,Southwest,16,15,-1,-1,1,1.0,0.0,2526-southwest-155,2026-04-11,1,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,FC Golden State,Santa Barbara Soccer Club,Southwest,Southwest,16,10,1,1,1,1.0,1.0,2526-southwest-156,2026-04-11,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Colorado Rapids,FC Dallas,Frontier,Frontier,10,8,-1,-1,-1,1.0,1.0,2526-frontier-030,2026-04-12,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Midwest United FC,Lou Fusz Athletic,Mid-America,Mid-America,10,8,-1,-1,-1,1.0,1.0,2526-mid-america-043,2026-04-12,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Michigan Jaguars,Vardar Soccer Club,Mid-America,Mid-America,11,14,1,1,1,1.0,1.0,2526-mid-america-044,2026-04-12,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Sockers FC Chicago,Hoosier Premier,Mid-America,Mid-America,10,10,1,-1,-1,0.0,0.0,2526-mid-america-045,2026-04-12,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Chicago FC United,Michigan Futbol Academy,Mid-America,Mid-America,8,12,1,1,1,1.0,1.0,2526-mid-america-046,2026-04-12,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Springfield SYC,Northern Virginia Alliance,Mid-Atlantic,Mid-Atlantic,13,12,-1,-1,-1,1.0,1.0,2526-mid-atlantic-061,2026-04-12,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,The Football Academy,Cedar Stars Academy Monmouth,Mid-Atlantic,Mid-Atlantic,11,11,0,-1,-1,,,2526-mid-atlantic-062,2026-04-12,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Achilles FC,Beadling SC,Mid-Atlantic,Mid-Atlantic,14,10,1,-1,-1,0.0,0.0,2526-mid-atlantic-063,2026-04-12,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Alexandria SA,Bethesda SC,Mid-Atlantic,Mid-Atlantic,14,10,1,1,1,1.0,1.0,2526-mid-atlantic-064,2026-04-12,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Valeo Futbol Club,Downtown United Soccer Club,Northeast,Northeast,8,10,-1,-1,-1,1.0,1.0,2526-northeast-058,2026-04-12,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Bayside FC,Ironbound Soccer Club,Northeast,Northeast,8,9,0,-1,-1,,,2526-northeast-059,2026-04-12,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York SC,Intercontinental Football Academy of New England,Northeast,Northeast,9,11,1,1,1,1.0,1.0,2526-northeast-060,2026-04-12,7,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FA Euro New York,NEFC,Northeast,Northeast,10,10,-1,-1,-1,1.0,1.0,2526-northeast-061,2026-04-12,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Silicon Valley Soccer Academy,San Francisco Glens SC,Northwest,Northwest,9,8,1,1,1,1.0,1.0,2526-northwest-060,2026-04-12,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Huntsville City FC,Lanier Soccer Association,Southeast,Southeast,14,12,1,-1,-1,0.0,0.0,2526-southeast-073,2026-04-12,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,ALBION SC Las Vegas,Phoenix Rising FC,Southwest,Southwest,13,14,1,1,1,1.0,1.0,2526-southwest-157,2026-04-12,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Las Vegas Sports Academy,ALBION SC San Diego,Southwest,Southwest,16,14,1,1,1,1.0,1.0,2526-southwest-158,2026-04-12,7,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,FC Golden State,Los Angeles Soccer Club,Southwest,Southwest,16,14,-1,-1,-1,1.0,1.0,2526-southwest-159,2026-04-12,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona Mesa,LA Galaxy,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-160,2026-04-12,0,11,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chula Vista FC,RSL Arizona,Southwest,Southwest,16,11,0,1,1,,,2526-southwest-161,2026-04-12,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Football Club,Los Angeles Surf,Southwest,Southwest,17,12,-1,1,1,0.0,0.0,2526-southwest-162,2026-04-12,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City Soccer School South,Orlando City Youth SC,Florida,Florida,11,12,1,1,1,1.0,1.0,2526-florida-087,2026-04-15,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Weston FC,Inter Miami CF,Florida,Florida,12,10,1,-1,-1,0.0,0.0,2526-florida-088,2026-04-15,5,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Chicago FC United,Sockers FC Chicago,Mid-America,Mid-America,8,10,1,1,1,1.0,1.0,2526-mid-america-047,2026-04-15,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Orlando City SC,Miami Futbol Academy Rush,Florida,Florida,10,12,1,1,1,1.0,1.0,2526-florida-089,2026-04-18,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IMG,Sol SC Florida,Florida,Florida,10,14,1,1,1,1.0,1.0,2526-florida-090,2026-04-18,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,West Florida Flames,Athletum FC Academy,Florida,Florida,12,10,1,1,1,1.0,1.0,2526-florida-091,2026-04-18,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Orlando City Soccer School South,South Florida Football Academy,Florida,Florida,11,13,-1,-1,-1,1.0,1.0,2526-florida-092,2026-04-18,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,FC Dallas,Austin FC,Frontier,Frontier,8,8,-1,1,1,0.0,0.0,2526-frontier-031,2026-04-18,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,AC River,Dallas Hornets,Frontier,Frontier,8,10,1,1,1,1.0,1.0,2526-frontier-032,2026-04-18,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Capital City SC,Colorado Rapids,Frontier,Frontier,9,10,0,-1,-1,,,2526-frontier-033,2026-04-18,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Houston Rangers,Global Football Innovation Academy,Frontier,Frontier,8,10,1,1,1,1.0,1.0,2526-frontier-034,2026-04-18,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Michigan Futbol Academy,Midwest United FC,Mid-America,Mid-America,12,10,1,1,1,1.0,1.0,2526-mid-america-048,2026-04-18,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Cincinnati United Soccer Club,Michigan Jaguars,Mid-America,Mid-America,13,11,0,-1,-1,,,2526-mid-america-049,2026-04-18,4,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Chicago FC United,Vardar Soccer Club,Mid-America,Mid-America,8,14,1,1,1,1.0,1.0,2526-mid-america-050,2026-04-18,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Hoosier Premier,St. Louis Scott Gallagher,Mid-America,Mid-America,10,8,-1,-1,-1,1.0,1.0,2526-mid-america-051,2026-04-18,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,FC Cincinnati,SC Wave,Mid-America,Mid-America,12,8,1,1,1,1.0,1.0,2526-mid-america-052,2026-04-18,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Indy Eleven,Michigan Wolves,Mid-America,Mid-America,13,13,1,1,-1,1.0,0.0,2526-mid-america-053,2026-04-18,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Keystone FC,Alexandria SA,Mid-Atlantic,Mid-Atlantic,12,14,1,-1,-1,0.0,0.0,2526-mid-atlantic-065,2026-04-18,4,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Real Futbol Academy,Northern Virginia Alliance,Mid-Atlantic,Mid-Atlantic,11,12,-1,1,1,0.0,0.0,2526-mid-atlantic-066,2026-04-18,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,PA Classics,West Virginia Soccer,Mid-Atlantic,Mid-Atlantic,11,10,1,1,1,1.0,1.0,2526-mid-atlantic-067,2026-04-18,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Philadelphia Union,Cedar Stars Academy Monmouth,Mid-Atlantic,Mid-Atlantic,12,11,1,1,1,1.0,1.0,2526-mid-atlantic-068,2026-04-18,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Players Development Academy,Bethesda SC,Mid-Atlantic,Mid-Atlantic,10,10,1,-1,-1,0.0,0.0,2526-mid-atlantic-069,2026-04-18,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Achilles FC,Springfield SYC,Mid-Atlantic,Mid-Atlantic,14,13,-1,-1,-1,1.0,1.0,2526-mid-atlantic-070,2026-04-18,0,9,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Baltimore Armour,The Football Academy,Mid-Atlantic,Mid-Atlantic,13,11,1,1,1,1.0,1.0,2526-mid-atlantic-071,2026-04-18,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,FC DELCO,Sporting Athletic Club,Mid-Atlantic,Mid-Atlantic,11,11,1,1,1,1.0,1.0,2526-mid-atlantic-072,2026-04-18,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Ironbound Soccer Club,New York City FC,Northeast,Northeast,9,11,-1,-1,-1,1.0,1.0,2526-northeast-062,2026-04-18,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,NEFC,New York SC,Northeast,Northeast,10,9,1,-1,-1,0.0,0.0,2526-northeast-063,2026-04-18,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Oakwood Soccer Club,Blau Weiss Gottschee,Northeast,Northeast,10,13,1,-1,-1,0.0,0.0,2526-northeast-064,2026-04-18,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Westchester,Beachside of Connecticut,Northeast,Northeast,11,11,-1,-1,-1,1.0,1.0,2526-northeast-065,2026-04-18,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Metropolitan Oval,Rochester NY FC,Northeast,Northeast,10,11,1,-1,-1,0.0,0.0,2526-northeast-066,2026-04-18,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Downtown United Soccer Club,Intercontinental Football Academy of New England,Northeast,Northeast,10,11,1,1,1,1.0,1.0,2526-northeast-067,2026-04-18,4,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,TSF Academy,Seacoast United,Northeast,Northeast,11,10,-1,1,-1,0.0,1.0,2526-northeast-068,2026-04-18,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Long Island Soccer Club,FC Greater Boston Bolts,Northeast,Northeast,10,10,-1,1,-1,0.0,1.0,2526-northeast-069,2026-04-18,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Bayside FC,New York Red Bulls,Northeast,Northeast,8,11,-1,-1,-1,1.0,1.0,2526-northeast-070,2026-04-18,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Napa United,Sacramento Republic FC,Northwest,Northwest,9,11,-1,-1,-1,1.0,1.0,2526-northwest-061,2026-04-18,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Woodside Soccer Club Crush,Ballistic United,Northwest,Northwest,8,9,-1,-1,-1,1.0,1.0,2526-northwest-062,2026-04-18,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Modesto Ajax United,FC Bay Area Surf,Northwest,Northwest,9,9,-1,-1,-1,1.0,1.0,2526-northwest-063,2026-04-18,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,ALBION SC Merced,San Francisco Seals,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-064,2026-04-18,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Lanier Soccer Association,Southern Soccer Academy,Southeast,Southeast,12,12,-1,-1,-1,1.0,1.0,2526-southeast-074,2026-04-18,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Hoover-Vestavia Soccer,Chattanooga FC,Southeast,Southeast,12,13,1,-1,-1,0.0,0.0,2526-southeast-075,2026-04-18,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Nashville United Soccer Academy,Charlotte Independence,Southeast,Southeast,16,13,1,1,-1,1.0,0.0,2526-southeast-076,2026-04-18,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Carolina Core FC,KSA,Southeast,Southeast,14,15,1,1,1,1.0,1.0,2526-southeast-077,2026-04-18,13,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Triangle United Soccer Association,Wake FC,Southeast,Southeast,15,15,-1,-1,-1,1.0,1.0,2526-southeast-078,2026-04-18,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,AFC Lightning,Atlanta United,Southeast,Southeast,13,13,-1,-1,-1,1.0,1.0,2526-southeast-079,2026-04-18,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Huntsville City FC,Queen City Mutiny FC,Southeast,Southeast,14,12,-1,-1,-1,1.0,1.0,2526-southeast-080,2026-04-18,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,ALBION SC Los Angeles,FC Golden State,Southwest,Southwest,15,16,1,1,1,1.0,1.0,2526-southwest-163,2026-04-18,5,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Total Futbol Academy,Los Angeles Soccer Club,Southwest,Southwest,13,14,1,1,1,1.0,1.0,2526-southwest-164,2026-04-18,5,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona,Las Vegas Sports Academy,Southwest,Southwest,11,16,1,1,1,1.0,1.0,2526-southwest-165,2026-04-18,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Santa Barbara Soccer Club,ALBION SC Las Vegas,Southwest,Southwest,10,13,1,-1,-1,0.0,0.0,2526-southwest-166,2026-04-18,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Ventura County Fusion,City SC San Diego,Southwest,Southwest,13,12,-1,-1,-1,1.0,1.0,2526-southwest-167,2026-04-18,0,7,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC San Diego,San Diego FC,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-168,2026-04-18,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Chula Vista FC,Phoenix Rising FC,Southwest,Southwest,16,14,0,1,1,,,2526-southwest-169,2026-04-18,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,City SC Southwest,Southwest,Southwest,13,17,1,1,1,1.0,1.0,2526-southwest-170,2026-04-18,8,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Strikers FC,SC Del Sol,Southwest,Southwest,15,12,1,1,1,1.0,1.0,2526-southwest-171,2026-04-18,8,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,IMG,West Florida Flames,Florida,Florida,10,12,-1,-1,1,1.0,0.0,2526-florida-093,2026-04-19,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IdeaSport SA,Miami Futbol Academy Rush,Florida,Florida,11,12,-1,1,1,0.0,0.0,2526-florida-094,2026-04-19,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Midwest United FC,Michigan Wolves,Mid-America,Mid-America,10,13,-1,-1,-1,1.0,1.0,2526-mid-america-054,2026-04-19,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Hoosier Premier,Bavarian United SC,Mid-America,Mid-America,10,8,-1,1,1,0.0,0.0,2526-mid-america-055,2026-04-19,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Lou Fusz Athletic,Sockers FC Chicago,Mid-America,Mid-America,8,10,1,1,1,1.0,1.0,2526-mid-america-056,2026-04-19,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Indy Eleven,St. Louis Scott Gallagher,Mid-America,Mid-America,13,8,-1,-1,-1,1.0,1.0,2526-mid-america-057,2026-04-19,3,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Cincinnati United Soccer Club,SC Wave,Mid-America,Mid-America,13,8,1,1,1,1.0,1.0,2526-mid-america-058,2026-04-19,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Achilles FC,West Virginia Soccer,Mid-Atlantic,Mid-Atlantic,14,10,1,1,1,1.0,1.0,2526-mid-atlantic-073,2026-04-19,11,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Cedar Stars Academy Monmouth,Northern Virginia Alliance,Mid-Atlantic,Mid-Atlantic,11,12,1,-1,-1,0.0,0.0,2526-mid-atlantic-074,2026-04-19,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Keystone FC,Real Futbol Academy,Mid-Atlantic,Mid-Atlantic,12,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-075,2026-04-19,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Beadling SC,PA Classics,Mid-Atlantic,Mid-Atlantic,10,11,-1,-1,-1,1.0,1.0,2526-mid-atlantic-076,2026-04-19,3,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Ironbound Soccer Club,Seacoast United,Northeast,Northeast,9,10,1,-1,-1,0.0,0.0,2526-northeast-071,2026-04-19,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Bayside FC,New York SC,Northeast,Northeast,8,9,-1,-1,-1,1.0,1.0,2526-northeast-072,2026-04-19,3,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,NEFC,New York Red Bulls,Northeast,Northeast,10,11,-1,-1,1,1.0,0.0,2526-northeast-073,2026-04-19,3,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Oakwood Soccer Club,Metropolitan Oval,Northeast,Northeast,10,10,1,1,1,1.0,1.0,2526-northeast-074,2026-04-19,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FA Euro New York,Intercontinental Football Academy of New England,Northeast,Northeast,10,11,1,1,1,1.0,1.0,2526-northeast-075,2026-04-19,5,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Long Island Soccer Club,Valeo Futbol Club,Northeast,Northeast,10,8,1,1,1,1.0,1.0,2526-northeast-076,2026-04-19,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Cedar Stars Academy Bergen,FC Greater Boston Bolts,Northeast,Northeast,9,10,0,1,1,,,2526-northeast-077,2026-04-19,5,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Silicon Valley Soccer Academy,San Francisco Seals,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-066,2026-04-19,11,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Triangle United Soccer Association,Inter Atlanta FC,Southeast,Southeast,15,15,-1,-1,-1,1.0,1.0,2526-southeast-081,2026-04-19,2,7,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Chattanooga FC,Charlotte Independence,Southeast,Southeast,13,13,-1,-1,-1,1.0,1.0,2526-southeast-082,2026-04-19,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Wake FC,KSA,Southeast,Southeast,15,15,1,1,1,1.0,1.0,2526-southeast-083,2026-04-19,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Hoover-Vestavia Soccer,Queen City Mutiny FC,Southeast,Southeast,12,12,-1,-1,-1,1.0,1.0,2526-southeast-084,2026-04-19,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,AFC Lightning,Southern Soccer Academy,Southeast,Southeast,13,12,1,-1,-1,0.0,0.0,2526-southeast-085,2026-04-19,5,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,ALBION SC San Diego,Phoenix Rising FC,Southwest,Southwest,14,14,0,-1,-1,,,2526-southwest-172,2026-04-19,3,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,City SC San Diego,Southwest,Southwest,12,12,-1,-1,-1,1.0,1.0,2526-southwest-173,2026-04-19,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,FC Golden State,City SC Southwest,Southwest,Southwest,16,17,1,1,1,1.0,1.0,2526-southwest-174,2026-04-19,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Los Angeles,SC Del Sol,Southwest,Southwest,15,12,1,1,1,1.0,1.0,2526-southwest-175,2026-04-19,10,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Santa Barbara Soccer Club,Los Angeles Surf,Southwest,Southwest,10,12,1,-1,-1,0.0,0.0,2526-southwest-176,2026-04-19,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Ventura County Fusion,ALBION SC Las Vegas,Southwest,Southwest,13,13,-1,-1,-1,1.0,1.0,2526-southwest-177,2026-04-19,1,10,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Football Club,Los Angeles Soccer Club,Southwest,Southwest,17,14,0,-1,-1,,,2526-southwest-178,2026-04-19,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona Mesa,Las Vegas Sports Academy,Southwest,Southwest,14,16,1,-1,-1,0.0,0.0,2526-southwest-179,2026-04-19,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Lou Fusz Athletic,St. Louis Scott Gallagher,Mid-America,Mid-America,8,8,-1,-1,-1,1.0,1.0,2526-mid-america-059,2026-04-22,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,City SC Southwest,San Diego FC,Southwest,Southwest,17,13,-1,-1,-1,1.0,1.0,2526-southwest-180,2026-04-22,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City SC,Athletum FC Academy,Florida,Florida,10,10,1,1,1,1.0,1.0,2526-florida-095,2026-04-25,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,FC Cincinnati,Michigan Wolves,Mid-America,Mid-America,12,13,1,1,-1,1.0,0.0,2526-mid-america-060,2026-04-25,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,West Virginia Soccer,Philadelphia Union,Mid-Atlantic,Mid-Atlantic,10,12,1,-1,-1,0.0,0.0,2526-mid-atlantic-077,2026-04-25,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Long Island Soccer Club,New York Red Bulls,Northeast,Northeast,10,11,-1,-1,-1,1.0,1.0,2526-northeast-078,2026-04-25,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New England Revolution,New York City FC,Northeast,Northeast,11,11,-1,-1,-1,1.0,1.0,2526-northeast-079,2026-04-25,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Atletico Santa Rosa,Sacramento United,Northwest,Northwest,12,9,0,-1,-1,,,2526-northwest-067,2026-04-25,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,KSA,AFC Lightning,Southeast,Southeast,15,13,-1,-1,-1,1.0,1.0,2526-southeast-086,2026-04-25,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Carolina Core FC,Huntsville City FC,Southeast,Southeast,14,14,1,1,1,1.0,1.0,2526-southeast-087,2026-04-25,5,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Atlanta United,Chattanooga FC,Southeast,Southeast,13,13,1,1,1,1.0,1.0,2526-southeast-088,2026-04-25,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,San Diego FC,Las Vegas Sports Academy,Southwest,Southwest,13,16,-1,1,1,0.0,0.0,2526-southwest-181,2026-04-25,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Football Club,LA Galaxy,Southwest,Southwest,17,13,-1,-1,-1,1.0,1.0,2526-southwest-182,2026-04-25,3,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Inter Miami CF,IdeaSport SA,Florida,Florida,10,11,1,1,1,1.0,1.0,2526-florida-096,2026-04-26,7,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Capital City SC,AC River,Frontier,Frontier,9,8,0,-1,-1,,,2526-frontier-036,2026-04-26,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,New England Revolution,FA Euro New York,Northeast,Northeast,11,10,1,1,1,1.0,1.0,2526-northeast-080,2026-04-26,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,LA Galaxy,SoCal Reds FC,Southwest,Southwest,13,14,1,1,1,1.0,1.0,2526-southwest-183,2026-04-26,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,South Florida Football Academy,West Florida Flames,Florida,Florida,13,12,1,1,1,1.0,1.0,2526-florida-097,2026-05-02,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Miami Futbol Academy Rush,Orlando City Soccer School South,Florida,Florida,12,11,0,-1,-1,,,2526-florida-098,2026-05-02,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Athletum FC Academy,Weston FC,Florida,Florida,10,12,-1,-1,-1,1.0,1.0,2526-florida-099,2026-05-02,1,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Austin FC,Dallas Hornets,Frontier,Frontier,8,10,1,1,1,1.0,1.0,2526-frontier-037,2026-05-02,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,AC River,Houston Rangers,Frontier,Frontier,8,8,-1,-1,-1,1.0,1.0,2526-frontier-040,2026-05-02,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Michigan Jaguars,Indy Eleven,Mid-America,Mid-America,11,13,1,1,1,1.0,1.0,2526-mid-america-061,2026-05-02,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Midwest United FC,Chicago FC United,Mid-America,Mid-America,10,8,1,-1,-1,0.0,0.0,2526-mid-america-062,2026-05-02,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Vardar Soccer Club,Michigan Futbol Academy,Mid-America,Mid-America,14,12,1,-1,-1,0.0,0.0,2526-mid-america-063,2026-05-02,5,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Lou Fusz Athletic,Cincinnati United Soccer Club,Mid-America,Mid-America,8,13,0,1,1,,,2526-mid-america-064,2026-05-02,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Alexandria SA,West Virginia Soccer,Mid-Atlantic,Mid-Atlantic,14,10,1,1,1,1.0,1.0,2526-mid-atlantic-078,2026-05-02,9,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Cedar Stars Academy Monmouth,PA Classics,Mid-Atlantic,Mid-Atlantic,11,11,1,1,1,1.0,1.0,2526-mid-atlantic-079,2026-05-02,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Achilles FC,Keystone FC,Mid-Atlantic,Mid-Atlantic,14,12,1,-1,-1,0.0,0.0,2526-mid-atlantic-080,2026-05-02,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Real Futbol Academy,FC DELCO,Mid-Atlantic,Mid-Atlantic,11,11,-1,1,1,0.0,0.0,2526-mid-atlantic-081,2026-05-02,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Philadelphia Union,Baltimore Armour,Mid-Atlantic,Mid-Atlantic,12,13,1,1,1,1.0,1.0,2526-mid-atlantic-082,2026-05-02,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Springfield SYC,Sporting Athletic Club,Mid-Atlantic,Mid-Atlantic,13,11,1,1,1,1.0,1.0,2526-mid-atlantic-083,2026-05-02,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Northern Virginia Alliance,Players Development Academy,Mid-Atlantic,Mid-Atlantic,12,10,1,1,1,1.0,1.0,2526-mid-atlantic-084,2026-05-02,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Bethesda SC,Beadling SC,Mid-Atlantic,Mid-Atlantic,10,10,1,1,1,1.0,1.0,2526-mid-atlantic-085,2026-05-02,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Valeo Futbol Club,Ironbound Soccer Club,Northeast,Northeast,8,9,0,1,-1,,,2526-northeast-081,2026-05-02,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Blau Weiss Gottschee,FC Greater Boston Bolts,Northeast,Northeast,13,10,1,-1,-1,0.0,0.0,2526-northeast-082,2026-05-02,7,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Downtown United Soccer Club,New England Revolution,Northeast,Northeast,10,11,-1,-1,-1,1.0,1.0,2526-northeast-083,2026-05-02,3,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,NEFC,Metropolitan Oval,Northeast,Northeast,10,10,1,1,1,1.0,1.0,2526-northeast-084,2026-05-02,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York SC,Rochester NY FC,Northeast,Northeast,9,11,1,1,1,1.0,1.0,2526-northeast-085,2026-05-02,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Intercontinental Football Academy of New England,Cedar Stars Academy Bergen,Northeast,Northeast,11,9,1,-1,-1,0.0,0.0,2526-northeast-086,2026-05-02,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Oakwood Soccer Club,FC Westchester,Northeast,Northeast,10,11,-1,-1,-1,1.0,1.0,2526-northeast-087,2026-05-02,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Beachside of Connecticut,FA Euro New York,Northeast,Northeast,11,10,1,1,1,1.0,1.0,2526-northeast-088,2026-05-02,8,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York Red Bulls,TSF Academy,Northeast,Northeast,11,11,1,1,1,1.0,1.0,2526-northeast-089,2026-05-02,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York City FC,Long Island Soccer Club,Northeast,Northeast,11,10,0,1,1,,,2526-northeast-090,2026-05-02,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Ballistic United,Napa United,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-068,2026-05-02,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Silicon Valley Soccer Academy,Sacramento United,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-070,2026-05-02,8,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Sacramento Republic FC,Lamorinda Soccer Club,Northwest,Northwest,11,10,1,1,1,1.0,1.0,2526-northwest-071,2026-05-02,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,ALBION SC Merced,The Town FC Academy,Northwest,Northwest,9,10,-1,-1,-1,1.0,1.0,2526-northwest-072,2026-05-02,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Wake FC,Southern Soccer Academy,Southeast,Southeast,15,12,1,-1,-1,0.0,0.0,2526-southeast-089,2026-05-02,5,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,AFC Lightning,Lanier Soccer Association,Southeast,Southeast,13,12,1,1,1,1.0,1.0,2526-southeast-090,2026-05-02,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Hoover-Vestavia Soccer,Triangle United Soccer Association,Southeast,Southeast,12,15,-1,-1,-1,1.0,1.0,2526-southeast-091,2026-05-02,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Queen City Mutiny FC,Atlanta United,Southeast,Southeast,12,13,1,-1,-1,0.0,0.0,2526-southeast-092,2026-05-02,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Inter Atlanta FC,Charlotte Independence,Southeast,Southeast,15,13,1,-1,-1,0.0,0.0,2526-southeast-093,2026-05-02,4,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,KSA,Nashville United Soccer Academy,Southeast,Southeast,15,16,-1,-1,-1,1.0,1.0,2526-southeast-094,2026-05-02,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Chattanooga FC,Huntsville City FC,Southeast,Southeast,13,14,-1,1,1,0.0,0.0,2526-southeast-095,2026-05-02,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,SC Del Sol,Ventura County Fusion,Southwest,Southwest,12,13,1,1,1,1.0,1.0,2526-southwest-184,2026-05-02,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Total Futbol Academy,ALBION SC Las Vegas,Southwest,Southwest,13,13,1,1,1,1.0,1.0,2526-southwest-185,2026-05-02,8,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Surf,Las Vegas Sports Academy,Southwest,Southwest,12,16,-1,1,1,0.0,0.0,2526-southwest-186,2026-05-02,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC Southwest,LA Bulls,Southwest,Southwest,17,12,0,1,1,,,2526-southwest-187,2026-05-02,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,Chula Vista FC,Southwest,Southwest,14,16,-1,1,-1,0.0,1.0,2526-southwest-188,2026-05-02,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC San Diego,ALBION SC San Diego,Southwest,Southwest,12,14,0,1,1,,,2526-southwest-189,2026-05-02,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,San Diego FC,Los Angeles Football Club,Southwest,Southwest,13,17,-1,-1,-1,1.0,1.0,2526-southwest-190,2026-05-02,3,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona Mesa,Santa Barbara Soccer Club,Southwest,Southwest,14,10,-1,-1,-1,1.0,1.0,2526-southwest-191,2026-05-02,2,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Strikers FC,ALBION SC Los Angeles,Southwest,Southwest,15,15,0,1,1,,,2526-southwest-192,2026-05-02,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Athletum FC Academy,Orlando City Soccer School South,Florida,Florida,10,11,1,-1,-1,0.0,0.0,2526-florida-100,2026-05-03,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Sol SC Florida,Tampa Bay United,Florida,Florida,14,13,1,-1,-1,0.0,0.0,2526-florida-101,2026-05-03,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Jacksonville FC,IdeaSport SA,Florida,Florida,12,11,1,-1,-1,0.0,0.0,2526-florida-102,2026-05-03,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Global Football Innovation Academy,Colorado Rapids,Frontier,Frontier,10,10,0,-1,-1,,,2526-frontier-043,2026-05-03,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,FC Cincinnati,Hoosier Premier,Mid-America,Mid-America,12,10,1,1,1,1.0,1.0,2526-mid-america-065,2026-05-03,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Michigan Wolves,Chicago FC United,Mid-America,Mid-America,13,8,-1,-1,1,1.0,0.0,2526-mid-america-066,2026-05-03,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Bavarian United SC,SC Wave,Mid-America,Mid-America,8,8,1,-1,-1,0.0,0.0,2526-mid-america-067,2026-05-03,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,St. Louis Scott Gallagher,Cincinnati United Soccer Club,Mid-America,Mid-America,8,13,1,1,1,1.0,1.0,2526-mid-america-068,2026-05-03,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Midwest United FC,Michigan Jaguars,Mid-America,Mid-America,10,11,-1,-1,-1,1.0,1.0,2526-mid-america-069,2026-05-03,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,The Football Academy,PA Classics,Mid-Atlantic,Mid-Atlantic,11,11,1,1,1,1.0,1.0,2526-mid-atlantic-086,2026-05-03,8,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,West Virginia Soccer,Northern Virginia Alliance,Mid-Atlantic,Mid-Atlantic,10,12,-1,-1,-1,1.0,1.0,2526-mid-atlantic-087,2026-05-03,0,16,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Alexandria SA,Beadling SC,Mid-Atlantic,Mid-Atlantic,14,10,1,1,1,1.0,1.0,2526-mid-atlantic-088,2026-05-03,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Baltimore Armour,Sporting Athletic Club,Mid-Atlantic,Mid-Atlantic,13,11,1,1,1,1.0,1.0,2526-mid-atlantic-089,2026-05-03,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Springfield SYC,Players Development Academy,Mid-Atlantic,Mid-Atlantic,13,10,1,1,1,1.0,1.0,2526-mid-atlantic-090,2026-05-03,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Valeo Futbol Club,Metropolitan Oval,Northeast,Northeast,8,10,-1,1,1,0.0,0.0,2526-northeast-091,2026-05-03,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Downtown United Soccer Club,Rochester NY FC,Northeast,Northeast,10,11,1,1,1,1.0,1.0,2526-northeast-092,2026-05-03,4,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Long Island Soccer Club,Bayside FC,Northeast,Northeast,10,8,1,1,1,1.0,1.0,2526-northeast-093,2026-05-03,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Intercontinental Football Academy of New England,Ironbound Soccer Club,Northeast,Northeast,11,9,1,1,-1,1.0,0.0,2526-northeast-094,2026-05-03,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,New York SC,Oakwood Soccer Club,Northeast,Northeast,9,10,1,1,1,1.0,1.0,2526-northeast-095,2026-05-03,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,TSF Academy,FC Greater Boston Bolts,Northeast,Northeast,11,10,1,1,-1,1.0,0.0,2526-northeast-096,2026-05-03,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Seacoast United,Cedar Stars Academy Bergen,Northeast,Northeast,10,9,0,-1,-1,,,2526-northeast-097,2026-05-03,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Beachside of Connecticut,New York City FC,Northeast,Northeast,11,11,-1,-1,-1,1.0,1.0,2526-northeast-098,2026-05-03,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Bay Area Surf,Ballistic United,Northwest,Northwest,9,9,-1,1,1,0.0,0.0,2526-northwest-073,2026-05-03,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Lanier Soccer Association,Charlotte Independence,Southeast,Southeast,12,13,1,-1,-1,0.0,0.0,2526-southeast-096,2026-05-03,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Chattanooga FC,AFC Lightning,Southeast,Southeast,13,13,-1,-1,-1,1.0,1.0,2526-southeast-097,2026-05-03,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Queen City Mutiny FC,Southern Soccer Academy,Southeast,Southeast,12,12,1,1,1,1.0,1.0,2526-southeast-098,2026-05-03,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Huntsville City FC,Triangle United Soccer Association,Southeast,Southeast,14,15,-1,1,1,0.0,0.0,2526-southeast-099,2026-05-03,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Hoover-Vestavia Soccer,Nashville United Soccer Academy,Southeast,Southeast,12,16,-1,-1,-1,1.0,1.0,2526-southeast-100,2026-05-03,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Phoenix Rising FC,Ventura County Fusion,Southwest,Southwest,14,13,1,1,1,1.0,1.0,2526-southwest-193,2026-05-03,9,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Total Futbol Academy,Las Vegas Sports Academy,Southwest,Southwest,13,16,1,1,1,1.0,1.0,2526-southwest-194,2026-05-03,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona,Santa Barbara Soccer Club,Southwest,Southwest,11,10,1,1,1,1.0,1.0,2526-southwest-195,2026-05-03,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SoCal Reds FC,City SC San Diego,Southwest,Southwest,14,12,-1,-1,-1,1.0,1.0,2526-southwest-196,2026-05-03,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,San Diego FC,LA Bulls,Southwest,Southwest,13,12,1,1,1,1.0,1.0,2526-southwest-197,2026-05-03,7,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,Strikers FC,Southwest,Southwest,13,15,1,1,1,1.0,1.0,2526-southwest-198,2026-05-03,5,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Football Club,ALBION SC San Diego,Southwest,Southwest,17,14,1,1,1,1.0,1.0,2526-southwest-199,2026-05-03,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Surf,ALBION SC Las Vegas,Southwest,Southwest,12,13,-1,1,-1,0.0,1.0,2526-southwest-200,2026-05-03,3,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,West Florida Flames,Orlando City Soccer School South,Florida,Florida,12,11,1,-1,-1,0.0,0.0,2526-florida-103,2026-05-09,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,IMG,Athletum FC Academy,Florida,Florida,10,10,1,1,1,1.0,1.0,2526-florida-104,2026-05-09,1,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Weston FC,South Florida Football Academy,Florida,Florida,12,13,-1,1,1,0.0,0.0,2526-florida-105,2026-05-09,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Inter Miami CF,Orlando City SC,Florida,Florida,10,10,0,1,1,,,2526-florida-106,2026-05-09,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Jacksonville FC,Orlando City Youth SC,Florida,Florida,12,12,1,1,1,1.0,1.0,2526-florida-107,2026-05-09,8,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,AC River,FC Dallas,Frontier,Frontier,8,8,-1,-1,-1,1.0,1.0,2526-frontier-044,2026-05-09,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Houston Rangers,Capital City SC,Frontier,Frontier,8,9,1,1,1,1.0,1.0,2526-frontier-045,2026-05-09,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Hoosier Premier,Michigan Wolves,Mid-America,Mid-America,10,13,-1,-1,-1,1.0,1.0,2526-mid-america-070,2026-05-09,0,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,St. Louis Scott Gallagher,FC Cincinnati,Mid-America,Mid-America,8,12,0,1,1,,,2526-mid-america-071,2026-05-09,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Lou Fusz Athletic,Chicago FC United,Mid-America,Mid-America,8,8,1,1,1,1.0,1.0,2526-mid-america-072,2026-05-09,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Indy Eleven,Midwest United FC,Mid-America,Mid-America,13,10,1,1,1,1.0,1.0,2526-mid-america-073,2026-05-09,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Bavarian United SC,Vardar Soccer Club,Mid-America,Mid-America,8,14,1,-1,-1,0.0,0.0,2526-mid-america-074,2026-05-09,5,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Sporting Athletic Club,Achilles FC,Mid-Atlantic,Mid-Atlantic,11,14,1,1,1,1.0,1.0,2526-mid-atlantic-091,2026-05-09,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Beadling SC,Springfield SYC,Mid-Atlantic,Mid-Atlantic,10,13,-1,-1,-1,1.0,1.0,2526-mid-atlantic-092,2026-05-09,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,PA Classics,Real Futbol Academy,Mid-Atlantic,Mid-Atlantic,11,11,0,-1,-1,,,2526-mid-atlantic-093,2026-05-09,0,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,FC DELCO,The Football Academy,Mid-Atlantic,Mid-Atlantic,11,11,-1,1,1,0.0,0.0,2526-mid-atlantic-094,2026-05-09,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Bethesda SC,Baltimore Armour,Mid-Atlantic,Mid-Atlantic,10,13,-1,-1,-1,1.0,1.0,2526-mid-atlantic-095,2026-05-09,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Northern Virginia Alliance,Philadelphia Union,Mid-Atlantic,Mid-Atlantic,12,12,-1,-1,-1,1.0,1.0,2526-mid-atlantic-096,2026-05-09,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Keystone FC,West Virginia Soccer,Mid-Atlantic,Mid-Atlantic,12,10,1,1,1,1.0,1.0,2526-mid-atlantic-097,2026-05-09,6,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Players Development Academy,Cedar Stars Academy Monmouth,Mid-Atlantic,Mid-Atlantic,10,11,1,-1,-1,0.0,0.0,2526-mid-atlantic-098,2026-05-09,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,FC Greater Boston Bolts,New England Revolution,Northeast,Northeast,10,11,-1,-1,-1,1.0,1.0,2526-northeast-099,2026-05-09,1,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Downtown United Soccer Club,New York City FC,Northeast,Northeast,10,11,-1,-1,-1,1.0,1.0,2526-northeast-100,2026-05-09,2,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,TSF Academy,Bayside FC,Northeast,Northeast,11,8,-1,1,1,0.0,0.0,2526-northeast-101,2026-05-09,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Metropolitan Oval,Beachside of Connecticut,Northeast,Northeast,10,11,-1,-1,-1,1.0,1.0,2526-northeast-102,2026-05-09,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Rochester NY FC,Long Island Soccer Club,Northeast,Northeast,11,10,0,-1,-1,,,2526-northeast-103,2026-05-09,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FA Euro New York,Valeo Futbol Club,Northeast,Northeast,10,8,1,1,1,1.0,1.0,2526-northeast-104,2026-05-09,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Seacoast United,New York SC,Northeast,Northeast,10,9,-1,-1,-1,1.0,1.0,2526-northeast-105,2026-05-09,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Cedar Stars Academy Bergen,Oakwood Soccer Club,Northeast,Northeast,9,10,1,1,1,1.0,1.0,2526-northeast-106,2026-05-09,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Westchester,New York Red Bulls,Northeast,Northeast,11,11,1,-1,-1,0.0,0.0,2526-northeast-107,2026-05-09,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Ballistic United,Lamorinda Soccer Club,Northwest,Northwest,9,10,1,1,1,1.0,1.0,2526-northwest-074,2026-05-09,2,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Woodside Soccer Club Crush,FC Bay Area Surf,Northwest,Northwest,8,9,-1,-1,-1,1.0,1.0,2526-northwest-075,2026-05-09,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,San Francisco Glens SC,Napa United,Northwest,Northwest,8,9,1,-1,1,0.0,1.0,2526-northwest-076,2026-05-09,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,The Town FC Academy,Modesto Ajax United,Northwest,Northwest,10,9,-1,-1,-1,1.0,1.0,2526-northwest-077,2026-05-09,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Atletico Santa Rosa,ALBION SC Merced,Northwest,Northwest,12,9,-1,-1,-1,1.0,1.0,2526-northwest-078,2026-05-09,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Sacramento United,Sacramento Republic FC,Northwest,Northwest,9,11,-1,-1,-1,1.0,1.0,2526-northwest-080,2026-05-09,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Queen City Mutiny FC,Wake FC,Southeast,Southeast,12,15,0,1,1,,,2526-southeast-101,2026-05-09,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Charlotte Independence,AFC Lightning,Southeast,Southeast,13,13,0,-1,-1,,,2526-southeast-102,2026-05-09,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Lanier Soccer Association,KSA,Southeast,Southeast,12,15,1,1,1,1.0,1.0,2526-southeast-103,2026-05-09,6,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Nashville United Soccer Academy,Atlanta United,Southeast,Southeast,16,13,-1,-1,-1,1.0,1.0,2526-southeast-104,2026-05-09,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Southern Soccer Academy,Carolina Core FC,Southeast,Southeast,12,14,-1,-1,-1,1.0,1.0,2526-southeast-105,2026-05-09,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,SC Del Sol,Total Futbol Academy,Southwest,Southwest,12,13,-1,-1,-1,1.0,1.0,2526-southwest-201,2026-05-09,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Los Angeles,City SC San Diego,Southwest,Southwest,15,12,0,1,1,,,2526-southwest-202,2026-05-09,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,ALBION SC Las Vegas,SoCal Reds FC,Southwest,Southwest,13,14,-1,1,1,0.0,0.0,2526-southwest-203,2026-05-09,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,FC Golden State,ALBION SC San Diego,Southwest,Southwest,16,14,1,1,1,1.0,1.0,2526-southwest-204,2026-05-09,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Bulls,Chula Vista FC,Southwest,Southwest,12,16,-1,-1,-1,1.0,1.0,2526-southwest-205,2026-05-09,0,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,Los Angeles Surf,Southwest,Southwest,14,12,0,1,1,,,2526-southwest-206,2026-05-09,1,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,RSL Arizona,San Diego FC,Southwest,Southwest,11,13,1,1,1,1.0,1.0,2526-southwest-207,2026-05-09,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,City SC Southwest,Strikers FC,Southwest,Southwest,17,15,-1,-1,-1,1.0,1.0,2526-southwest-208,2026-05-09,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,Santa Barbara Soccer Club,Southwest,Southwest,13,10,1,1,1,1.0,1.0,2526-southwest-209,2026-05-09,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Orlando City Soccer School South,Weston FC,Florida,Florida,11,12,-1,-1,-1,1.0,1.0,2526-florida-108,2026-05-10,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,Colorado Rapids,Austin FC,Frontier,Frontier,10,8,0,-1,-1,,,2526-frontier-047,2026-05-10,4,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,SC Wave,Vardar Soccer Club,Mid-America,Mid-America,8,14,0,-1,-1,,,2526-mid-america-075,2026-05-10,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Lou Fusz Athletic,FC Cincinnati,Mid-America,Mid-America,8,12,1,1,1,1.0,1.0,2526-mid-america-076,2026-05-10,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Bavarian United SC,Sockers FC Chicago,Mid-America,Mid-America,8,10,1,1,-1,1.0,0.0,2526-mid-america-077,2026-05-10,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-america
+league,Sporting Athletic Club,Players Development Academy,Mid-Atlantic,Mid-Atlantic,11,10,1,1,1,1.0,1.0,2526-mid-atlantic-099,2026-05-10,2,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,West Virginia Soccer,Bethesda SC,Mid-Atlantic,Mid-Atlantic,10,10,-1,-1,-1,1.0,1.0,2526-mid-atlantic-100,2026-05-10,2,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,FC DELCO,PA Classics,Mid-Atlantic,Mid-Atlantic,11,11,1,1,1,1.0,1.0,2526-mid-atlantic-101,2026-05-10,6,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/mid-atlantic
+league,Intercontinental Football Academy of New England,TSF Academy,Northeast,Northeast,11,11,-1,-1,-1,1.0,1.0,2526-northeast-108,2026-05-10,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Ironbound Soccer Club,Oakwood Soccer Club,Northeast,Northeast,9,10,0,-1,-1,,,2526-northeast-109,2026-05-10,2,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Greater Boston Bolts,New York SC,Northeast,Northeast,10,9,-1,-1,-1,1.0,1.0,2526-northeast-110,2026-05-10,2,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Cedar Stars Academy Bergen,Bayside FC,Northeast,Northeast,9,8,1,1,1,1.0,1.0,2526-northeast-111,2026-05-10,4,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,FC Westchester,Valeo Futbol Club,Northeast,Northeast,11,8,1,1,1,1.0,1.0,2526-northeast-112,2026-05-10,7,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,San Francisco Seals,Modesto Ajax United,Northwest,Northwest,9,9,-1,-1,-1,1.0,1.0,2526-northwest-081,2026-05-10,0,4,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Sacramento United,The Town FC Academy,Northwest,Northwest,9,10,-1,-1,-1,1.0,1.0,2526-northwest-082,2026-05-10,3,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,San Francisco Glens SC,Woodside Soccer Club Crush,Northwest,Northwest,8,8,1,1,1,1.0,1.0,2526-northwest-083,2026-05-10,5,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Ballistic United,Sacramento Republic FC,Northwest,Northwest,9,11,-1,-1,-1,1.0,1.0,2526-northwest-084,2026-05-10,0,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,Lanier Soccer Association,Carolina Core FC,Southeast,Southeast,12,14,-1,-1,-1,1.0,1.0,2526-southeast-106,2026-05-10,1,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,KSA,Southern Soccer Academy,Southeast,Southeast,15,12,-1,-1,-1,1.0,1.0,2526-southeast-107,2026-05-10,0,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Queen City Mutiny FC,AFC Lightning,Southeast,Southeast,12,13,1,1,1,1.0,1.0,2526-southeast-108,2026-05-10,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southeast
+league,Phoenix Rising FC,Total Futbol Academy,Southwest,Southwest,14,13,-1,-1,-1,1.0,1.0,2526-southwest-210,2026-05-10,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Las Vegas Sports Academy,SoCal Reds FC,Southwest,Southwest,16,14,0,1,1,,,2526-southwest-211,2026-05-10,3,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Surf,Ventura County Fusion,Southwest,Southwest,12,13,1,1,1,1.0,1.0,2526-southwest-212,2026-05-10,22,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Los Angeles Soccer Club,Santa Barbara Soccer Club,Southwest,Southwest,14,10,1,1,1,1.0,1.0,2526-southwest-213,2026-05-10,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,SC Del Sol,San Diego FC,Southwest,Southwest,12,13,-1,-1,-1,1.0,1.0,2526-southwest-214,2026-05-10,1,10,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,ALBION SC San Diego,Southwest,Southwest,13,14,1,1,1,1.0,1.0,2526-southwest-215,2026-05-10,13,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,IdeaSport SA,Orlando City SC,Florida,Florida,11,10,-1,-1,-1,1.0,1.0,2526-florida-109,2026-05-11,0,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,RSL Arizona Mesa,RSL Arizona,Southwest,Southwest,14,11,-1,-1,-1,1.0,1.0,2526-southwest-216,2026-05-12,1,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,FC Westchester,Downtown United Soccer Club,Northeast,Northeast,11,10,1,1,-1,1.0,0.0,2526-northeast-113,2026-05-13,4,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Orlando City SC,Orlando City Soccer School South,Florida,Florida,10,11,1,1,1,1.0,1.0,2526-florida-110,2026-05-16,5,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/florida
+league,New York SC,FC Westchester,Northeast,Northeast,9,11,-1,1,1,0.0,0.0,2526-northeast-114,2026-05-16,2,3,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,ALBION SC Merced,Ballistic United,Northwest,Northwest,9,9,1,1,1,1.0,1.0,2526-northwest-085,2026-05-16,3,2,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northwest
+league,FC Golden State,SoCal Reds FC,Southwest,Southwest,16,14,1,1,1,1.0,1.0,2526-southwest-217,2026-05-16,3,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,LA Galaxy,Las Vegas Sports Academy,Southwest,Southwest,13,16,1,1,1,1.0,1.0,2526-southwest-218,2026-05-16,3,1,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest
+league,Dallas Hornets,Capital City SC,Frontier,Frontier,10,9,-1,1,1,0.0,0.0,2526-frontier-048,2026-05-17,1,5,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/frontier
+league,Downtown United Soccer Club,Cedar Stars Academy Bergen,Northeast,Northeast,10,9,-1,-1,1,1.0,0.0,2526-northeast-115,2026-05-17,1,6,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/northeast
+league,Los Angeles Football Club,Las Vegas Sports Academy,Southwest,Southwest,17,16,1,1,1,1.0,1.0,2526-southwest-219,2026-05-17,9,0,https://leaguetables.soccer/mls-next-homegrown-division/2025-26/u13/southwest

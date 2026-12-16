@@ -1,0 +1,16 @@
+stage,composite_higher,ppg_higher,more_group_points,composite_rank_a,composite_rank_b,ppg_rank_a,ppg_rank_b,opponents_a,opponents_b,gd_per_game_a,gd_per_game_b,points_a,points_b,ids
+1,San Diego FC,The Island FC West,San Diego FC,30,44,50,44,1.51224,1.59449,1.81818,0.09091,3,1,fest__6158043 fest__6163381 fest__6163406 fest__6163506 fest__6163615 fest__6163630
+6,The Football Academy,Sacramento United,The Football Academy,11,18,12,10,1.51223,1.19312,2.81818,2.11111,9,4,fest__6157727 fest__6157901 fest__6157904 fest__6158170 fest__6158173 fest__6158266
+8,Springfield SYC,Athletum FC Academy,Springfield SYC,29,47,33,27,1.49916,1.22367,1.5,1.0,7,4,fest__6157622 fest__6157932 fest__6158395 fest__6158492 fest__6158652 fest__6158927
+9,Chula Vista FC,Vardar Soccer Club,Chula Vista FC,48,61,51,46,1.67525,1.28253,0.81818,0.42857,7,0,fest__6157640 fest__6157877 fest__6158749 fest__6158833 fest__6158921 fest__6158944
+9,Wake FC,Vardar Soccer Club,Wake FC,55,61,82,46,1.76352,1.28253,0.72727,0.42857,7,0,fest__6157640 fest__6157877 fest__6158749 fest__6158833 fest__6158921 fest__6158944
+10,FC Bay Area Surf,ALBION SC Colorado,ALBION SC Colorado,32,38,49,19,1.42336,1.09778,2.0,1.25,2,4,fest__6157913 fest__6158164 fest__6158549 fest__6159041 fest__6159161 fest__6159306
+10,Miami Futbol Academy Rush,ALBION SC Colorado,Miami Futbol Academy Rush,23,38,35,19,1.80317,1.09778,0.875,1.25,9,4,fest__6157913 fest__6158164 fest__6158549 fest__6159041 fest__6159161 fest__6159306
+12,Coppermine SC,SoCal Reds FC,Coppermine SC,41,43,54,37,1.62258,1.36632,0.4,0.64286,7,6,fest__6158110 fest__6158200 fest__6158845 fest__6158935 fest__6159149 fest__6159330
+12,Coppermine SC,South Florida Football Academy,Coppermine SC,41,45,54,48,1.62258,1.6048,0.4,0.88889,7,2,fest__6158110 fest__6158200 fest__6158845 fest__6158935 fest__6159149 fest__6159330
+15,Alexandria SA,Cincinnati United Soccer Club,Alexandria SA,72,82,83,74,1.56462,1.21035,-0.09091,0.23077,5,1,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+15,Alexandria SA,Los Angeles Bulls Soccer Club,Los Angeles Bulls Soccer Club,72,87,83,67,1.56462,1.13772,-0.09091,-0.33333,5,7,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+15,Ballistic United,Cincinnati United Soccer Club,Ballistic United,66,82,78,74,1.82321,1.21035,-0.25,0.23077,3,1,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+15,Ballistic United,Los Angeles Bulls Soccer Club,Los Angeles Bulls Soccer Club,66,87,78,67,1.82321,1.13772,-0.25,-0.33333,3,7,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+15,Cincinnati United Soccer Club,Los Angeles Bulls Soccer Club,Los Angeles Bulls Soccer Club,82,87,74,67,1.21035,1.13772,0.23077,-0.33333,1,7,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+20,Midwest United FC,Keystone FC,Keystone FC,122,123,120,118,1.36064,1.4506,-2.61538,-3.53846,3,6,fest__6158444 fest__6158716 fest__6163469 fest__6163684 fest__6163964 fest__6164222

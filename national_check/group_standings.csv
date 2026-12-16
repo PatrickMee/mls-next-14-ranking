@@ -1,0 +1,77 @@
+stage,team,points,gd,prior,composite_rank,ppg_rank,ids
+1,AC Grand Rapids,6,3,12,21,39,fest__6158043 fest__6163381 fest__6163406 fest__6163506 fest__6163615 fest__6163630
+1,Real Salt Lake,7,4,11,8,8,fest__6158043 fest__6163381 fest__6163406 fest__6163506 fest__6163615 fest__6163630
+1,San Diego FC,3,-5,11,30,50,fest__6158043 fest__6163381 fest__6163406 fest__6163506 fest__6163615 fest__6163630
+1,The Island FC West,1,-2,11,44,44,fest__6158043 fest__6163381 fest__6163406 fest__6163506 fest__6163615 fest__6163630
+2,Connecticut United FC,0,-18,9,126,122,fest__6158104 fest__6163636 fest__6163714 fest__6163723 fest__6163949 fest__6163952
+2,LA Galaxy,6,7,14,17,26,fest__6158104 fest__6163636 fest__6163714 fest__6163723 fest__6163949 fest__6163952
+2,San Jose Earthquakes,9,17,0,,,fest__6158104 fest__6163636 fest__6163714 fest__6163723 fest__6163949 fest__6163952
+2,Sporting City,3,-6,9,33,34,fest__6158104 fest__6163636 fest__6163714 fest__6163723 fest__6163949 fest__6163952
+3,De Anza Force,3,0,8,20,9,fest__6157349 fest__6157703 fest__6157983 fest__6158528 fest__6158615 fest__6158782
+3,One FC,3,0,9,42,61,fest__6157349 fest__6157703 fest__6157983 fest__6158528 fest__6158615 fest__6158782
+3,Southern Soccer Academy,5,2,12,9,7,fest__6157349 fest__6157703 fest__6157983 fest__6158528 fest__6158615 fest__6158782
+3,Sporting Athletic Club,2,-2,12,31,31,fest__6157349 fest__6157703 fest__6157983 fest__6158528 fest__6158615 fest__6158782
+4,Club Ohio,6,2,14,12,14,fest__6157424 fest__6157448 fest__6157516 fest__6157643 fest__6158625 fest__6158628
+4,New York SC,4,-2,11,46,36,fest__6157424 fest__6157448 fest__6157516 fest__6157643 fest__6158625 fest__6158628
+4,Total Futbol Academy,6,7,12,4,3,fest__6157424 fest__6157448 fest__6157516 fest__6157643 fest__6158625 fest__6158628
+4,Tulsa Greenwood SC,1,-7,9,74,72,fest__6157424 fest__6157448 fest__6157516 fest__6157643 fest__6158625 fest__6158628
+5,NEFC,3,-5,11,49,24,fest__6157604 fest__6157616 fest__6157697 fest__6157907 fest__6158019 fest__6158570
+5,RSL Arizona,9,11,14,7,13,fest__6157604 fest__6157616 fest__6157697 fest__6157907 fest__6158019 fest__6158570
+5,SGA,3,-5,9,58,55,fest__6157604 fest__6157616 fest__6157697 fest__6157907 fest__6158019 fest__6158570
+5,Weston FC,3,-1,11,53,43,fest__6157604 fest__6157616 fest__6157697 fest__6157907 fest__6158019 fest__6158570
+6,Inter Atlanta FC,1,-2,13,26,20,fest__6157727 fest__6157901 fest__6157904 fest__6158170 fest__6158173 fest__6158266
+6,Michigan Jaguars,3,-6,12,63,63,fest__6157727 fest__6157901 fest__6157904 fest__6158170 fest__6158173 fest__6158266
+6,Sacramento United,4,-3,9,18,10,fest__6157727 fest__6157901 fest__6157904 fest__6158170 fest__6158173 fest__6158266
+6,The Football Academy,9,11,11,11,12,fest__6157727 fest__6157901 fest__6157904 fest__6158170 fest__6158173 fest__6158266
+7,Charlotte Independence Soccer Club,4,-1,14,57,56,fest__6157355 fest__6157469 fest__6158501 fest__6158534 fest__6158567 fest__6158640
+7,SC Wave,4,2,10,10,11,fest__6157355 fest__6157469 fest__6158501 fest__6158534 fest__6158567 fest__6158640
+7,Silicon Valley Soccer Academy,9,4,9,14,21,fest__6157355 fest__6157469 fest__6158501 fest__6158534 fest__6158567 fest__6158640
+7,TSF Academy,0,-5,11,97,95,fest__6157355 fest__6157469 fest__6158501 fest__6158534 fest__6158567 fest__6158640
+8,Athletum FC Academy,4,3,9,47,27,fest__6157622 fest__6157932 fest__6158395 fest__6158492 fest__6158652 fest__6158927
+8,GFI Academy,1,-7,8,64,59,fest__6157622 fest__6157932 fest__6158395 fest__6158492 fest__6158652 fest__6158927
+8,Los Angeles Sports Club,4,-3,13,28,29,fest__6157622 fest__6157932 fest__6158395 fest__6158492 fest__6158652 fest__6158927
+8,Springfield SYC,7,7,10,29,33,fest__6157622 fest__6157932 fest__6158395 fest__6158492 fest__6158652 fest__6158927
+9,Chula Vista FC,7,2,11,48,51,fest__6157640 fest__6157877 fest__6158749 fest__6158833 fest__6158921 fest__6158944
+9,Valeo Futbol Club,3,-2,11,83,84,fest__6157640 fest__6157877 fest__6158749 fest__6158833 fest__6158921 fest__6158944
+9,Vardar Soccer Club,0,-4,14,61,46,fest__6157640 fest__6157877 fest__6158749 fest__6158833 fest__6158921 fest__6158944
+9,Wake FC,7,4,11,55,82,fest__6157640 fest__6157877 fest__6158749 fest__6158833 fest__6158921 fest__6158944
+10,ALBION SC Colorado,4,1,12,38,19,fest__6157913 fest__6158164 fest__6158549 fest__6159041 fest__6159161 fest__6159306
+10,FC Bay Area Surf,2,-1,8,32,49,fest__6157913 fest__6158164 fest__6158549 fest__6159041 fest__6159161 fest__6159306
+10,Miami Futbol Academy Rush,9,3,8,23,35,fest__6157913 fest__6158164 fest__6158549 fest__6159041 fest__6159161 fest__6159306
+10,PA Classics,1,-3,11,76,75,fest__6157913 fest__6158164 fest__6158549 fest__6159041 fest__6159161 fest__6159306
+11,ALBION SC Merced,0,-7,8,69,69,fest__6157796 fest__6157935 fest__6158447 fest__6158752 fest__6158830 fest__6159014
+11,Blau Weiss Gottschee,6,2,12,70,86,fest__6157796 fest__6157935 fest__6158447 fest__6158752 fest__6158830 fest__6159014
+11,City SC - San Diego,6,1,12,37,28,fest__6157796 fest__6157935 fest__6158447 fest__6158752 fest__6158830 fest__6159014
+11,Northern Virginia Alliance,6,4,12,19,16,fest__6157796 fest__6157935 fest__6158447 fest__6158752 fest__6158830 fest__6159014
+12,Coppermine SC,7,2,10,41,54,fest__6158110 fest__6158200 fest__6158845 fest__6158935 fest__6159149 fest__6159330
+12,Houston Rangers,1,-2,9,91,96,fest__6158110 fest__6158200 fest__6158845 fest__6158935 fest__6159149 fest__6159330
+12,SoCal Reds FC,6,1,14,43,37,fest__6158110 fest__6158200 fest__6158845 fest__6158935 fest__6159149 fest__6159330
+12,South Florida Football Academy,2,-1,9,45,48,fest__6158110 fest__6158200 fest__6158845 fest__6158935 fest__6159149 fest__6159330
+13,AFC Lightning,6,2,14,102,99,fest__6158413 fest__6158441 fest__6158770 fest__6158809 fest__6159026 fest__6159134
+13,FA Euro New York,0,-8,11,120,108,fest__6158413 fest__6158441 fest__6158770 fest__6158809 fest__6159026 fest__6159134
+13,Penn Rising XI,6,6,10,62,68,fest__6158413 fest__6158441 fest__6158770 fest__6158809 fest__6159026 fest__6159134
+13,Phoenix Rising FC,6,0,12,80,66,fest__6158413 fest__6158441 fest__6158770 fest__6158809 fest__6159026 fest__6159134
+14,Dallas Hornets,0,-8,6,,,fest__6158167 fest__6158272 fest__6159020 fest__6159104 fest__6159309 fest__6163409
+14,Hoosier Premier,6,5,13,34,38,fest__6158167 fest__6158272 fest__6159020 fest__6159104 fest__6159309 fest__6163409
+14,The Island FC East,9,8,11,77,70,fest__6158167 fest__6158272 fest__6159020 fest__6159104 fest__6159309 fest__6163409
+14,The Town FC Academy,3,-5,8,96,101,fest__6158167 fest__6158272 fest__6159020 fest__6159104 fest__6159309 fest__6163409
+15,Alexandria SA,5,1,11,72,83,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+15,Ballistic United,3,-2,8,66,78,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+15,Cincinnati United Soccer Club,1,-2,13,82,74,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+15,Los Angeles Bulls Soccer Club,7,3,12,87,67,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+16,AC River,3,-3,10,105,116,fest__6159282 fest__6163774 fest__6163961 fest__6163976 fest__6164051 fest__6164252
+16,IdeaSport SA,9,4,8,60,58,fest__6159282 fest__6163774 fest__6163961 fest__6163976 fest__6164051 fest__6164252
+16,LA Surf Soccer Club,6,5,14,88,87,fest__6159282 fest__6163774 fest__6163961 fest__6163976 fest__6164051 fest__6164252
+16,Woodside Soccer Club Crush,0,-6,8,86,79,fest__6159282 fest__6163774 fest__6163961 fest__6163976 fest__6164051 fest__6164252
+17,Capital City SC,0,-8,10,127,128,fest__6157938 fest__6158398 fest__6158435 fest__6163384 fest__6163554 fest__6163657
+17,Chicago FC United,5,4,11,79,85,fest__6157938 fest__6158398 fest__6158435 fest__6163384 fest__6163554 fest__6163657
+17,Las Vegas Sports Academy,7,6,15,52,40,fest__6157938 fest__6158398 fest__6158435 fest__6163384 fest__6163554 fest__6163657
+17,San Francisco Glens SC,4,-2,9,101,88,fest__6157938 fest__6158398 fest__6158435 fest__6163384 fest__6163554 fest__6163657
+18,Achilles FC,6,2,8,129,130,fest__6163675 fest__6163786 fest__6163925 fest__6163967 fest__6163985 fest__6164027
+18,Beadling SC,0,-6,12,99,89,fest__6163675 fest__6163786 fest__6163925 fest__6163967 fest__6163985 fest__6164027
+18,Modesto Ajax United,3,-2,8,109,103,fest__6163675 fest__6163786 fest__6163925 fest__6163967 fest__6163985 fest__6164027
+18,Santa Barbara Soccer Club,9,6,14,56,47,fest__6163675 fest__6163786 fest__6163925 fest__6163967 fest__6163985 fest__6164027
+20,Atletico Santa Rosa,9,5,9,106,105,fest__6158444 fest__6158716 fest__6163469 fest__6163684 fest__6163964 fest__6164222
+20,Keystone FC,6,2,13,123,118,fest__6158444 fest__6158716 fest__6163469 fest__6163684 fest__6163964 fest__6164222
+20,Midwest United FC,3,-3,13,122,120,fest__6158444 fest__6158716 fest__6163469 fest__6163684 fest__6163964 fest__6164222
+20,Ventura County Fusion,0,-4,10,114,110,fest__6158444 fest__6158716 fest__6163469 fest__6163684 fest__6163964 fest__6164222

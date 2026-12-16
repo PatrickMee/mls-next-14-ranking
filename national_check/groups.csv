@@ -1,0 +1,23 @@
+stage,teams,fixtures,complete,eligible,leader,composite_top,ppg_top,composite_credit,ppg_credit,ids
+1,4,6,True,4,Real Salt Lake,Real Salt Lake,Real Salt Lake,1.0,1.0,fest__6158043 fest__6163381 fest__6163406 fest__6163506 fest__6163615 fest__6163630
+2,4,6,True,3,San Jose Earthquakes,,,,,fest__6158104 fest__6163636 fest__6163714 fest__6163723 fest__6163949 fest__6163952
+3,4,6,True,4,Southern Soccer Academy,Southern Soccer Academy,Southern Soccer Academy,1.0,1.0,fest__6157349 fest__6157703 fest__6157983 fest__6158528 fest__6158615 fest__6158782
+4,4,6,True,4,,,,,,fest__6157424 fest__6157448 fest__6157516 fest__6157643 fest__6158625 fest__6158628
+5,4,6,True,4,RSL Arizona,RSL Arizona,RSL Arizona,1.0,1.0,fest__6157604 fest__6157616 fest__6157697 fest__6157907 fest__6158019 fest__6158570
+6,4,6,True,4,The Football Academy,The Football Academy,Sacramento United,1.0,0.0,fest__6157727 fest__6157901 fest__6157904 fest__6158170 fest__6158173 fest__6158266
+7,4,6,True,4,Silicon Valley Soccer Academy,SC Wave,SC Wave,0.0,0.0,fest__6157355 fest__6157469 fest__6158501 fest__6158534 fest__6158567 fest__6158640
+8,4,6,True,4,Springfield SYC,Los Angeles Sports Club,Athletum FC Academy,0.0,0.0,fest__6157622 fest__6157932 fest__6158395 fest__6158492 fest__6158652 fest__6158927
+9,4,6,True,4,,,,,,fest__6157640 fest__6157877 fest__6158749 fest__6158833 fest__6158921 fest__6158944
+10,4,6,True,4,Miami Futbol Academy Rush,Miami Futbol Academy Rush,ALBION SC Colorado,1.0,0.0,fest__6157913 fest__6158164 fest__6158549 fest__6159041 fest__6159161 fest__6159306
+11,4,6,True,4,,,,,,fest__6157796 fest__6157935 fest__6158447 fest__6158752 fest__6158830 fest__6159014
+12,4,6,True,4,Coppermine SC,Coppermine SC,SoCal Reds FC,1.0,0.0,fest__6158110 fest__6158200 fest__6158845 fest__6158935 fest__6159149 fest__6159330
+13,4,6,True,4,,,,,,fest__6158413 fest__6158441 fest__6158770 fest__6158809 fest__6159026 fest__6159134
+14,4,6,True,3,The Island FC East,,,,,fest__6158167 fest__6158272 fest__6159020 fest__6159104 fest__6159309 fest__6163409
+15,4,6,True,4,Los Angeles Bulls Soccer Club,Ballistic United,Los Angeles Bulls Soccer Club,0.0,1.0,fest__6159131 fest__6159324 fest__6163375 fest__6163624 fest__6163669 fest__6163940
+16,4,6,True,4,IdeaSport SA,IdeaSport SA,IdeaSport SA,1.0,1.0,fest__6159282 fest__6163774 fest__6163961 fest__6163976 fest__6164051 fest__6164252
+17,4,6,True,4,Las Vegas Sports Academy,Las Vegas Sports Academy,Las Vegas Sports Academy,1.0,1.0,fest__6157938 fest__6158398 fest__6158435 fest__6163384 fest__6163554 fest__6163657
+18,4,6,True,4,Santa Barbara Soccer Club,Santa Barbara Soccer Club,Santa Barbara Soccer Club,1.0,1.0,fest__6163675 fest__6163786 fest__6163925 fest__6163967 fest__6163985 fest__6164027
+19,3,3,False,3,,,,,,fest__6158218 fest__6159285 fest__6163357
+20,4,6,True,4,Atletico Santa Rosa,Atletico Santa Rosa,Atletico Santa Rosa,1.0,1.0,fest__6158444 fest__6158716 fest__6163469 fest__6163684 fest__6163964 fest__6164222
+21,2,1,False,2,,,,,,fest__6163982
+22,2,1,False,2,,,,,,fest__6159321
