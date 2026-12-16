@@ -38,3 +38,9 @@ The browser check exercises the December launch data. Update the expected teams 
 ## Season boundary
 
 The live adapter covers the reviewed 2026–27 competition IDs only. It stops outside the season or if registrations change. Follow the [cohort guide](COHORT.md) to confirm the next roster. Reconcile competition ages, effective dates, squad IDs, division and playing-up evidence again, including any return to the natural age. Set up new season feeds, a fresh ledger and a separate history before enabling that season. Preserve club and cohort IDs. Reset every game count to zero. Never infer a playing-up relationship from last season. The current full-season omission check requires at least two games per team, so a new season needs a separate early-season check before launch.
+
+## Eligibility follow-up
+
+[Track U13 eligibility](https://github.com/PatrickMee/mls-next-14-ranking/actions/workflows/eligibility.yml) runs after a successful Homegrown refresh on main, on workflow updates and by manual dispatch from main. It reads the latest audited results and runs the 2026–27 study on the dedicated research branch. It cannot delay the dashboard refresh. A mismatch in the original ledger, season or model stops the study for review.
+
+The [latest results and dated history](https://github.com/PatrickMee/mls-next-14-ranking/tree/research/eligibility-6bc/phase6/followup) track the 24 comparisons still open on December 13. A repeated ledger produces no additional commit. The [study plan](https://github.com/PatrickMee/mls-next-14-ranking/blob/research/eligibility-6bc/phase6/NEXT.md) explains the five-game follow-up. Retire or replace this workflow when the reviewed season changes.
