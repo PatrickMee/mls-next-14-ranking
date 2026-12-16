@@ -1,0 +1,3 @@
+# Follow-up after the primary replay
+
+Proportionally dropping Bradley–Terry raised agreement on the 93 group pairs from 74 to 76 but increased winner declines from 5 to 19 on the 773 decisive games. It also increased the margin component from 50% to two thirds. After seeing that result, add exactly two exploratory controls that keep Massey at 50%. Assign the other 50% to schedule-adjusted PPG alone or Bradley–Terry alone. Compare both using the same cases, display fields and omission tests. This checks whether a second result component has a unique contribution or whether the weight on margin size is important. No optimization or new selection threshold. Retain the original protocol and report these rows separately.
