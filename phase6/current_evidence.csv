@@ -1,0 +1,4 @@
+season,team,date,games,rank,distinct,established,max_shift,other_ppg,ppg_opponents,span,variety,experience,schedule,omission,screen,strength,spread,bridge,admitted
+2026-27,Austin FC,2026-12-13,6,27,5,5,14,1.17784,5,2.35714,True,True,True,False,False,False,True,True,
+2026-27,Sacramento Republic FC,2026-12-13,7,18,5,5,6,1.52,5,1.72727,True,True,True,True,True,True,True,True,2026-11-07
+2026-27,San Jose Earthquakes,2026-12-13,4,3,4,4,5,1.70781,4,2.32143,False,True,False,True,False,True,True,True,

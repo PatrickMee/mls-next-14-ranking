@@ -1,0 +1,1042 @@
+season,team,count,date,rank,quintile,distinct,established,max_shift,other_ppg,ppg_opponents,span,variety,experience,schedule,omission,screen,strength,spread,bridge,stable
+2025-26,AC River,6,2025-10-18,96,4,6,4,14,1.66667,6,2.75,True,True,True,False,False,True,True,False,False
+2025-26,AFC Lightning,6,2025-10-18,56,3,6,6,18,1.32381,6,2.5,True,True,True,False,False,False,True,False,True
+2025-26,ALBION SC Colorado,6,2025-11-09,34,2,5,5,17,0.93833,5,1.16667,True,True,True,False,False,False,True,False,True
+2025-26,ALBION SC Las Vegas,6,2025-10-18,42,2,6,6,10,1.67163,6,1.71429,True,True,True,True,True,True,True,False,False
+2025-26,ALBION SC Los Angeles,6,2025-09-27,19,1,6,4,11,1.59167,6,2.25,True,True,True,False,False,True,True,False,True
+2025-26,ALBION SC Merced,6,2025-10-19,59,3,6,4,13,1.21944,6,2.4,True,True,True,False,False,False,True,False,False
+2025-26,ALBION SC San Diego,6,2025-10-18,106,4,6,6,12,1.23704,6,1.94286,True,True,True,False,False,False,True,False,True
+2025-26,Achilles FC,6,2025-10-05,112,5,6,4,11,1.27778,6,2.33333,True,True,True,False,False,False,True,False,True
+2025-26,Alexandria SA,6,2025-10-18,41,2,6,6,6,1.52381,6,2.5,True,True,True,True,True,True,True,False,True
+2025-26,Athletum FC Academy,6,2025-10-25,104,4,6,6,10,1.11905,6,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Atlanta United,6,2025-10-04,1,1,6,6,1,1.75278,6,1.85,True,True,True,True,True,True,True,False,True
+2025-26,Atletico Santa Rosa,6,2025-10-19,95,4,6,6,15,1.575,6,2.4,True,True,True,False,False,True,True,False,True
+2025-26,Austin FC,6,2025-11-01,24,1,6,5,12,1.24206,6,1.16667,True,True,True,False,False,False,True,False,True
+2025-26,Ballistic United,6,2025-10-19,79,3,6,4,26,1.57778,6,2.66667,True,True,True,False,False,True,True,False,True
+2025-26,Baltimore Armour,6,2025-10-04,28,2,6,4,9,1.10556,6,2.16667,True,True,True,True,True,False,True,False,True
+2025-26,Bavarian United SC,6,2025-10-26,106,4,5,4,10,1.42857,5,1.5,True,True,True,True,True,False,True,False,True
+2025-26,Bayside FC,6,2025-10-18,127,5,6,6,2,0.96667,6,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Beachside of Connecticut,6,2025-10-25,34,2,6,6,10,1.63889,6,2.33333,True,True,True,True,True,True,True,False,False
+2025-26,Beadling SC,6,2025-10-18,126,5,5,5,3,1.49667,5,2.6,True,True,True,True,True,False,True,False,True
+2025-26,Bethesda SC,6,2025-10-19,84,4,6,6,20,1.18155,6,1.57143,True,True,True,False,False,False,True,False,True
+2025-26,Blau Weiss Gottschee,6,2025-10-05,107,5,6,6,10,1.29167,6,2.75,True,True,True,True,True,False,True,False,True
+2025-26,Capital City SC,6,2025-11-08,116,5,6,6,5,1.47222,6,2.33333,True,True,True,True,True,False,True,False,True
+2025-26,Carolina Core FC,6,2025-10-04,23,1,6,6,9,1.85,6,2.4,True,True,True,True,True,True,True,False,True
+2025-26,Cedar Stars Academy Bergen,6,2025-10-25,22,1,6,6,11,1.67778,6,2.4,True,True,True,False,False,True,True,False,True
+2025-26,Cedar Stars Academy Monmouth,6,2025-10-05,63,3,5,5,20,1.3,5,2.75,True,True,True,False,False,False,True,False,False
+2025-26,Chargers Soccer Club,6,2025-10-25,132,5,6,6,0,0.95397,6,2.08571,True,True,True,True,True,False,True,False,True
+2025-26,Charlotte Independence,6,2025-10-05,47,2,6,6,11,0.68056,6,1.5,True,True,True,False,False,False,True,False,False
+2025-26,Chattanooga FC,6,2025-10-18,75,3,6,6,28,1.81667,6,3.0,True,True,True,False,False,True,True,False,True
+2025-26,Chicago FC United,6,2025-11-08,37,2,5,5,13,1.30032,5,2.0,True,True,True,False,False,False,True,False,False
+2025-26,Chula Vista FC,6,2025-09-28,38,2,6,3,11,1.40556,6,1.4,True,False,False,False,False,False,True,False,True
+2025-26,Cincinnati United Soccer Club,6,2025-09-27,65,3,6,2,21,0.86111,6,1.33333,True,False,False,False,False,False,True,False,True
+2025-26,City SC San Diego,6,2025-10-18,47,2,6,6,13,1.77513,6,1.5,True,True,True,False,False,True,True,False,True
+2025-26,City SC Southwest,6,2025-09-28,74,3,6,2,17,0.87778,6,1.5,True,False,False,False,False,False,True,False,False
+2025-26,Colorado Rapids,6,2025-10-25,65,3,6,5,32,1.56944,6,2.25,True,True,True,False,False,True,True,False,False
+2025-26,Dallas Hornets,6,2025-10-26,96,4,6,6,17,1.40278,6,3.0,True,True,True,False,False,False,True,False,True
+2025-26,De Anza Force,6,2025-11-08,63,3,6,6,20,1.63889,6,2.33333,True,True,True,False,False,True,True,False,True
+2025-26,Downtown United Soccer Club,6,2025-10-18,62,3,6,6,21,1.46667,6,2.8,True,True,True,False,False,False,True,False,False
+2025-26,FA Euro New York,6,2025-10-18,100,4,6,5,15,1.63611,6,2.06667,True,True,True,False,False,True,True,False,True
+2025-26,FC Bay Area Surf,6,2025-10-25,15,1,5,4,7,1.55,5,1.75,True,True,True,True,True,True,True,False,True
+2025-26,FC Cincinnati,6,2025-10-11,108,5,6,5,13,1.25278,6,1.66667,True,True,True,False,False,False,True,False,False
+2025-26,FC DELCO,6,2025-10-18,35,2,6,6,14,1.88214,6,2.5,True,True,True,False,False,True,True,False,True
+2025-26,FC Dallas,6,2025-11-09,19,1,5,5,5,1.40833,5,2.16667,True,True,True,True,True,False,True,False,True
+2025-26,FC Golden State,6,2025-10-04,87,4,6,4,21,1.61667,6,2.16667,True,True,True,False,False,True,True,False,False
+2025-26,FC Greater Boston Bolts,6,2025-10-19,106,4,6,6,9,1.50833,6,2.4,True,True,True,True,True,True,True,False,False
+2025-26,FC Westchester,6,2025-10-18,44,2,6,5,10,0.76667,6,2.25,True,True,True,True,True,False,True,False,True
+2025-26,Global Football Innovation Academy,6,2025-10-18,57,3,6,4,23,1.41667,6,3.0,True,True,True,False,False,False,True,False,False
+2025-26,Hoosier Premier,6,2025-10-25,55,3,6,5,18,1.26852,6,2.16667,True,True,True,False,False,False,True,False,False
+2025-26,Hoover-Vestavia Soccer,6,2025-10-04,116,5,6,4,12,1.41667,6,1.25,True,True,True,False,False,False,True,False,True
+2025-26,Houston Rangers,6,2025-11-08,68,3,5,3,16,1.97167,5,1.875,True,False,False,False,False,True,True,False,True
+2025-26,Huntsville City FC,6,2025-09-28,118,5,6,3,5,1.61667,6,1.0,True,False,False,True,False,True,True,False,True
+2025-26,IMG,6,2025-10-18,102,4,6,5,18,1.32143,6,3.0,True,True,True,False,False,False,True,False,False
+2025-26,IdeaSport SA,6,2025-10-25,63,3,5,5,21,2.10286,5,2.2,True,True,True,False,False,True,True,False,True
+2025-26,Indy Eleven,6,2025-10-04,54,3,6,4,18,1.44444,6,1.66667,True,True,True,False,False,False,True,False,True
+2025-26,Inter Atlanta FC,6,2025-09-28,34,2,6,5,9,2.01667,6,2.8,True,True,True,True,True,True,True,False,True
+2025-26,Inter Miami CF,6,2025-10-19,2,1,6,6,2,1.33333,6,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Intercontinental Football Academy of New England,6,2025-10-18,101,4,6,5,12,1.12778,6,2.2,True,True,True,False,False,False,True,False,False
+2025-26,Ironbound Soccer Club,6,2025-10-25,115,5,6,6,7,1.58889,6,3.0,True,True,True,True,True,True,True,False,True
+2025-26,Jacksonville FC,6,2025-10-18,115,5,6,5,7,2.35,6,2.4,True,True,True,True,True,True,True,False,False
+2025-26,KSA,6,2025-10-19,125,5,6,6,8,1.30655,6,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Keystone FC,6,2025-09-28,70,3,5,1,23,1.07333,5,2.2,True,False,False,False,False,False,True,False,False
+2025-26,LA Bulls,6,2025-10-19,104,4,6,6,8,1.12004,6,2.42857,True,True,True,True,True,False,True,False,True
+2025-26,LA Galaxy,6,2025-10-04,10,1,6,5,8,1.95,6,1.7,True,True,True,True,True,True,True,False,True
+2025-26,Lamorinda Soccer Club,6,2025-10-25,125,5,6,5,4,1.84444,6,2.16667,True,True,True,True,True,True,True,False,True
+2025-26,Lanier Soccer Association,6,2025-10-18,93,4,6,6,16,1.06111,6,2.5,True,True,True,False,False,False,True,False,False
+2025-26,Las Vegas Sports Academy,6,2025-09-27,77,3,6,3,16,1.28889,6,2.4,True,False,False,False,False,False,True,False,True
+2025-26,Long Island Soccer Club,6,2025-10-26,58,3,6,6,17,1.2373,6,2.5,True,True,True,False,False,False,True,False,True
+2025-26,Los Angeles Football Club,6,2025-09-27,8,1,6,5,8,1.93333,6,2.4,True,True,True,True,True,True,True,False,False
+2025-26,Los Angeles Soccer Club,6,2025-10-04,32,2,6,5,14,1.2,6,2.33333,True,True,True,False,False,False,True,False,False
+2025-26,Los Angeles Surf,6,2025-10-18,85,4,6,6,24,1.57004,6,2.2381,True,True,True,False,False,True,True,False,False
+2025-26,Lou Fusz Athletic,6,2025-11-01,34,2,6,6,10,1.45,6,1.8,True,True,True,True,True,False,True,False,True
+2025-26,Metropolitan Oval,6,2025-11-01,121,5,6,6,6,1.2619,6,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Miami Futbol Academy Rush,6,2025-10-25,67,3,6,6,17,1.28968,6,2.71429,True,True,True,False,False,False,True,False,False
+2025-26,Michigan Futbol Academy,6,2025-10-05,61,3,6,5,19,1.45794,6,2.5,True,True,True,False,False,False,True,False,False
+2025-26,Michigan Jaguars,6,2025-10-18,34,2,6,5,7,1.25,6,1.46667,True,True,True,True,True,False,True,False,True
+2025-26,Michigan Wolves,6,2025-10-05,48,2,6,4,11,1.60556,6,1.33333,True,True,True,False,False,True,True,False,True
+2025-26,Midwest United FC,6,2025-10-19,85,4,6,6,18,1.54028,6,1.66667,True,True,True,False,False,True,True,False,False
+2025-26,Modesto Ajax United,6,2025-11-08,29,2,6,6,11,1.19544,6,2.625,True,True,True,False,False,False,True,False,False
+2025-26,NEFC,6,2025-10-18,28,2,6,6,11,1.15278,6,1.25,True,True,True,False,False,False,True,False,True
+2025-26,Napa United,6,2025-10-25,92,4,6,4,18,1.38056,6,1.58333,True,True,True,False,False,False,True,False,False
+2025-26,Nashville United Soccer Academy,6,2025-10-05,46,2,6,6,10,1.56944,6,3.0,True,True,True,True,True,True,True,False,True
+2025-26,New England Revolution,6,2025-10-19,17,1,6,6,9,1.83056,6,1.76667,True,True,True,True,True,True,True,False,False
+2025-26,New York City FC,6,2025-10-18,9,1,6,5,4,1.15556,6,2.6,True,True,True,True,True,False,True,False,True
+2025-26,New York Red Bulls,6,2025-10-18,21,1,6,6,11,1.64167,6,2.25,True,True,True,False,False,True,True,False,True
+2025-26,New York SC,6,2025-11-01,9,1,6,6,5,1.6873,6,1.73333,True,True,True,True,True,True,True,False,False
+2025-26,Northern Virginia Alliance,6,2025-09-28,21,1,6,2,10,1.43333,6,2.5,True,False,False,True,False,False,True,False,True
+2025-26,Oakwood Soccer Club,6,2025-10-05,108,5,6,4,12,1.01389,6,2.25,True,True,True,False,False,False,True,False,True
+2025-26,Orlando City SC,6,2025-10-25,3,1,6,6,4,1.19206,6,1.63333,True,True,True,True,True,False,True,False,True
+2025-26,Orlando City Soccer School South,6,2025-10-25,62,3,6,6,21,1.79206,6,2.83333,True,True,True,False,False,True,True,False,False
+2025-26,Orlando City Youth SC,6,2025-10-19,96,4,6,6,24,1.11508,6,3.0,True,True,True,False,False,False,True,False,False
+2025-26,PA Classics,6,2025-10-18,121,5,6,6,10,1.83333,6,2.0,True,True,True,True,True,True,True,False,False
+2025-26,Philadelphia Union,6,2025-10-18,7,1,6,6,6,1.15,6,2.2,True,True,True,True,True,False,True,False,True
+2025-26,Phoenix Rising FC,6,2025-10-19,83,4,6,6,21,1.36812,6,1.02778,True,True,True,False,False,False,True,False,False
+2025-26,Players Development Academy,6,2025-10-19,99,4,5,5,25,1.76286,5,2.8,True,True,True,False,False,True,True,False,False
+2025-26,Queen City Mutiny FC,6,2025-10-05,21,1,6,6,11,1.70833,6,2.08333,True,True,True,False,False,True,True,False,True
+2025-26,RSL Arizona,6,2025-10-18,33,2,6,6,6,0.91429,6,2.57143,True,True,True,True,True,False,True,False,True
+2025-26,RSL Arizona Mesa,6,2025-09-28,126,5,6,5,7,1.29722,6,2.4,True,True,True,True,True,False,True,False,True
+2025-26,Real Futbol Academy,6,2025-10-04,4,1,6,5,5,1.25833,6,2.25,True,True,True,True,True,False,True,False,False
+2025-26,Rochester NY FC,6,2025-10-25,75,3,6,6,18,1.425,6,2.4,True,True,True,False,False,False,True,False,False
+2025-26,SC Del Sol,6,2025-10-18,128,5,5,5,4,0.9873,5,2.2,True,True,True,True,True,False,True,False,True
+2025-26,SC Wave,6,2025-11-08,78,3,6,6,11,1.78519,6,1.74286,True,True,True,False,False,True,True,False,True
+2025-26,Sacramento Republic FC,6,2025-10-18,17,1,6,4,6,1.34722,6,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Sacramento United,6,2025-10-25,76,3,6,6,22,0.90833,6,1.75,True,True,True,False,False,False,True,False,True
+2025-26,San Diego FC,6,2025-09-28,51,2,6,4,17,1.40556,6,2.16667,True,True,True,False,False,False,True,False,True
+2025-26,San Francisco Glens SC,6,2025-11-01,86,4,6,6,23,1.30556,6,2.5,True,True,True,False,False,False,True,False,True
+2025-26,San Francisco Seals,6,2025-10-25,116,5,5,5,11,1.21667,5,2.25,True,True,True,False,False,False,True,False,True
+2025-26,Santa Barbara Soccer Club,6,2025-10-05,86,4,6,6,15,1.43313,6,2.2,True,True,True,False,False,False,True,False,False
+2025-26,Seacoast United,6,2025-11-01,93,4,6,6,19,1.84623,6,2.33333,True,True,True,False,False,True,True,False,False
+2025-26,Silicon Valley Soccer Academy,6,2025-10-18,3,1,6,4,7,1.26389,6,3.0,True,True,True,True,True,False,True,False,True
+2025-26,SoCal Reds FC,6,2025-09-27,118,5,6,3,7,1.55278,6,2.5,True,False,False,True,False,True,True,False,True
+2025-26,Sockers FC Chicago,6,2025-10-18,95,4,6,5,16,1.14841,6,1.91429,True,True,True,False,False,False,True,False,False
+2025-26,Sol SC Florida,6,2025-09-27,99,4,6,0,6,1.25,6,3.0,True,False,False,True,False,False,True,False,True
+2025-26,South Florida Football Academy,6,2025-10-18,16,1,6,6,7,1.13333,6,2.25,True,True,True,True,True,False,True,False,True
+2025-26,Southern Soccer Academy,6,2025-10-18,39,2,6,6,11,1.47143,6,2.0,True,True,True,False,False,False,True,False,True
+2025-26,Sporting Athletic Club,6,2025-10-18,98,4,6,6,10,1.70238,6,3.0,True,True,True,True,True,True,True,False,False
+2025-26,Springfield SYC,6,2025-10-04,45,2,6,5,11,1.11667,6,3.0,True,True,True,False,False,False,True,False,True
+2025-26,St. Louis Scott Gallagher,6,2025-11-01,4,1,6,6,4,1.65,6,1.8,True,True,True,True,True,True,True,False,True
+2025-26,Strikers FC,6,2025-09-28,18,1,6,4,13,1.83056,6,2.06667,True,True,True,False,False,True,True,False,True
+2025-26,TSF Academy,6,2025-10-18,52,2,6,5,19,1.51389,6,3.0,True,True,True,False,False,True,True,False,True
+2025-26,Tampa Bay United,6,2025-10-04,47,2,6,4,9,1.97222,6,2.66667,True,True,True,True,True,True,True,False,True
+2025-26,The Football Academy,6,2025-10-18,38,2,6,6,14,1.48452,6,1.92857,True,True,True,False,False,False,True,False,False
+2025-26,The Town FC Academy,6,2025-10-25,57,3,6,6,11,1.70556,6,1.5,True,True,True,False,False,True,True,False,False
+2025-26,Total Futbol Academy,6,2025-10-05,10,1,6,6,8,1.76429,6,2.6,True,True,True,True,True,True,True,False,True
+2025-26,Triangle United Soccer Association,6,2025-10-05,130,5,6,6,0,1.04167,6,1.8,True,True,True,True,True,False,True,False,True
+2025-26,Tulsa Greenwood SC,6,2026-02-08,66,3,5,5,9,1.14508,5,2.34921,True,True,True,True,True,False,True,False,True
+2025-26,Valeo Futbol Club,6,2025-10-25,107,5,6,6,12,1.25476,6,1.78571,True,True,True,False,False,False,True,False,False
+2025-26,Vardar Soccer Club,6,2025-09-28,92,4,6,2,20,0.99722,6,1.5,True,False,False,False,False,False,True,False,True
+2025-26,Ventura County Fusion,6,2025-10-04,132,5,6,5,2,0.89643,6,2.0,True,True,True,True,True,False,True,False,True
+2025-26,Wake FC,6,2025-09-28,43,2,6,5,14,1.475,6,2.8,True,True,True,False,False,False,True,False,True
+2025-26,West Florida Flames,6,2025-10-18,89,4,5,4,15,1.54286,5,3.0,True,True,True,False,False,True,True,False,True
+2025-26,West Virginia Soccer,6,2025-10-25,130,5,6,6,2,1.42361,6,2.57143,True,True,True,True,True,False,True,False,True
+2025-26,Weston FC,6,2025-10-04,5,1,6,4,6,1.35556,6,2.0,True,True,True,True,True,False,True,False,True
+2025-26,Woodside Soccer Club Crush,6,2025-11-01,114,5,6,6,18,1.60635,6,2.6,True,True,True,False,False,True,True,False,False
+2025-26,AC River,7,2025-10-25,79,3,7,6,20,1.62857,7,2.75,True,True,True,False,False,True,True,False,True
+2025-26,AFC Lightning,7,2025-10-19,55,3,7,7,15,1.31463,7,2.57143,True,True,True,False,False,False,True,False,False
+2025-26,ALBION SC Colorado,7,2026-02-21,27,1,6,6,15,1.1541,6,2.41667,True,True,True,False,False,False,True,False,True
+2025-26,ALBION SC Las Vegas,7,2025-10-19,40,2,6,6,9,1.75417,6,1.82143,True,True,True,True,True,True,True,False,False
+2025-26,ALBION SC Los Angeles,7,2025-10-04,27,1,7,5,10,1.61769,7,2.5,True,True,True,True,True,True,True,False,True
+2025-26,ALBION SC Merced,7,2025-10-25,68,3,7,6,16,1.36667,7,2.5,True,True,True,False,False,False,True,False,False
+2025-26,ALBION SC San Diego,7,2025-10-19,111,5,7,7,9,1.32857,7,2.05,True,True,True,True,True,False,True,False,True
+2025-26,Achilles FC,7,2025-10-18,114,5,7,7,7,1.4898,7,2.42857,True,True,True,True,True,False,True,False,True
+2025-26,Alexandria SA,7,2025-10-19,37,2,6,6,5,1.52381,6,2.5,True,True,True,True,True,True,True,False,True
+2025-26,Athletum FC Academy,7,2025-11-01,107,5,6,6,10,1.18849,6,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Atlanta United,7,2025-10-18,1,1,6,6,0,1.74563,6,1.96429,True,True,True,True,True,True,True,False,True
+2025-26,Atletico Santa Rosa,7,2025-10-25,88,4,7,7,14,1.41429,7,3.0,True,True,True,False,False,False,True,False,True
+2025-26,Austin FC,7,2025-11-09,18,1,7,6,9,1.52738,7,2.16667,True,True,True,True,True,True,True,False,False
+2025-26,Ballistic United,7,2025-10-25,74,3,7,6,25,1.54286,7,2.66667,True,True,True,False,False,True,True,False,True
+2025-26,Baltimore Armour,7,2025-10-05,26,1,7,6,8,0.96667,7,2.16667,True,True,True,True,True,False,True,False,True
+2025-26,Bavarian United SC,7,2025-11-02,106,4,6,5,10,1.50165,6,1.14286,True,True,True,True,True,True,True,False,True
+2025-26,Bayside FC,7,2025-11-01,128,5,7,7,6,1.10204,7,2.83333,True,True,True,True,True,False,True,False,True
+2025-26,Beachside of Connecticut,7,2025-10-26,36,2,7,7,7,1.70748,7,2.33333,True,True,True,True,True,True,True,False,False
+2025-26,Beadling SC,7,2025-11-01,125,5,6,6,3,1.49967,6,2.5,True,True,True,True,True,False,True,False,True
+2025-26,Bethesda SC,7,2025-10-25,71,3,7,7,14,1.08418,7,2.125,True,True,True,False,False,False,True,False,True
+2025-26,Blau Weiss Gottschee,7,2025-10-18,104,4,7,7,12,1.4,7,2.8,True,True,True,False,False,False,True,False,True
+2025-26,Capital City SC,7,2025-11-09,116,5,6,6,3,1.37222,6,1.73333,True,True,True,True,True,False,True,False,True
+2025-26,Carolina Core FC,7,2025-10-05,18,1,7,7,7,1.6381,7,2.83333,True,True,True,True,True,True,True,False,True
+2025-26,Cedar Stars Academy Bergen,7,2025-11-01,27,1,7,7,10,1.66735,7,2.4,True,True,True,True,True,True,True,False,True
+2025-26,Cedar Stars Academy Monmouth,7,2025-10-18,49,2,6,6,20,1.57222,6,2.8,True,True,True,False,False,True,True,False,True
+2025-26,Chargers Soccer Club,7,2025-11-01,132,5,7,7,0,0.95663,7,2.20833,True,True,True,True,True,False,True,False,True
+2025-26,Charlotte Independence,7,2025-10-18,50,2,7,7,10,0.95952,7,2.5,True,True,True,True,True,False,True,False,True
+2025-26,Chattanooga FC,7,2025-10-25,96,4,7,7,20,1.72948,7,3.0,True,True,True,False,False,True,True,False,False
+2025-26,Chicago FC United,7,2025-11-15,46,2,6,6,18,1.31944,6,2.16667,True,True,True,False,False,False,True,False,False
+2025-26,Chula Vista FC,7,2025-10-04,31,2,7,6,11,1.43673,7,1.7,True,True,True,False,False,False,True,False,True
+2025-26,Cincinnati United Soccer Club,7,2025-10-04,80,3,7,4,21,0.90714,7,1.6,True,True,True,False,False,False,True,False,False
+2025-26,City SC San Diego,7,2025-10-25,51,2,7,7,10,1.86468,7,1.68254,True,True,True,True,True,True,True,False,True
+2025-26,City SC Southwest,7,2025-10-05,79,3,6,5,19,1.21925,6,1.91667,True,True,True,False,False,False,True,False,False
+2025-26,Colorado Rapids,7,2025-11-08,76,3,7,7,20,1.34286,7,2.8,True,True,True,False,False,False,True,False,False
+2025-26,Dallas Hornets,7,2025-11-01,97,4,7,6,17,1.34626,7,3.0,True,True,True,False,False,False,True,False,True
+2025-26,De Anza Force,7,2025-11-22,73,3,7,7,13,1.82194,7,2.125,True,True,True,False,False,True,True,False,True
+2025-26,Downtown United Soccer Club,7,2025-11-01,58,3,7,7,13,1.52126,7,2.83333,True,True,True,False,False,True,True,False,True
+2025-26,FA Euro New York,7,2025-10-26,110,5,7,7,11,1.42449,7,1.7381,True,True,True,False,False,False,True,False,True
+2025-26,FC Bay Area Surf,7,2025-11-01,13,1,6,6,5,1.47579,6,1.97143,True,True,True,True,True,False,True,False,True
+2025-26,FC Cincinnati,7,2025-10-19,98,4,7,6,23,1.21429,7,1.86667,True,True,True,False,False,False,True,False,False
+2025-26,FC DELCO,7,2025-10-19,48,2,7,7,15,1.61003,7,2.83333,True,True,True,False,False,True,True,False,True
+2025-26,FC Dallas,7,2025-11-15,15,1,6,6,5,1.3381,6,2.28571,True,True,True,True,True,False,True,False,True
+2025-26,FC Golden State,7,2025-10-05,81,4,7,6,20,1.41293,7,2.25,True,True,True,False,False,False,True,False,False
+2025-26,FC Greater Boston Bolts,7,2025-10-25,108,5,7,7,8,1.27109,7,1.96667,True,True,True,True,True,False,True,False,False
+2025-26,FC Westchester,7,2025-10-25,36,2,7,7,9,1.09524,7,2.4,True,True,True,True,True,False,True,False,True
+2025-26,Global Football Innovation Academy,7,2025-10-25,77,3,7,6,21,1.3119,7,3.0,True,True,True,False,False,False,True,False,False
+2025-26,Hoosier Premier,7,2025-11-01,71,3,6,6,23,1.25655,6,1.3,True,True,True,False,False,False,True,False,False
+2025-26,Hoover-Vestavia Soccer,7,2025-10-05,122,5,7,7,7,1.55952,7,1.41667,True,True,True,True,True,True,True,False,True
+2025-26,Houston Rangers,7,2025-11-15,76,3,6,5,13,1.70952,6,1.57143,True,True,True,False,False,True,True,False,False
+2025-26,Huntsville City FC,7,2025-10-05,118,5,7,7,5,1.79048,7,1.23333,True,True,True,True,True,True,True,False,True
+2025-26,IMG,7,2025-10-25,93,4,7,7,20,1.23946,7,3.0,True,True,True,False,False,False,True,False,False
+2025-26,IdeaSport SA,7,2025-10-31,59,3,6,6,13,2.00238,6,2.2,True,True,True,False,False,True,True,False,True
+2025-26,Indy Eleven,7,2025-10-19,54,3,7,7,12,1.43333,7,1.2,True,True,True,False,False,False,True,False,True
+2025-26,Inter Atlanta FC,7,2025-10-04,38,2,7,6,9,2.08571,7,2.8,True,True,True,True,True,True,True,False,False
+2025-26,Inter Miami CF,7,2025-10-25,2,1,7,7,0,1.32993,7,2.54762,True,True,True,True,True,False,True,False,True
+2025-26,Intercontinental Football Academy of New England,7,2025-10-26,102,4,7,7,11,1.34762,7,2.3,True,True,True,False,False,False,True,False,True
+2025-26,Ironbound Soccer Club,7,2025-11-02,115,5,7,7,5,1.47619,7,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Jacksonville FC,7,2025-10-25,111,5,7,7,5,2.06939,7,2.0,True,True,True,True,True,True,True,False,False
+2025-26,KSA,7,2025-10-25,124,5,7,7,5,1.31633,7,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Keystone FC,7,2025-10-04,89,4,6,3,19,1.0,6,1.83333,True,False,False,False,False,False,True,False,True
+2025-26,LA Bulls,7,2025-10-25,102,4,7,7,8,1.29921,7,2.5,True,True,True,True,True,False,True,False,False
+2025-26,LA Galaxy,7,2025-10-18,6,1,7,7,7,2.04524,7,1.91667,True,True,True,True,True,True,True,False,True
+2025-26,Lamorinda Soccer Club,7,2025-11-01,127,5,7,7,5,1.80272,7,2.28571,True,True,True,True,True,True,True,False,True
+2025-26,Lanier Soccer Association,7,2025-10-19,90,4,7,7,18,1.17806,7,2.57143,True,True,True,False,False,False,True,False,False
+2025-26,Las Vegas Sports Academy,7,2025-09-28,65,3,7,3,12,1.28095,7,2.4,True,False,False,False,False,False,True,False,False
+2025-26,Long Island Soccer Club,7,2025-11-01,59,3,7,7,14,1.51361,7,3.0,True,True,True,False,False,True,True,False,True
+2025-26,Los Angeles Football Club,7,2025-09-28,11,1,7,6,11,1.84286,7,2.4,True,True,True,False,False,True,True,False,True
+2025-26,Los Angeles Soccer Club,7,2025-10-18,27,1,7,7,12,1.3619,7,2.28571,True,True,True,False,False,False,True,False,False
+2025-26,Los Angeles Surf,7,2025-11-01,72,3,7,7,21,1.4611,7,2.28283,True,True,True,False,False,False,True,False,False
+2025-26,Lou Fusz Athletic,7,2025-11-08,44,2,7,7,8,1.35272,7,1.93333,True,True,True,True,True,False,True,False,False
+2025-26,Metropolitan Oval,7,2025-11-08,117,5,7,7,3,1.50765,7,2.5,True,True,True,True,True,True,True,False,False
+2025-26,Miami Futbol Academy Rush,7,2025-11-01,66,3,7,7,13,1.55357,7,3.0,True,True,True,False,False,True,True,False,False
+2025-26,Michigan Futbol Academy,7,2025-10-19,53,2,7,7,14,1.70833,7,2.25,True,True,True,False,False,True,True,False,True
+2025-26,Michigan Jaguars,7,2025-10-25,38,2,7,6,14,1.23946,7,1.52381,True,True,True,False,False,False,True,False,True
+2025-26,Michigan Wolves,7,2025-10-18,61,3,7,7,17,1.43469,7,1.8,True,True,True,False,False,False,True,False,True
+2025-26,Midwest United FC,7,2025-10-25,99,4,7,7,14,1.50164,7,1.61111,True,True,True,False,False,True,True,False,True
+2025-26,Modesto Ajax United,7,2025-11-15,22,1,7,7,9,1.24178,7,2.66667,True,True,True,True,True,False,True,False,True
+2025-26,NEFC,7,2025-10-25,35,2,7,7,7,1.20952,7,1.33333,True,True,True,True,True,False,True,False,False
+2025-26,Napa United,7,2025-11-08,90,4,7,7,19,1.68163,7,2.0,True,True,True,False,False,True,True,False,False
+2025-26,Nashville United Soccer Academy,7,2025-10-18,40,2,7,7,8,1.52857,7,3.0,True,True,True,True,True,True,True,False,True
+2025-26,New England Revolution,7,2025-10-26,17,1,7,7,9,1.63673,7,1.5,True,True,True,True,True,True,True,False,False
+2025-26,New York City FC,7,2025-10-25,5,1,7,7,3,1.28231,7,2.33333,True,True,True,True,True,False,True,False,True
+2025-26,New York Red Bulls,7,2025-10-25,25,1,7,7,8,1.65238,7,2.33333,True,True,True,True,True,True,True,False,True
+2025-26,New York SC,7,2025-11-08,10,1,7,7,4,1.48129,7,2.33333,True,True,True,True,True,False,True,False,True
+2025-26,Northern Virginia Alliance,7,2025-10-04,33,2,7,4,14,1.45476,7,1.85,True,True,True,False,False,False,True,False,True
+2025-26,Oakwood Soccer Club,7,2025-10-18,107,5,7,7,11,1.25714,7,2.6,True,True,True,False,False,False,True,False,True
+2025-26,Orlando City SC,7,2025-11-01,7,1,7,7,1,1.20493,7,1.52381,True,True,True,True,True,False,True,False,True
+2025-26,Orlando City Soccer School South,7,2025-10-31,76,3,7,7,18,1.70272,7,2.83333,True,True,True,False,False,True,True,False,True
+2025-26,Orlando City Youth SC,7,2025-10-25,106,4,7,7,10,1.06122,7,2.71429,True,True,True,True,True,False,True,False,True
+2025-26,PA Classics,7,2025-10-19,108,5,7,7,11,1.89286,7,2.0,True,True,True,False,False,True,True,False,False
+2025-26,Philadelphia Union,7,2025-10-25,7,1,7,7,3,1.02092,7,1.94286,True,True,True,True,True,False,True,False,True
+2025-26,Phoenix Rising FC,7,2025-10-24,71,3,7,7,21,1.22029,7,1.44444,True,True,True,False,False,False,True,False,False
+2025-26,Players Development Academy,7,2025-10-25,105,4,6,6,12,1.72778,6,2.8,True,True,True,False,False,True,True,False,True
+2025-26,Queen City Mutiny FC,7,2025-10-18,18,1,7,7,6,1.72585,7,2.23333,True,True,True,True,True,True,True,False,True
+2025-26,RSL Arizona,7,2025-10-25,30,2,7,7,4,0.90085,7,2.625,True,True,True,True,True,False,True,False,True
+2025-26,RSL Arizona Mesa,7,2025-10-04,124,5,7,6,6,1.32857,7,2.0,True,True,True,True,True,False,True,False,True
+2025-26,Real Futbol Academy,7,2025-10-18,15,1,7,7,11,1.2898,7,2.4,True,True,True,False,False,False,True,False,False
+2025-26,Rochester NY FC,7,2025-11-01,67,3,7,7,14,1.25306,7,2.83333,True,True,True,False,False,False,True,False,False
+2025-26,SC Del Sol,7,2025-10-24,130,5,6,6,2,0.9746,6,2.2,True,True,True,True,True,False,True,False,True
+2025-26,SC Wave,7,2025-11-16,90,4,7,7,14,1.68228,7,1.91667,True,True,True,False,False,True,True,False,False
+2025-26,Sacramento Republic FC,7,2025-10-25,14,1,7,7,6,1.65476,7,3.0,True,True,True,True,True,True,True,False,True
+2025-26,Sacramento United,7,2025-11-01,85,4,7,7,23,1.13401,7,2.57143,True,True,True,False,False,False,True,False,True
+2025-26,San Diego FC,7,2025-10-08,42,2,7,6,11,1.33469,7,2.2,True,True,True,False,False,False,True,False,False
+2025-26,San Francisco Glens SC,7,2025-11-08,96,4,7,7,17,1.30408,7,1.9,True,True,True,False,False,False,True,False,False
+2025-26,San Francisco Seals,7,2025-11-01,118,5,6,6,10,1.43016,6,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Santa Barbara Soccer Club,7,2025-10-18,91,4,7,7,12,1.42732,7,2.33333,True,True,True,False,False,False,True,False,True
+2025-26,Seacoast United,7,2025-11-08,77,3,7,7,16,1.69388,7,2.0,True,True,True,False,False,True,True,False,True
+2025-26,Silicon Valley Soccer Academy,7,2025-11-01,8,1,7,7,2,1.16565,7,3.0,True,True,True,True,True,False,True,False,True
+2025-26,SoCal Reds FC,7,2025-10-04,115,5,7,6,10,1.66667,7,1.83333,True,True,True,True,True,True,True,False,True
+2025-26,Sockers FC Chicago,7,2025-10-26,107,5,7,6,11,1.20147,7,1.8,True,True,True,False,False,False,True,False,True
+2025-26,Sol SC Florida,7,2025-10-04,86,4,7,3,21,1.20714,7,3.0,True,False,False,False,False,False,True,False,True
+2025-26,South Florida Football Academy,7,2025-10-19,25,1,7,7,9,1.35714,7,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Southern Soccer Academy,7,2025-11-01,37,2,6,6,13,1.49272,6,2.19643,True,True,True,False,False,False,True,False,True
+2025-26,Sporting Athletic Club,7,2025-10-19,82,4,7,7,17,1.6949,7,3.0,True,True,True,False,False,True,True,False,False
+2025-26,Springfield SYC,7,2025-10-05,52,2,7,6,14,1.19048,7,3.0,True,True,True,False,False,False,True,False,True
+2025-26,St. Louis Scott Gallagher,7,2025-11-09,6,1,7,7,5,1.4119,7,1.85,True,True,True,True,True,False,True,False,True
+2025-26,Strikers FC,7,2025-10-04,16,1,7,7,11,1.7881,7,2.16667,True,True,True,False,False,True,True,False,True
+2025-26,TSF Academy,7,2025-10-25,43,2,7,7,11,1.82993,7,3.0,True,True,True,False,False,True,True,False,False
+2025-26,Tampa Bay United,7,2025-10-19,46,2,7,7,10,2.00102,7,2.75,True,True,True,True,True,True,True,False,False
+2025-26,The Football Academy,7,2025-10-25,45,2,7,7,13,1.28571,7,2.125,True,True,True,False,False,False,True,False,True
+2025-26,The Town FC Academy,7,2025-11-01,52,2,7,7,9,1.41497,7,2.57143,True,True,True,True,True,False,True,False,False
+2025-26,Total Futbol Academy,7,2025-10-18,13,1,7,7,8,1.54717,7,2.66667,True,True,True,True,True,True,True,False,True
+2025-26,Triangle United Soccer Association,7,2025-10-18,130,5,7,7,1,1.21224,7,2.28571,True,True,True,True,True,False,True,False,True
+2025-26,Tulsa Greenwood SC,7,2026-02-21,68,3,6,6,7,1.35091,6,2.47778,True,True,True,True,True,False,True,False,True
+2025-26,Valeo Futbol Club,7,2025-11-01,103,4,7,7,11,1.45153,7,1.85714,True,True,True,False,False,False,True,False,False
+2025-26,Vardar Soccer Club,7,2025-10-04,98,4,7,4,16,1.51667,7,2.25,True,True,True,False,False,True,True,False,True
+2025-26,Ventura County Fusion,7,2025-10-18,131,5,7,7,1,1.16236,7,2.33333,True,True,True,True,True,False,True,False,True
+2025-26,Wake FC,7,2025-10-04,35,2,7,7,9,1.24524,7,2.8,True,True,True,True,True,False,True,False,True
+2025-26,West Florida Flames,7,2025-10-19,91,4,6,5,18,1.40238,6,3.0,True,True,True,False,False,False,True,False,False
+2025-26,West Virginia Soccer,7,2025-11-01,129,5,6,6,2,1.45569,6,2.625,True,True,True,True,True,False,True,False,True
+2025-26,Weston FC,7,2025-10-18,5,1,7,7,8,1.26531,7,1.8,True,True,True,True,True,False,True,False,True
+2025-26,Woodside Soccer Club Crush,7,2025-11-08,109,5,7,7,19,1.39201,7,3.0,True,True,True,False,False,False,True,False,True
+2025-26,AC River,8,2025-11-15,79,3,8,8,13,1.50833,8,2.28571,True,True,True,False,False,True,True,False,True
+2025-26,AFC Lightning,8,2025-10-25,46,2,7,7,10,1.38549,7,2.57143,True,True,True,True,True,False,True,False,True
+2025-26,ALBION SC Colorado,8,2026-02-28,34,2,7,7,12,1.16295,7,2.23232,True,True,True,False,False,False,True,False,True
+2025-26,ALBION SC Las Vegas,8,2025-10-25,52,2,7,7,14,1.65278,7,1.83333,True,True,True,False,False,True,True,False,True
+2025-26,ALBION SC Los Angeles,8,2025-10-18,22,1,8,8,9,1.60208,8,1.65,True,True,True,True,True,True,True,False,True
+2025-26,ALBION SC Merced,8,2025-11-08,64,3,8,8,10,1.20848,8,2.625,True,True,True,True,True,False,True,False,False
+2025-26,ALBION SC San Diego,8,2025-10-25,113,5,8,8,8,1.4123,8,2.16667,True,True,True,True,True,False,True,False,False
+2025-26,Achilles FC,8,2025-10-19,118,5,7,7,5,1.41837,7,2.42857,True,True,True,True,True,False,True,False,True
+2025-26,Alexandria SA,8,2025-10-25,42,2,6,6,10,1.50595,6,2.57143,True,True,True,True,True,True,True,False,True
+2025-26,Athletum FC Academy,8,2025-11-08,94,4,7,7,14,1.214,7,3.0,True,True,True,False,False,False,True,False,False
+2025-26,Atlanta United,8,2025-10-25,1,1,6,6,0,1.6584,6,2.21429,True,True,True,True,True,True,True,False,True
+2025-26,Atletico Santa Rosa,8,2025-11-01,94,4,8,8,10,1.57143,8,3.0,True,True,True,True,True,True,True,False,True
+2025-26,Austin FC,8,2025-11-15,17,1,8,7,8,1.3631,8,2.71429,True,True,True,True,True,False,True,False,False
+2025-26,Ballistic United,8,2025-11-08,72,3,8,8,17,1.58735,8,2.2,True,True,True,False,False,True,True,False,True
+2025-26,Baltimore Armour,8,2025-10-18,24,1,7,7,7,0.98061,7,2.28571,True,True,True,True,True,False,True,False,True
+2025-26,Bavarian United SC,8,2025-11-15,112,5,7,7,8,1.44784,7,1.06818,True,True,True,True,True,False,True,False,True
+2025-26,Bayside FC,8,2025-11-15,127,5,8,8,3,1.2309,8,2.22222,True,True,True,True,True,False,True,False,False
+2025-26,Beachside of Connecticut,8,2025-11-01,35,2,8,8,8,1.57783,8,2.33333,True,True,True,True,True,True,True,False,False
+2025-26,Beadling SC,8,2025-11-02,125,5,7,7,3,1.61582,7,2.5,True,True,True,True,True,True,True,False,True
+2025-26,Bethesda SC,8,2025-11-01,62,3,8,8,12,0.90972,8,2.22222,True,True,True,False,False,False,True,False,False
+2025-26,Blau Weiss Gottschee,8,2025-10-25,95,4,8,8,19,1.33333,8,2.8,True,True,True,False,False,False,True,False,True
+2025-26,Capital City SC,8,2025-11-15,117,5,7,7,3,1.56973,7,1.90476,True,True,True,True,True,True,True,False,True
+2025-26,Carolina Core FC,8,2025-10-18,20,1,8,8,7,1.39405,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Cedar Stars Academy Bergen,8,2025-11-15,34,2,8,8,9,1.66319,8,1.83929,True,True,True,True,True,True,True,False,True
+2025-26,Cedar Stars Academy Monmouth,8,2025-10-25,53,2,7,7,14,1.68197,7,2.28571,True,True,True,False,False,True,True,False,False
+2025-26,Chargers Soccer Club,8,2025-11-08,132,5,8,8,0,1.02004,8,1.75556,True,True,True,True,True,False,True,False,True
+2025-26,Charlotte Independence,8,2025-10-25,47,2,7,7,11,0.96236,7,2.57143,True,True,True,False,False,False,True,False,True
+2025-26,Chattanooga FC,8,2025-10-26,79,3,8,8,19,1.62614,8,2.625,True,True,True,False,False,True,True,False,True
+2025-26,Chicago FC United,8,2025-11-16,48,2,7,7,17,1.3461,7,2.16667,True,True,True,False,False,False,True,False,False
+2025-26,Chula Vista FC,8,2025-10-18,29,2,7,7,12,1.45272,7,1.90476,True,True,True,False,False,False,True,False,True
+2025-26,Cincinnati United Soccer Club,8,2025-10-18,69,3,8,7,17,0.96101,8,1.5,True,True,True,False,False,False,True,False,True
+2025-26,City SC San Diego,8,2025-10-26,56,3,7,7,14,1.80455,7,1.66667,True,True,True,False,False,True,True,False,True
+2025-26,City SC Southwest,8,2025-10-08,90,4,7,6,14,1.25935,7,1.91667,True,True,True,False,False,False,True,False,False
+2025-26,Colorado Rapids,8,2025-11-15,84,4,8,8,18,1.52024,8,2.85714,True,True,True,False,False,True,True,False,True
+2025-26,Dallas Hornets,8,2025-11-15,89,4,7,6,15,1.35204,7,2.85714,True,True,True,False,False,False,True,False,False
+2025-26,De Anza Force,8,2026-01-17,88,4,8,8,15,1.68795,8,2.25,True,True,True,False,False,True,True,False,True
+2025-26,Downtown United Soccer Club,8,2025-11-08,51,2,8,8,11,1.51141,8,2.83333,True,True,True,False,False,True,True,False,True
+2025-26,FA Euro New York,8,2025-11-01,101,4,8,8,13,1.18452,8,1.85714,True,True,True,False,False,False,True,False,True
+2025-26,FC Bay Area Surf,8,2025-11-08,13,1,7,7,5,1.43622,7,2.025,True,True,True,True,True,False,True,False,True
+2025-26,FC Cincinnati,8,2025-10-25,87,4,7,7,22,1.14864,7,1.60714,True,True,True,False,False,False,True,False,False
+2025-26,FC DELCO,8,2025-10-25,39,2,8,8,14,1.55506,8,2.71429,True,True,True,False,False,True,True,False,True
+2025-26,FC Dallas,8,2025-11-22,13,1,7,7,6,1.30896,7,2.32143,True,True,True,True,True,False,True,False,True
+2025-26,FC Golden State,8,2025-10-18,73,3,8,8,21,1.38532,8,2.35,True,True,True,False,False,False,True,False,False
+2025-26,FC Greater Boston Bolts,8,2025-11-08,85,4,8,8,17,1.55208,8,2.83333,True,True,True,False,False,True,True,False,False
+2025-26,FC Westchester,8,2025-11-01,47,2,8,8,9,1.32202,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Global Football Innovation Academy,8,2025-11-01,77,3,8,7,17,1.52083,8,2.75,True,True,True,False,False,True,True,False,False
+2025-26,Hoosier Premier,8,2025-11-08,82,4,7,7,15,1.35437,7,1.47222,True,True,True,False,False,False,True,False,True
+2025-26,Hoover-Vestavia Soccer,8,2025-10-25,122,5,7,7,5,1.50091,7,1.5,True,True,True,True,True,True,True,False,True
+2025-26,Houston Rangers,8,2025-11-22,66,3,6,6,9,1.80655,6,1.57143,True,True,True,True,True,True,True,False,True
+2025-26,Huntsville City FC,8,2025-10-25,119,5,7,7,4,1.77409,7,1.34921,True,True,True,True,True,True,True,False,True
+2025-26,IMG,8,2025-11-08,95,4,8,8,15,1.26513,8,3.0,True,True,True,False,False,False,True,False,False
+2025-26,IdeaSport SA,8,2025-11-08,55,3,7,7,8,1.68764,7,3.0,True,True,True,True,True,True,True,False,False
+2025-26,Indy Eleven,8,2025-10-25,61,3,7,7,17,1.4729,7,1.11111,True,True,True,False,False,False,True,False,False
+2025-26,Inter Atlanta FC,8,2025-10-18,43,2,7,7,7,2.02585,7,2.83333,True,True,True,True,True,True,True,False,True
+2025-26,Inter Miami CF,8,2025-11-01,2,1,8,8,3,1.31994,8,2.60714,True,True,True,True,True,False,True,False,True
+2025-26,Intercontinental Football Academy of New England,8,2025-11-01,111,5,8,8,13,1.41741,8,2.40476,True,True,True,False,False,False,True,False,True
+2025-26,Ironbound Soccer Club,8,2025-11-08,113,5,8,8,11,1.37822,8,3.0,True,True,True,False,False,False,True,False,True
+2025-26,Jacksonville FC,8,2025-11-01,113,5,7,7,7,2.08418,7,2.0,True,True,True,True,True,True,True,False,False
+2025-26,KSA,8,2025-10-26,127,5,8,8,6,1.32664,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Keystone FC,8,2025-10-18,86,4,7,7,17,1.21429,7,2.0,True,True,True,False,False,False,True,False,True
+2025-26,LA Bulls,8,2025-11-01,105,4,8,8,8,1.42715,8,2.6,True,True,True,True,True,False,True,False,True
+2025-26,LA Galaxy,8,2025-10-19,3,1,8,8,8,1.96711,8,1.46667,True,True,True,True,True,True,True,False,True
+2025-26,Lamorinda Soccer Club,8,2025-11-08,128,5,8,8,3,1.62946,8,2.5,True,True,True,True,True,True,True,False,True
+2025-26,Lanier Soccer Association,8,2025-10-25,73,3,8,8,18,1.18929,8,2.57143,True,True,True,False,False,False,True,False,True
+2025-26,Las Vegas Sports Academy,8,2025-10-04,57,3,8,6,12,1.21042,8,2.0,True,True,True,False,False,False,True,False,False
+2025-26,Long Island Soccer Club,8,2025-11-08,62,3,8,8,13,1.51935,8,3.0,True,True,True,False,False,True,True,False,True
+2025-26,Los Angeles Football Club,8,2025-10-05,22,1,8,8,8,1.79167,8,2.1,True,True,True,True,True,True,True,False,True
+2025-26,Los Angeles Soccer Club,8,2025-10-25,28,2,8,8,11,1.11637,8,2.75,True,True,True,False,False,False,True,False,False
+2025-26,Los Angeles Surf,8,2025-11-08,57,3,8,8,15,1.52831,8,2.38636,True,True,True,False,False,True,True,False,True
+2025-26,Lou Fusz Athletic,8,2025-11-22,43,2,7,7,8,1.37292,7,2.09524,True,True,True,True,True,False,True,False,True
+2025-26,Metropolitan Oval,8,2025-11-15,119,5,8,8,2,1.45685,8,2.21429,True,True,True,True,True,False,True,False,False
+2025-26,Miami Futbol Academy Rush,8,2025-11-08,83,4,8,8,14,1.37247,8,3.0,True,True,True,False,False,False,True,False,False
+2025-26,Michigan Futbol Academy,8,2025-10-25,48,2,8,8,12,1.8318,8,2.11111,True,True,True,False,False,True,True,False,True
+2025-26,Michigan Jaguars,8,2025-10-26,34,2,7,6,6,1.21088,7,1.52381,True,True,True,True,True,False,True,False,True
+2025-26,Michigan Wolves,8,2025-10-25,58,3,8,8,12,1.2998,8,1.27778,True,True,True,False,False,False,True,False,True
+2025-26,Midwest United FC,8,2025-11-02,97,4,7,7,15,1.53683,7,1.87273,True,True,True,False,False,True,True,False,False
+2025-26,Modesto Ajax United,8,2025-11-22,24,1,7,7,10,1.2801,7,2.7,True,True,True,True,True,False,True,False,True
+2025-26,NEFC,8,2025-10-26,35,2,8,8,5,1.26667,8,1.33333,True,True,True,True,True,False,True,False,True
+2025-26,Napa United,8,2025-11-15,90,4,8,8,15,1.79807,8,2.14286,True,True,True,False,False,True,True,False,False
+2025-26,Nashville United Soccer Academy,8,2025-10-19,38,2,8,8,6,1.38051,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,New England Revolution,8,2025-11-01,17,1,8,8,7,1.43452,8,1.28571,True,True,True,True,True,False,True,False,False
+2025-26,New York City FC,8,2025-11-01,6,1,8,8,3,1.31369,8,2.14286,True,True,True,True,True,False,True,False,True
+2025-26,New York Red Bulls,8,2025-11-01,31,2,8,8,7,1.62024,8,2.42857,True,True,True,True,True,True,True,False,False
+2025-26,New York SC,8,2025-11-15,11,1,8,8,2,1.59127,8,2.66667,True,True,True,True,True,True,True,False,True
+2025-26,Northern Virginia Alliance,8,2025-10-18,30,2,8,8,13,1.31339,8,2.51429,True,True,True,False,False,False,True,False,True
+2025-26,Oakwood Soccer Club,8,2025-10-25,109,5,8,8,8,1.10208,8,2.4,True,True,True,True,True,False,True,False,True
+2025-26,Orlando City SC,8,2025-11-08,5,1,8,8,2,1.37302,8,2.0,True,True,True,True,True,False,True,False,True
+2025-26,Orlando City Soccer School South,8,2025-11-08,79,3,7,7,11,1.77347,7,2.5,True,True,True,False,False,True,True,False,True
+2025-26,Orlando City Youth SC,8,2025-11-01,104,4,8,8,10,1.26042,8,2.75,True,True,True,True,True,False,True,False,True
+2025-26,PA Classics,8,2025-10-25,101,4,8,8,12,1.95312,8,1.75,True,True,True,False,False,True,True,False,False
+2025-26,Philadelphia Union,8,2025-10-26,5,1,8,8,2,1.06096,8,1.94286,True,True,True,True,True,False,True,False,True
+2025-26,Phoenix Rising FC,8,2025-10-26,90,4,8,8,21,1.15849,8,1.66667,True,True,True,False,False,False,True,False,True
+2025-26,Players Development Academy,8,2025-11-08,112,5,7,7,15,1.61944,7,2.85714,True,True,True,False,False,True,True,False,True
+2025-26,Queen City Mutiny FC,8,2025-10-19,18,1,8,8,6,1.46592,8,2.4,True,True,True,True,True,False,True,False,True
+2025-26,RSL Arizona,8,2025-11-01,29,2,8,8,5,1.12814,8,2.3,True,True,True,True,True,False,True,False,True
+2025-26,RSL Arizona Mesa,8,2025-10-05,115,5,8,8,10,1.225,8,2.25,True,True,True,True,True,False,True,False,True
+2025-26,Real Futbol Academy,8,2025-10-25,12,1,8,8,9,1.39062,8,2.5,True,True,True,True,True,False,True,False,False
+2025-26,Rochester NY FC,8,2025-11-08,74,3,8,8,15,1.1875,8,2.45833,True,True,True,False,False,False,True,False,False
+2025-26,SC Del Sol,8,2025-11-01,131,5,7,7,2,0.87412,7,2.14286,True,True,True,True,True,False,True,False,True
+2025-26,SC Wave,8,2025-11-22,99,4,7,7,13,1.68878,7,2.0,True,True,True,False,False,True,True,False,False
+2025-26,Sacramento Republic FC,8,2025-11-01,11,1,8,8,4,1.63452,8,3.0,True,True,True,True,True,True,True,False,True
+2025-26,Sacramento United,8,2025-11-08,86,4,8,8,19,1.12872,8,2.625,True,True,True,False,False,False,True,False,True
+2025-26,San Diego FC,8,2025-10-18,48,2,8,8,9,1.38666,8,2.33333,True,True,True,True,True,False,True,False,True
+2025-26,San Francisco Glens SC,8,2025-11-22,90,4,8,8,14,1.24365,8,2.19643,True,True,True,False,False,False,True,False,False
+2025-26,San Francisco Seals,8,2025-11-15,118,5,7,7,6,1.65675,7,2.57143,True,True,True,True,True,True,True,False,True
+2025-26,Santa Barbara Soccer Club,8,2025-10-25,82,4,8,8,14,1.31295,8,2.42857,True,True,True,False,False,False,True,False,True
+2025-26,Seacoast United,8,2025-11-15,71,3,8,8,13,1.58755,8,1.88889,True,True,True,False,False,True,True,False,False
+2025-26,Silicon Valley Soccer Academy,8,2025-11-08,7,1,8,8,2,1.10952,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,SoCal Reds FC,8,2025-10-18,118,5,8,8,7,1.63651,8,1.88571,True,True,True,True,True,True,True,False,True
+2025-26,Sockers FC Chicago,8,2025-11-01,112,5,8,8,15,1.17455,8,1.925,True,True,True,False,False,False,True,False,True
+2025-26,Sol SC Florida,8,2025-10-18,88,4,8,7,15,1.43125,8,3.0,True,True,True,False,False,False,True,False,True
+2025-26,South Florida Football Academy,8,2025-10-25,24,1,8,8,7,1.4994,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Southern Soccer Academy,8,2025-11-02,39,2,7,7,10,1.53662,7,2.19643,True,True,True,True,True,True,True,False,True
+2025-26,Sporting Athletic Club,8,2025-11-02,79,3,8,8,15,1.68909,8,3.0,True,True,True,False,False,True,True,False,True
+2025-26,Springfield SYC,8,2025-10-18,53,2,8,8,16,1.25357,8,2.5,True,True,True,False,False,False,True,False,True
+2025-26,St. Louis Scott Gallagher,8,2025-11-23,6,1,8,8,4,1.40696,8,1.63333,True,True,True,True,True,False,True,False,True
+2025-26,Strikers FC,8,2025-10-18,12,1,7,7,9,1.75493,7,2.17143,True,True,True,True,True,True,True,False,True
+2025-26,TSF Academy,8,2025-11-01,39,2,8,8,9,1.87262,8,3.0,True,True,True,True,True,True,True,False,False
+2025-26,Tampa Bay United,8,2025-10-25,54,3,8,8,8,1.72798,8,3.0,True,True,True,True,True,True,True,False,True
+2025-26,The Football Academy,8,2025-11-01,55,3,8,8,17,1.47247,8,2.66667,True,True,True,False,False,False,True,False,True
+2025-26,The Town FC Academy,8,2025-11-08,45,2,8,8,7,1.34821,8,2.625,True,True,True,True,True,False,True,False,True
+2025-26,Total Futbol Academy,8,2025-10-25,11,1,8,8,6,1.53725,8,2.75,True,True,True,True,True,True,True,False,True
+2025-26,Triangle United Soccer Association,8,2025-10-19,130,5,8,8,3,1.39643,8,2.57143,True,True,True,True,True,False,True,False,True
+2025-26,Tulsa Greenwood SC,8,2026-02-28,62,3,7,7,7,1.30198,7,2.5,True,True,True,True,True,False,True,False,True
+2025-26,Valeo Futbol Club,8,2025-11-15,110,5,8,8,10,1.39683,8,1.88889,True,True,True,True,True,False,True,False,False
+2025-26,Vardar Soccer Club,8,2025-10-05,100,4,8,5,10,1.63958,8,2.25,True,True,True,True,True,True,True,False,True
+2025-26,Ventura County Fusion,8,2025-10-19,131,5,8,8,1,1.36696,8,2.0,True,True,True,True,True,False,True,False,True
+2025-26,Wake FC,8,2025-10-18,45,2,8,8,9,1.25208,8,2.83333,True,True,True,True,True,False,True,False,True
+2025-26,West Florida Flames,8,2025-10-25,94,4,7,7,12,1.30714,7,3.0,True,True,True,False,False,False,True,False,True
+2025-26,West Virginia Soccer,8,2025-11-08,131,5,6,6,1,1.43611,6,2.44444,True,True,True,True,True,False,True,False,True
+2025-26,Weston FC,8,2025-10-25,10,1,8,8,6,1.33631,8,2.40476,True,True,True,True,True,False,True,False,True
+2025-26,Woodside Soccer Club Crush,8,2025-11-15,113,5,8,8,14,1.45387,8,3.0,True,True,True,False,False,False,True,False,True
+2025-26,AC River,9,2026-02-22,65,3,8,8,12,1.50218,8,2.47778,True,True,True,False,False,True,True,False,True
+2025-26,AFC Lightning,9,2025-10-26,55,3,8,8,9,1.51414,8,2.57143,True,True,True,True,True,True,True,False,False
+2025-26,ALBION SC Colorado,9,2026-03-07,33,2,8,8,7,1.3579,8,2.50505,True,True,True,True,True,False,True,False,True
+2025-26,ALBION SC Las Vegas,9,2025-10-26,53,2,7,7,9,1.64694,7,1.9,True,True,True,True,True,True,True,False,True
+2025-26,ALBION SC Los Angeles,9,2025-10-19,21,1,9,9,7,1.51155,9,1.58333,True,True,True,True,True,True,True,False,True
+2025-26,ALBION SC Merced,9,2025-11-22,75,3,9,9,12,1.37372,9,2.7,True,True,True,False,False,False,True,False,True
+2025-26,ALBION SC San Diego,9,2025-10-26,104,4,9,9,10,1.39206,9,2.16667,True,True,True,True,True,False,True,False,True
+2025-26,Achilles FC,9,2025-10-25,120,5,8,8,3,1.62054,8,3.0,True,True,True,True,True,True,True,False,True
+2025-26,Alexandria SA,9,2025-10-26,48,2,7,7,10,1.49206,7,2.625,True,True,True,True,True,False,True,False,True
+2025-26,Athletum FC Academy,9,2025-11-15,104,4,8,8,9,1.13447,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Atlanta United,9,2025-11-01,1,1,6,6,1,1.66171,6,2.32143,True,True,True,True,True,True,True,False,True
+2025-26,Atletico Santa Rosa,9,2025-11-08,92,4,9,9,10,1.68056,9,3.0,True,True,True,True,True,True,True,False,True
+2025-26,Austin FC,9,2026-02-14,19,1,8,8,9,1.35967,8,2.77778,True,True,True,True,True,False,True,False,False
+2025-26,Ballistic United,9,2025-11-15,78,3,8,8,14,1.60124,8,2.2,True,True,True,False,False,True,True,False,False
+2025-26,Baltimore Armour,9,2025-10-25,31,2,8,8,8,1.23586,8,2.57143,True,True,True,True,True,False,True,False,True
+2025-26,Bavarian United SC,9,2026-02-28,112,5,8,8,7,1.48382,8,1.19048,True,True,True,True,True,False,True,False,True
+2025-26,Bayside FC,9,2026-02-28,126,5,9,9,1,1.38754,9,2.34545,True,True,True,True,True,False,True,False,True
+2025-26,Beachside of Connecticut,9,2025-11-08,26,1,9,9,9,1.76852,9,2.375,True,True,True,True,True,True,True,False,True
+2025-26,Beadling SC,9,2025-11-15,123,5,8,8,2,1.72516,8,2.25,True,True,True,True,True,True,True,False,True
+2025-26,Bethesda SC,9,2025-11-08,71,3,9,9,12,1.11237,9,2.3,True,True,True,False,False,False,True,False,True
+2025-26,Blau Weiss Gottschee,9,2025-11-02,95,4,9,9,11,1.20701,9,2.83333,True,True,True,False,False,False,True,False,False
+2025-26,Capital City SC,9,2025-11-22,117,5,8,8,2,1.55208,8,1.90476,True,True,True,True,True,True,True,False,True
+2025-26,Carolina Core FC,9,2025-10-25,23,1,8,8,7,1.36136,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Cedar Stars Academy Bergen,9,2025-11-22,31,2,9,9,8,1.73025,9,1.62222,True,True,True,True,True,True,True,False,True
+2025-26,Cedar Stars Academy Monmouth,9,2025-10-26,45,2,8,8,13,1.63963,8,2.28571,True,True,True,False,False,True,True,False,True
+2025-26,Chargers Soccer Club,9,2025-11-15,132,5,9,9,0,1.04934,9,1.7,True,True,True,True,True,False,True,False,True
+2025-26,Charlotte Independence,9,2025-11-01,61,3,7,7,13,1.00476,7,2.44643,True,True,True,False,False,False,True,False,True
+2025-26,Chattanooga FC,9,2025-11-01,88,4,8,8,14,1.62882,8,2.66667,True,True,True,False,False,True,True,False,True
+2025-26,Chicago FC United,9,2026-03-01,51,2,7,7,16,1.33342,7,2.375,True,True,True,False,False,False,True,False,True
+2025-26,Chula Vista FC,9,2025-10-19,31,2,7,7,7,1.39178,7,2.05357,True,True,True,True,True,False,True,False,True
+2025-26,Cincinnati United Soccer Club,9,2025-10-19,75,3,8,7,22,0.97143,8,1.5,True,True,True,False,False,False,True,False,False
+2025-26,City SC San Diego,9,2025-11-01,46,2,8,8,11,1.74947,8,1.7,True,True,True,False,False,True,True,False,False
+2025-26,City SC Southwest,9,2025-10-18,105,4,8,8,12,1.02688,8,1.6,True,True,True,False,False,False,True,False,True
+2025-26,Colorado Rapids,9,2025-11-16,77,3,8,8,14,1.52024,8,2.85714,True,True,True,False,False,True,True,False,True
+2025-26,Dallas Hornets,9,2025-11-16,94,4,7,6,14,1.35204,7,2.85714,True,True,True,False,False,False,True,False,False
+2025-26,De Anza Force,9,2026-02-01,80,3,8,8,16,1.67753,8,2.33333,True,True,True,False,False,True,True,False,True
+2025-26,Downtown United Soccer Club,9,2025-11-15,47,2,9,9,9,1.32297,9,2.71429,True,True,True,True,True,False,True,False,True
+2025-26,FA Euro New York,9,2025-11-08,111,5,9,9,9,1.11839,9,2.0,True,True,True,True,True,False,True,False,True
+2025-26,FC Bay Area Surf,9,2025-11-15,10,1,8,8,3,1.34191,8,2.16667,True,True,True,True,True,False,True,False,True
+2025-26,FC Cincinnati,9,2025-11-02,76,3,8,8,16,1.1363,8,1.69643,True,True,True,False,False,False,True,False,False
+2025-26,FC DELCO,9,2025-11-01,48,2,9,9,13,1.51389,9,2.71429,True,True,True,False,False,True,True,False,True
+2025-26,FC Dallas,9,2026-01-31,17,1,7,7,6,1.30896,7,2.32143,True,True,True,True,True,False,True,False,True
+2025-26,FC Golden State,9,2025-10-25,56,3,9,9,11,1.59277,9,2.33333,True,True,True,False,False,True,True,False,True
+2025-26,FC Greater Boston Bolts,9,2025-11-15,75,3,9,9,13,1.47663,9,2.63492,True,True,True,False,False,False,True,False,False
+2025-26,FC Westchester,9,2025-11-08,43,2,9,9,6,1.30026,9,2.625,True,True,True,True,True,False,True,False,True
+2025-26,Global Football Innovation Academy,9,2025-11-08,88,4,9,8,13,1.4463,9,2.6,True,True,True,False,False,False,True,False,True
+2025-26,Hoosier Premier,9,2025-11-09,86,4,8,8,18,1.37153,8,1.47222,True,True,True,False,False,False,True,False,True
+2025-26,Hoover-Vestavia Soccer,9,2025-11-01,123,5,7,7,5,1.48407,7,1.73611,True,True,True,True,True,False,True,False,True
+2025-26,Houston Rangers,9,2026-02-28,65,3,7,7,9,1.81537,7,1.83333,True,True,True,True,True,True,True,False,True
+2025-26,Huntsville City FC,9,2025-10-26,123,5,8,8,5,1.51488,8,2.57143,True,True,True,True,True,True,True,False,True
+2025-26,IMG,9,2025-11-16,98,4,9,9,12,1.42197,9,3.0,True,True,True,False,False,False,True,False,False
+2025-26,IdeaSport SA,9,2025-11-16,53,2,8,8,10,1.60938,8,3.0,True,True,True,True,True,True,True,False,False
+2025-26,Indy Eleven,9,2025-11-01,82,4,8,8,19,1.49063,8,1.325,True,True,True,False,False,False,True,False,False
+2025-26,Inter Atlanta FC,9,2025-10-19,43,2,8,8,7,1.97202,8,2.83333,True,True,True,True,True,True,True,False,False
+2025-26,Inter Miami CF,9,2025-11-08,1,1,8,8,1,1.38194,8,2.0,True,True,True,True,True,False,True,False,True
+2025-26,Intercontinental Football Academy of New England,9,2025-11-08,114,5,9,9,5,1.37654,9,2.08333,True,True,True,True,True,False,True,False,True
+2025-26,Ironbound Soccer Club,9,2025-11-15,114,5,9,9,9,1.39131,9,2.71429,True,True,True,True,True,False,True,False,True
+2025-26,Jacksonville FC,9,2025-11-08,101,4,8,8,13,1.90074,8,2.14286,True,True,True,False,False,True,True,False,False
+2025-26,KSA,9,2025-11-01,122,5,8,8,6,1.26875,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Keystone FC,9,2025-10-19,71,3,7,7,15,1.27619,7,1.5,True,True,True,False,False,False,True,False,False
+2025-26,LA Bulls,9,2025-11-02,98,4,8,8,14,1.42715,8,2.6,True,True,True,False,False,False,True,False,False
+2025-26,LA Galaxy,9,2025-10-25,4,1,9,9,3,1.90631,9,1.71429,True,True,True,True,True,True,True,False,True
+2025-26,Lamorinda Soccer Club,9,2025-11-15,128,5,8,8,3,1.64658,8,2.57143,True,True,True,True,True,True,True,False,True
+2025-26,Lanier Soccer Association,9,2025-10-26,76,3,9,9,18,1.29193,9,2.44643,True,True,True,False,False,False,True,False,True
+2025-26,Las Vegas Sports Academy,9,2025-10-05,59,3,9,8,10,1.16111,9,2.0,True,True,True,True,True,False,True,False,True
+2025-26,Long Island Soccer Club,9,2025-11-16,72,3,9,9,11,1.40952,9,2.71429,True,True,True,False,False,False,True,False,False
+2025-26,Los Angeles Football Club,9,2025-10-11,18,1,9,9,7,1.72593,9,2.1,True,True,True,True,True,True,True,False,False
+2025-26,Los Angeles Soccer Club,9,2025-10-26,26,1,8,8,8,1.12569,8,2.75,True,True,True,True,True,False,True,False,True
+2025-26,Los Angeles Surf,9,2025-11-09,56,3,9,9,16,1.35766,9,2.63636,True,True,True,False,False,False,True,False,True
+2025-26,Lou Fusz Athletic,9,2026-03-07,37,2,8,8,10,1.35347,8,2.33333,True,True,True,True,True,False,True,False,True
+2025-26,Metropolitan Oval,9,2025-11-22,121,5,9,9,2,1.42562,9,2.05556,True,True,True,True,True,False,True,False,False
+2025-26,Miami Futbol Academy Rush,9,2025-11-09,89,4,8,8,10,1.36136,8,3.0,True,True,True,True,True,False,True,False,False
+2025-26,Michigan Futbol Academy,9,2025-11-01,41,2,8,8,8,1.72188,8,2.2,True,True,True,True,True,True,True,False,False
+2025-26,Michigan Jaguars,9,2025-11-01,36,2,8,8,9,1.22946,8,1.05714,True,True,True,True,True,False,True,False,True
+2025-26,Michigan Wolves,9,2025-10-26,66,3,8,8,18,1.2748,8,1.27778,True,True,True,False,False,False,True,False,True
+2025-26,Midwest United FC,9,2025-11-08,110,5,7,7,12,1.50849,7,1.87273,True,True,True,False,False,True,True,False,True
+2025-26,Modesto Ajax United,9,2025-12-06,19,1,7,7,7,1.2801,7,2.7,True,True,True,True,True,False,True,False,True
+2025-26,NEFC,9,2025-11-01,33,2,9,9,6,1.15185,9,1.19048,True,True,True,True,True,False,True,False,True
+2025-26,Napa United,9,2025-11-22,83,4,9,9,15,1.62544,9,2.625,True,True,True,False,False,True,True,False,True
+2025-26,Nashville United Soccer Academy,9,2025-10-25,44,2,8,8,10,1.31746,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,New England Revolution,9,2025-11-08,22,1,9,9,7,1.42791,9,1.5,True,True,True,True,True,False,True,False,False
+2025-26,New York City FC,9,2025-11-08,12,1,9,9,5,1.2328,9,2.25,True,True,True,True,True,False,True,False,True
+2025-26,New York Red Bulls,9,2025-11-08,25,1,9,9,10,1.55357,9,2.125,True,True,True,True,True,True,True,False,True
+2025-26,New York SC,9,2025-11-22,15,1,9,9,7,1.68519,9,2.7,True,True,True,True,True,True,True,False,True
+2025-26,Northern Virginia Alliance,9,2025-10-25,21,1,8,8,8,1.39658,8,2.0,True,True,True,True,True,False,True,False,True
+2025-26,Oakwood Soccer Club,9,2025-11-08,103,4,9,9,10,1.21296,9,2.25,True,True,True,True,True,False,True,False,True
+2025-26,Orlando City SC,9,2025-11-15,2,1,8,8,3,1.47758,8,1.6,True,True,True,True,True,False,True,False,True
+2025-26,Orlando City Soccer School South,9,2025-11-15,74,3,8,8,11,1.59866,8,3.0,True,True,True,False,False,True,True,False,True
+2025-26,Orlando City Youth SC,9,2025-11-08,115,5,9,9,9,1.08726,9,2.77778,True,True,True,True,True,False,True,False,True
+2025-26,PA Classics,9,2025-11-02,93,4,9,9,15,1.72504,9,2.7,True,True,True,False,False,True,True,False,True
+2025-26,Philadelphia Union,9,2025-11-01,5,1,9,9,3,1.11596,9,1.70833,True,True,True,True,True,False,True,False,True
+2025-26,Phoenix Rising FC,9,2025-11-01,96,4,9,9,16,1.16878,9,1.61429,True,True,True,False,False,False,True,False,True
+2025-26,Players Development Academy,9,2025-11-15,105,4,8,8,10,1.37604,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Queen City Mutiny FC,9,2025-11-08,21,1,9,9,8,1.72051,9,2.4,True,True,True,True,True,True,True,False,True
+2025-26,RSL Arizona,9,2025-11-02,32,2,9,9,4,1.26946,9,2.4,True,True,True,True,True,False,True,False,True
+2025-26,RSL Arizona Mesa,9,2025-10-19,122,5,9,9,8,1.17778,9,2.25,True,True,True,True,True,False,True,False,True
+2025-26,Real Futbol Academy,9,2025-10-26,12,1,9,9,6,1.2511,9,2.5,True,True,True,True,True,False,True,False,False
+2025-26,Rochester NY FC,9,2025-11-15,80,3,9,9,9,1.29365,9,2.30159,True,True,True,True,True,False,True,False,False
+2025-26,SC Del Sol,9,2025-11-08,129,5,8,8,5,0.96657,8,1.875,True,True,True,True,True,False,True,False,True
+2025-26,SC Wave,9,2026-02-28,95,4,7,7,12,1.6432,7,2.04762,True,True,True,False,False,True,True,False,False
+2025-26,Sacramento Republic FC,9,2025-11-08,8,1,9,9,4,1.79683,9,3.0,True,True,True,True,True,True,True,False,True
+2025-26,Sacramento United,9,2025-11-15,91,4,9,9,12,1.24008,9,2.66667,True,True,True,False,False,False,True,False,True
+2025-26,San Diego FC,9,2025-10-25,49,2,9,9,10,1.38682,9,2.42857,True,True,True,True,True,False,True,False,True
+2025-26,San Francisco Glens SC,9,2026-02-01,96,4,8,8,10,1.219,8,2.29167,True,True,True,True,True,False,True,False,False
+2025-26,San Francisco Seals,9,2025-11-22,119,5,8,8,7,1.5625,8,2.57143,True,True,True,True,True,True,True,False,True
+2025-26,Santa Barbara Soccer Club,9,2025-11-08,89,4,9,9,7,1.37356,9,2.45455,True,True,True,True,True,False,True,False,True
+2025-26,Seacoast United,9,2025-11-22,72,3,9,9,10,1.52257,9,2.0,True,True,True,True,True,True,True,False,False
+2025-26,Silicon Valley Soccer Academy,9,2025-11-15,7,1,8,8,1,1.09563,8,3.0,True,True,True,True,True,False,True,False,True
+2025-26,SoCal Reds FC,9,2025-10-19,121,5,9,9,6,1.51539,9,1.975,True,True,True,True,True,True,True,False,True
+2025-26,Sockers FC Chicago,9,2025-11-09,108,5,9,9,11,1.45309,9,2.5,True,True,True,False,False,False,True,False,True
+2025-26,Sol SC Florida,9,2025-11-01,80,3,8,8,14,1.44851,8,2.42857,True,True,True,False,False,False,True,False,True
+2025-26,South Florida Football Academy,9,2025-11-01,26,1,9,9,6,1.38624,9,3.0,True,True,True,True,True,False,True,False,True
+2025-26,Southern Soccer Academy,9,2025-11-08,36,2,8,8,8,1.56843,8,1.91667,True,True,True,True,True,True,True,False,True
+2025-26,Sporting Athletic Club,9,2025-11-08,69,3,9,9,14,1.77674,9,3.0,True,True,True,False,False,True,True,False,True
+2025-26,Springfield SYC,9,2025-10-25,50,2,9,9,11,1.32447,9,2.57143,True,True,True,False,False,False,True,False,True
+2025-26,St. Louis Scott Gallagher,9,2026-02-28,7,1,8,8,3,1.42212,8,1.63333,True,True,True,True,True,False,True,False,True
+2025-26,Strikers FC,9,2025-10-19,13,1,8,8,9,1.52887,8,2.6,True,True,True,True,True,True,True,False,True
+2025-26,TSF Academy,9,2025-11-08,50,2,9,9,7,1.79034,9,3.0,True,True,True,True,True,True,True,False,False
+2025-26,Tampa Bay United,9,2025-11-01,49,2,9,9,11,1.5463,9,3.0,True,True,True,False,False,True,True,False,True
+2025-26,The Football Academy,9,2025-11-09,59,3,9,9,19,1.52057,9,2.72727,True,True,True,False,False,True,True,False,False
+2025-26,The Town FC Academy,9,2025-11-15,41,2,9,9,6,1.27954,9,2.66667,True,True,True,True,True,False,True,False,True
+2025-26,Total Futbol Academy,9,2025-10-26,11,1,9,9,5,1.44428,9,2.77778,True,True,True,True,True,False,True,False,True
+2025-26,Triangle United Soccer Association,9,2025-10-26,126,5,9,9,5,1.29674,9,2.57143,True,True,True,True,True,False,True,False,True
+2025-26,Tulsa Greenwood SC,9,2026-03-08,61,3,8,8,8,1.39091,8,2.52727,True,True,True,True,True,False,True,False,True
+2025-26,Valeo Futbol Club,9,2026-03-14,120,5,9,9,10,1.18051,9,1.93333,True,True,True,True,True,False,True,False,True
+2025-26,Vardar Soccer Club,9,2025-10-19,88,4,8,8,16,1.45565,8,1.9,True,True,True,False,False,False,True,False,True
+2025-26,Ventura County Fusion,9,2025-10-25,131,5,9,9,3,1.52368,9,2.09524,True,True,True,True,True,True,True,False,True
+2025-26,Wake FC,9,2025-10-19,45,2,9,9,6,1.27143,9,2.83333,True,True,True,True,True,False,True,False,True
+2025-26,West Florida Flames,9,2025-11-01,90,4,8,8,9,1.57485,8,3.0,True,True,True,True,True,True,True,False,True
+2025-26,West Virginia Soccer,9,2025-11-15,130,5,7,7,1,1.40007,7,2.3,True,True,True,True,True,False,True,False,True
+2025-26,Weston FC,9,2025-11-01,10,1,8,8,4,1.38021,8,2.45833,True,True,True,True,True,False,True,False,True
+2025-26,Woodside Soccer Club Crush,9,2026-01-17,100,4,9,9,17,1.45123,9,3.0,True,True,True,False,False,False,True,False,True
+2026-27,AC Grand Rapids,6,2026-10-03,31,2,6,6,20,1.95833,6,2.75,True,True,True,False,False,True,True,False,False
+2026-27,AC River,6,2026-10-18,115,5,6,4,11,1.36667,6,3.0,True,True,True,False,False,False,True,False,
+2026-27,AFC Lightning,6,2026-10-04,100,4,6,5,19,1.91667,6,1.8,True,True,True,False,False,True,True,False,True
+2026-27,ALBION SC Colorado,6,2026-10-18,70,3,6,4,20,1.8,6,2.4,True,True,True,False,False,True,True,False,False
+2026-27,ALBION SC Merced,6,2026-10-24,56,3,4,3,14,1.58333,4,2.6,False,False,False,False,False,True,True,False,False
+2026-27,ALBION SC San Diego,6,2026-10-18,86,4,6,6,9,1.27937,6,2.8,True,True,True,True,True,False,True,False,False
+2026-27,Achilles FC,6,2026-11-07,133,5,6,6,2,1.25694,6,2.66667,True,True,True,True,True,False,True,False,False
+2026-27,Albion SC Las Vegas,6,2026-10-03,96,4,4,3,15,1.1,4,1.9,False,False,False,False,False,False,True,False,True
+2026-27,Albion SC Los Angeles,6,2026-10-18,81,3,5,5,12,1.37143,5,2.5,True,True,True,False,False,False,True,False,True
+2026-27,Alexandria SA,6,2026-10-03,52,2,6,3,21,1.26944,6,3.0,True,False,False,False,False,False,True,False,False
+2026-27,Athletum FC Academy,6,2026-10-31,35,2,5,4,12,1.25476,5,1.85714,True,True,True,False,False,False,True,False,False
+2026-27,Atlanta United,6,2026-10-04,1,1,5,4,1,1.8,5,1.8,True,True,True,True,True,True,True,False,True
+2026-27,Atletico Santa Rosa,6,2026-10-31,116,5,6,6,8,1.51389,6,2.66667,True,True,True,True,True,True,True,False,False
+2026-27,Austin FC,6,2026-11-14,22,1,5,5,11,1.385,5,2.5,True,True,True,False,False,False,True,False,
+2026-27,Ballistic United,6,2026-11-07,78,3,5,5,16,1.96,5,2.4,True,True,True,False,False,True,True,False,True
+2026-27,Baltimore Armour,6,2026-10-17,44,2,5,4,17,1.34238,5,1.90476,True,True,True,False,False,False,True,False,True
+2026-27,Bavarian United SC,6,2026-10-17,132,5,5,5,2,1.2,5,1.0,True,True,True,True,True,False,True,False,True
+2026-27,Bayside FC,6,2026-11-01,52,2,6,6,19,1.83532,6,1.61905,True,True,True,False,False,True,True,False,True
+2026-27,Beachside of Connecticut,6,2026-10-17,62,3,6,4,16,1.81528,6,2.29167,True,True,True,False,False,True,True,False,False
+2026-27,Beadling SC,6,2026-10-17,102,4,6,5,11,1.07143,6,2.2,True,True,True,False,False,False,True,False,True
+2026-27,Bethesda SC,6,2026-10-18,97,4,6,6,10,1.70476,6,1.62857,True,True,True,True,True,True,True,False,True
+2026-27,Blau Weiss Gottschee,6,2026-10-18,82,4,5,5,12,2.05,5,1.5,True,True,True,False,False,True,True,False,True
+2026-27,Capital City SC,6,2026-10-24,129,5,5,4,5,1.45,5,3.0,True,True,True,True,True,False,True,False,
+2026-27,Carolina Core FC,6,2026-10-03,49,2,6,5,20,1.275,6,3.0,True,True,True,False,False,False,True,False,
+2026-27,Cedar Stars Academy Bergen,6,2026-10-18,80,3,5,4,15,1.44167,5,2.29167,True,True,True,False,False,False,True,False,False
+2026-27,Cedar Stars Academy Monmouth,6,2026-10-17,126,5,5,4,12,1.27857,5,2.25,True,True,True,False,False,False,True,False,True
+2026-27,Charlotte Independence Soccer Club,6,2026-09-26,68,3,5,1,16,1.4,5,3.0,True,False,False,False,False,False,True,False,True
+2026-27,Chattanooga FC,6,2026-10-17,76,3,6,4,8,0.96667,6,3.0,True,True,True,True,True,False,True,False,False
+2026-27,Chicago FC United,6,2026-10-04,66,3,6,5,18,1.66111,6,2.25,True,True,True,False,False,True,True,False,False
+2026-27,Chula Vista FC,6,2026-10-31,58,3,5,5,18,1.49706,5,2.6,True,True,True,False,False,False,True,False,True
+2026-27,Cincinnati United Soccer Club,6,2026-10-04,67,3,6,6,18,1.45833,6,1.8,True,True,True,False,False,False,True,False,False
+2026-27,City SC - San Diego,6,2026-09-26,23,1,4,0,22,0.79167,4,1.33333,False,False,False,False,False,False,True,False,False
+2026-27,City SC Southwest,6,2026-10-03,120,5,6,5,4,1.75833,6,2.0,True,True,True,True,True,True,True,False,True
+2026-27,Club Ohio,6,2026-10-04,11,1,6,5,12,1.55278,6,1.65,True,True,True,False,False,True,True,False,False
+2026-27,Connecticut United FC,6,2026-11-01,120,5,6,6,12,1.45714,6,1.95,True,True,True,False,False,False,True,False,True
+2026-27,Coppermine SC,6,2026-10-25,23,1,6,6,11,1.57738,6,2.0,True,True,True,False,False,True,True,False,
+2026-27,Dallas Hornets,6,2026-11-21,116,5,3,3,4,2.0,3,1.0,False,False,False,True,False,True,True,False,
+2026-27,De Anza Force,6,2026-10-24,13,1,6,4,6,0.69444,6,1.66667,True,True,True,True,True,False,True,False,False
+2026-27,Downtown United Soccer Club,6,2026-10-04,118,5,6,5,7,1.575,6,2.8,True,True,True,True,True,True,True,False,False
+2026-27,FA Euro New York,6,2026-10-18,105,4,6,4,14,1.31944,6,1.91667,True,True,True,False,False,False,True,False,False
+2026-27,FC Bay Area Surf,6,2026-10-31,32,2,5,5,8,1.75,5,3.0,True,True,True,True,True,True,True,False,False
+2026-27,FC Cincinnati,6,2026-09-27,67,3,6,3,21,1.45833,6,3.0,True,False,False,False,False,False,True,False,True
+2026-27,FC DELCO,6,2026-10-18,66,3,5,4,15,1.42238,5,2.22857,True,True,True,False,False,False,True,False,False
+2026-27,FC Dallas,6,2026-11-01,15,1,5,5,10,1.44286,5,2.5,True,True,True,True,True,False,True,False,
+2026-27,FC Golden State Force,6,2026-10-18,126,5,5,5,4,1.44,5,2.66667,True,True,True,True,True,False,True,False,False
+2026-27,FC Greater Boston Bolts,6,2026-11-01,109,5,6,6,14,1.34458,6,2.02778,True,True,True,False,False,False,True,False,True
+2026-27,FC Westchester,6,2026-10-04,101,4,6,4,8,2.125,6,3.0,True,True,True,True,True,True,True,False,True
+2026-27,GFI Academy,6,2026-10-18,64,3,6,5,19,1.4,6,3.0,True,True,True,False,False,False,True,False,False
+2026-27,Hoosier Premier,6,2026-10-24,57,3,6,6,11,1.36726,6,2.4,True,True,True,False,False,False,True,False,False
+2026-27,Hoover-Vestavia Soccer,6,2026-10-17,131,5,5,3,1,1.36,5,3.0,True,False,False,True,False,False,True,False,
+2026-27,Houston Rangers,6,2026-10-18,94,4,5,4,4,1.16,5,2.5,True,True,True,True,True,False,True,False,True
+2026-27,Huntsville City FC,6,2026-10-24,98,4,5,5,23,1.54476,5,1.14286,True,True,True,False,False,True,True,False,True
+2026-27,IMG,6,2026-10-17,115,5,6,4,11,1.44167,6,2.4,True,True,True,False,False,False,True,False,
+2026-27,IdeaSport SA,6,2026-11-15,69,3,6,6,16,1.46038,6,1.69841,True,True,True,False,False,False,True,False,False
+2026-27,Indy Eleven,6,2026-10-18,110,5,5,5,13,0.85786,5,1.375,True,True,True,False,False,False,True,False,False
+2026-27,Inter Atlanta FC,6,2026-10-17,42,2,6,5,19,1.88333,6,2.5,True,True,True,False,False,True,True,False,False
+2026-27,Inter Miami CF,6,2026-10-18,10,1,6,4,5,2.04444,6,2.33333,True,True,True,True,True,True,True,False,
+2026-27,Intercontinental Football Academy of New England,6,2026-10-24,11,1,6,5,9,1.6127,6,1.75,True,True,True,True,True,True,True,False,True
+2026-27,Ironbound Soccer Club,6,2026-10-04,120,5,6,4,10,1.29167,6,2.5,True,True,True,True,True,False,True,False,True
+2026-27,Jacksonville FC,6,2026-10-24,122,5,6,6,15,1.28175,6,2.11429,True,True,True,False,False,False,True,False,
+2026-27,KSA,6,2026-10-18,129,5,6,4,2,1.55556,6,2.16667,True,True,True,True,True,True,True,False,True
+2026-27,Keystone FC,6,2026-10-03,134,5,6,3,0,1.09167,6,2.0,True,False,False,True,False,False,True,False,True
+2026-27,LA Galaxy,6,2026-09-27,46,2,4,0,23,1.125,4,3.0,False,False,False,False,False,False,True,False,False
+2026-27,LA Surf Soccer Club,6,2026-10-10,77,3,6,4,16,1.43214,6,2.05,True,True,True,False,False,False,True,False,False
+2026-27,Lamorinda Soccer Club,6,2026-10-17,111,5,5,2,10,1.8,5,2.5,True,False,False,True,False,True,True,False,False
+2026-27,Lanier Soccer Association,6,2026-11-01,84,4,6,6,13,1.08175,6,2.66667,True,True,True,False,False,False,True,False,
+2026-27,Las Vegas Sports Academy,6,2026-10-03,75,3,6,4,11,2.02222,6,2.25,True,True,True,False,False,True,True,False,False
+2026-27,Los Angeles Bulls Soccer Club,6,2026-10-18,93,4,6,6,5,0.53056,6,2.4,True,True,True,True,True,False,True,False,True
+2026-27,Los Angeles Football Club,6,2026-10-17,45,2,3,3,20,2.15556,3,0.7,False,False,False,False,False,True,False,False,False
+2026-27,Los Angeles Sports Club,6,2026-10-17,16,1,6,6,16,1.33889,6,2.66667,True,True,True,False,False,False,True,False,False
+2026-27,Lou Fusz Athletic,6,2026-10-18,73,3,6,5,11,1.68056,6,2.33333,True,True,True,False,False,True,True,False,
+2026-27,Metropolitan Oval,6,2026-10-17,100,4,6,3,16,0.63889,6,2.0,True,False,False,False,False,False,True,False,False
+2026-27,Miami Futbol Academy Rush,6,2026-10-31,37,2,6,6,14,1.59603,6,2.21429,True,True,True,False,False,True,True,False,False
+2026-27,Michigan Jaguars,6,2026-10-18,35,2,6,6,11,1.11111,6,3.0,True,True,True,False,False,False,True,False,False
+2026-27,Michigan Wolves,6,2026-10-04,119,5,6,6,11,1.25833,6,2.2,True,True,True,False,False,False,True,False,True
+2026-27,Midwest United FC,6,2026-10-04,127,5,6,5,2,1.30556,6,2.25,True,True,True,True,True,False,True,False,True
+2026-27,Modesto Ajax United,6,2026-11-07,103,4,6,6,6,1.65,6,2.5,True,True,True,True,True,True,True,False,False
+2026-27,NEFC,6,2026-10-18,56,3,6,4,16,1.22421,6,1.57143,True,True,True,False,False,False,True,False,True
+2026-27,Nashville United Soccer Academy (NUSA Next),6,2026-10-25,66,3,6,6,18,1.74504,6,3.0,True,True,True,False,False,True,True,False,False
+2026-27,New England Revolution,6,2026-10-31,18,1,6,6,16,1.45437,6,2.66667,True,True,True,False,False,False,True,False,True
+2026-27,New York City FC,6,2026-10-04,2,1,5,4,0,1.42,5,2.8,True,True,True,True,True,False,True,False,True
+2026-27,New York SC,6,2026-10-17,38,2,6,4,16,1.79167,6,2.4,True,True,True,False,False,True,True,False,False
+2026-27,Northern Virginia Alliance,6,2026-10-18,45,2,5,5,15,1.52,5,1.0,True,True,True,False,False,True,True,False,False
+2026-27,One FC,6,2026-10-17,40,2,6,6,15,1.65,6,2.4,True,True,True,False,False,True,True,False,True
+2026-27,Orlando City SC,6,2026-10-24,3,1,5,4,3,1.55,5,2.75,True,True,True,True,True,True,True,False,
+2026-27,Orlando City Soccer School South,6,2026-10-07,108,4,5,0,17,1.86667,5,2.0,True,False,False,False,False,True,True,False,
+2026-27,PA Classics,6,2026-10-17,31,2,5,4,11,1.45,5,1.25,True,True,True,False,False,False,True,False,False
+2026-27,Penn Rising XI,6,2026-10-18,52,2,4,4,20,1.9,4,2.0,False,True,False,False,False,True,True,False,
+2026-27,Philadelphia Union,6,2026-10-18,17,1,6,6,14,1.25,6,1.8,True,True,True,False,False,False,True,False,True
+2026-27,Phoenix Rising FC,6,2026-10-03,70,3,5,5,16,1.1,5,2.0,True,True,True,False,False,False,True,False,True
+2026-27,Players Development Academy,6,2026-10-18,101,4,5,4,8,1.31571,5,2.4,True,True,True,True,True,False,True,False,False
+2026-27,Queen City Mutiny FC,6,2026-09-27,43,2,6,4,28,1.59167,6,1.5,True,True,True,False,False,True,True,False,False
+2026-27,RSL Arizona,6,2026-10-04,10,1,5,4,7,1.65667,5,2.8,True,True,True,True,True,True,True,False,True
+2026-27,RSL Arizona Mesa,6,2026-10-04,132,5,5,4,3,1.73333,5,2.33333,True,True,True,True,True,True,True,False,True
+2026-27,Real Futbol Academy,6,2026-10-17,59,3,6,5,13,1.5881,6,2.4,True,True,True,False,False,True,True,False,False
+2026-27,Real Salt Lake,6,2026-10-18,9,1,5,3,6,1.62,5,3.0,True,False,False,True,False,True,True,False,True
+2026-27,Red Bull New York,6,2026-10-03,7,1,6,5,2,1.13889,6,3.0,True,True,True,True,True,False,True,False,True
+2026-27,SC Del Sol,6,2026-10-17,107,4,6,6,8,1.10119,6,2.4,True,True,True,True,True,False,True,False,False
+2026-27,SC Wave,6,2026-10-24,12,1,6,6,12,1.21726,6,1.85714,True,True,True,False,False,False,True,False,
+2026-27,SGA,6,2026-10-25,69,3,5,3,18,1.98333,5,3.0,True,False,False,False,False,True,True,False,True
+2026-27,Sacramento Republic FC,6,2026-11-07,14,1,5,5,6,1.52,5,2.0,True,True,True,True,True,True,True,False,
+2026-27,Sacramento United,6,2026-10-31,36,2,5,4,13,1.16571,5,1.57143,True,True,True,False,False,False,True,False,True
+2026-27,San Diego FC,6,2026-10-24,36,2,6,6,17,1.41171,6,2.11905,True,True,True,False,False,False,True,False,True
+2026-27,San Francisco Glens SC,6,2026-10-24,121,5,6,5,7,1.24722,6,3.0,True,True,True,True,True,False,True,False,False
+2026-27,Santa Barbara Soccer Club,6,2026-10-17,75,3,5,4,22,1.98095,5,1.66667,True,True,True,False,False,True,True,False,True
+2026-27,Seacoast United,6,2026-10-25,94,4,6,6,12,1.1369,6,1.89286,True,True,True,False,False,False,True,False,True
+2026-27,Seminole United,6,2026-10-31,119,5,6,5,13,1.62996,6,2.85714,True,True,True,False,False,True,True,False,
+2026-27,Silicon Valley Soccer Academy,6,2026-10-31,7,1,5,5,4,1.54571,5,3.0,True,True,True,True,True,True,True,False,True
+2026-27,SoCal Reds FC,6,2026-10-03,42,2,6,3,18,1.31111,6,2.8,True,False,False,False,False,False,True,False,True
+2026-27,Sockers FC Chicago,6,2026-10-04,32,2,6,4,20,1.425,6,2.33333,True,True,True,False,False,False,True,False,
+2026-27,Sol SC Florida,6,2026-10-17,18,1,6,5,13,1.2,6,1.75,True,True,True,False,False,False,True,False,
+2026-27,South Florida Football Academy,6,2026-10-18,74,3,5,3,16,1.64667,5,1.56667,True,False,False,False,False,True,True,False,False
+2026-27,Southern Soccer Academy,6,2026-10-17,8,1,5,3,2,1.32,5,3.0,True,False,False,True,False,False,True,False,True
+2026-27,Sporting Athletic Club,6,2026-09-27,10,1,6,1,8,1.66667,6,3.0,True,False,False,True,False,True,True,False,False
+2026-27,Sporting City,6,2026-11-07,42,2,6,6,20,1.54187,6,2.0,True,True,True,False,False,True,True,False,False
+2026-27,Springfield SYC,6,2026-10-18,34,2,5,5,10,1.46667,5,2.13333,True,True,True,True,True,False,True,False,
+2026-27,St. Louis Scott Gallagher,6,2026-10-25,65,3,6,6,14,1.44742,6,2.16667,True,True,True,False,False,False,True,False,
+2026-27,Strikers FC,6,2026-10-18,25,1,6,6,17,1.20873,6,2.28571,True,True,True,False,False,False,True,False,True
+2026-27,TSF Academy,6,2026-10-31,85,4,6,6,12,1.42758,6,2.04167,True,True,True,False,False,False,True,False,False
+2026-27,Tampa Bay United,6,2026-11-14,91,4,6,6,18,1.14716,6,2.66667,True,True,True,False,False,False,True,False,
+2026-27,The Football Academy,6,2026-10-18,16,1,4,4,14,1.41964,4,1.57143,False,True,False,False,False,False,True,False,True
+2026-27,The Island FC East,6,2026-10-24,71,3,6,6,14,1.32698,6,2.2381,True,True,True,False,False,False,True,False,True
+2026-27,The Island FC West,6,2026-10-24,59,3,6,6,9,1.14127,6,2.38095,True,True,True,True,True,False,True,False,False
+2026-27,The Town FC Academy,6,2026-10-24,113,5,6,4,11,1.525,6,3.0,True,True,True,False,False,True,True,False,True
+2026-27,Total Futbol Academy,6,2026-10-18,5,1,5,5,3,1.47,5,2.25,True,True,True,True,True,False,True,False,True
+2026-27,Triangle United Soccer Association,6,2026-10-31,90,4,6,6,11,1.40972,6,2.625,True,True,True,False,False,False,True,False,
+2026-27,Tulsa Greenwood SC,6,2026-11-14,69,3,5,5,14,1.5419,5,1.775,True,True,True,False,False,True,True,False,False
+2026-27,Valeo Futbol Club,6,2026-10-25,81,3,6,6,12,1.39881,6,2.01786,True,True,True,False,False,False,True,False,True
+2026-27,Vardar Soccer Club,6,2026-10-17,83,4,6,6,13,1.02738,6,1.51429,True,True,True,False,False,False,True,False,False
+2026-27,Ventura County Fusion,6,2026-10-31,127,5,6,6,10,1.14405,6,1.21429,True,True,True,True,True,False,True,False,
+2026-27,Wake FC,6,2026-10-24,67,3,5,4,25,1.62571,5,2.8,True,True,True,False,False,True,True,False,False
+2026-27,West Florida Flames,6,2026-10-18,114,5,6,3,16,1.17778,6,2.4,True,False,False,False,False,False,True,False,True
+2026-27,Weston FC,6,2026-10-17,56,3,6,5,14,1.45833,6,3.0,True,True,True,False,False,False,True,False,True
+2026-27,Woodside Soccer Club Crush,6,2026-11-07,98,4,6,6,8,0.95,6,1.83333,True,True,True,True,True,False,True,False,True
+2026-27,AC Grand Rapids,7,2026-10-04,36,2,7,7,20,1.91429,7,2.8,True,True,True,False,False,True,True,False,False
+2026-27,AC River,7,2026-10-24,110,5,7,5,11,1.53571,7,3.0,True,True,True,False,False,True,True,False,True
+2026-27,AFC Lightning,7,2026-10-17,105,4,7,5,18,1.81429,7,2.0,True,True,True,False,False,True,True,False,True
+2026-27,ALBION SC Colorado,7,2026-10-24,61,3,7,5,14,1.56429,7,3.0,True,True,True,False,False,True,True,False,False
+2026-27,ALBION SC Merced,7,2026-11-08,68,3,5,5,15,1.55905,5,2.2381,True,True,True,False,False,True,True,False,False
+2026-27,ALBION SC San Diego,7,2026-10-24,97,4,7,7,14,1.18651,7,2.83333,True,True,True,False,False,False,True,False,False
+2026-27,Achilles FC,7,2026-11-08,133,5,7,7,3,1.34167,7,2.66667,True,True,True,True,True,False,True,False,False
+2026-27,Albion SC Las Vegas,7,2026-10-04,93,4,5,4,8,0.8,5,2.0,True,True,True,True,True,False,True,False,True
+2026-27,Albion SC Los Angeles,7,2026-10-24,80,3,6,6,9,1.39583,6,2.5,True,True,True,True,True,False,True,False,True
+2026-27,Alexandria SA,7,2026-10-18,57,3,7,6,16,1.35782,7,2.8,True,True,True,False,False,False,True,False,
+2026-27,Athletum FC Academy,7,2026-11-07,51,2,6,6,16,1.35516,6,1.75,True,True,True,False,False,False,True,False,True
+2026-27,Atlanta United,7,2026-10-18,1,1,6,5,1,1.84444,6,2.0,True,True,True,True,True,True,True,False,True
+2026-27,Atletico Santa Rosa,7,2026-11-07,106,4,7,7,12,1.2631,7,2.66667,True,True,True,False,False,False,True,False,True
+2026-27,Ballistic United,7,2026-11-14,75,3,5,5,11,1.84762,5,2.16667,True,True,True,False,False,True,True,False,True
+2026-27,Baltimore Armour,7,2026-10-18,55,3,6,6,13,1.60476,6,2.07143,True,True,True,False,False,True,True,False,False
+2026-27,Bavarian United SC,7,2026-10-18,130,5,6,6,2,1.4,6,1.4,True,True,True,True,True,False,True,False,True
+2026-27,Bayside FC,7,2026-11-07,45,2,7,7,15,1.67874,7,1.83333,True,True,True,False,False,True,True,False,False
+2026-27,Beachside of Connecticut,7,2026-10-25,55,3,7,7,18,1.67075,7,2.41667,True,True,True,False,False,True,True,False,False
+2026-27,Beadling SC,7,2026-10-18,99,4,7,6,11,1.21837,7,2.2,True,True,True,False,False,False,True,False,True
+2026-27,Bethesda SC,7,2026-10-24,100,4,7,7,7,1.66786,7,1.6,True,True,True,True,True,True,True,False,
+2026-27,Blau Weiss Gottschee,7,2026-10-24,81,3,6,6,13,2.16825,6,1.8,True,True,True,False,False,True,True,False,True
+2026-27,Capital City SC,7,2026-11-01,131,5,5,4,2,1.2319,5,2.10714,True,True,True,True,True,False,True,False,True
+2026-27,Carolina Core FC,7,2026-10-18,42,2,7,7,17,1.29592,7,3.0,True,True,True,False,False,False,True,False,
+2026-27,Cedar Stars Academy Bergen,7,2026-10-24,84,4,6,6,10,1.44444,6,2.41667,True,True,True,True,True,False,True,False,False
+2026-27,Cedar Stars Academy Monmouth,7,2026-10-25,127,5,6,5,13,1.28155,6,2.5,True,True,True,False,False,False,True,False,
+2026-27,Charlotte Independence Soccer Club,7,2026-10-17,49,2,6,4,15,1.22222,6,3.0,True,True,True,False,False,False,True,False,False
+2026-27,Chattanooga FC,7,2026-10-18,90,4,7,7,9,1.10714,7,3.0,True,True,True,True,True,False,True,False,True
+2026-27,Chicago FC United,7,2026-10-18,72,3,7,6,16,1.70782,7,2.4,True,True,True,False,False,True,True,False,
+2026-27,Chula Vista FC,7,2026-11-01,74,3,6,6,17,1.36422,6,2.6,True,True,True,False,False,False,True,False,
+2026-27,Cincinnati United Soccer Club,7,2026-10-10,78,3,7,7,15,1.46429,7,1.8,True,True,True,False,False,False,True,False,True
+2026-27,City SC - San Diego,7,2026-09-27,12,1,5,2,19,1.18333,5,1.75,True,False,False,False,False,False,True,False,False
+2026-27,City SC Southwest,7,2026-10-18,123,5,7,7,2,1.60714,7,1.68571,True,True,True,True,True,True,True,False,True
+2026-27,Club Ohio,7,2026-10-18,14,1,7,7,12,1.42279,7,2.23333,True,True,True,False,False,False,True,False,True
+2026-27,Connecticut United FC,7,2026-11-07,127,5,7,7,6,1.4123,7,2.03333,True,True,True,True,True,False,True,False,True
+2026-27,Coppermine SC,7,2026-11-01,16,1,7,7,7,1.65986,7,1.42857,True,True,True,True,True,True,True,False,False
+2026-27,De Anza Force,7,2026-10-31,11,1,7,7,2,0.87313,7,2.0,True,True,True,True,True,False,True,False,False
+2026-27,Downtown United Soccer Club,7,2026-10-17,110,5,7,5,9,1.53214,7,2.83333,True,True,True,True,True,True,True,False,True
+2026-27,FA Euro New York,7,2026-10-25,108,4,7,7,15,1.46327,7,1.65,True,True,True,False,False,False,True,False,
+2026-27,FC Bay Area Surf,7,2026-11-08,27,1,6,6,9,1.71032,6,2.57143,True,True,True,True,True,True,True,False,False
+2026-27,FC Cincinnati,7,2026-10-03,72,3,7,5,16,1.53571,7,3.0,True,True,True,False,False,True,True,False,True
+2026-27,FC DELCO,7,2026-10-25,62,3,6,6,11,1.32063,6,1.95833,True,True,True,False,False,False,True,False,
+2026-27,FC Dallas,7,2026-11-14,19,1,6,6,12,1.40972,6,2.5,True,True,True,False,False,False,True,False,
+2026-27,FC Golden State Force,7,2026-10-24,126,5,6,6,4,1.44444,6,2.28571,True,True,True,True,True,False,True,False,False
+2026-27,FC Greater Boston Bolts,7,2026-11-07,111,5,6,6,13,1.30198,6,1.82143,True,True,True,False,False,False,True,False,
+2026-27,FC Westchester,7,2026-10-11,100,4,7,4,11,2.06973,7,3.0,True,True,True,False,False,True,True,False,True
+2026-27,GFI Academy,7,2026-10-31,75,3,6,6,16,1.35476,6,2.71429,True,True,True,False,False,False,True,False,False
+2026-27,Hoosier Premier,7,2026-10-25,45,2,7,7,11,1.47041,7,2.4,True,True,True,False,False,False,True,False,True
+2026-27,Hoover-Vestavia Soccer,7,2026-10-31,124,5,6,6,12,1.33975,6,1.97143,True,True,True,False,False,False,True,False,
+2026-27,Houston Rangers,7,2026-11-07,95,4,5,5,5,1.275,5,2.42857,True,True,True,True,True,False,True,False,True
+2026-27,Huntsville City FC,7,2026-10-25,95,4,5,5,14,1.63929,5,1.375,True,True,True,False,False,True,True,False,
+2026-27,IMG,7,2026-10-18,112,5,7,5,12,1.39048,7,2.06667,True,True,True,False,False,False,True,False,
+2026-27,IdeaSport SA,7,2026-11-21,71,3,6,6,14,1.46038,6,1.69841,True,True,True,False,False,False,True,False,False
+2026-27,Indy Eleven,7,2026-10-24,118,5,6,6,10,0.91429,6,1.375,True,True,True,True,True,False,True,False,True
+2026-27,Inter Atlanta FC,7,2026-10-18,39,2,7,7,16,1.57993,7,2.75,True,True,True,False,False,True,True,False,False
+2026-27,Inter Miami CF,7,2026-10-24,9,1,7,6,5,1.65952,7,2.66667,True,True,True,True,True,True,True,False,
+2026-27,Intercontinental Football Academy of New England,7,2026-10-31,16,1,7,7,9,1.83435,7,2.25,True,True,True,True,True,True,True,False,True
+2026-27,Ironbound Soccer Club,7,2026-10-18,118,5,6,5,11,1.39583,6,2.625,True,True,True,False,False,False,True,False,True
+2026-27,Jacksonville FC,7,2026-11-14,118,5,7,7,10,1.44444,7,1.51786,True,True,True,True,True,False,True,False,
+2026-27,KSA,7,2026-10-24,131,5,7,6,4,1.67857,7,1.85714,True,True,True,True,True,True,True,False,True
+2026-27,Keystone FC,7,2026-10-04,129,5,7,7,5,1.22143,7,2.25,True,True,True,True,True,False,True,False,True
+2026-27,LA Galaxy,7,2026-10-10,59,3,4,0,14,1.20833,4,2.66667,False,False,False,False,False,False,True,False,False
+2026-27,LA Surf Soccer Club,7,2026-10-17,78,3,7,7,15,1.45119,7,2.05,True,True,True,False,False,False,True,False,False
+2026-27,Lamorinda Soccer Club,7,2026-10-24,111,5,5,4,10,1.64667,5,2.6,True,True,True,True,True,True,True,False,
+2026-27,Lanier Soccer Association,7,2026-11-07,86,4,7,7,9,1.31293,7,2.66667,True,True,True,True,True,False,True,False,
+2026-27,Las Vegas Sports Academy,7,2026-10-18,76,3,7,7,8,1.42024,7,2.08333,True,True,True,True,True,False,True,False,True
+2026-27,Los Angeles Bulls Soccer Club,7,2026-10-24,92,4,7,7,9,0.62347,7,2.4,True,True,True,True,True,False,True,False,True
+2026-27,Los Angeles Football Club,7,2026-10-24,45,2,4,4,19,2.03571,4,1.28571,False,True,False,False,False,True,True,False,False
+2026-27,Los Angeles Sports Club,7,2026-10-18,11,1,7,7,15,1.32228,7,2.71429,True,True,True,False,False,False,True,False,False
+2026-27,Lou Fusz Athletic,7,2026-10-24,73,3,7,6,8,1.7102,7,2.4,True,True,True,True,True,True,True,False,
+2026-27,Metropolitan Oval,7,2026-10-18,85,4,7,6,12,0.98367,7,2.4,True,True,True,False,False,False,True,False,True
+2026-27,Miami Futbol Academy Rush,7,2026-11-08,36,2,7,7,17,1.80765,7,2.4,True,True,True,False,False,True,True,False,False
+2026-27,Michigan Jaguars,7,2026-10-24,33,2,6,6,12,1.13393,6,3.0,True,True,True,False,False,False,True,False,False
+2026-27,Michigan Wolves,7,2026-10-17,121,5,6,6,7,1.20119,6,2.2,True,True,True,True,True,False,True,False,True
+2026-27,Midwest United FC,7,2026-10-18,127,5,7,7,5,1.57449,7,2.5,True,True,True,True,True,True,True,False,True
+2026-27,Modesto Ajax United,7,2026-11-14,110,5,6,6,7,1.66667,6,2.07143,True,True,True,True,True,True,True,False,True
+2026-27,NEFC,7,2026-10-24,51,2,7,7,17,1.19898,7,1.57143,True,True,True,False,False,False,True,False,
+2026-27,Nashville United Soccer Academy (NUSA Next),7,2026-11-01,76,3,7,7,15,1.72789,7,2.66667,True,True,True,False,False,True,True,False,False
+2026-27,New England Revolution,7,2026-11-07,23,1,7,7,16,1.56293,7,2.7,True,True,True,False,False,True,True,False,True
+2026-27,New York City FC,7,2026-10-24,2,1,6,6,1,1.24048,6,2.71429,True,True,True,True,True,False,True,False,True
+2026-27,New York SC,7,2026-11-01,55,3,6,6,16,1.46111,6,2.325,True,True,True,False,False,False,True,False,
+2026-27,Northern Virginia Alliance,7,2026-10-24,42,2,6,6,13,1.48333,6,1.0,True,True,True,False,False,False,True,False,False
+2026-27,One FC,7,2026-10-31,49,2,7,7,20,1.68724,7,2.42857,True,True,True,False,False,True,True,False,False
+2026-27,Orlando City SC,7,2026-11-08,4,1,6,6,3,1.63056,6,2.8,True,True,True,True,True,True,True,False,
+2026-27,Orlando City Soccer School South,7,2026-10-18,106,4,6,3,15,1.39722,6,2.5,True,False,False,False,False,False,True,False,
+2026-27,PA Classics,7,2026-10-24,44,2,6,6,14,1.71667,6,1.75,True,True,True,False,False,True,True,False,
+2026-27,Penn Rising XI,7,2026-10-25,59,3,5,5,18,1.85619,5,2.14286,True,True,True,False,False,True,True,False,True
+2026-27,Philadelphia Union,7,2026-10-25,14,1,7,7,10,1.15901,7,1.97619,True,True,True,True,True,False,True,False,True
+2026-27,Phoenix Rising FC,7,2026-10-17,66,3,6,6,17,0.94167,6,2.4,True,True,True,False,False,False,True,False,False
+2026-27,Players Development Academy,7,2026-10-24,99,4,6,5,8,1.43492,6,2.4,True,True,True,True,True,False,True,False,False
+2026-27,Queen City Mutiny FC,7,2026-10-04,37,2,6,4,21,1.49167,6,1.65,True,True,True,False,False,False,True,False,True
+2026-27,RSL Arizona,7,2026-10-17,9,1,6,6,6,1.73413,6,2.37143,True,True,True,True,True,True,True,False,True
+2026-27,RSL Arizona Mesa,7,2026-10-17,133,5,6,6,1,1.68373,6,2.42857,True,True,True,True,True,True,True,False,True
+2026-27,Real Futbol Academy,7,2026-10-18,51,2,7,6,12,1.37551,7,2.4,True,True,True,False,False,False,True,False,
+2026-27,Real Salt Lake,7,2026-10-25,8,1,6,5,7,1.70714,6,3.0,True,True,True,True,True,True,True,False,
+2026-27,Red Bull New York,7,2026-10-04,6,1,7,6,2,1.27857,7,2.8,True,True,True,True,True,False,True,False,True
+2026-27,SC Del Sol,7,2026-10-18,108,4,7,7,5,1.19286,7,2.5,True,True,True,True,True,False,True,False,False
+2026-27,SC Wave,7,2026-11-01,14,1,7,7,9,1.05215,7,1.88889,True,True,True,True,True,False,True,False,True
+2026-27,SGA,7,2026-10-31,57,3,5,3,17,1.93571,5,3.0,True,False,False,False,False,True,True,False,True
+2026-27,Sacramento Republic FC,7,2026-11-14,12,1,5,5,4,1.48,5,2.16667,True,True,True,True,True,False,True,False,
+2026-27,Sacramento United,7,2026-11-07,26,1,6,6,9,1.14583,6,1.425,True,True,True,True,True,False,True,False,True
+2026-27,San Diego FC,7,2026-10-31,41,2,6,6,18,1.52249,6,1.71429,True,True,True,False,False,True,True,False,
+2026-27,San Francisco Glens SC,7,2026-10-31,110,5,7,7,12,1.02143,7,3.0,True,True,True,False,False,False,True,False,True
+2026-27,Santa Barbara Soccer Club,7,2026-10-18,69,3,6,6,16,1.80357,6,2.5,True,True,True,False,False,True,True,False,True
+2026-27,Seacoast United,7,2026-11-01,87,4,7,7,12,1.09734,7,2.02778,True,True,True,False,False,False,True,False,
+2026-27,Seminole United,7,2026-11-14,123,5,7,7,7,1.42052,7,2.54167,True,True,True,True,True,False,True,False,
+2026-27,Silicon Valley Soccer Academy,7,2026-11-07,7,1,5,5,6,1.635,5,2.625,True,True,True,True,True,True,True,False,True
+2026-27,SoCal Reds FC,7,2026-10-17,47,2,6,5,12,1.35278,6,2.8,True,True,True,False,False,False,True,False,True
+2026-27,Sockers FC Chicago,7,2026-10-17,27,1,6,5,15,1.45635,6,1.85714,True,True,True,False,False,False,True,False,
+2026-27,Sol SC Florida,7,2026-10-31,20,1,7,7,11,1.02007,7,2.2,True,True,True,False,False,False,True,False,
+2026-27,South Florida Football Academy,7,2026-10-24,70,3,6,5,17,1.5496,6,2.25,True,True,True,False,False,True,True,False,False
+2026-27,Southern Soccer Academy,7,2026-10-18,8,1,5,3,2,1.06667,5,2.0,True,False,False,True,False,False,True,False,True
+2026-27,Sporting Athletic Club,7,2026-10-04,14,1,6,4,13,1.55278,6,2.4,True,True,True,False,False,True,True,False,False
+2026-27,Sporting City,7,2026-11-08,34,2,7,7,13,1.51094,7,2.11429,True,True,True,False,False,True,True,False,False
+2026-27,Springfield SYC,7,2026-11-01,40,2,6,6,10,1.65774,6,1.7619,True,True,True,True,True,True,True,False,False
+2026-27,St. Louis Scott Gallagher,7,2026-11-08,63,3,6,6,18,1.62273,6,2.16667,True,True,True,False,False,True,True,False,
+2026-27,Strikers FC,7,2026-10-25,30,2,7,7,17,1.44558,7,3.0,True,True,True,False,False,False,True,False,
+2026-27,TSF Academy,7,2026-11-08,93,4,7,7,9,1.47073,7,2.2987,True,True,True,True,True,False,True,False,
+2026-27,Tampa Bay United,7,2026-11-15,91,4,6,6,13,1.21495,6,2.2381,True,True,True,False,False,False,True,False,
+2026-27,The Football Academy,7,2026-10-24,10,1,5,5,7,1.54238,5,1.90476,True,True,True,True,True,True,True,False,
+2026-27,The Island FC East,7,2026-10-25,77,3,7,7,10,1.48759,7,2.625,True,True,True,True,True,False,True,False,
+2026-27,The Island FC West,7,2026-10-31,70,3,7,7,15,1.40249,7,2.44444,True,True,True,False,False,False,True,False,
+2026-27,The Town FC Academy,7,2026-11-14,108,4,7,7,8,1.77211,7,1.90476,True,True,True,True,True,True,True,False,True
+2026-27,Total Futbol Academy,7,2026-10-25,4,1,6,6,1,1.65873,6,1.83333,True,True,True,True,True,True,True,False,True
+2026-27,Triangle United Soccer Association,7,2026-11-01,100,4,7,7,8,1.2517,7,2.66667,True,True,True,True,True,False,True,False,
+2026-27,Tulsa Greenwood SC,7,2026-11-15,66,3,6,6,11,1.28492,6,2.4,True,True,True,False,False,False,True,False,False
+2026-27,Valeo Futbol Club,7,2026-11-01,82,4,7,7,9,1.25499,7,2.13889,True,True,True,True,True,False,True,False,
+2026-27,Vardar Soccer Club,7,2026-10-18,78,3,6,6,12,1.02183,6,1.54762,True,True,True,False,False,False,True,False,False
+2026-27,Ventura County Fusion,7,2026-11-07,120,5,7,7,10,1.04167,7,2.0,True,True,True,True,True,False,True,False,True
+2026-27,Wake FC,7,2026-10-25,56,3,6,6,23,1.45139,6,2.66667,True,True,True,False,False,False,True,False,
+2026-27,West Florida Flames,7,2026-10-24,115,5,7,6,14,1.50102,7,2.5,True,True,True,False,False,True,True,False,True
+2026-27,Weston FC,7,2026-10-18,63,3,7,6,14,1.33571,7,2.8,True,True,True,False,False,False,True,False,
+2026-27,Woodside Soccer Club Crush,7,2026-11-14,94,4,7,7,12,1.13946,7,1.92857,True,True,True,False,False,False,True,False,False
+2026-27,AC Grand Rapids,8,2026-10-17,29,2,7,7,15,1.92857,7,2.8,True,True,True,False,False,True,True,False,
+2026-27,AC River,8,2026-10-31,102,4,8,7,7,1.61815,8,3.0,True,True,True,True,True,True,True,False,True
+2026-27,AFC Lightning,8,2026-10-24,104,4,8,8,15,1.77887,8,2.4,True,True,True,False,False,True,True,False,True
+2026-27,ALBION SC Colorado,8,2026-10-25,51,2,7,5,16,1.57381,7,3.0,True,True,True,False,False,True,True,False,
+2026-27,ALBION SC Merced,8,2026-11-21,70,3,6,6,15,1.51091,6,2.41667,True,True,True,False,False,True,True,False,
+2026-27,ALBION SC San Diego,8,2026-10-25,100,4,8,8,10,1.32093,8,2.75,True,True,True,True,True,False,True,False,False
+2026-27,Achilles FC,8,2026-11-15,132,5,8,8,1,1.42544,8,2.66667,True,True,True,True,True,False,True,False,
+2026-27,Albion SC Las Vegas,8,2026-10-17,93,4,6,6,8,1.16905,6,3.0,True,True,True,True,True,False,True,False,True
+2026-27,Albion SC Los Angeles,8,2026-11-01,78,3,7,7,11,1.23764,7,2.6,True,True,True,False,False,False,True,False,True
+2026-27,Alexandria SA,8,2026-10-25,73,3,8,8,14,1.37351,8,2.83333,True,True,True,False,False,False,True,False,True
+2026-27,Athletum FC Academy,8,2026-11-14,49,2,7,7,18,1.29762,7,1.75,True,True,True,False,False,False,True,False,True
+2026-27,Atlanta United,8,2026-10-24,1,1,7,7,0,2.00646,7,2.57143,True,True,True,True,True,True,True,False,True
+2026-27,Atletico Santa Rosa,8,2026-11-14,100,4,7,7,9,1.28844,7,2.2381,True,True,True,True,True,False,True,False,True
+2026-27,Ballistic United,8,2026-11-21,68,3,6,6,9,1.64524,6,2.41429,True,True,True,True,True,True,True,False,
+2026-27,Baltimore Armour,8,2026-10-24,47,2,7,7,14,1.68265,7,2.17143,True,True,True,False,False,True,True,False,True
+2026-27,Bavarian United SC,8,2026-10-25,131,5,7,7,1,1.43713,7,1.36667,True,True,True,True,True,False,True,False,True
+2026-27,Bayside FC,8,2026-11-08,61,3,8,8,18,1.49183,8,2.06061,True,True,True,False,False,False,True,False,
+2026-27,Beachside of Connecticut,8,2026-11-01,39,2,7,7,14,1.62035,7,2.44444,True,True,True,False,False,True,True,False,
+2026-27,Beadling SC,8,2026-10-25,106,4,8,7,11,1.32723,8,2.5,True,True,True,False,False,False,True,False,
+2026-27,Bethesda SC,8,2026-11-01,92,4,8,8,10,1.64385,8,1.875,True,True,True,True,True,True,True,False,
+2026-27,Blau Weiss Gottschee,8,2026-10-25,83,4,7,7,14,1.9881,7,2.0,True,True,True,False,False,True,True,False,
+2026-27,Capital City SC,8,2026-11-08,129,5,6,5,3,1.38889,6,2.0,True,True,True,True,True,False,True,False,True
+2026-27,Carolina Core FC,8,2026-10-31,46,2,7,7,16,1.34269,7,3.0,True,True,True,False,False,False,True,False,
+2026-27,Cedar Stars Academy Bergen,8,2026-10-25,79,3,7,7,9,1.42619,7,2.2381,True,True,True,True,True,False,True,False,
+2026-27,Cedar Stars Academy Monmouth,8,2026-10-31,128,5,7,6,11,1.39439,7,2.57143,True,True,True,False,False,False,True,False,
+2026-27,Charlotte Independence Soccer Club,8,2026-10-24,40,2,7,6,12,1.37449,7,3.0,True,True,True,False,False,False,True,False,False
+2026-27,Chattanooga FC,8,2026-10-24,93,4,8,8,9,1.20446,8,2.57143,True,True,True,True,True,False,True,False,
+2026-27,Chicago FC United,8,2026-10-24,64,3,8,7,14,1.5686,8,2.4,True,True,True,False,False,True,True,False,False
+2026-27,Chula Vista FC,8,2026-11-08,53,2,7,7,23,1.58002,7,2.36364,True,True,True,False,False,True,True,False,False
+2026-27,Cincinnati United Soccer Club,8,2026-10-17,74,3,7,7,13,1.41463,7,1.8,True,True,True,False,False,False,True,False,False
+2026-27,City SC - San Diego,8,2026-10-04,39,2,5,5,20,1.22,5,1.75,True,True,True,False,False,False,True,False,
+2026-27,City SC Southwest,8,2026-10-31,118,5,8,8,7,1.31572,8,2.375,True,True,True,True,True,False,True,False,True
+2026-27,Club Ohio,8,2026-10-24,21,1,7,7,10,1.43469,7,2.25714,True,True,True,True,True,False,True,False,True
+2026-27,Connecticut United FC,8,2026-11-08,126,5,8,8,7,1.57655,8,2.18182,True,True,True,True,True,True,True,False,True
+2026-27,Coppermine SC,8,2026-11-15,23,1,7,7,9,1.62471,7,1.425,True,True,True,True,True,True,True,False,True
+2026-27,Dallas Hornets,8,2026-12-11,126,5,5,5,3,1.75758,5,1.45455,True,True,True,True,True,True,True,True,
+2026-27,De Anza Force,8,2026-11-14,20,1,7,7,8,0.93197,7,1.66667,True,True,True,True,True,False,True,False,
+2026-27,Downtown United Soccer Club,8,2026-10-18,117,5,8,7,12,1.38259,8,3.0,True,True,True,False,False,False,True,False,False
+2026-27,FA Euro New York,8,2026-10-31,117,5,8,8,10,1.36161,8,1.39286,True,True,True,True,True,False,True,False,True
+2026-27,FC Bay Area Surf,8,2026-11-14,32,2,7,7,9,1.66922,7,2.33929,True,True,True,True,True,True,True,False,
+2026-27,FC Cincinnati,8,2026-10-17,79,3,7,7,12,1.43129,7,1.9,True,True,True,False,False,False,True,False,False
+2026-27,FC DELCO,8,2026-11-01,51,2,7,7,13,1.42449,7,1.84722,True,True,True,False,False,False,True,False,
+2026-27,FC Dallas,8,2026-11-21,16,1,7,7,7,1.46332,7,2.55556,True,True,True,True,True,False,True,False,
+2026-27,FC Golden State Force,8,2026-10-25,117,5,7,7,11,1.35941,7,2.28571,True,True,True,False,False,False,True,False,
+2026-27,FC Greater Boston Bolts,8,2026-11-08,116,5,7,7,10,1.42891,7,1.82143,True,True,True,True,True,False,True,False,
+2026-27,FC Westchester,8,2026-10-18,104,4,8,5,6,1.6439,8,2.85714,True,True,True,True,True,True,True,False,True
+2026-27,GFI Academy,8,2026-11-21,64,3,7,7,15,1.35986,7,2.77778,True,True,True,False,False,False,True,False,
+2026-27,Hoosier Premier,8,2026-10-31,47,2,8,8,9,1.51751,8,2.4,True,True,True,True,True,True,True,False,False
+2026-27,Hoover-Vestavia Soccer,8,2026-11-01,126,5,7,7,9,1.28974,7,2.125,True,True,True,True,True,False,True,False,
+2026-27,Houston Rangers,8,2026-11-14,93,4,6,6,8,1.45,6,2.5,True,True,True,True,True,False,True,False,True
+2026-27,Huntsville City FC,8,2026-11-01,95,4,6,6,9,1.45569,6,1.82143,True,True,True,True,True,False,True,False,
+2026-27,IMG,8,2026-10-31,123,5,8,6,12,1.2683,8,2.3,True,True,True,False,False,False,True,False,
+2026-27,IdeaSport SA,8,2026-11-22,62,3,7,7,11,1.41502,7,1.69841,True,True,True,False,False,False,True,False,
+2026-27,Indy Eleven,8,2026-10-25,122,5,6,6,7,0.96991,6,1.5,True,True,True,True,True,False,True,False,True
+2026-27,Inter Atlanta FC,8,2026-10-25,33,2,8,8,13,1.65208,8,2.625,True,True,True,False,False,True,True,False,True
+2026-27,Inter Miami CF,8,2026-11-13,19,1,8,8,10,1.64906,8,2.16667,True,True,True,True,True,True,True,False,
+2026-27,Intercontinental Football Academy of New England,8,2026-11-01,17,1,8,8,8,1.56131,8,2.7,True,True,True,True,True,True,True,False,
+2026-27,Ironbound Soccer Club,8,2026-10-24,117,5,7,7,11,1.60136,7,3.0,True,True,True,False,False,True,True,False,True
+2026-27,Jacksonville FC,8,2026-11-15,121,5,7,7,8,1.45238,7,1.51786,True,True,True,True,True,False,True,False,
+2026-27,KSA,8,2026-11-01,127,5,8,8,4,1.48611,8,1.77778,True,True,True,True,True,False,True,False,
+2026-27,Keystone FC,8,2026-10-17,129,5,8,8,3,1.39286,8,1.65,True,True,True,True,True,False,True,False,True
+2026-27,LA Galaxy,8,2026-10-11,50,2,4,0,14,1.20833,4,2.66667,False,False,False,False,False,False,True,False,False
+2026-27,LA Surf Soccer Club,8,2026-10-18,84,4,8,8,12,1.53676,8,2.11905,True,True,True,False,False,True,True,False,False
+2026-27,Lamorinda Soccer Club,8,2026-10-31,111,5,6,6,12,1.77222,6,2.16667,True,True,True,False,False,True,True,False,
+2026-27,Lanier Soccer Association,8,2026-11-15,84,4,7,7,8,1.41342,7,2.66667,True,True,True,True,True,False,True,False,
+2026-27,Las Vegas Sports Academy,8,2026-10-24,75,3,8,8,8,1.25089,8,2.08333,True,True,True,True,True,False,True,False,False
+2026-27,Los Angeles Bulls Soccer Club,8,2026-11-01,96,4,8,8,9,1.0193,8,3.0,True,True,True,True,True,False,True,False,
+2026-27,Los Angeles Football Club,8,2026-10-31,27,1,5,5,14,2.11071,5,1.125,True,True,True,False,False,True,True,False,False
+2026-27,Los Angeles Sports Club,8,2026-10-24,24,1,8,8,13,1.45561,8,2.71429,True,True,True,False,False,False,True,False,True
+2026-27,Lou Fusz Athletic,8,2026-10-25,78,3,8,8,6,1.73452,8,2.4,True,True,True,True,True,True,True,False,
+2026-27,Metropolitan Oval,8,2026-10-24,76,3,8,8,16,0.98155,8,2.5,True,True,True,False,False,False,True,False,
+2026-27,Miami Futbol Academy Rush,8,2026-11-21,26,1,7,7,11,1.75464,7,2.57143,True,True,True,False,False,True,True,False,
+2026-27,Michigan Jaguars,8,2026-10-31,34,2,7,7,12,1.22817,7,3.0,True,True,True,False,False,False,True,False,
+2026-27,Michigan Wolves,8,2026-10-18,125,5,6,6,4,1.22063,6,2.33333,True,True,True,True,True,False,True,False,True
+2026-27,Midwest United FC,8,2026-10-24,128,5,8,8,4,1.49881,8,2.4,True,True,True,True,True,False,True,False,True
+2026-27,Modesto Ajax United,8,2026-11-21,110,5,6,6,6,1.65873,6,2.14286,True,True,True,True,True,True,True,False,
+2026-27,NEFC,8,2026-10-25,40,2,8,8,12,1.24063,8,1.25,True,True,True,False,False,False,True,False,True
+2026-27,Nashville United Soccer Academy (NUSA Next),8,2026-11-07,77,3,7,7,16,1.69456,7,2.66667,True,True,True,False,False,True,True,False,
+2026-27,New England Revolution,8,2026-11-08,17,1,8,8,11,1.65314,8,2.57143,True,True,True,False,False,True,True,False,
+2026-27,New York City FC,8,2026-10-25,2,1,7,7,1,1.29167,7,2.75,True,True,True,True,True,False,True,False,True
+2026-27,New York SC,8,2026-11-08,47,2,7,7,10,1.36931,7,2.12121,True,True,True,True,True,False,True,False,True
+2026-27,Northern Virginia Alliance,8,2026-10-25,37,2,7,7,10,1.4966,7,1.14286,True,True,True,True,True,False,True,False,
+2026-27,One FC,8,2026-11-07,60,3,8,8,18,1.65491,8,2.5,True,True,True,False,False,True,True,False,False
+2026-27,Orlando City SC,8,2026-11-15,4,1,6,6,1,1.64762,6,2.0,True,True,True,True,True,True,True,False,
+2026-27,Orlando City Soccer School South,8,2026-10-24,107,4,7,6,13,1.41735,7,2.5,True,True,True,False,False,False,True,False,
+2026-27,PA Classics,8,2026-11-01,54,2,7,7,13,1.69898,7,2.125,True,True,True,False,False,True,True,False,False
+2026-27,Penn Rising XI,8,2026-11-08,75,3,6,6,12,1.56078,6,2.12698,True,True,True,False,False,True,True,False,False
+2026-27,Philadelphia Union,8,2026-10-31,8,1,8,8,6,1.32664,8,2.40476,True,True,True,True,True,False,True,False,
+2026-27,Phoenix Rising FC,8,2026-10-25,64,3,7,7,17,0.9898,7,2.14286,True,True,True,False,False,False,True,False,
+2026-27,Players Development Academy,8,2026-10-25,93,4,7,6,8,1.47806,7,2.5,True,True,True,True,True,False,True,False,
+2026-27,Queen City Mutiny FC,8,2026-10-18,38,2,7,5,11,1.35714,7,1.83333,True,True,True,False,False,False,True,False,False
+2026-27,RSL Arizona,8,2026-10-18,7,1,7,7,3,1.89728,7,2.83333,True,True,True,True,True,True,True,False,True
+2026-27,RSL Arizona Mesa,8,2026-10-31,134,5,7,7,1,1.33475,7,2.0,True,True,True,True,True,False,True,False,True
+2026-27,Real Futbol Academy,8,2026-10-25,52,2,8,7,12,1.21875,8,2.5,True,True,True,False,False,False,True,False,
+2026-27,Real Salt Lake,8,2026-10-31,14,1,7,6,11,1.5102,7,3.0,True,True,True,False,False,True,True,False,True
+2026-27,Red Bull New York,8,2026-10-10,5,1,8,6,3,1.41042,8,2.8,True,True,True,True,True,False,True,False,True
+2026-27,SC Del Sol,8,2026-10-24,96,4,8,8,11,1.21577,8,2.14286,True,True,True,False,False,False,True,False,True
+2026-27,SC Wave,8,2026-11-07,12,1,8,8,6,1.2371,8,2.44444,True,True,True,True,True,False,True,False,True
+2026-27,SGA,8,2026-11-21,53,2,6,6,13,1.66058,6,2.55556,True,True,True,False,False,True,True,False,False
+2026-27,Sacramento United,8,2026-11-14,28,2,6,6,11,0.98472,6,1.125,True,True,True,False,False,False,True,False,True
+2026-27,San Diego FC,8,2026-11-01,43,2,7,7,14,1.29478,7,2.28571,True,True,True,False,False,False,True,False,False
+2026-27,San Francisco Glens SC,8,2026-11-14,102,4,7,7,11,1.0034,7,3.0,True,True,True,False,False,False,True,False,True
+2026-27,Santa Barbara Soccer Club,8,2026-10-24,69,3,7,7,12,1.71361,7,1.71429,True,True,True,False,False,True,True,False,True
+2026-27,Seacoast United,8,2026-11-14,82,4,8,8,13,1.14836,8,1.95833,True,True,True,False,False,False,True,False,
+2026-27,Seminole United,8,2026-11-15,113,5,8,8,9,1.36062,8,2.60317,True,True,True,True,True,False,True,False,
+2026-27,Silicon Valley Soccer Academy,8,2026-11-14,10,1,6,6,4,1.4246,6,2.66667,True,True,True,True,True,False,True,False,True
+2026-27,SoCal Reds FC,8,2026-10-24,49,2,7,7,12,1.26667,7,2.83333,True,True,True,False,False,False,True,False,True
+2026-27,Sockers FC Chicago,8,2026-11-08,22,1,6,6,9,1.37742,6,2.2,True,True,True,True,True,False,True,False,
+2026-27,Sol SC Florida,8,2026-11-14,30,2,7,7,15,1.03628,7,2.0,True,True,True,False,False,False,True,False,
+2026-27,South Florida Football Academy,8,2026-10-31,56,3,7,7,14,1.38095,7,2.3,True,True,True,False,False,False,True,False,True
+2026-27,Southern Soccer Academy,8,2026-10-24,14,1,6,6,9,1.31548,6,3.0,True,True,True,True,True,False,True,False,
+2026-27,Sporting Athletic Club,8,2026-10-17,17,1,7,5,9,1.37075,7,2.4,True,True,True,True,True,False,True,False,
+2026-27,Sporting City,8,2026-11-21,27,1,8,8,10,1.55559,8,1.86111,True,True,True,True,True,True,True,False,False
+2026-27,Springfield SYC,8,2026-11-08,35,2,7,7,8,1.72619,7,1.73333,True,True,True,True,True,True,True,False,False
+2026-27,St. Louis Scott Gallagher,8,2026-11-14,60,3,6,6,15,1.60372,6,2.18182,True,True,True,False,False,True,True,False,
+2026-27,Strikers FC,8,2026-10-31,44,2,8,8,18,1.48735,8,3.0,True,True,True,False,False,False,True,False,
+2026-27,TSF Academy,8,2026-11-14,90,4,8,8,11,1.35879,8,2.32143,True,True,True,False,False,False,True,False,True
+2026-27,Tampa Bay United,8,2026-11-22,96,4,7,7,15,1.25196,7,2.2381,True,True,True,False,False,False,True,False,
+2026-27,The Football Academy,8,2026-10-31,22,1,6,6,12,1.72044,6,2.19643,True,True,True,False,False,True,True,False,False
+2026-27,The Island FC East,8,2026-11-08,81,3,7,7,10,1.59905,7,2.45455,True,True,True,True,True,True,True,False,False
+2026-27,The Island FC West,8,2026-11-01,68,3,8,8,12,1.63418,8,2.77778,True,True,True,False,False,True,True,False,False
+2026-27,The Town FC Academy,8,2026-11-21,100,4,8,8,7,1.65476,8,1.82143,True,True,True,True,True,True,True,False,
+2026-27,Total Futbol Academy,8,2026-11-01,4,1,7,7,0,1.4983,7,1.67857,True,True,True,True,True,False,True,False,
+2026-27,Triangle United Soccer Association,8,2026-11-08,100,4,8,8,9,1.24505,8,2.7,True,True,True,True,True,False,True,False,
+2026-27,Tulsa Greenwood SC,8,2026-11-21,72,3,7,7,13,1.44263,7,2.4,True,True,True,False,False,False,True,False,True
+2026-27,Valeo Futbol Club,8,2026-11-07,65,3,8,8,14,1.46339,8,1.93333,True,True,True,False,False,False,True,False,False
+2026-27,Vardar Soccer Club,8,2026-10-25,72,3,7,7,13,1.20499,7,1.5,True,True,True,False,False,False,True,False,False
+2026-27,Ventura County Fusion,8,2026-11-08,113,5,8,8,6,1.13725,8,1.8,True,True,True,True,True,False,True,False,False
+2026-27,Wake FC,8,2026-11-08,51,2,7,7,18,1.6804,7,2.4,True,True,True,False,False,True,True,False,True
+2026-27,West Florida Flames,8,2026-10-31,114,5,8,7,11,1.6567,8,2.5,True,True,True,False,False,True,True,False,
+2026-27,Weston FC,8,2026-10-24,62,3,8,8,10,1.2247,8,2.83333,True,True,True,True,True,False,True,False,True
+2026-27,Woodside Soccer Club Crush,8,2026-11-21,88,4,8,8,8,1.26339,8,1.78571,True,True,True,True,True,False,True,False,
+2026-27,AC Grand Rapids,9,2026-10-25,24,1,8,8,10,1.8878,8,2.5,True,True,True,True,True,True,True,False,True
+2026-27,AC River,9,2026-11-07,102,4,8,8,6,1.56771,8,2.75,True,True,True,True,True,True,True,False,False
+2026-27,AFC Lightning,9,2026-10-25,104,4,8,8,15,1.80402,8,2.0,True,True,True,False,False,True,True,False,True
+2026-27,ALBION SC Colorado,9,2026-11-07,44,2,7,5,16,1.55119,7,3.0,True,True,True,False,False,True,True,False,True
+2026-27,ALBION SC San Diego,9,2026-11-07,101,4,9,9,7,1.58796,9,2.33333,True,True,True,True,True,True,True,False,False
+2026-27,Albion SC Las Vegas,9,2026-10-18,96,4,7,7,9,1.33537,7,2.5,True,True,True,True,True,False,True,False,True
+2026-27,Albion SC Los Angeles,9,2026-11-07,82,4,8,8,8,1.43892,8,2.36364,True,True,True,True,True,False,True,False,
+2026-27,Alexandria SA,9,2026-11-01,77,3,9,9,12,1.48787,9,2.625,True,True,True,False,False,False,True,False,True
+2026-27,Athletum FC Academy,9,2026-11-15,48,2,7,7,17,1.2415,7,1.5,True,True,True,False,False,False,True,False,
+2026-27,Atlanta United,9,2026-10-25,1,1,8,8,0,1.9058,8,2.625,True,True,True,True,True,True,True,False,
+2026-27,Atletico Santa Rosa,9,2026-11-21,106,4,8,8,9,1.1558,8,2.27143,True,True,True,True,True,False,True,False,
+2026-27,Baltimore Armour,9,2026-10-25,53,2,8,8,13,1.79896,8,2.29167,True,True,True,False,False,True,True,False,False
+2026-27,Bavarian United SC,9,2026-11-01,132,5,8,8,2,1.51384,8,1.7,True,True,True,True,True,True,True,False,True
+2026-27,Bayside FC,9,2026-11-14,58,3,9,9,16,1.52575,9,2.06061,True,True,True,False,False,True,True,False,
+2026-27,Beachside of Connecticut,9,2026-11-08,44,2,8,8,14,1.67697,8,2.22727,True,True,True,False,False,True,True,False,
+2026-27,Beadling SC,9,2026-11-01,112,5,9,9,11,1.16116,9,2.625,True,True,True,False,False,False,True,False,True
+2026-27,Bethesda SC,9,2026-11-07,94,4,9,9,7,1.71583,9,1.91667,True,True,True,True,True,True,True,False,
+2026-27,Blau Weiss Gottschee,9,2026-10-31,81,3,8,8,9,1.73611,8,2.77778,True,True,True,True,True,True,True,False,False
+2026-27,Capital City SC,9,2026-11-15,130,5,7,7,2,1.41156,7,2.0,True,True,True,True,True,False,True,False,
+2026-27,Carolina Core FC,9,2026-11-01,46,2,8,8,11,1.59325,8,2.66667,True,True,True,False,False,True,True,False,
+2026-27,Cedar Stars Academy Bergen,9,2026-11-01,75,3,8,8,12,1.38021,8,2.33333,True,True,True,False,False,False,True,False,
+2026-27,Cedar Stars Academy Monmouth,9,2026-11-07,129,5,8,8,4,1.3375,8,2.66667,True,True,True,True,True,False,True,False,
+2026-27,Charlotte Independence Soccer Club,9,2026-10-25,48,2,7,7,10,1.2869,7,3.0,True,True,True,True,True,False,True,False,False
+2026-27,Chattanooga FC,9,2026-10-25,98,4,9,9,6,1.19511,9,2.57143,True,True,True,True,True,False,True,False,
+2026-27,Chicago FC United,9,2026-10-25,70,3,9,9,11,1.51314,9,2.4,True,True,True,False,False,True,True,False,True
+2026-27,Chula Vista FC,9,2026-11-14,54,2,7,7,15,1.55232,7,2.16364,True,True,True,False,False,True,True,False,False
+2026-27,Cincinnati United Soccer Club,9,2026-10-24,78,3,8,8,11,1.41667,8,1.85714,True,True,True,False,False,False,True,False,
+2026-27,City SC - San Diego,9,2026-10-17,53,2,6,6,12,1.05,6,2.0,True,True,True,False,False,False,True,False,False
+2026-27,City SC Southwest,9,2026-11-01,119,5,9,9,7,1.30379,9,2.375,True,True,True,True,True,False,True,False,True
+2026-27,Club Ohio,9,2026-10-25,16,1,8,8,7,1.51627,8,2.025,True,True,True,True,True,True,True,False,True
+2026-27,Connecticut United FC,9,2026-11-21,129,5,8,8,4,1.57017,8,2.25,True,True,True,True,True,True,True,False,
+2026-27,Coppermine SC,9,2026-11-21,36,2,7,7,13,1.60408,7,1.425,True,True,True,False,False,True,True,False,True
+2026-27,Dallas Hornets,9,2026-12-12,126,5,6,6,4,1.61752,6,1.9,True,True,True,True,True,True,True,True,
+2026-27,Downtown United Soccer Club,9,2026-10-25,116,5,9,9,10,1.49259,9,3.0,True,True,True,True,True,False,True,False,False
+2026-27,FA Euro New York,9,2026-11-14,113,5,9,9,8,1.4813,9,1.95833,True,True,True,True,True,False,True,False,False
+2026-27,FC Cincinnati,9,2026-10-18,75,3,7,7,15,1.41701,7,2.0,True,True,True,False,False,False,True,False,False
+2026-27,FC DELCO,9,2026-11-08,50,2,8,8,10,1.28056,8,2.3,True,True,True,True,True,False,True,False,
+2026-27,FC Golden State Force,9,2026-11-01,117,5,8,8,12,1.39385,8,2.28571,True,True,True,False,False,False,True,False,
+2026-27,FC Greater Boston Bolts,9,2026-11-14,115,5,8,8,7,1.60755,8,2.29545,True,True,True,True,True,True,True,False,
+2026-27,FC Westchester,9,2026-10-25,99,4,9,9,3,1.51217,9,2.875,True,True,True,True,True,True,True,False,
+2026-27,Hoosier Premier,9,2026-11-07,38,2,9,9,8,1.60825,9,2.57143,True,True,True,True,True,True,True,False,
+2026-27,Hoover-Vestavia Soccer,9,2026-11-15,126,5,8,8,5,1.38719,8,2.2,True,True,True,True,True,False,True,False,
+2026-27,Houston Rangers,9,2026-11-21,93,4,7,7,6,1.48367,7,2.57143,True,True,True,True,True,False,True,False,
+2026-27,Huntsville City FC,9,2026-11-14,96,4,7,7,11,1.59499,7,2.2987,True,True,True,False,False,True,True,False,
+2026-27,IMG,9,2026-11-01,124,5,9,7,6,1.15516,9,2.3,True,True,True,True,True,False,True,False,
+2026-27,Indy Eleven,9,2026-10-31,115,5,6,6,11,0.96296,6,1.5,True,True,True,False,False,False,True,False,
+2026-27,Inter Atlanta FC,9,2026-10-31,26,1,8,8,13,1.61458,8,2.625,True,True,True,False,False,True,True,False,
+2026-27,Intercontinental Football Academy of New England,9,2026-11-07,25,1,9,9,11,1.49101,9,2.7,True,True,True,False,False,False,True,False,
+2026-27,Ironbound Soccer Club,9,2026-10-25,119,5,8,8,9,1.49479,8,3.0,True,True,True,True,True,False,True,False,True
+2026-27,KSA,9,2026-11-08,128,5,9,9,4,1.30909,9,2.4,True,True,True,True,True,False,True,False,
+2026-27,Keystone FC,9,2026-10-25,129,5,9,9,4,1.31415,9,2.07143,True,True,True,True,True,False,True,False,
+2026-27,LA Galaxy,9,2026-10-17,33,2,5,3,13,1.63333,5,2.66667,True,False,False,False,False,True,True,False,False
+2026-27,LA Surf Soccer Club,9,2026-10-24,88,4,9,9,9,1.50556,9,2.11905,True,True,True,True,True,True,True,False,True
+2026-27,Lamorinda Soccer Club,9,2026-11-07,119,5,7,7,10,1.5,7,3.0,True,True,True,True,True,True,True,False,
+2026-27,Lanier Soccer Association,9,2026-11-21,76,3,8,8,11,1.36273,8,2.7,True,True,True,False,False,False,True,False,
+2026-27,Las Vegas Sports Academy,9,2026-10-31,68,3,8,8,14,1.35342,8,1.67857,True,True,True,False,False,False,True,False,True
+2026-27,Los Angeles Bulls Soccer Club,9,2026-11-07,88,4,9,9,5,1.08712,9,3.0,True,True,True,True,True,False,True,False,True
+2026-27,Los Angeles Football Club,9,2026-11-07,41,2,6,6,17,1.88657,6,2.22222,True,True,True,False,False,True,True,False,
+2026-27,Los Angeles Sports Club,9,2026-11-01,28,2,8,8,16,1.58135,8,2.75,True,True,True,False,False,True,True,False,
+2026-27,Lou Fusz Athletic,9,2026-11-15,83,4,9,9,12,1.64691,9,2.44444,True,True,True,False,False,True,True,False,
+2026-27,Metropolitan Oval,9,2026-10-25,71,3,9,9,16,1.07381,9,2.57143,True,True,True,False,False,False,True,False,
+2026-27,Michigan Jaguars,9,2026-11-07,46,2,8,8,14,1.23958,8,2.625,True,True,True,False,False,False,True,False,False
+2026-27,Michigan Wolves,9,2026-10-24,125,5,7,7,5,1.31224,7,2.25714,True,True,True,True,True,False,True,False,
+2026-27,Midwest United FC,9,2026-10-25,123,5,8,8,8,1.59241,8,2.4,True,True,True,True,True,True,True,False,
+2026-27,NEFC,9,2026-11-01,33,2,9,9,11,1.30265,9,1.4,True,True,True,False,False,False,True,False,False
+2026-27,Nashville United Soccer Academy (NUSA Next),9,2026-11-08,78,3,8,8,12,1.61222,8,2.625,True,True,True,False,False,True,True,False,
+2026-27,New England Revolution,9,2026-11-14,18,1,9,9,12,1.66091,9,2.625,True,True,True,False,False,True,True,False,
+2026-27,New York City FC,9,2026-10-31,2,1,8,8,0,1.48819,8,2.77778,True,True,True,True,True,False,True,False,
+2026-27,New York SC,9,2026-11-15,44,2,8,8,13,1.28993,8,2.33333,True,True,True,False,False,False,True,False,True
+2026-27,Northern Virginia Alliance,9,2026-10-31,31,2,8,8,8,1.3631,8,1.57143,True,True,True,True,True,False,True,False,True
+2026-27,One FC,9,2026-11-14,41,2,8,8,13,1.6002,8,2.5,True,True,True,False,False,True,True,False,
+2026-27,Orlando City Soccer School South,9,2026-11-14,106,4,8,8,8,1.23537,8,2.43333,True,True,True,True,True,False,True,False,
+2026-27,PA Classics,9,2026-11-08,58,3,8,8,13,1.67113,8,2.2381,True,True,True,False,False,True,True,False,False
+2026-27,Penn Rising XI,9,2026-11-14,62,3,7,7,12,1.57681,7,2.18056,True,True,True,False,False,True,True,False,True
+2026-27,Philadelphia Union,9,2026-11-01,8,1,9,9,5,1.38294,9,2.14286,True,True,True,True,True,False,True,False,
+2026-27,Phoenix Rising FC,9,2026-11-07,66,3,8,8,19,1.26215,8,3.0,True,True,True,False,False,False,True,False,False
+2026-27,Players Development Academy,9,2026-11-01,97,4,8,8,5,1.46329,8,2.625,True,True,True,True,True,False,True,False,
+2026-27,Queen City Mutiny FC,9,2026-10-24,31,2,8,8,12,1.34226,8,2.16667,True,True,True,False,False,False,True,False,
+2026-27,RSL Arizona,9,2026-10-31,6,1,7,7,2,1.70607,7,2.05357,True,True,True,True,True,True,True,False,True
+2026-27,RSL Arizona Mesa,9,2026-11-01,134,5,8,8,1,1.32187,8,1.75,True,True,True,True,True,False,True,False,True
+2026-27,Real Futbol Academy,9,2026-11-01,63,3,9,9,12,1.31393,9,2.625,True,True,True,False,False,False,True,False,
+2026-27,Real Salt Lake,9,2026-11-01,10,1,8,7,5,1.69643,8,3.0,True,True,True,True,True,True,True,False,True
+2026-27,Red Bull New York,9,2026-10-14,4,1,9,6,2,1.46852,9,2.8,True,True,True,True,True,False,True,False,
+2026-27,SC Del Sol,9,2026-10-31,89,4,9,9,11,1.19392,9,1.74286,True,True,True,False,False,False,True,False,
+2026-27,SC Wave,9,2026-11-14,9,1,9,9,3,1.28494,9,2.54545,True,True,True,True,True,False,True,False,False
+2026-27,SGA,9,2026-11-22,60,3,7,7,9,1.74139,7,2.6,True,True,True,True,True,True,True,False,
+2026-27,Sacramento United,9,2026-11-21,19,1,7,7,10,1.27211,7,2.16667,True,True,True,True,True,False,True,False,
+2026-27,San Diego FC,9,2026-11-07,49,2,8,8,17,1.38021,8,2.375,True,True,True,False,False,False,True,False,True
+2026-27,San Francisco Glens SC,9,2026-11-21,102,4,7,7,10,1.03912,7,3.0,True,True,True,True,True,False,True,False,
+2026-27,Santa Barbara Soccer Club,9,2026-10-31,59,3,8,8,17,1.60084,8,1.68254,True,True,True,False,False,True,True,False,True
+2026-27,Seacoast United,9,2026-11-15,87,4,9,9,11,1.21984,9,2.0,True,True,True,False,False,False,True,False,
+2026-27,Silicon Valley Soccer Academy,9,2026-11-21,15,1,7,7,5,1.58537,7,2.7,True,True,True,True,True,True,True,False,
+2026-27,SoCal Reds FC,9,2026-11-01,34,2,7,7,10,1.39501,7,2.6,True,True,True,True,True,False,True,False,False
+2026-27,Sockers FC Chicago,9,2026-11-14,35,2,7,7,14,1.54341,7,2.27273,True,True,True,False,False,True,True,False,
+2026-27,Sol SC Florida,9,2026-11-21,38,2,7,7,15,1.08174,7,1.7381,True,True,True,False,False,False,True,False,
+2026-27,South Florida Football Academy,9,2026-11-15,49,2,8,8,11,1.48646,8,1.71429,True,True,True,False,False,False,True,False,
+2026-27,Southern Soccer Academy,9,2026-10-31,10,1,7,7,3,1.34286,7,3.0,True,True,True,True,True,False,True,False,True
+2026-27,Sporting Athletic Club,9,2026-10-24,28,2,8,8,8,1.36786,8,2.5,True,True,True,True,True,False,True,False,True
+2026-27,Sporting City,9,2026-11-22,35,2,9,9,12,1.41337,9,2.11111,True,True,True,False,False,False,True,False,
+2026-27,Springfield SYC,9,2026-11-15,38,2,8,8,12,1.42001,8,2.45455,True,True,True,False,False,False,True,False,False
+2026-27,St. Louis Scott Gallagher,9,2026-11-15,52,2,7,7,12,1.52244,7,2.08333,True,True,True,False,False,True,True,False,
+2026-27,Strikers FC,9,2026-11-07,34,2,9,9,15,1.44144,9,3.0,True,True,True,False,False,False,True,False,
+2026-27,TSF Academy,9,2026-11-15,96,4,9,9,8,1.34899,9,2.32143,True,True,True,True,True,False,True,False,True
+2026-27,The Football Academy,9,2026-11-07,18,1,7,7,7,1.46786,7,2.33333,True,True,True,True,True,False,True,False,True
+2026-27,The Island FC East,9,2026-11-15,72,3,8,8,11,1.56597,8,2.5,True,True,True,False,False,True,True,False,True
+2026-27,The Island FC West,9,2026-11-08,59,3,8,8,14,1.62459,8,2.5,True,True,True,False,False,True,True,False,True
+2026-27,Total Futbol Academy,9,2026-11-07,4,1,8,8,0,1.60938,8,1.45833,True,True,True,True,True,True,True,False,True
+2026-27,Triangle United Soccer Association,9,2026-11-14,101,4,9,9,7,1.27209,9,2.72727,True,True,True,True,True,False,True,False,
+2026-27,Tulsa Greenwood SC,9,2026-11-22,76,3,8,8,10,1.5998,8,2.6,True,True,True,True,True,True,True,False,
+2026-27,Valeo Futbol Club,9,2026-11-14,73,3,9,9,11,1.39334,9,1.9697,True,True,True,False,False,False,True,False,False
+2026-27,Vardar Soccer Club,9,2026-11-01,65,3,8,8,16,1.05952,8,1.66667,True,True,True,False,False,False,True,False,True
+2026-27,Ventura County Fusion,9,2026-11-15,118,5,8,8,5,1.15357,8,1.90909,True,True,True,True,True,False,True,False,False
+2026-27,Wake FC,9,2026-11-14,44,2,8,8,13,1.6309,8,2.375,True,True,True,False,False,True,True,False,True
+2026-27,West Florida Flames,9,2026-11-01,107,4,9,8,9,1.52817,9,2.5,True,True,True,True,True,True,True,False,
+2026-27,Weston FC,9,2026-10-31,71,3,9,9,7,1.26614,9,2.85714,True,True,True,True,True,False,True,False,False

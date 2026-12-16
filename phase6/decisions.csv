@@ -1,0 +1,10 @@
+policy,sample,stability,coverage,tail,random,passes
+fixed4,True,False,True,,,False
+fixed5,True,False,True,,,False
+fixed6,True,False,True,,,False
+fixed7,True,False,True,,,False
+fixed9,True,False,True,,,False
+fixed10,False,False,False,,,False
+fixed11,False,False,False,,,False
+fixed12,False,True,False,,,False
+early,True,True,True,True,True,True
