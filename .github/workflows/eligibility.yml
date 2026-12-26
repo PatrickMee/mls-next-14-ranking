@@ -42,10 +42,13 @@ jobs:
           git show FETCH_HEAD:family/results.csv > "$RUNNER_TEMP/approved/results.csv"
           git show FETCH_HEAD:family/updates.jsonl > "$RUNNER_TEMP/approved/updates.jsonl"
           echo "Source commit $(git rev-parse FETCH_HEAD)" >> "$GITHUB_STEP_SUMMARY"
-      - name: Verify the study and update the original comparisons
+          echo "Research commit $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Test the study and late score handling
         run: |
           python -m pip install numpy==2.3.5
           python -m unittest -q test_eligibility_study test_eligibility_weekly
+      - name: Replay verified releases against the frozen comparisons
+        run: |
           python eligibility_weekly.py "$RUNNER_TEMP/approved"
           cat phase6/followup/README.md >> "$GITHUB_STEP_SUMMARY"
       - name: Archive changed comparisons on the research branch only
