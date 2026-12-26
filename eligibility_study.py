@@ -104,10 +104,11 @@ def indicators(past, ranks, targets):
     return result
 
 
-def replay(games):
+def replay(games, reported=None):
+    reported = reported or {}
     daily = defaultdict(list)
     for g in games:
-        daily[day(g)].append(g)
+        daily[reported.get(g.match_id, day(g))].append(g)
     past, snapshots = [], []
     counts = Counter()
     for d,batch in sorted(daily.items()):
@@ -284,8 +285,8 @@ def quintile(r):
     return 1+(r['rank']-1)*5//r['field']
 
 
-def study(year,games):
-    snaps=replay(games)
+def study(year,games,reported=None):
+    snaps=replay(games,reported)
     starts=admissions(snaps)
     teams=sorted(snaps[-1].counts)
     regions={t:c for g in games if g.competition=='league'
@@ -366,11 +367,12 @@ def decisions(data):
                random=random,passes=pairs and stability and tail and random)
 
 
-def extension(path):
+def extension(path, reported=None):
+    reported = reported or {}
     old=current()
     newer=load(path)
     cutoff=max(map(day,old))
-    if {g for g in newer if day(g)<=cutoff}!=set(old):
+    if {g for g in newer if reported.get(g.match_id, day(g))<=cutoff}!=set(old):
         raise ValueError('Missing, late or revised baseline game. Reconcile the ledger separately.')
     season=select(NEW)
     if any(not season.contains(day(g)) for g in newer):
@@ -378,10 +380,10 @@ def extension(path):
     return newer
 
 
-def followup(path):
+def followup(path, reported=None):
     # Rebuild once to handle skipped counts, changing fields and later admissions identically.
-    games=extension(path)
-    data=study(NEW,games)
+    games=extension(path,reported)
+    data=study(NEW,games,reported)
     def key(r):
         return r['mode'],r['policy'],r['team']
     updated={key(r):r for r in data['observations']}

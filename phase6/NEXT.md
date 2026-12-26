@@ -22,3 +22,7 @@ OPENBLAS_NUM_THREADS=1 python eligibility_weekly.py family
 ```
 
 Use the latest approved family directory from main. The output goes to phase6/followup/. Review late or revised baseline matches separately. No public policy change is automated.
+
+### Late score reconciliation
+
+The December 18 UTC release added Fest matches 6180610 and 6180211 played December 13. The research replay preserves the original 894-game launch sample. The weekly job verifies each archived CSV prefix against its release hash and checks the added and late match IDs. It includes late additions on the first audited release date (UTC) so earlier observations stay frozen. Other games retain their match dates. A follow-up date for a delayed score can therefore be later than the last match date in the report title. Same-day conflicts with the prior cutoff, changed rows and unverified additions require review. Public match dates and rankings are unaffected.

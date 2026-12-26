@@ -67,6 +67,13 @@ class ReplayTests(TestCase):
         test = study.observed(snaps,{'fixed8':dict(A=0,B=1,C=1)},'A','fixed8',True,[8,13])
         self.assertEqual((test['move'],test['display_move']),(0,1))
 
+    def test_receipt_keeps_prior_snapshot_intact(self):
+        original, late = fixture(2), fixture(1)
+        dates = {late.match_id:'2026-09-04'}
+        snaps = study.replay([late,original],dates)
+        self.assertEqual(snaps[0],study.replay([original])[0])
+        self.assertEqual((snaps[1].date,snaps[1].counts['A']),('2026-09-04',2))
+
     def test_revision_and_late_report_refused(self):
         original = fixture(2)
         with patch.object(study,'current',return_value=[original]):

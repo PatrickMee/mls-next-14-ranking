@@ -1,6 +1,8 @@
 """Track only the original 24 open comparisons after a verified release."""
 import json
 import sys
+from datetime import datetime, timezone
+from shrinkage import DIGEST
 from hashlib import sha256
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -40,19 +42,53 @@ def report(rows, through, digest):
     return '\n'.join(lines)
 
 
+def late_reports(ledger, games, audits):
+    """Verify each append against its archived hash before dating late results."""
+    lines = ledger.read_bytes().splitlines(keepends=True)
+    if len(lines) != len(games)+1 or audits[0]['files']['results.csv'] != DIGEST:
+        raise ValueError('Missing frozen study baseline')
+    reported = {}
+    previous = 0
+    through = ''
+    for audit in audits:
+        end = audit['games']
+        if not previous <= end <= len(games) or sha256(b''.join(lines[:end+1])).hexdigest() != audit['files']['results.csv']:
+            raise ValueError('Published ledger prefix changed')
+        batch = games[previous:end]
+        if previous:
+            late = [g['match_id'] for g in batch if g['kickoff'][:10] <= through]
+            if audit['added'] != [g['match_id'] for g in batch] or audit['late'] != late:
+                raise ValueError('Release additions or late reports differ from audit')
+            if late:
+                received = datetime.fromisoformat(audit['saved']).astimezone(timezone.utc).date().isoformat()
+                if received <= through:
+                    raise ValueError('Late report would rewrite an earlier checkpoint')
+                reported.update(dict.fromkeys(late,received))
+        through = max([through]+[g['kickoff'][:10] for g in batch])
+        if through != audit['through']:
+            raise ValueError('Release cutoff differs from ledger')
+        previous = end
+    return reported
+
+
 def run(folder):
     ledger = folder/'results.csv'
-    audit = json.loads((folder/'updates.jsonl').read_text().splitlines()[-1])
+    audits = [json.loads(line) for line in (folder/'updates.jsonl').read_text().splitlines()]
+    audit = audits[-1]
     digest = sha256(ledger.read_bytes()).hexdigest()
     games = read(ledger)
     through = max(g['kickoff'][:10] for g in games)
     if (audit['season']!=NEW or audit['files']['results.csv']!=digest or audit['through']!=through
             or audit['games']!=len(games) or audit['minimum']!=8 or audit['model']!='25/50/25-v1'):
         raise ValueError('Review season, model and release audit before continuing')
-    followup(ledger)
+    reported = late_reports(ledger,games,audits)
+    followup(ledger,reported)
     dest = OUT/'followup'
     rows = compare(read(OUT/'open_at_launch.csv'),read(dest/'pilot.csv'))
     summary = report(rows,through,digest)
+    if reported:
+        summary += '\nLate scores count from their first audited release date (UTC).\n\n'
+        summary += ''.join(f'- {date} · `{mid}`\n' for mid,date in reported.items())
     with TemporaryDirectory() as temp:
         path = Path(temp)/'tracked.csv'
         write(path,rows)
